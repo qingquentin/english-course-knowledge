@@ -26,6 +26,16 @@ import retriever
 ROOT = Path(__file__).resolve().parent.parent
 STATIC = Path(__file__).resolve().parent / "static"
 
+
+def _load_theory_keywords():
+    try:
+        return json.loads((ROOT / "data" / "theory_keywords.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+THEORY_KEYWORDS = _load_theory_keywords()
+
 # 原始 PDF 不在仓库里，优先读项目内的课程资料目录，其次读上一级同名目录。
 # 部署到没有这些文件的机器时，详情页显示「没有可读的 PDF」，不影响题录浏览。
 _REPO_PDFS = ROOT / "papers_pdf"          # 随仓库提交的 97 篇 PDF，线上用这个
@@ -242,6 +252,7 @@ def literature():
             "m": p.get("m"), "hasPdf": p["id"] in _pdf_index,
             "hasGuide": bool(g), "overview": guides.guide_overview(g),
             "fields": guides.guide_fields(g),
+            "theoryKeywords": THEORY_KEYWORDS.get(p["id"], []),
             "reviewStatus": ((g.get("review") or {}).get("status") if g else None),
             "completeness": ((g.get("generation") or {}).get("completeness") if g else None),
         })

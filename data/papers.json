@@ -2,7 +2,7 @@
   {
     "n": 34,
     "m": "A",
-    "sub": "城市与区域科学理论",
+    "sub": "城市与区域经济理论",
     "title": "Space: The Final Frontier",
     "cn": "空间：最后的前沿",
     "authors": "Paul Krugman",
@@ -25,7 +25,7 @@
   {
     "n": 35,
     "m": "A",
-    "sub": "城市与区域科学理论",
+    "sub": "城市与区域经济理论",
     "title": "The History, Status, and Future of Regional Science: An American Perspective",
     "cn": "区域科学的历史、现状与未来：美国视角",
     "authors": "Andrew M. Isserman",
@@ -48,7 +48,7 @@
   {
     "n": 4,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "Agglomeration Economies and the Built Environment: Evidence from Specialized Buildings and Anchor Tenants",
     "cn": "集聚经济与建成环境：专业化建筑与锚定租户的证据",
     "authors": "Crocker H. Liu, Stuart S. Rosenthal, William C. Strange",
@@ -71,7 +71,7 @@
   {
     "n": 13,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Competitive Effects of Entry: Evidence from Supercenter Expansion",
     "cn": "进入的竞争效应：大型超市扩张的证据",
     "authors": "Peter Arcidiacono, Paul B. Ellickson, Carl F. Mela, John D. Singleton",
@@ -94,7 +94,7 @@
   {
     "n": 20,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "Shopping Externalities and Retail Concentration: Evidence from Dutch Shopping Streets",
     "cn": "购物外部性与零售集中：荷兰购物街的证据",
     "authors": "Hans R.A. Koster, Ilias Pasidis, Jos van Ommeren",
@@ -117,7 +117,7 @@
   {
     "n": 26,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "Heterogeneous Agglomeration",
     "cn": "异质性集聚",
     "authors": "Giulia Faggio, Olmo Silva, William C. Strange",
@@ -140,7 +140,7 @@
   {
     "n": 24,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "Shops and the City: Evidence on Local Externalities and Local Government Policy from Big-Box Bankruptcies",
     "cn": "商店与城市：大型零售商破产的地方外部性与地方政府政策",
     "authors": "Daniel Shoag, Stan Veuger",
@@ -163,7 +163,7 @@
   {
     "n": 33,
     "m": "A",
-    "sub": "城市规模与集聚",
+    "sub": "集聚、创新与知识溢出",
     "title": "Urban Colossus: Why Is New York America's Largest City?",
     "cn": "城市巨无霸：为什么纽约是美国最大的城市？",
     "authors": "Edward L. Glaeser",
@@ -186,7 +186,7 @@
   {
     "n": 3,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Proximate (Co-)Working: Knowledge Spillovers and Social Interactions",
     "cn": "邻近（联合）办公：知识溢出与社会互动",
     "authors": "Maria P. Roche, Alexander Oettl, Christian Catalini",
@@ -209,7 +209,7 @@
   {
     "n": 2,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés",
     "cn": "第三空间与社区创业：星巴克门店的证据",
     "authors": "Jinkyong Choi, Jorge Guzman, Mario L. Small",
@@ -232,7 +232,7 @@
   {
     "n": 1,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Third Places, the Connective Fibre of Cities and High-Tech Entrepreneurship",
     "cn": "第三空间、城市连接纽带与高科技创业",
     "authors": "Kevin Credit, Orsa Kekezi, Charlotta Mellander, Richard Florida",
@@ -255,7 +255,7 @@
   {
     "n": 6,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Space–Time Analysis of Entrepreneurial Ecosystems",
     "cn": "创业生态系统的时空分析",
     "authors": "Francesco Perugini",
@@ -278,7 +278,7 @@
   {
     "n": 7,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Effect of Science and Technology Parks on Tenant Firms: A Literature Review",
     "cn": "科技园对入驻企业的影响：文献综述",
     "authors": "Alberto Albahari, Andrés Barge-Gil, Salvador Pérez-Canto, Paolo Landoni",
@@ -301,7 +301,7 @@
   {
     "n": 8,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Long-Run Effects of R&D Place-Based Policies: Evidence from Russian Science Cities",
     "cn": "R&D 地方导向政策的长期效应：俄罗斯科学城证据",
     "authors": "Helena Schweiger, Alexander Stepanov, Paolo Zacchia",
@@ -324,7 +324,7 @@
   {
     "n": 10,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Effect of High-Tech Clusters on the Productivity of Top Inventors",
     "cn": "高科技集群对顶尖发明家生产率的影响",
     "authors": "Enrico Moretti",
@@ -347,7 +347,7 @@
   {
     "n": 11,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Tech Clusters",
     "cn": "科技集群",
     "authors": "William R. Kerr, Frederic Robert-Nicoud",
@@ -370,7 +370,7 @@
   {
     "n": 22,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Bar Talk: Informal Social Interactions, Alcohol Prohibition, and Invention",
     "cn": "酒吧交谈：非正式社会互动、禁酒令与发明",
     "authors": "Michael Andrews",
@@ -393,7 +393,7 @@
   {
     "n": 21,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Does Light Touch Cluster Policy Work? Evaluating the Tech City Programme",
     "cn": "轻触式集群政策有效吗？Tech City 计划评估",
     "authors": "Max Nathan",
@@ -416,7 +416,7 @@
   {
     "n": 19,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Evaluating a Place-Based Innovation Policy: Evidence from the Innovative Regional Growth Cores Program in East Germany",
     "cn": "评估地方导向型创新政策：东德创新区域增长极计划",
     "authors": "Oliver Falck, Johannes Koenen, Tobias Lohse",
@@ -439,7 +439,7 @@
   {
     "n": 17,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Policy-Mix Evaluation: Governance Challenges from New Place-Based Innovation Policies",
     "cn": "政策组合评估：新型地方导向创新政策的治理挑战",
     "authors": "Edurne Magro, James R. Wilson",
@@ -462,7 +462,7 @@
   {
     "n": 15,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Spatial Mismatch between Innovation and Joblessness",
     "cn": "创新与失业的空间错配",
     "authors": "Edward L. Glaeser, Naomi Hausman",
@@ -485,7 +485,7 @@
   {
     "n": 23,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "The Visible Hand of Cluster Policy Makers: An Analysis of Aerospace Valley (2006-2015) Using a Place-Based Network Methodology",
     "cn": "集群政策制定者的看得见的手：基于地方网络方法的 Aerospace Valley 分析",
     "authors": "Delio Lucena-Piquero, Jérôme Vicente",
@@ -508,7 +508,7 @@
   {
     "n": 27,
     "m": "A",
-    "sub": "科技创新空间",
+    "sub": "集聚、创新与知识溢出",
     "title": "Innovation Policies and New Regional Growth Paths: A Place-Based System Failure Framework",
     "cn": "创新政策与区域新增长路径：地方导向的系统失灵框架",
     "authors": "Markus Grillitsch, Michaela Trippl",
@@ -531,7 +531,7 @@
   {
     "n": 9,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "Measuring Urban Economic Density",
     "cn": "测度城市经济密度",
     "authors": "J. Vernon Henderson, Dzhamilya Nigmatulina, Sebastian Kriticos",
@@ -554,7 +554,7 @@
   {
     "n": 14,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "Loss in the Time of Cholera: Long-Run Impact of a Disease Epidemic on the Urban Landscape",
     "cn": "霍乱时期的损失：疾病流行对城市景观的长期影响",
     "authors": "Attila Ambrus, Erica Field, Robert Gonzalez",
@@ -577,7 +577,7 @@
   {
     "n": 12,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "Urban Revival in America",
     "cn": "美国的城市复兴",
     "authors": "Victor Couture, Jessie Handbury",
@@ -600,7 +600,7 @@
   {
     "n": 16,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "The Economic Effects of Density: A Synthesis",
     "cn": "密度的经济效应：综合研究",
     "authors": "Gabriel M. Ahlfeldt, Elisabetta Pietrostefani",
@@ -623,7 +623,7 @@
   {
     "n": 25,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "The Compact City in Empirical Research: A Quantitative Literature Review",
     "cn": "实证研究中的紧凑城市：定量文献综述",
     "authors": "Gabriel M. Ahlfeldt, Elisabetta Pietrostefani",
@@ -646,7 +646,7 @@
   {
     "n": 28,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "The Economics of Density: Evidence from the Berlin Wall",
     "cn": "密度经济学：柏林墙的证据",
     "authors": "Gabriel M. Ahlfeldt, Stephen J. Redding, Daniel M. Sturm, Nikolaus Wolf",
@@ -669,7 +669,7 @@
   {
     "n": 29,
     "m": "A",
-    "sub": "城市空间结构与密度",
+    "sub": "城市与区域经济理论",
     "title": "Urban Spatial Structure, Suburbanization and Transportation in Barcelona",
     "cn": "巴塞罗那的城市空间结构、郊区化与交通",
     "authors": "Miquel-Àngel Garcia-López",
@@ -692,7 +692,7 @@
   {
     "n": 32,
     "m": "A",
-    "sub": "城市政策与空间干预",
+    "sub": "城市治理与城市政策",
     "title": "When Are Urban Growth Boundaries Not Second-Best Policies to Congestion Tolls?",
     "cn": "城市增长边界何时不再是拥堵收费的次优政策？",
     "authors": "Alex Anas, Hyok-Joo Rhee",
@@ -715,7 +715,7 @@
   {
     "n": 5,
     "m": "A",
-    "sub": "空间计量与政策评估方法",
+    "sub": "空间计量与因果推断",
     "title": "JUE Insight: Difference-in-Differences with Geocoded Microdata",
     "cn": "JUE 洞察：地理编码微观数据中的双重差分",
     "authors": "Kyle Butts",
@@ -738,7 +738,7 @@
   {
     "n": 18,
     "m": "A",
-    "sub": "空间计量与政策评估方法",
+    "sub": "空间计量与因果推断",
     "title": "A Spatial Perspective on the Econometrics of Program Evaluation",
     "cn": "政策评估计量经济学的空间视角",
     "authors": "Marynia Kolak, Luc Anselin",
@@ -761,7 +761,7 @@
   {
     "n": 30,
     "m": "A",
-    "sub": "空间计量与政策评估方法",
+    "sub": "空间计量与因果推断",
     "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program",
     "cn": "比较案例研究的合成控制法：加州控烟计划效应评估",
     "authors": "Alberto Abadie, Alexis Diamond, Jens Hainmueller",
@@ -784,7 +784,7 @@
   {
     "n": 31,
     "m": "A",
-    "sub": "空间计量与政策评估方法",
+    "sub": "空间计量与因果推断",
     "title": "Spatial Econometrics in RSUE: Retrospect and Prospect",
     "cn": "RSUE 中的空间计量经济学：回顾与展望",
     "authors": "Luc Anselin",
@@ -807,7 +807,7 @@
   {
     "n": 45,
     "m": "B",
-    "sub": "区域差距与区域发展",
+    "sub": "区域增长与区域差距",
     "title": "Advancing the Treatment of Human Agency in the Analysis of Regional Economic Development: Illustrated with Three Norwegian Cases",
     "cn": "推进区域经济发展分析中的人类能动性：三个挪威案例",
     "authors": "Markus Grillitsch, Bjørn Asheim, Arne Isaksen, Hjalti Nielsen",
@@ -830,7 +830,7 @@
   {
     "n": 51,
     "m": "B",
-    "sub": "区域差距与区域发展",
+    "sub": "区域增长与区域差距",
     "title": "Catching-up and Regional Disparities: A Resource-Allocation Approach",
     "cn": "追赶与区域差异：资源分配方法",
     "authors": "Roberta Capello, Silvia Cerisola",
@@ -853,7 +853,7 @@
   {
     "n": 50,
     "m": "B",
-    "sub": "区域差距与区域发展",
+    "sub": "区域增长与区域差距",
     "title": "Fighting Gravity: Institutional Changes and Regional Disparities in the EU",
     "cn": "对抗重力：欧盟制度变迁与区域差异",
     "authors": "Roberto Camagni, Roberta Capello, Silvia Cerisola, Ugo Fratesi",
@@ -876,7 +876,7 @@
   {
     "n": 52,
     "m": "B",
-    "sub": "区域差距与区域发展",
+    "sub": "区域增长与区域差距",
     "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
     "cn": "比较发展的殖民起源：一项实证研究",
     "authors": "Daron Acemoglu, Simon Johnson, James A. Robinson",
@@ -899,7 +899,7 @@
   {
     "n": 37,
     "m": "B",
-    "sub": "数字经济与数字空间",
+    "sub": "数字经济与数字地理",
     "title": "Does Digital Space Shape Physical Space? Unraveling Spatial Characteristics of Third Places Distinguished by Online Platform Using Explainable AI",
     "cn": "数字空间塑造物理空间吗？用可解释 AI 揭示线上平台第三空间的空间特征",
     "authors": "Chulwoong Park, Youngchul Kim",
@@ -922,7 +922,7 @@
   {
     "n": 39,
     "m": "B",
-    "sub": "数字经济与数字空间",
+    "sub": "数字经济与数字地理",
     "title": "Delivery in the City: Differentiated Products Competition among New York Restaurants",
     "cn": "城市配送：纽约餐厅之间的差异化产品竞争",
     "authors": "Nathan Schiff, Jacob Cosman, Tianran Dai",
@@ -945,7 +945,7 @@
   {
     "n": 48,
     "m": "B",
-    "sub": "数字经济与数字空间",
+    "sub": "数字经济与数字地理",
     "title": "Is Hard and Soft Information Substitutable? Evidence from Lockdown",
     "cn": "硬信息与软信息可替代吗？来自封锁的证据",
     "authors": "Jennie Bai, Massimo Massa",
@@ -968,7 +968,7 @@
   {
     "n": 36,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Inferring Ghost Cities on the Globe in Newly Developed Urban Areas Based on Urban Vitality with Multi-Source Data",
     "cn": "基于多源数据与城市活力推断全球新城区中的鬼城",
     "authors": "Yecheng Zhang, Tangqi Tu, Ying Long",
@@ -991,7 +991,7 @@
   {
     "n": 40,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Incentives, Penalties, and Rural Air Pollution: Evidence from Satellite Data",
     "cn": "激励、惩罚与农村空气污染：卫星数据证据",
     "authors": "Yongwei Nian",
@@ -1014,7 +1014,7 @@
   {
     "n": 41,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Mitigating Agricultural Fires with Carrot or Stick? Evidence from China",
     "cn": "用胡萝卜还是大棒减少农业焚烧？来自中国的证据",
     "authors": "Jing Cao, Rong Ma",
@@ -1037,7 +1037,7 @@
   {
     "n": 43,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Cities, Lights, and Skills in Developing Economies",
     "cn": "发展中国家的城市、灯光与技能",
     "authors": "Jonathan I. Dingel, Antonio Miscio, Donald R. Davis",
@@ -1060,7 +1060,7 @@
   {
     "n": 46,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Detecting Urban Markets with Satellite Imagery: An Application to India",
     "cn": "用卫星影像识别城市市场：印度应用",
     "authors": "Kathryn Baragwanath, Ran Goldblatt, Gordon Hanson, Amit K. Khandelwal",
@@ -1083,7 +1083,7 @@
   {
     "n": 47,
     "m": "B",
-    "sub": "大数据与遥感测度",
+    "sub": "空间数据与城市测度",
     "title": "Measuring the Size and Growth of Cities Using Nighttime Light",
     "cn": "用夜间灯光测度城市规模与增长",
     "authors": "Rafael Ch, Diego A. Martin, Juan F. Vargas",
@@ -1106,7 +1106,7 @@
   {
     "n": 44,
     "m": "B",
-    "sub": "机器学习与城市识别",
+    "sub": "空间数据与城市测度",
     "title": "Building(s and) Cities: Delineating Urban Areas with a Machine Learning Algorithm",
     "cn": "建筑与城市：用机器学习算法划定城市区域",
     "authors": "Daniel Arribas-Bel, Miquel-Àngel Garcia-López, Elisabet Viladecans-Marsal",
@@ -1129,7 +1129,7 @@
   {
     "n": 49,
     "m": "B",
-    "sub": "机器学习与城市识别",
+    "sub": "空间数据与城市测度",
     "title": "Identifying Urban Areas by Combining Human Judgment and Machine Learning: An Application to India",
     "cn": "结合人工判断与机器学习的城市区域识别：印度应用",
     "authors": "Virgilio Galdo, Yue Li, Martin Rama",
@@ -1152,7 +1152,7 @@
   {
     "n": 38,
     "m": "B",
-    "sub": "创业生态与知识网络",
+    "sub": "创业、知识网络与区域创新",
     "title": "Entrepreneurship in China's Structural Transitions: Network Expansion and Overhang",
     "cn": "中国结构转型中的创业：网络扩张与悬垂",
     "authors": "Ruochen Dai, Dilip Mookherjee, Kaivan Munshi, Xiaobo Zhang",
@@ -1175,7 +1175,7 @@
   {
     "n": 42,
     "m": "B",
-    "sub": "创业生态与知识网络",
+    "sub": "创业、知识网络与区域创新",
     "title": "The Startup Cartography Project: Measuring and Mapping Entrepreneurial Ecosystems",
     "cn": "创业制图项目：测度与描绘创业生态系统",
     "authors": "RJ Andrews, Catherine Fazio, Jorge Guzman, Yupeng Liu, Scott Stern",
@@ -1497,7 +1497,7 @@
   {
     "n": 54,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "The Targeting of Place-Based Policies: The New Markets Tax Credit Versus Opportunity Zones",
     "cn": "地方导向政策的瞄准：新市场税收抵免与机会区比较",
     "authors": "Kevin Corinth, David Coyne, Naomi E. Feldman, Craig Johnson",
@@ -1520,7 +1520,7 @@
   {
     "n": 55,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Are Opportunity Zones an Effective Place-Based Policy?",
     "cn": "机会区是有效的地方导向政策吗？",
     "authors": "Kevin Corinth, Naomi Feldman",
@@ -1543,7 +1543,7 @@
   {
     "n": 56,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Place-Based Preferential Tax Policy and Industrial Development: Evidence from India's Program on Industrially Backward Districts",
     "cn": "地方优惠税收政策与产业发展：印度工业落后地区计划证据",
     "authors": "Rana Hasan, Yi Jiang, Radine Michelle Rafols",
@@ -1566,7 +1566,7 @@
   {
     "n": 59,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Do Place-Based Tax Incentives Create Jobs?",
     "cn": "地方税收激励能创造就业吗？",
     "authors": "Hyejin Ku, Uta Schönberg, Ragnhild C. Schreiner",
@@ -1589,7 +1589,7 @@
   {
     "n": 60,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Local Fiscal Policies and Their Impact on the Number and Spatial Distribution of New Firms",
     "cn": "地方财政政策对新企业数量与空间分布的影响",
     "authors": "Nadine Riedel, Martin Simmler, Christian Wittrock",
@@ -1612,7 +1612,7 @@
   {
     "n": 70,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Location-Based Tax Incentives: Evidence from India",
     "cn": "基于区位的税收激励：印度证据",
     "authors": "Ritam Chaurey",
@@ -1635,7 +1635,7 @@
   {
     "n": 74,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Capitalizing on Neighborhood Enterprise Zones: Are Detroit Residents Paying for the NEZ Homestead Exemption?",
     "cn": "社区企业区的资本化：底特律居民是否为 NEZ 住房豁免买单？",
     "authors": "Timothy R. Hodge, Timothy M. Komarek",
@@ -1658,7 +1658,7 @@
   {
     "n": 77,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Can Tax Breaks Beat Geography? Lessons from the French Enterprise Zone Experience",
     "cn": "税收优惠能战胜地理吗？法国企业区经验",
     "authors": "Anthony Briant, Miren Lafourcade, Benoît Schmutz",
@@ -1681,7 +1681,7 @@
   {
     "n": 75,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "The Effects of Location-Based Tax Policies on the Distribution of Household Income: Evidence from the Federal Empowerment Zone Program",
     "cn": "区位税收政策对家庭收入分布的影响：联邦赋权区计划证据",
     "authors": "C. Lockwood Reynolds, Shawn M. Rohlin",
@@ -1704,7 +1704,7 @@
   {
     "n": 82,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Assessing the Incidence and Efficiency of a Prominent Place Based Policy",
     "cn": "评估一项重要地方导向政策的归宿与效率",
     "authors": "Matias Busso, Jesse Gregory, Patrick Kline",
@@ -1727,7 +1727,7 @@
   {
     "n": 81,
     "m": "C",
-    "sub": "税收激励与财政竞争",
+    "sub": "地方公共财政与税收竞争",
     "title": "Place-Based Tax Exemptions and Displacement Effects: An Evaluation of the Zones Franches Urbaines Program",
     "cn": "地方税收豁免与挤出效应：法国城市自由区计划评估",
     "authors": "Pauline Givord, Roland Rathelot, Patrick Sillard",
@@ -1750,7 +1750,7 @@
   {
     "n": 53,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "When Regional Policies Fail: An Evaluation of Indonesia's Integrated Economic Development Zones",
     "cn": "区域政策为何失败：印度尼西亚综合经济开发区评估",
     "authors": "Alexander D. Rothenberg, Yao Wang, Amalavoyal Chari",
@@ -1773,7 +1773,7 @@
   {
     "n": 65,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China's Economic Zone Program",
     "cn": "地方导向政策、创造与集聚经济：中国经济区计划的证据",
     "authors": "Yi Lu, Jin Wang, Lianming Zhu",
@@ -1796,7 +1796,7 @@
   {
     "n": 72,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "The Impact of Investments in Special Economic Zones on Regional Development: The Case of Poland",
     "cn": "经济特区投资对区域发展的影响：波兰案例",
     "authors": "Adam A. Ambroziak, Christopher A. Hartwell",
@@ -1819,7 +1819,7 @@
   {
     "n": 73,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "Economic Reforms and Industrial Policy in a Panel of Chinese Cities",
     "cn": "中国城市面板中的经济改革与产业政策",
     "authors": "Simon Alder, Lin Shao, Fabrizio Zilibotti",
@@ -1842,7 +1842,7 @@
   {
     "n": 78,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "It Worked in China, So Why Not in Africa? The Political Economy Challenge of Special Economic Zones",
     "cn": "中国行得通，非洲为何不行？经济特区的政治经济学挑战",
     "authors": "Thomas Farole, Lotta Moberg",
@@ -1865,7 +1865,7 @@
   {
     "n": 83,
     "m": "C",
-    "sub": "开发区与经济特区",
+    "sub": "开发区、经济特区与产业园区",
     "title": "Spatially Selective Liberalization and Graduated Sovereignty: Politics of Neo-Liberalism and 'Special Economic Zones' in South Korea",
     "cn": "空间选择性自由化与分级主权：韩国新自由主义政治与经济特区",
     "authors": "Bae-Gyoon Park",
@@ -1888,7 +1888,7 @@
   {
     "n": 68,
     "m": "C",
-    "sub": "跨区域一体化与边界效应",
+    "sub": "区域一体化与边界效应",
     "title": "Effects of EU Regional Policy: 1989-2013",
     "cn": "欧盟区域政策的效果：1989-2013",
     "authors": "Sascha O. Becker, Peter H. Egger, Maximilian von Ehrlich",
@@ -1911,7 +1911,7 @@
   {
     "n": 71,
     "m": "C",
-    "sub": "跨区域一体化与边界效应",
+    "sub": "区域一体化与边界效应",
     "title": "Measuring Border Effects in European Cross-Border Regions",
     "cn": "测度欧洲跨境地区的边界效应",
     "authors": "Roberta Capello, Andrea Caragliu, Ugo Fratesi",
@@ -1934,7 +1934,7 @@
   {
     "n": 62,
     "m": "C",
-    "sub": "地方公共财政与政府行为",
+    "sub": "地方公共财政与税收竞争",
     "title": "Centralization and Regional Development: Evidence from a Political Hierarchy Reform to Create Cities in China",
     "cn": "集权与区域发展：中国撤县设市行政层级改革的证据",
     "authors": "Shiyu Bo",
@@ -1957,7 +1957,7 @@
   {
     "n": 66,
     "m": "C",
-    "sub": "地方公共财政与政府行为",
+    "sub": "地方公共财政与税收竞争",
     "title": "Strategic Public Policy around Population Thresholds",
     "cn": "人口阈值附近的策略性公共政策",
     "authors": "Kristof De Witte, Benny Geys, Nanna Lauritz Schönhage",
@@ -2026,7 +2026,7 @@
   {
     "n": 89,
     "m": "D",
-    "sub": "交通与可达性",
+    "sub": "交通基础设施与可达性",
     "title": "The Spatial Impacts of a Massive Rail Disinvestment Program: The Beeching Axe",
     "cn": "大规模铁路撤资计划的空间影响：比钦斧",
     "authors": "Stephen Gibbons, Stephan Heblich, Edward W. Pinchbeck",
@@ -2049,7 +2049,7 @@
   {
     "n": 96,
     "m": "D",
-    "sub": "交通与可达性",
+    "sub": "交通基础设施与可达性",
     "title": "Measuring Cross-Border Road Accessibility in the European Union",
     "cn": "测度欧盟跨境公路可达性",
     "authors": "Aris Christodoulou, Panayiotis Christidis",
@@ -2072,7 +2072,7 @@
   {
     "n": 90,
     "m": "D",
-    "sub": "住房市场与租金管制",
+    "sub": "住房市场与住房政策",
     "title": "For Whom Do We Densify? Explaining Income Variation across Densification Projects in the Region of Utrecht, the Netherlands",
     "cn": "我们为谁提高密度？荷兰乌得勒支地区加密项目的收入差异",
     "authors": "Vera Götze, Josje Anna Bouwmeester, Mathias Jehling",
@@ -2095,7 +2095,7 @@
   {
     "n": 92,
     "m": "D",
-    "sub": "住房市场与租金管制",
+    "sub": "住房市场与住房政策",
     "title": "Rent Control, Market Segmentation, and Misallocation: Causal Evidence from a Large-Scale Policy Intervention",
     "cn": "租金管制、市场分割与错配：大规模政策干预的因果证据",
     "authors": "Andreas Mense, Claus Michelsen, Konstantin A. Kholodilin",
@@ -2118,7 +2118,7 @@
   {
     "n": 98,
     "m": "D",
-    "sub": "住房市场与租金管制",
+    "sub": "住房市场与住房政策",
     "title": "Urban Traffic Externalities: Quasi-Experimental Evidence from Housing Prices",
     "cn": "城市交通外部性：来自住房价格的准实验证据",
     "authors": "Ioulia V. Ossokina, Gerard Verweij",
@@ -2141,7 +2141,7 @@
   {
     "n": 99,
     "m": "D",
-    "sub": "住房市场与租金管制",
+    "sub": "住房市场与住房政策",
     "title": "When Walmart Comes to Town: Always Low Housing Prices? Always?",
     "cn": "沃尔玛进驻：住房价格总是更低吗？",
     "authors": "Devin G. Pope, Jaren C. Pope",
@@ -2164,7 +2164,7 @@
   {
     "n": 100,
     "m": "D",
-    "sub": "住房市场与租金管制",
+    "sub": "住房市场与住房政策",
     "title": "Superstar Cities",
     "cn": "超级明星城市",
     "authors": "Joseph Gyourko, Christopher Mayer, Todd Sinai",
@@ -2187,7 +2187,7 @@
   {
     "n": 95,
     "m": "D",
-    "sub": "土地价值与建筑高度",
+    "sub": "土地价值与城市更新",
     "title": "Cities Without Skylines: Worldwide Building-Height Gaps and Their Possible Determinants and Implications",
     "cn": "没有天际线的城市：全球建筑高度差距及其决定因素与影响",
     "authors": "Remi Jedwab, Jason Barr, Jan K. Brueckner",
@@ -2210,7 +2210,7 @@
   {
     "n": 94,
     "m": "D",
-    "sub": "土地价值与建筑高度",
+    "sub": "土地价值与城市更新",
     "title": "The Economics of Skyscrapers: A Synthesis",
     "cn": "摩天大楼经济学：综合研究",
     "authors": "Gabriel M. Ahlfeldt, Jason Barr",
@@ -2233,7 +2233,7 @@
   {
     "n": 93,
     "m": "D",
-    "sub": "土地价值与建筑高度",
+    "sub": "土地价值与城市更新",
     "title": "Viewing Urban Spatial History from Tall Buildings",
     "cn": "从高层建筑观察城市空间史",
     "authors": "Gabriel M. Ahlfeldt, Jason Barr",
@@ -2256,7 +2256,7 @@
   {
     "n": 97,
     "m": "D",
-    "sub": "土地价值与建筑高度",
+    "sub": "土地价值与城市更新",
     "title": "Tall Buildings and Land Values: Height and Construction Cost Elasticities in Chicago, 1870-2010",
     "cn": "高层建筑与土地价值：芝加哥建筑高度与建设成本弹性（1870-2010）",
     "authors": "Gabriel M. Ahlfeldt, Daniel P. McMillen",
@@ -2279,7 +2279,7 @@
   {
     "n": 87,
     "m": "D",
-    "sub": "城市更新与土地冲突",
+    "sub": "土地价值与城市更新",
     "title": "To Burn a Slum: Urban Land Conflicts and the Use of Arson against Favelas",
     "cn": "焚烧贫民窟：城市土地冲突与针对贫民窟的纵火",
     "authors": "Rafael Pucci",

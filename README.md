@@ -28,6 +28,8 @@
 │   ├── cases.json            44 个案例（已映射模块/子类，含正文段落）
 │   ├── cases_raw.json        案例拆分中间产物（按原文专题，未映射）
 │   ├── daodu.json            67 篇学生文献导读（仅后端保留，网页不展示）
+│   ├── guides/               100 篇 AI 文献导读（每篇一个 JSON）
+│   ├── theory_keywords.json  每篇导读的 3 个理论关键词
 │   └── papers_fulltext.json  文献全文（从 PDF 提取，随仓库发布）
 ├── scripts/
 │   ├── extract_site_data.py  从线上页面提取 DATA，拆成 modules/papers 与模板

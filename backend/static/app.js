@@ -559,9 +559,9 @@ function litHTML() {
       <div class="lit-filter">
         <div class="lit-search">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-          <input id="lit-q" type="search" placeholder="搜索标题、作者、关键词、期刊…" aria-label="搜索文献">
+          <input id="lit-q" type="search" placeholder="搜索标题、作者、关键词、主题…" aria-label="搜索文献">
         </div>
-        <select id="lit-field" aria-label="研究领域"></select>
+        <select id="lit-field" aria-label="课程主题"></select>
         <select id="lit-year" aria-label="年份"></select>
         <select id="lit-sort" aria-label="排序">
           <option value="cat">默认排序</option>
@@ -598,10 +598,10 @@ async function loadLit() {
 }
 
 function populateLitFilters() {
-  const fields = new Set();
-  (S.modules || []).forEach(m => (m.subs || []).forEach(s => fields.add(s)));
-  $('#lit-field').innerHTML = `<option value="">全部领域</option>` +
-    [...fields].sort().map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
+  const subs = new Set();
+  (S.modules || []).forEach(m => (m.subs || []).forEach(s => subs.add(s)));
+  $('#lit-field').innerHTML = `<option value="">全部主题</option>` +
+    [...subs].sort().map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
   const years = [...new Set(L.items.map(i => i.year).filter(Boolean))].sort((a, b) => b - a);
   $('#lit-year').innerHTML = `<option value="">全部年份</option>` +
     years.map(y => `<option value="${y}">${y}</option>`).join('');
@@ -619,7 +619,8 @@ function renderLitCards() {
     if (L.q) {
       const q = L.q.toLowerCase();
       const hay = [it.title, it.cn, it.authors, it.venue,
-        (it.keywords || []).join(' '), it.sub, it.id].filter(Boolean).join(' ').toLowerCase();
+        (it.keywords || []).join(' '), (it.theoryKeywords || []).join(' '),
+        it.sub, it.id].filter(Boolean).join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -646,7 +647,8 @@ function litProvNote(g) {
 function litCard(it) {
   const status = LS.status(it.id);
   const bookmarked = LS.bookmarks().includes(it.id);
-  const kw = (it.keywords || []).slice(0, 5).join(' · ');
+  const kw = ((it.theoryKeywords || []).length ? it.theoryKeywords : (it.keywords || []))
+    .slice(0, 3).join(' · ');
   return `
     <article class="lit-card" data-id="${esc(it.id)}">
       <div class="lit-card-top">
@@ -657,7 +659,7 @@ function litCard(it) {
       ${it.cn ? `<p class="lit-cn">${esc(it.cn)}</p>` : ''}
       <p class="lit-meta">${[it.authors, it.year, it.venue].filter(Boolean).map(esc).join(' · ')}</p>
       <p class="lit-field">${esc(it.sub || '')}</p>
-      ${kw ? `<p class="lit-kw">${esc(kw)}</p>` : ''}
+      ${kw ? `<p class="lit-kw" title="理论关键词">${esc(kw)}</p>` : ''}
       <p class="lit-overview">${it.hasGuide ? esc(it.overview) : '导读尚未生成，可先阅读原文。'}</p>
       <div class="lit-card-foot">
         <button class="lit-bookmark ${bookmarked ? 'is-on' : ''}" data-act="bookmark">${bookmarked ? '★ 已收藏' : '☆ 收藏'}</button>

@@ -12,7 +12,7 @@
 
 ```json
 [{"id":"A","name":"科技城市理论与方法","en":"...","color":"#2F5597",
-  "descr":"...","subs":["城市与区域科学理论","..."],
+  "descr":"...","subs":["城市与区域经济理论","..."],
   "paperCount":35,"caseCount":15}]
 ```
 
@@ -54,7 +54,7 @@
 按条目推荐相近条目，`id` 可以是文献编目号或案例编号。
 
 ```json
-[{"id":"CASE-010","kind":"case","title":"...","sub":"科技创新空间","module":"A","score":305.2}]
+[{"id":"CASE-010","kind":"case","title":"...","sub":"集聚、创新与知识溢出","module":"A","score":305.2}]
 ```
 
 ## 问答
@@ -88,6 +88,16 @@ data: {}
 - `delta` 可多次，拼接即完整答案，正文中的 `[n]` 对应来源序号。
 - `done` 若无来源，会带 `{"answer": "库中没有……", "empty": true}`。
 - 出错发 `event: error`，`data` 为 `{"message": "..."}`，之后结束。
+
+## 文献导读
+
+### `GET /api/literature`
+
+100 篇文献的书目与导读概览。`fields` 为导读生成的研究领域标签，`sub` 为课程主题，`theoryKeywords` 为该篇的 3 个理论关键词（来自 `data/theory_keywords.json`）。
+
+### `GET /api/literature/{cat}`
+
+单篇详情：书目 + 完整导读。没有导读时 `guide` 为 `null`。
 
 ## 其他
 
