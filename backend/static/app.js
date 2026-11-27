@@ -629,7 +629,8 @@ function renderLitCards() {
     if (L.q) {
       const q = L.q.toLowerCase();
       const hay = [it.title, it.cn, it.authors, it.venue,
-        (it.keywords || []).join(' '), (it.theoryKeywords || []).join(' '),
+        (it.keywords || []).join(' '), (it.rawKeywords || []).join(' '),
+        (it.theoryKeywords || []).join(' '),
         it.sub, it.id].filter(Boolean).join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
     }

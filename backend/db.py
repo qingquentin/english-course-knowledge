@@ -35,7 +35,8 @@ CREATE TABLE IF NOT EXISTS papers (
     year        INTEGER,
     venue       TEXT,
     type        TEXT,
-    keywords    TEXT,          -- JSON 数组
+    keywords    TEXT,          -- JSON 数组，展示用的理论关键词
+    raw_keywords TEXT,         -- JSON 数组，原始题录关键词，供检索
     archive     TEXT,
     path        TEXT,
     url         TEXT,
@@ -73,6 +74,7 @@ def _row_paper(p, fulltext):
         p["cat"], p.get("n"), p["m"], p.get("sub"), p.get("title"), p.get("cn"),
         p.get("authors"), p.get("year"), p.get("venue"), p.get("type"),
         json.dumps(p.get("keywords") or [], ensure_ascii=False),
+        json.dumps(p.get("rawKeywords") or [], ensure_ascii=False),
         p.get("archive"), p.get("path"), p.get("url"), p.get("linkKind"),
         p.get("note") or "", body, 1 if body else 0,
     )
@@ -94,7 +96,7 @@ def _schema_ok():
     try:
         mcols = {r[1] for r in conn.execute("PRAGMA table_info(modules)")}
         pcols = {r[1] for r in conn.execute("PRAGMA table_info(papers)")}
-        return "subs" in mcols and "body" in pcols
+        return "subs" in mcols and "body" in pcols and "raw_keywords" in pcols
     except sqlite3.DatabaseError:
         return False
     finally:
@@ -129,7 +131,7 @@ def seed(force: bool = False):
              for i, m in enumerate(modules)],
         )
         conn.executemany(
-            "INSERT OR REPLACE INTO papers VALUES (" + ",".join("?" * 18) + ")",
+            "INSERT OR REPLACE INTO papers VALUES (" + ",".join("?" * 19) + ")",
             [_row_paper(p, fulltext) for p in papers],
         )
         conn.executemany(
@@ -147,7 +149,7 @@ def seed(force: bool = False):
 # ---------- 查询 ----------
 
 PAPER_COLS = ("cat,n,module_id,sub,title,cn,authors,year,venue,type,"
-              "keywords,archive,path,url,link_kind,note,has_body")
+              "keywords,raw_keywords,archive,path,url,link_kind,note,has_body")
 
 
 def _paper_dict(r, with_body=False):
@@ -155,7 +157,8 @@ def _paper_dict(r, with_body=False):
         "id": r["cat"], "kind": "paper", "n": r["n"], "m": r["module_id"],
         "sub": r["sub"], "title": r["title"], "cn": r["cn"], "authors": r["authors"],
         "year": r["year"], "venue": r["venue"], "type": r["type"],
-        "keywords": json.loads(r["keywords"] or "[]"), "archive": r["archive"],
+        "keywords": json.loads(r["keywords"] or "[]"),
+        "rawKeywords": json.loads(r["raw_keywords"] or "[]"), "archive": r["archive"],
         "path": r["path"], "url": r["url"], "linkKind": r["link_kind"],
         "note": r["note"], "hasBody": bool(r["has_body"]),
     }
@@ -203,8 +206,8 @@ def list_papers(m=None, sub=None, q=None, with_body=False):
         args.append(sub)
     if q:
         sql += (" AND (title LIKE ? OR cn LIKE ? OR authors LIKE ? OR venue LIKE ?"
-                " OR keywords LIKE ? OR sub LIKE ? OR cat LIKE ?)")
-        args += [f"%{q}%"] * 7
+                " OR keywords LIKE ? OR raw_keywords LIKE ? OR sub LIKE ? OR cat LIKE ?)")
+        args += [f"%{q}%"] * 8
     sql += " ORDER BY cat"
     conn = connect()
     try:

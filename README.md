@@ -100,7 +100,8 @@ python scripts/build.py
 | sub | 子类 |
 | title / cn | 英文标题 / 中文标题 |
 | authors / year / venue / type | 作者、年份、期刊、类型 |
-| keywords | 关键词数组 |
+| keywords | 理论关键词数组（与导读一致，用于展示） |
+| rawKeywords | 原始题录关键词（保留用于检索） |
 | archive | 所属届别年份 |
 | path | 原始文件相对路径 |
 | cat | 编目号 A-001 |

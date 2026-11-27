@@ -62,7 +62,7 @@ class Retriever:
         if d["kind"] == "paper":
             return {
                 "title": d["title"] or "",
-                "keywords": " ".join(d.get("keywords") or []),
+                "keywords": " ".join((d.get("keywords") or []) + (d.get("rawKeywords") or [])),
                 "sub": d.get("sub") or "",
                 "meta": " ".join(filter(None, [d.get("cn"), d.get("authors"),
                                                d.get("venue"), str(d.get("year") or ""),

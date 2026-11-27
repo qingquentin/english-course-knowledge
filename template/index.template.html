@@ -602,6 +602,7 @@ function paperHTML(p, idx) {
   const href = p.linkKind === 'search' ? '' : (p.url || '');
   const mod = DATA.modules.find(m => m.id === p.m);
   const search = [p.title, p.cn, p.authors, p.venue, p.year, p.cat, p.sub, p.type, kw,
+    (p.rawKeywords || []).join(' '),
     mod ? mod.name : '', mod ? mod.en : '']
     .join(' ').toLowerCase();
   return `

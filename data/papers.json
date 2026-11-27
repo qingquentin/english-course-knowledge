@@ -10,9 +10,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "新经济地理",
-      "空间集聚",
-      "规模报酬"
+      "规模报酬递增",
+      "冰山成本",
+      "中心—外围"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献1 Space the Final Frontier.pdf",
@@ -20,7 +20,12 @@
     "copies": 1,
     "cat": "A-001",
     "url": "https://doi.org/10.1257/jep.12.2.161",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "新经济地理",
+      "空间集聚",
+      "规模报酬"
+    ]
   },
   {
     "n": 35,
@@ -33,9 +38,9 @@
     "venue": "International Regional Science Review",
     "type": "期刊论文",
     "keywords": [
-      "区域科学",
-      "学科史",
-      "美国"
+      "知识溢出",
+      "比较优势",
+      "公共选择"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献3 The History, Status, and Future of Regional Science-1995-Isserman.pdf",
@@ -43,7 +48,12 @@
     "copies": 1,
     "cat": "A-002",
     "url": "https://xueshu.baidu.com/s?wd=The+History%2C+Status%2C+and+Future+of+Regional+Science%3A+An+American+Perspective+Andrew+M.+Isserman",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "区域科学",
+      "学科史",
+      "美国"
+    ]
   },
   {
     "n": 4,
@@ -57,8 +67,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "建成环境",
-      "锚定租户"
+      "外部性",
+      "垄断竞争"
     ],
     "archive": "2024",
     "path": "2024年/Agglomeration Economies and the Built Environment.pdf",
@@ -66,7 +76,12 @@
     "copies": 2,
     "cat": "A-003",
     "url": "https://doi.org/10.1016/j.jue.2024.103655",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "集聚经济",
+      "建成环境",
+      "锚定租户"
+    ]
   },
   {
     "n": 13,
@@ -79,9 +94,9 @@
     "venue": "American Economic Journal: Applied Economics",
     "type": "期刊论文",
     "keywords": [
-      "零售竞争",
-      "市场进入",
-      "大型超市"
+      "产品差异化",
+      "成本加成定价",
+      "进入壁垒"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Arcidiacono-The Competitive Effects of Entry Evidence from Supercenter Expansion 2020.pdf",
@@ -89,7 +104,12 @@
     "copies": 1,
     "cat": "A-004",
     "url": "https://xueshu.baidu.com/s?wd=The+Competitive+Effects+of+Entry%3A+Evidence+from+Supercenter+Expansion+Peter+Arcidiacono",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "零售竞争",
+      "市场进入",
+      "大型超市"
+    ]
   },
   {
     "n": 20,
@@ -102,9 +122,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "购物外部性",
-      "零售集聚",
-      "商业街"
+      "外部性",
+      "集聚经济",
+      "资本化"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Koster 等 - 2019 - Shopping externalities and retail concentration Evidence from dutch shopping streets.pdf",
@@ -112,7 +132,12 @@
     "copies": 1,
     "cat": "A-005",
     "url": "https://doi.org/10.1016/j.jue.2019.103194",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "购物外部性",
+      "零售集聚",
+      "商业街"
+    ]
   },
   {
     "n": 26,
@@ -126,8 +151,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "异质性",
-      "城市生产率"
+      "知识溢出",
+      "劳动池共享"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献5 Silva_Heterogeneous agglomeration_2016.pdf",
@@ -135,7 +160,12 @@
     "copies": 1,
     "cat": "A-006",
     "url": "https://doi.org/10.1162/rest_a_00604",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "集聚经济",
+      "异质性",
+      "城市生产率"
+    ]
   },
   {
     "n": 24,
@@ -148,9 +178,9 @@
     "venue": "Review of Economics and Statistics",
     "type": "期刊论文",
     "keywords": [
-      "零售外部性",
-      "地方政府",
-      "破产冲击"
+      "外部性",
+      "科斯定理",
+      "公共品"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Shoag和Veuger - 2018 - Shops and the City Evidence on Local Externalities and Local Government Policy from Big-Box Bankrup.pdf",
@@ -158,7 +188,12 @@
     "copies": 1,
     "cat": "A-007",
     "url": "https://doi.org/10.1162/rest_a_00703",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "零售外部性",
+      "地方政府",
+      "破产冲击"
+    ]
   },
   {
     "n": 33,
@@ -171,9 +206,9 @@
     "venue": "FRBNY Economic Policy Review（NBER WP 11398）",
     "type": "期刊论文",
     "keywords": [
-      "城市规模",
       "集聚经济",
-      "纽约"
+      "运输成本",
+      "路径依赖"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献2 WHY IS NEW YORK AMERICA’S LARGEST CITY.pdf",
@@ -181,7 +216,12 @@
     "copies": 1,
     "cat": "A-008",
     "url": "https://xueshu.baidu.com/s?wd=Urban+Colossus%3A+Why+Is+New+York+America%27s+Largest+City%3F+Edward+L.+Glaeser",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "城市规模",
+      "集聚经济",
+      "纽约"
+    ]
   },
   {
     "n": 3,
@@ -195,8 +235,8 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "共同办公",
-      "社会互动"
+      "社会网络",
+      "吸收能力"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献1-Proximate (Co-)Working Knowledge Spillovers and Social Interactions.pdf",
@@ -204,7 +244,12 @@
     "copies": 1,
     "cat": "A-009",
     "url": "https://doi.org/10.1287/mnsc.2022.03555",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "知识溢出",
+      "共同办公",
+      "社会互动"
+    ]
   },
   {
     "n": 2,
@@ -217,9 +262,9 @@
     "venue": "NBER Working Paper No. 32604",
     "type": "工作论文",
     "keywords": [
-      "第三空间",
-      "社区创业",
-      "社交互动"
+      "社会资本",
+      "集聚经济",
+      "知识溢出"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Third Place and Neighborhood Entrepreneurship.pdf",
@@ -227,7 +272,12 @@
     "copies": 1,
     "cat": "A-010",
     "url": "https://doi.org/10.3386/w32604",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "第三空间",
+      "社区创业",
+      "社交互动"
+    ]
   },
   {
     "n": 1,
@@ -240,9 +290,9 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "第三空间",
-      "高科技创业",
-      "城市连接"
+      "知识溢出",
+      "马歇尔外部性",
+      "集聚经济"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献9-Third places, the connective fibre of cities and high-tech entrepreneurship.pdf",
@@ -250,7 +300,12 @@
     "copies": 1,
     "cat": "A-011",
     "url": "https://xueshu.baidu.com/s?wd=Third+Places%2C+the+Connective+Fibre+of+Cities+and+High-Tech+Entrepreneurship+Kevin+Credit",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "第三空间",
+      "高科技创业",
+      "城市连接"
+    ]
   },
   {
     "n": 6,
@@ -263,9 +318,9 @@
     "venue": "Journal of Technology Transfer",
     "type": "期刊论文",
     "keywords": [
-      "创业生态",
-      "时空分析",
-      "区域创业"
+      "知识溢出",
+      "集聚经济",
+      "区域收敛"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1023-2023-Space–time analysis of entrepreneurial ecosystems.pdf",
@@ -273,7 +328,12 @@
     "copies": 1,
     "cat": "A-012",
     "url": "https://doi.org/10.1007/s10961-021-09906-w",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创业生态",
+      "时空分析",
+      "区域创业"
+    ]
   },
   {
     "n": 7,
@@ -286,9 +346,9 @@
     "venue": "Journal of Technology Transfer",
     "type": "期刊论文",
     "keywords": [
-      "科技园",
-      "入园企业",
-      "文献综述"
+      "集聚经济",
+      "知识溢出",
+      "规模报酬递增"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1016-The effect of science and technology parks on tenant frms.pdf",
@@ -296,7 +356,12 @@
     "copies": 1,
     "cat": "A-013",
     "url": "https://doi.org/10.1007/s10961-022-09949-7",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "科技园",
+      "入园企业",
+      "文献综述"
+    ]
   },
   {
     "n": 8,
@@ -309,9 +374,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "科学城",
-      "R&D 政策",
-      "长期效应"
+      "路径依赖",
+      "集聚经济",
+      "人力资本"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1204-Schweiger 等 - 2022 - The Long-Run Effects of R&D Place-Based Policies.pdf",
@@ -319,7 +384,12 @@
     "copies": 1,
     "cat": "A-014",
     "url": "https://doi.org/10.1257/pol.20200289",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "科学城",
+      "R&D 政策",
+      "长期效应"
+    ]
   },
   {
     "n": 10,
@@ -332,9 +402,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "高科技集群",
-      "发明家",
-      "生产率"
+      "集聚经济",
+      "知识溢出",
+      "规模报酬递增"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1218-Moretti_2021_American Economic Review-The Effect of High-Tech Clusters on the Productivity.pdf",
@@ -342,7 +412,12 @@
     "copies": 1,
     "cat": "A-015",
     "url": "https://doi.org/10.1257/aer.20191277",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "高科技集群",
+      "发明家",
+      "生产率"
+    ]
   },
   {
     "n": 11,
@@ -355,9 +430,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "科技集群",
-      "硅谷",
-      "创新地理"
+      "集聚经济",
+      "知识溢出",
+      "劳动池共享"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1016-kerr-robert-nicoud-2020-tech-clusters.pdf",
@@ -365,7 +440,12 @@
     "copies": 1,
     "cat": "A-016",
     "url": "https://doi.org/10.1257/jep.34.3.50",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "科技集群",
+      "硅谷",
+      "创新地理"
+    ]
   },
   {
     "n": 22,
@@ -378,9 +458,9 @@
     "venue": "Working Paper",
     "type": "工作论文",
     "keywords": [
-      "非正式互动",
       "社会网络",
-      "创新"
+      "知识溢出",
+      "路径依赖"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Bar Talk Informal Social Interactions, Alcohol Prohibition and Innovation.pdf",
@@ -388,7 +468,12 @@
     "copies": 1,
     "cat": "A-017",
     "url": "https://xueshu.baidu.com/s?wd=Bar+Talk%3A+Informal+Social+Interactions%2C+Alcohol+Prohibition%2C+and+Invention+Michael+Andrews",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "非正式互动",
+      "社会网络",
+      "创新"
+    ]
   },
   {
     "n": 21,
@@ -401,9 +486,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "集群政策",
-      "科技城市",
-      "政策评估"
+      "集聚经济",
+      "知识溢出",
+      "拥挤成本"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/06-Does light touch cluster policy work Evaluating the tech city programme（1人）.pdf",
@@ -411,7 +496,12 @@
     "copies": 1,
     "cat": "A-018",
     "url": "https://xueshu.baidu.com/s?wd=Does+Light+Touch+Cluster+Policy+Work%3F+Evaluating+the+Tech+City+Programme+Max+Nathan",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "集群政策",
+      "科技城市",
+      "政策评估"
+    ]
   },
   {
     "n": 19,
@@ -424,9 +514,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "创新政策",
-      "地方导向政策",
-      "东德"
+      "集聚经济",
+      "知识溢出",
+      "挤出效应"
     ],
     "archive": "2022、2023",
     "path": "2022年/2022年秋季学期专业英语研读文献/Falck et al_2019_Evaluating a place-based innovation policy-Regional Science and Urban Economics.pdf",
@@ -434,7 +524,12 @@
     "copies": 2,
     "cat": "A-019",
     "url": "https://doi.org/10.1016/j.regsciurbeco.2019.103480",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新政策",
+      "地方导向政策",
+      "东德"
+    ]
   },
   {
     "n": 17,
@@ -447,9 +542,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "政策组合",
-      "创新政策",
-      "治理"
+      "创业发现",
+      "制度变迁",
+      "公共选择"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1127-magro2018-Policy-mix evaluation.pdf",
@@ -457,7 +552,12 @@
     "copies": 1,
     "cat": "A-020",
     "url": "https://doi.org/10.1016/j.respol.2018.06.010",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "政策组合",
+      "创新政策",
+      "治理"
+    ]
   },
   {
     "n": 15,
@@ -470,9 +570,9 @@
     "venue": "NBER Working Paper No. 25913",
     "type": "工作论文",
     "keywords": [
-      "创新地理",
-      "失业",
-      "空间错配"
+      "空间错配",
+      "技能偏向型技术变迁",
+      "庇古税"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1113-Gleaser 2019-THE SPATIAL MISMATCH BETWEEN INNOVATION AND JOBLESSNESS.pdf",
@@ -480,7 +580,12 @@
     "copies": 1,
     "cat": "A-021",
     "url": "https://doi.org/10.1086/705646",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新地理",
+      "失业",
+      "空间错配"
+    ]
   },
   {
     "n": 23,
@@ -493,9 +598,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "集群政策",
-      "网络方法",
-      "航空航天谷"
+      "网络失灵",
+      "社会资本",
+      "知识溢出"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1211-2019_Research Policy-The visible hand of cluster policy makers.pdf",
@@ -503,7 +608,12 @@
     "copies": 1,
     "cat": "A-022",
     "url": "https://doi.org/10.1016/j.respol.2019.01.001",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "集群政策",
+      "网络方法",
+      "航空航天谷"
+    ]
   },
   {
     "n": 27,
@@ -516,9 +626,9 @@
     "venue": "Papers in Innovation Studies（工作论文）",
     "type": "工作论文",
     "keywords": [
-      "创新政策",
-      "区域增长路径",
-      "系统失灵"
+      "路径依赖",
+      "系统失灵",
+      "制度变迁"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1106-Grillitsch2016-Innovation Policies and New Regional Growth Paths.pdf",
@@ -526,7 +636,12 @@
     "copies": 1,
     "cat": "A-023",
     "url": "https://doi.org/10.1017/9781108529525.012",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新政策",
+      "区域增长路径",
+      "系统失灵"
+    ]
   },
   {
     "n": 9,
@@ -539,9 +654,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市密度",
-      "经济密度",
-      "测度方法"
+      "集聚经济",
+      "劳动供给弹性",
+      "迁移决策"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/09-Measuring urban economic density.pdf",
@@ -549,7 +664,12 @@
     "copies": 1,
     "cat": "A-024",
     "url": "https://doi.org/10.1016/j.jue.2019.103188",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "城市密度",
+      "经济密度",
+      "测度方法"
+    ]
   },
   {
     "n": 14,
@@ -562,9 +682,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "城市空间结构",
-      "流行病冲击",
-      "住房价格"
+      "邻里外部性",
+      "路径依赖",
+      "多重均衡"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/07-Loss in the Time of Cholera Long-run Impact of a Disease Epidemic on the Urban Landscape（2人）.pdf",
@@ -572,7 +692,12 @@
     "copies": 1,
     "cat": "A-025",
     "url": "https://doi.org/10.1257/aer.20190759",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "城市空间结构",
+      "流行病冲击",
+      "住房价格"
+    ]
   },
   {
     "n": 12,
@@ -585,9 +710,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市复兴",
-      "人口回流",
-      "便利设施"
+      "空间均衡",
+      "城市舒适性",
+      "迁移决策"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Urban Revival in America.pdf",
@@ -595,7 +720,12 @@
     "copies": 1,
     "cat": "A-026",
     "url": "https://doi.org/10.1016/j.jue.2020.103267",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "城市复兴",
+      "人口回流",
+      "便利设施"
+    ]
   },
   {
     "n": 16,
@@ -608,9 +738,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "密度",
-      "集聚效应",
-      "文献综合"
+      "集聚经济",
+      "规模报酬递增",
+      "城市体系"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/10-The economic effects of density A synthesis.pdf",
@@ -618,7 +748,12 @@
     "copies": 1,
     "cat": "A-027",
     "url": "https://doi.org/10.1016/j.jue.2019.04.006",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "密度",
+      "集聚效应",
+      "文献综合"
+    ]
   },
   {
     "n": 25,
@@ -631,9 +766,9 @@
     "venue": "SERC Discussion Paper 215",
     "type": "工作论文",
     "keywords": [
-      "紧凑城市",
-      "密度",
-      "定量文献综述"
+      "集聚经济",
+      "马歇尔外部性",
+      "通勤成本"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献1-1：The Compact City in Empirical Research.pdf",
@@ -641,7 +776,12 @@
     "copies": 1,
     "cat": "A-028",
     "url": "http://cep.lse.ac.uk/pubs/download/sercdp0215.pdf",
-    "linkKind": "web"
+    "linkKind": "web",
+    "rawKeywords": [
+      "紧凑城市",
+      "密度",
+      "定量文献综述"
+    ]
   },
   {
     "n": 28,
@@ -654,9 +794,9 @@
     "venue": "Econometrica",
     "type": "期刊论文",
     "keywords": [
-      "密度",
-      "城市模型",
-      "柏林墙"
+      "集聚经济",
+      "生产外部性",
+      "通勤成本"
     ],
     "archive": "2024",
     "path": "2024年/THE ECONOMICS OF DENSITY.pdf",
@@ -664,7 +804,12 @@
     "copies": 1,
     "cat": "A-029",
     "url": "https://doi.org/10.3982/ecta10876",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "密度",
+      "城市模型",
+      "柏林墙"
+    ]
   },
   {
     "n": 29,
@@ -677,9 +822,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市空间结构",
-      "郊区化",
-      "交通"
+      "单中心模型",
+      "通勤成本",
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献7-2：Urban spatial structure, suburbanization and transportation in Barcelona.pdf",
@@ -687,7 +832,12 @@
     "copies": 1,
     "cat": "A-030",
     "url": "https://xueshu.baidu.com/s?wd=Urban+Spatial+Structure%2C+Suburbanization+and+Transportation+in+Barcelona+Miquel-%C3%80ngel+Garcia-L%C3%B3pez",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "城市空间结构",
+      "郊区化",
+      "交通"
+    ]
   },
   {
     "n": 32,
@@ -700,9 +850,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市增长边界",
-      "拥堵收费",
-      "土地利用管制"
+      "次优理论",
+      "拥堵外部性",
+      "庇古税"
     ],
     "archive": "2020",
     "path": "2020年文献/When are urban growth boundaries not second-best policies to congestion tolls.pdf",
@@ -710,7 +860,12 @@
     "copies": 1,
     "cat": "A-031",
     "url": "https://xueshu.baidu.com/s?wd=When+Are+Urban+Growth+Boundaries+Not+Second-Best+Policies+to+Congestion+Tolls%3F+Alex+Anas",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "城市增长边界",
+      "拥堵收费",
+      "土地利用管制"
+    ]
   },
   {
     "n": 5,
@@ -723,9 +878,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "双重差分",
-      "地理编码",
-      "空间数据"
+      "潜在结果",
+      "空间依赖",
+      "处理效应"
     ],
     "archive": "2024",
     "path": "2024年/Difference-in-differences with geocoded microdata.pdf",
@@ -733,7 +888,12 @@
     "copies": 1,
     "cat": "A-032",
     "url": "https://doi.org/10.1016/j.jue.2022.103493",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "双重差分",
+      "地理编码",
+      "空间数据"
+    ]
   },
   {
     "n": 18,
@@ -746,9 +906,9 @@
     "venue": "International Regional Science Review",
     "type": "期刊论文",
     "keywords": [
-      "空间计量",
-      "处理效应",
-      "空间依赖"
+      "潜在结果",
+      "空间依赖",
+      "空间异质性"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/04-A Spatial Perspective on the Econometrics of Program Evaluation（2人，两篇04文章组合）.pdf",
@@ -756,7 +916,12 @@
     "copies": 1,
     "cat": "A-033",
     "url": "https://doi.org/10.1177/0160017619869781",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "空间计量",
+      "处理效应",
+      "空间依赖"
+    ]
   },
   {
     "n": 30,
@@ -769,9 +934,9 @@
     "venue": "Journal of the American Statistical Association",
     "type": "期刊论文",
     "keywords": [
-      "合成控制法",
-      "政策评估",
-      "比较案例"
+      "反事实",
+      "潜在结果",
+      "处理效应"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Synthetic Control Methods.pdf",
@@ -779,7 +944,12 @@
     "copies": 1,
     "cat": "A-034",
     "url": "https://xueshu.baidu.com/s?wd=Synthetic+Control+Methods+for+Comparative+Case+Studies%3A+Estimating+the+Effect+of+California%27s+Tobacco+Control+Program+Alberto+Abadie",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "合成控制法",
+      "政策评估",
+      "比较案例"
+    ]
   },
   {
     "n": 31,
@@ -792,9 +962,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "空间计量",
-      "学科回顾",
-      "RSUE"
+      "空间依赖",
+      "空间异质性",
+      "空间溢出"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/04-Spatial econometrics in RSUE Retrospect and prospect.pdf",
@@ -802,7 +972,12 @@
     "copies": 2,
     "cat": "A-035",
     "url": "https://doi.org/10.1016/j.regsciurbeco.2006.11.009",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "空间计量",
+      "学科回顾",
+      "RSUE"
+    ]
   },
   {
     "n": 45,
@@ -815,9 +990,9 @@
     "venue": "Growth and Change",
     "type": "期刊论文",
     "keywords": [
-      "人类能动性",
-      "区域发展",
-      "挪威"
+      "区域创新系统",
+      "制度变迁",
+      "路径依赖"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1106-Grillitsch2021-Advancing the treatment of human agency in the analysis of regional economic development.pdf",
@@ -825,7 +1000,12 @@
     "copies": 1,
     "cat": "B-001",
     "url": "https://doi.org/10.1111/grow.12583",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "人类能动性",
+      "区域发展",
+      "挪威"
+    ]
   },
   {
     "n": 51,
@@ -838,9 +1018,9 @@
     "venue": "European Planning Studies",
     "type": "期刊论文",
     "keywords": [
-      "区域追赶",
-      "区域差异",
-      "资源分配"
+      "区域收敛",
+      "内生增长",
+      "比较优势"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/2020-Catching-up and regional disparities.pdf",
@@ -848,7 +1028,12 @@
     "copies": 1,
     "cat": "B-002",
     "url": "https://doi.org/10.1080/09654313.2020.1823323",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域追赶",
+      "区域差异",
+      "资源分配"
+    ]
   },
   {
     "n": 50,
@@ -861,9 +1046,9 @@
     "venue": "Economic Geography",
     "type": "期刊论文",
     "keywords": [
-      "欧盟",
-      "制度变迁",
-      "区域差异"
+      "比较优势",
+      "累积因果",
+      "威廉姆森曲线"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/2020-Fighting Gravity Institutional Changes and.pdf",
@@ -871,7 +1056,12 @@
     "copies": 1,
     "cat": "B-003",
     "url": "https://doi.org/10.1080/00130095.2020.1717943",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "欧盟",
+      "制度变迁",
+      "区域差异"
+    ]
   },
   {
     "n": 52,
@@ -884,9 +1074,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "制度",
-      "殖民起源",
-      "长期发展"
+      "产权",
+      "制度变迁",
+      "路径依赖"
     ],
     "archive": "2020",
     "path": "2020年文献/The Colonial Origins of Comparative Development An Empirical Investigation.pdf",
@@ -894,7 +1084,12 @@
     "copies": 1,
     "cat": "B-004",
     "url": "https://doi.org/10.1257/aer.91.5.1369",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "制度",
+      "殖民起源",
+      "长期发展"
+    ]
   },
   {
     "n": 37,
@@ -907,9 +1102,9 @@
     "venue": "Cities",
     "type": "期刊论文",
     "keywords": [
-      "数字空间",
-      "第三空间",
-      "可解释 AI"
+      "空间均衡",
+      "网络外部性",
+      "集聚经济"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献4-Does digital space shape physical space.pdf",
@@ -917,7 +1112,12 @@
     "copies": 1,
     "cat": "B-005",
     "url": "https://xueshu.baidu.com/s?wd=Does+Digital+Space+Shape+Physical+Space%3F+Unraveling+Spatial+Characteristics+of+Third+Places+Distinguished+by+Online+Platform+Using+Explainable+AI+Chulwoong+Park",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "数字空间",
+      "第三空间",
+      "可解释 AI"
+    ]
   },
   {
     "n": 39,
@@ -930,9 +1130,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "平台配送",
-      "产品差异化",
-      "餐饮竞争"
+      "垄断竞争",
+      "空间竞争",
+      "产品差异化"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献4-1：Delivery in the city--Differentiated products competition among New York restaurants.pdf",
@@ -940,7 +1140,12 @@
     "copies": 1,
     "cat": "B-006",
     "url": "https://doi.org/10.1016/j.jue.2022.103509",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "平台配送",
+      "产品差异化",
+      "餐饮竞争"
+    ]
   },
   {
     "n": 48,
@@ -953,9 +1158,9 @@
     "venue": "Working Paper",
     "type": "工作论文",
     "keywords": [
+      "信息不对称",
       "软信息",
-      "数字替代",
-      "封锁"
+      "委托代理"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献3-Is Hard and Soft Information Substitutable？Evidence from Lockdown.pdf",
@@ -963,7 +1168,12 @@
     "copies": 1,
     "cat": "B-007",
     "url": "https://xueshu.baidu.com/s?wd=Is+Hard+and+Soft+Information+Substitutable%3F+Evidence+from+Lockdown+Jennie+Bai",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "软信息",
+      "数字替代",
+      "封锁"
+    ]
   },
   {
     "n": 36,
@@ -976,9 +1186,9 @@
     "venue": "Habitat International",
     "type": "期刊论文",
     "keywords": [
-      "鬼城",
-      "多源数据",
-      "城市活力"
+      "集聚经济",
+      "城市舒适性",
+      "路径依赖"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献6-Inferring ghost cities on the globe in newly developed urban areas based on urban vitality with multi-source data.pdf",
@@ -986,7 +1196,12 @@
     "copies": 1,
     "cat": "B-008",
     "url": "https://doi.org/10.1016/j.habitatint.2025.103350",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "鬼城",
+      "多源数据",
+      "城市活力"
+    ]
   },
   {
     "n": 40,
@@ -999,9 +1214,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "卫星数据",
-      "环境政策",
-      "农村污染"
+      "外部性",
+      "激励相容",
+      "交易成本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献5-Nian - 2023 - Incentives, penalties, and rural air pollution Evidence from satellite data.pdf",
@@ -1009,7 +1224,12 @@
     "copies": 1,
     "cat": "B-009",
     "url": "https://xueshu.baidu.com/s?wd=Incentives%2C+Penalties%2C+and+Rural+Air+Pollution%3A+Evidence+from+Satellite+Data+Yongwei+Nian",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "卫星数据",
+      "环境政策",
+      "农村污染"
+    ]
   },
   {
     "n": 41,
@@ -1022,9 +1242,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "卫星火点",
-      "激励与惩罚",
-      "秸秆焚烧"
+      "科斯定理",
+      "交易成本",
+      "外部性内部化"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献7-Cao和Ma - 2023 - Mitigating agricultural fires with carrot or stick Evidence from China.pdf",
@@ -1032,7 +1252,12 @@
     "copies": 1,
     "cat": "B-010",
     "url": "https://xueshu.baidu.com/s?wd=Mitigating+Agricultural+Fires+with+Carrot+or+Stick%3F+Evidence+from+China+Jing+Cao",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "卫星火点",
+      "激励与惩罚",
+      "秸秆焚烧"
+    ]
   },
   {
     "n": 43,
@@ -1045,9 +1270,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "夜间灯光",
-      "城市规模",
-      "技能"
+      "技能偏向型技术变迁",
+      "城市体系",
+      "齐普夫定律"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献7-1：Cities, lights, and skills in developing economies.pdf",
@@ -1055,7 +1280,12 @@
     "copies": 1,
     "cat": "B-011",
     "url": "https://xueshu.baidu.com/s?wd=Cities%2C+Lights%2C+and+Skills+in+Developing+Economies+Jonathan+I.+Dingel",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "夜间灯光",
+      "城市规模",
+      "技能"
+    ]
   },
   {
     "n": 46,
@@ -1068,9 +1298,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "卫星影像",
-      "城市市场",
-      "印度"
+      "市场可达性",
+      "城市规模分布",
+      "城市体系"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献8-2：Detecting Urban Markets with Satellite Imagery An Application to India.pdf",
@@ -1078,7 +1308,12 @@
     "copies": 1,
     "cat": "B-012",
     "url": "https://doi.org/10.1016/j.jue.2019.05.004",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "卫星影像",
+      "城市市场",
+      "印度"
+    ]
   },
   {
     "n": 47,
@@ -1091,9 +1326,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "夜间灯光",
-      "城市规模",
-      "增长测度"
+      "齐普夫定律",
+      "城市规模分布",
+      "集聚经济"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献8-1：Measuring the Size and Growth of Cities Using Nighttime Light.pdf",
@@ -1101,7 +1336,12 @@
     "copies": 1,
     "cat": "B-013",
     "url": "https://doi.org/10.1016/j.jue.2020.103254",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "夜间灯光",
+      "城市规模",
+      "增长测度"
+    ]
   },
   {
     "n": 44,
@@ -1114,9 +1354,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "机器学习",
-      "城市边界",
-      "建成区识别"
+      "城市体系",
+      "集聚经济",
+      "齐普夫定律"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献6-1：Building(s and) cities Delineating urban areas with a machinelearning algorithm.pdf",
@@ -1124,7 +1364,12 @@
     "copies": 1,
     "cat": "B-014",
     "url": "https://doi.org/10.2139/ssrn.3685818",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "机器学习",
+      "城市边界",
+      "建成区识别"
+    ]
   },
   {
     "n": 49,
@@ -1137,9 +1382,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "机器学习",
-      "城市识别",
-      "印度"
+      "城市体系",
+      "集聚经济",
+      "城市规模分布"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献6-2：Identifying Urban Areas by Combining Human Judgment and Machine Learning.pdf",
@@ -1147,7 +1392,12 @@
     "copies": 1,
     "cat": "B-015",
     "url": "https://doi.org/10.1596/1813-9450-9160",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "机器学习",
+      "城市识别",
+      "印度"
+    ]
   },
   {
     "n": 38,
@@ -1160,8 +1410,8 @@
     "venue": "NBER Working Paper No. 31477",
     "type": "工作论文",
     "keywords": [
-      "创业",
-      "社会网络",
+      "范围不经济",
+      "网络效应",
       "结构转型"
     ],
     "archive": "2023",
@@ -1170,7 +1420,12 @@
     "copies": 1,
     "cat": "B-016",
     "url": "https://doi.org/10.3386/w31477",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创业",
+      "社会网络",
+      "结构转型"
+    ]
   },
   {
     "n": 42,
@@ -1183,9 +1438,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "创业生态",
-      "预测分析",
-      "创业质量"
+      "创业发现",
+      "企业异质性",
+      "选择效应"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/The Startup Cartography Project.pdf",
@@ -1193,7 +1448,12 @@
     "copies": 1,
     "cat": "B-017",
     "url": "https://doi.org/10.1016/j.respol.2021.104437",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创业生态",
+      "预测分析",
+      "创业质量"
+    ]
   },
   {
     "n": 61,
@@ -1206,9 +1466,9 @@
     "venue": "Quarterly Journal of Economics",
     "type": "期刊论文",
     "keywords": [
-      "最优空间政策",
-      "空间分类",
-      "福利"
+      "空间均衡",
+      "集聚经济",
+      "最优税收"
     ],
     "archive": "2020",
     "path": "2020年文献/OPTIMAL SPATIAL POLICIES, GEOGRAPHY AND SORTING.pdf",
@@ -1216,7 +1476,12 @@
     "copies": 1,
     "cat": "C-001",
     "url": "https://xueshu.baidu.com/s?wd=Optimal+Spatial+Policies%2C+Geography%2C+and+Sorting+Pablo+Fajgelbaum",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "最优空间政策",
+      "空间分类",
+      "福利"
+    ]
   },
   {
     "n": 58,
@@ -1229,9 +1494,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "地方导向政策",
-      "欧洲城市",
-      "空间差异"
+      "集聚经济",
+      "空间均衡",
+      "工资刚性"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ehrlich_Overman_2Place-Based Policies and Spatial _020_Journal of Economic Perspectives.pdf",
@@ -1239,7 +1504,12 @@
     "copies": 1,
     "cat": "C-002",
     "url": "https://doi.org/10.1257/jep.34.3.128",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方导向政策",
+      "欧洲城市",
+      "空间差异"
+    ]
   },
   {
     "n": 57,
@@ -1252,9 +1522,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "地方就业政策",
-      "困境社区",
-      "政策设计"
+      "集聚经济",
+      "就业乘数",
+      "资本化"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Bartik_2020_JUsing Place-Based Jobs Policies to Help Distressed Communities_ournal of Economic Perspectives.pdf",
@@ -1262,7 +1532,12 @@
     "copies": 1,
     "cat": "C-003",
     "url": "https://doi.org/10.1257/jep.34.3.99",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方就业政策",
+      "困境社区",
+      "政策设计"
+    ]
   },
   {
     "n": 64,
@@ -1275,9 +1550,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "地方导向政策",
-      "公共部门",
-      "劳动力迁移"
+      "就业乘数",
+      "挤出效应",
+      "空间溢出"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/03-Relocation of public sector workers Evaluating a place-based policy（2人）.pdf",
@@ -1285,7 +1560,12 @@
     "copies": 1,
     "cat": "C-004",
     "url": "https://doi.org/10.1016/j.jue.2019.03.001",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方导向政策",
+      "公共部门",
+      "劳动力迁移"
+    ]
   },
   {
     "n": 63,
@@ -1298,9 +1578,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "产业政策",
-      "投资补贴",
-      "因果识别"
+      "资本成本",
+      "金融摩擦",
+      "信贷约束"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Some Causal Effects of an Industrial Policy.pdf",
@@ -1308,7 +1588,12 @@
     "copies": 1,
     "cat": "C-005",
     "url": "https://doi.org/10.1257/aer.20160034",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "产业政策",
+      "投资补贴",
+      "因果识别"
+    ]
   },
   {
     "n": 69,
@@ -1321,9 +1606,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "地方导向政策",
-      "空间断点",
-      "区域发展"
+      "集聚经济",
+      "企业区位选择",
+      "空间溢出"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Shenoy_2018_Regional development through place-based policies_Journal of Development Economics.pdf",
@@ -1331,7 +1616,12 @@
     "copies": 1,
     "cat": "C-006",
     "url": "https://doi.org/10.1016/j.jdeveco.2017.10.001",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方导向政策",
+      "空间断点",
+      "区域发展"
+    ]
   },
   {
     "n": 67,
@@ -1344,9 +1634,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "地方导向政策",
-      "持久效应",
-      "空间断点"
+      "资本化",
+      "集聚经济",
+      "路径依赖"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ehrlich_Seidel_2018_The Persistent Effects of Place-Based Policy-American Economic Journal Economic Policy.pdf",
@@ -1354,7 +1644,12 @@
     "copies": 1,
     "cat": "C-007",
     "url": "https://doi.org/10.1257/pol.20160395",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方导向政策",
+      "持久效应",
+      "空间断点"
+    ]
   },
   {
     "n": 76,
@@ -1367,9 +1662,9 @@
     "venue": "Handbook of Regional and Urban Economics, Vol. 5, Ch. 18",
     "type": "专著章节",
     "keywords": [
-      "地方导向政策",
-      "理论基础",
-      "政策评估"
+      "集聚经济",
+      "知识溢出",
+      "空间错配"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Place-Based Policies（v5c18）.pdf",
@@ -1377,7 +1672,12 @@
     "copies": 1,
     "cat": "C-008",
     "url": "https://xueshu.baidu.com/s?wd=Place-Based+Policies+David+Neumark",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "地方导向政策",
+      "理论基础",
+      "政策评估"
+    ]
   },
   {
     "n": 80,
@@ -1390,9 +1690,9 @@
     "venue": "Quarterly Journal of Economics",
     "type": "期刊论文",
     "keywords": [
-      "大推动",
-      "TVA",
-      "集聚经济"
+      "集聚经济",
+      "规模报酬递增",
+      "空间均衡"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Kline_Moretti_2014_-LOCAL ECONOMIC DEVELOPMENT, AGGLOMERATION-The Quarterly Journal of Economics.pdf",
@@ -1400,7 +1700,12 @@
     "copies": 1,
     "cat": "C-009",
     "url": "https://xueshu.baidu.com/s?wd=Local+Economic+Development%2C+Agglomeration+Economies%2C+and+the+Big+Push%3A+100+Years+of+Evidence+from+the+Tennessee+Valley+Authority+Patrick+Kline",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "大推动",
+      "TVA",
+      "集聚经济"
+    ]
   },
   {
     "n": 79,
@@ -1413,9 +1718,9 @@
     "venue": "Annual Review of Economics",
     "type": "期刊论文",
     "keywords": [
-      "地方经济发展",
-      "福利经济学",
-      "政策评估"
+      "空间均衡",
+      "税收归宿",
+      "无谓损失"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Kline_Moretti_2014_People, Places, and Public Policy Some Simple Welfare Economics of Local Economic Development Program_Annual Review of Economics.pdf",
@@ -1423,7 +1728,12 @@
     "copies": 1,
     "cat": "C-010",
     "url": "https://xueshu.baidu.com/s?wd=People%2C+Places%2C+and+Public+Policy%3A+Some+Simple+Welfare+Economics+of+Local+Economic+Development+Programs+Patrick+Kline",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "地方经济发展",
+      "福利经济学",
+      "政策评估"
+    ]
   },
   {
     "n": 84,
@@ -1436,9 +1746,9 @@
     "venue": "International Regional Science Review",
     "type": "期刊论文",
     "keywords": [
-      "区域规划",
-      "区域政策",
-      "Alonso"
+      "农业区位论",
+      "城市体系",
+      "制度变迁"
     ],
     "archive": "2020",
     "path": "2020年文献/新建文件夹/文献13 Continuity and change in regional planning and policy.pdf",
@@ -1446,7 +1756,12 @@
     "copies": 1,
     "cat": "C-011",
     "url": "https://doi.org/10.1177/016001701761013295",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域规划",
+      "区域政策",
+      "Alonso"
+    ]
   },
   {
     "n": 85,
@@ -1459,9 +1774,9 @@
     "venue": "International Regional Science Review",
     "type": "期刊论文",
     "keywords": [
-      "区域科学",
-      "区域政策",
-      "新区域经济学"
+      "集聚经济",
+      "内生增长",
+      "知识溢出"
     ],
     "archive": "2020",
     "path": "2020年文献/新建文件夹/文献6 Regional Science, Regional Policy, and the ''New'' Regional Economics-1995-Hansen.pdf",
@@ -1469,7 +1784,12 @@
     "copies": 1,
     "cat": "C-012",
     "url": "https://xueshu.baidu.com/s?wd=Regional+Science%2C+Regional+Policy%2C+and+the+%27New%27+Regional+Economics%3A+Future+Possibilities+in+Historical+Perspective+Niles+Hansen",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "区域科学",
+      "区域政策",
+      "新区域经济学"
+    ]
   },
   {
     "n": 86,
@@ -1482,9 +1802,9 @@
     "venue": "Handbook of Regional and Urban Economics, Vol. II, Ch. 16",
     "type": "专著章节",
     "keywords": [
-      "发展中国家",
-      "区域政策",
-      "区域规划"
+      "累积因果",
+      "中心—外围",
+      "增长极"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Chapter-16-Regional-policies-in-developing-countries_1987_Handbook-of-Regional-and-Urban-Economics.pdf",
@@ -1492,7 +1812,12 @@
     "copies": 1,
     "cat": "C-013",
     "url": "https://doi.org/10.1016/s1574-0080(00)80019-x",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "发展中国家",
+      "区域政策",
+      "区域规划"
+    ]
   },
   {
     "n": 54,
@@ -1505,9 +1830,9 @@
     "venue": "NBER Working Paper No. 33414",
     "type": "工作论文",
     "keywords": [
-      "政策瞄准",
-      "税收抵免",
-      "机会区"
+      "税收归宿",
+      "信息不对称",
+      "委托代理"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Corinth 等 - 2025 - The Targeting of Place-Based Policies The New Markets Tax Credit Versus Opportunity Zones.pdf",
@@ -1515,7 +1840,12 @@
     "copies": 1,
     "cat": "C-014",
     "url": "https://doi.org/10.3386/w33414",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "政策瞄准",
+      "税收抵免",
+      "机会区"
+    ]
   },
   {
     "n": 55,
@@ -1528,9 +1858,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "机会区",
-      "税收优惠",
-      "政策评估"
+      "集聚经济",
+      "财政联邦主义",
+      "外部性"
     ],
     "archive": "2024",
     "path": "2024年/corinth-feldman-2024-are-opportunity-zones-an-effective-place-based-policy.pdf",
@@ -1538,7 +1868,12 @@
     "copies": 1,
     "cat": "C-015",
     "url": "https://xueshu.baidu.com/s?wd=Are+Opportunity+Zones+an+Effective+Place-Based+Policy%3F+Kevin+Corinth",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "机会区",
+      "税收优惠",
+      "政策评估"
+    ]
   },
   {
     "n": 56,
@@ -1551,9 +1886,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "优惠税收",
-      "产业发展",
-      "印度"
+      "税收归宿",
+      "企业区位选择",
+      "空间溢出"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Hasan et al_2021_Place-based preferential tax policy and industrial development-Journal of Development Economics.pdf",
@@ -1561,7 +1896,12 @@
     "copies": 1,
     "cat": "C-016",
     "url": "https://xueshu.baidu.com/s?wd=Place-Based+Preferential+Tax+Policy+and+Industrial+Development%3A+Evidence+from+India%27s+Program+on+Industrially+Backward+Districts+Rana+Hasan",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "优惠税收",
+      "产业发展",
+      "印度"
+    ]
   },
   {
     "n": 59,
@@ -1574,9 +1914,9 @@
     "venue": "Journal of Public Economics",
     "type": "期刊论文",
     "keywords": [
-      "税收激励",
-      "就业创造",
-      "企业选址"
+      "工资刚性",
+      "劳动供给弹性",
+      "税收归宿"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ku et al_2020_Do place-based tax incentives create jobs-Journal of Public Economics.pdf",
@@ -1584,7 +1924,12 @@
     "copies": 1,
     "cat": "C-017",
     "url": "https://xueshu.baidu.com/s?wd=Do+Place-Based+Tax+Incentives+Create+Jobs%3F+Hyejin+Ku",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "税收激励",
+      "就业创造",
+      "企业选址"
+    ]
   },
   {
     "n": 60,
@@ -1597,9 +1942,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "地方财政",
-      "企业进入",
-      "空间分布"
+      "财政外部性",
+      "公共品",
+      "企业区位选择"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Riedel et al_2020_Local fiscal policies and their impact on the number and spatial distribution-Regional Science and Urban Economics.pdf",
@@ -1607,7 +1952,12 @@
     "copies": 1,
     "cat": "C-018",
     "url": "https://doi.org/10.1016/j.regsciurbeco.2020.103525",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方财政",
+      "企业进入",
+      "空间分布"
+    ]
   },
   {
     "n": 70,
@@ -1620,9 +1970,9 @@
     "venue": "Journal of Public Economics",
     "type": "期刊论文",
     "keywords": [
-      "区位税收激励",
-      "印度",
-      "企业选址"
+      "空间均衡",
+      "集聚经济",
+      "税收归宿"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Chaurey_2017_Location-Based Tax Incentives-Journal of Public Economics.pdf",
@@ -1630,7 +1980,12 @@
     "copies": 1,
     "cat": "C-019",
     "url": "https://doi.org/10.1016/j.jpubeco.2016.08.013",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区位税收激励",
+      "印度",
+      "企业选址"
+    ]
   },
   {
     "n": 74,
@@ -1643,9 +1998,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "社区企业区",
-      "税收资本化",
-      "底特律"
+      "资本化",
+      "享乐价格理论",
+      "税收归宿"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Hodge_Komarek_2016_Capitalizing on Neighborhood Enterprise Zones-Regional Science and Urban Economics.pdf",
@@ -1653,7 +2008,12 @@
     "copies": 1,
     "cat": "C-020",
     "url": "https://xueshu.baidu.com/s?wd=Capitalizing+on+Neighborhood+Enterprise+Zones%3A+Are+Detroit+Residents+Paying+for+the+NEZ+Homestead+Exemption%3F+Timothy+R.+Hodge",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "社区企业区",
+      "税收资本化",
+      "底特律"
+    ]
   },
   {
     "n": 77,
@@ -1666,9 +2026,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "企业区",
-      "税收优惠",
-      "城市地理"
+      "劳动供给弹性",
+      "空间错配",
+      "通勤成本"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Briant et al_2015_Can Tax Breaks Beat Geography-American Economic Journal Economic Policy.pdf",
@@ -1676,7 +2036,12 @@
     "copies": 1,
     "cat": "C-021",
     "url": "https://xueshu.baidu.com/s?wd=Can+Tax+Breaks+Beat+Geography%3F+Lessons+from+the+French+Enterprise+Zone+Experience+Anthony+Briant",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "企业区",
+      "税收优惠",
+      "城市地理"
+    ]
   },
   {
     "n": 75,
@@ -1689,9 +2054,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "赋权区",
       "收入分布",
-      "税收政策"
+      "迁移决策",
+      "空间集中"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Reynolds_Rohlin_2015_The effects of location-based tax policies on the distribution of household income-Journal of Urban Economics.pdf",
@@ -1699,7 +2064,12 @@
     "copies": 1,
     "cat": "C-022",
     "url": "https://doi.org/10.1016/j.jue.2015.04.003",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "赋权区",
+      "收入分布",
+      "税收政策"
+    ]
   },
   {
     "n": 82,
@@ -1712,9 +2082,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "赋权区",
-      "政策归宿",
-      "效率"
+      "空间均衡",
+      "税收归宿",
+      "无谓损失"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Busso et al_2013_Assessing the Incidence and Efficiency -American Economic Review.pdf",
@@ -1722,7 +2092,12 @@
     "copies": 1,
     "cat": "C-023",
     "url": "https://doi.org/10.1257/aer.103.2.897",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "赋权区",
+      "政策归宿",
+      "效率"
+    ]
   },
   {
     "n": 81,
@@ -1735,9 +2110,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "税收豁免",
+      "税收归宿",
       "挤出效应",
-      "企业区"
+      "空间溢出"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Givord et al_2013_Place-based tax exemptions and displacement effects-Regional Science and Urban Economics.pdf",
@@ -1745,7 +2120,12 @@
     "copies": 1,
     "cat": "C-024",
     "url": "https://doi.org/10.1016/j.regsciurbeco.2012.06.006",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "税收豁免",
+      "挤出效应",
+      "企业区"
+    ]
   },
   {
     "n": 53,
@@ -1758,9 +2138,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "开发区",
-      "政策失败",
-      "印度尼西亚"
+      "垄断竞争",
+      "迁移成本",
+      "贸易成本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Rothenberg 等 - 2025 - When regional policies fail An evaluation of Indonesia’s Integrated Economic Development Zones.pdf",
@@ -1768,7 +2148,12 @@
     "copies": 1,
     "cat": "C-025",
     "url": "https://doi.org/10.2139/ssrn.4717284",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "开发区",
+      "政策失败",
+      "印度尼西亚"
+    ]
   },
   {
     "n": 65,
@@ -1781,9 +2166,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "经济特区",
       "集聚经济",
-      "中国企业"
+      "企业区位选择",
+      "空间均衡"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Place-Based Policies, Creation, and Agglomeration Economies Evidence from China's Economic Zone Program.pdf",
@@ -1791,7 +2176,12 @@
     "copies": 1,
     "cat": "C-026",
     "url": "https://xueshu.baidu.com/s?wd=Place-Based+Policies%2C+Creation%2C+and+Agglomeration+Economies%3A+Evidence+from+China%27s+Economic+Zone+Program+Yi+Lu",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "经济特区",
+      "集聚经济",
+      "中国企业"
+    ]
   },
   {
     "n": 72,
@@ -1804,9 +2194,9 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "经济特区",
-      "波兰",
-      "区域发展"
+      "新经济地理学",
+      "集聚经济",
+      "产业区位"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/ambroziak2017-The impact of investments in special economic zones on regional development the case of Poland.pdf",
@@ -1814,7 +2204,12 @@
     "copies": 1,
     "cat": "C-027",
     "url": "https://xueshu.baidu.com/s?wd=The+Impact+of+Investments+in+Special+Economic+Zones+on+Regional+Development%3A+The+Case+of+Poland+Adam+A.+Ambroziak",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "经济特区",
+      "波兰",
+      "区域发展"
+    ]
   },
   {
     "n": 73,
@@ -1827,9 +2222,9 @@
     "venue": "Journal of Economic Growth",
     "type": "期刊论文",
     "keywords": [
-      "经济特区",
-      "产业政策",
-      "中国城市"
+      "空间均衡",
+      "内生增长",
+      "集聚经济"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/alder2016-Economic reforms and industrial policy in a panel of Chinese cities.pdf",
@@ -1837,7 +2232,12 @@
     "copies": 1,
     "cat": "C-028",
     "url": "https://xueshu.baidu.com/s?wd=Economic+Reforms+and+Industrial+Policy+in+a+Panel+of+Chinese+Cities+Simon+Alder",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "经济特区",
+      "产业政策",
+      "中国城市"
+    ]
   },
   {
     "n": 78,
@@ -1850,9 +2250,9 @@
     "venue": "WIDER Working Paper 2014/152",
     "type": "工作论文",
     "keywords": [
-      "经济特区",
-      "非洲",
-      "政治经济学"
+      "公共选择",
+      "激励扭曲",
+      "制度变迁"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/wp2014-152-It worked in China, so why not in Africa.pdf",
@@ -1860,7 +2260,12 @@
     "copies": 1,
     "cat": "C-029",
     "url": "https://xueshu.baidu.com/s?wd=It+Worked+in+China%2C+So+Why+Not+in+Africa%3F+The+Political+Economy+Challenge+of+Special+Economic+Zones+Thomas+Farole",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "经济特区",
+      "非洲",
+      "政治经济学"
+    ]
   },
   {
     "n": 83,
@@ -1873,9 +2278,9 @@
     "venue": "Political Geography",
     "type": "期刊论文",
     "keywords": [
-      "经济特区",
-      "选择性自由化",
-      "韩国"
+      "路径依赖",
+      "制度变迁",
+      "财政联邦主义"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/park2005-Spatially selective liberalization and graduated sovereignty.pdf",
@@ -1883,7 +2288,12 @@
     "copies": 1,
     "cat": "C-030",
     "url": "https://xueshu.baidu.com/s?wd=Spatially+Selective+Liberalization+and+Graduated+Sovereignty%3A+Politics+of+Neo-Liberalism+and+%27Special+Economic+Zones%27+in+South+Korea+Bae-Gyoon+Park",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "经济特区",
+      "选择性自由化",
+      "韩国"
+    ]
   },
   {
     "n": 68,
@@ -1896,9 +2306,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "欧盟区域政策",
-      "结构基金",
-      "政策评估"
+      "区域收敛",
+      "财政联邦主义",
+      "公共品"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/01-Effects of EU Regional Policy 1989-2013（1人）.pdf",
@@ -1906,7 +2316,12 @@
     "copies": 1,
     "cat": "C-031",
     "url": "https://xueshu.baidu.com/s?wd=Effects+of+EU+Regional+Policy%3A+1989-2013+Sascha+O.+Becker",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "欧盟区域政策",
+      "结构基金",
+      "政策评估"
+    ]
   },
   {
     "n": 71,
@@ -1919,9 +2334,9 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "边界效应",
-      "跨境合作",
-      "欧洲一体化"
+      "贸易成本",
+      "比较优势",
+      "集聚经济"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/08-Measuring border effects in European crossborder regions（1人）.pdf",
@@ -1929,7 +2344,12 @@
     "copies": 1,
     "cat": "C-032",
     "url": "https://xueshu.baidu.com/s?wd=Measuring+Border+Effects+in+European+Cross-Border+Regions+Roberta+Capello",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "边界效应",
+      "跨境合作",
+      "欧洲一体化"
+    ]
   },
   {
     "n": 62,
@@ -1942,9 +2362,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "行政集权",
-      "撤县设市",
-      "区域发展"
+      "资源错配",
+      "财政联邦主义",
+      "集聚经济"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/02-Centralization and regional development（1人）.pdf",
@@ -1952,7 +2372,12 @@
     "copies": 1,
     "cat": "C-033",
     "url": "https://xueshu.baidu.com/s?wd=Centralization+and+Regional+Development%3A+Evidence+from+a+Political+Hierarchy+Reform+to+Create+Cities+in+China+Shiyu+Bo",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "行政集权",
+      "撤县设市",
+      "区域发展"
+    ]
   },
   {
     "n": 66,
@@ -1965,9 +2390,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "人口阈值",
-      "地方公共政策",
-      "策略行为"
+      "财政联邦主义",
+      "公共选择",
+      "委托代理"
     ],
     "archive": "2020",
     "path": "2020年文献/Strategic public policy around population thresholds.pdf",
@@ -1975,7 +2400,12 @@
     "copies": 1,
     "cat": "C-034",
     "url": "https://xueshu.baidu.com/s?wd=Strategic+Public+Policy+around+Population+Thresholds+Kristof+De+Witte",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "人口阈值",
+      "地方公共政策",
+      "策略行为"
+    ]
   },
   {
     "n": 91,
@@ -1988,9 +2418,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "基础设施成本",
-      "州际公路",
-      "公共投资"
+      "规模报酬递增",
+      "自然垄断",
+      "公共资本"
     ],
     "archive": "2024",
     "path": "2024年/Does the US have an infrastructure cost problem.pdf",
@@ -1998,7 +2428,12 @@
     "copies": 1,
     "cat": "D-001",
     "url": "https://xueshu.baidu.com/s?wd=Does+the+US+Have+an+Infrastructure+Cost+Problem%3F+Evidence+from+the+Interstate+Highway+System+Neil+Mehrotra",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "基础设施成本",
+      "州际公路",
+      "公共投资"
+    ]
   },
   {
     "n": 88,
@@ -2011,9 +2446,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "基础设施",
-      "金融",
-      "公路网络"
+      "金融深化",
+      "贸易成本",
+      "集聚经济"
     ],
     "archive": "2024",
     "path": "2024年/Infrastructure and Finance Evidence from India’s GQ highway network.pdf",
@@ -2021,7 +2456,12 @@
     "copies": 1,
     "cat": "D-002",
     "url": "https://xueshu.baidu.com/s?wd=JUE+Insight%3A+Infrastructure+and+Finance%3A+Evidence+from+India%27s+GQ+Highway+Network+Abhiman+Das",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "基础设施",
+      "金融",
+      "公路网络"
+    ]
   },
   {
     "n": 89,
@@ -2034,9 +2474,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "铁路撤资",
-      "交通可达性",
-      "空间影响"
+      "路径依赖",
+      "集聚经济",
+      "贸易成本"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献3-1：The spatial impacts of amassive rail disinvestment program.pdf",
@@ -2044,7 +2484,12 @@
     "copies": 1,
     "cat": "D-003",
     "url": "https://xueshu.baidu.com/s?wd=The+Spatial+Impacts+of+a+Massive+Rail+Disinvestment+Program%3A+The+Beeching+Axe+Stephen+Gibbons",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "铁路撤资",
+      "交通可达性",
+      "空间影响"
+    ]
   },
   {
     "n": 96,
@@ -2057,9 +2502,9 @@
     "venue": "Sustainability",
     "type": "期刊论文",
     "keywords": [
-      "跨境可达性",
-      "公路交通",
-      "欧盟"
+      "贸易成本",
+      "冰山成本",
+      "集聚经济"
     ],
     "archive": "2020",
     "path": "2020年文献/Measuring_Cross-Border_Road_Accessibility_in_the_E.pdf",
@@ -2067,7 +2512,12 @@
     "copies": 1,
     "cat": "D-004",
     "url": "https://xueshu.baidu.com/s?wd=Measuring+Cross-Border+Road+Accessibility+in+the+European+Union+Aris+Christodoulou",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "跨境可达性",
+      "公路交通",
+      "欧盟"
+    ]
   },
   {
     "n": 90,
@@ -2080,9 +2530,9 @@
     "venue": "Urban Studies",
     "type": "期刊论文",
     "keywords": [
-      "城市加密",
-      "住房可负担性",
-      "收入分层"
+      "产权",
+      "公共选择",
+      "空间均衡"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献1-2：For whom do we densify.pdf",
@@ -2090,7 +2540,12 @@
     "copies": 1,
     "cat": "D-005",
     "url": "https://xueshu.baidu.com/s?wd=For+Whom+Do+We+Densify%3F+Explaining+Income+Variation+across+Densification+Projects+in+the+Region+of+Utrecht%2C+the+Netherlands+Vera+G%C3%B6tze",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "城市加密",
+      "住房可负担性",
+      "收入分层"
+    ]
   },
   {
     "n": 92,
@@ -2103,9 +2558,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "租金管制",
-      "市场分割",
-      "错配"
+      "自然垄断",
+      "市场一体化",
+      "资源错配"
     ],
     "archive": "2024",
     "path": "2024年/Rent Control, Market Segmentation, and Misallocation.pdf",
@@ -2113,7 +2568,12 @@
     "copies": 2,
     "cat": "D-006",
     "url": "https://xueshu.baidu.com/s?wd=Rent+Control%2C+Market+Segmentation%2C+and+Misallocation%3A+Causal+Evidence+from+a+Large-Scale+Policy+Intervention+Andreas+Mense",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "租金管制",
+      "市场分割",
+      "错配"
+    ]
   },
   {
     "n": 98,
@@ -2126,9 +2586,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "交通外部性",
-      "住房价格",
-      "准实验"
+      "外部性",
+      "享乐价格理论",
+      "支付意愿"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献4 Urban traffic externalities Quasi-experimental evidence from housing prices.pdf",
@@ -2136,7 +2596,12 @@
     "copies": 1,
     "cat": "D-007",
     "url": "https://xueshu.baidu.com/s?wd=Urban+Traffic+Externalities%3A+Quasi-Experimental+Evidence+from+Housing+Prices+Ioulia+V.+Ossokina",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "交通外部性",
+      "住房价格",
+      "准实验"
+    ]
   },
   {
     "n": 99,
@@ -2149,9 +2614,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "零售进入",
-      "住房价格",
-      "地方公共品"
+      "外部性",
+      "集聚经济",
+      "享乐价格理论"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Pope和Pope - 2015 - When Walmart comes to town Always low housing prices Always.pdf",
@@ -2159,7 +2624,12 @@
     "copies": 1,
     "cat": "D-008",
     "url": "https://xueshu.baidu.com/s?wd=When+Walmart+Comes+to+Town%3A+Always+Low+Housing+Prices%3F+Always%3F+Devin+G.+Pope",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "零售进入",
+      "住房价格",
+      "地方公共品"
+    ]
   },
   {
     "n": 100,
@@ -2172,9 +2642,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "住房价格",
-      "土地供给弹性",
-      "城市分层"
+      "住房供给弹性",
+      "空间均衡",
+      "收入分布"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献2-Superstar Cities.pdf",
@@ -2182,7 +2652,12 @@
     "copies": 1,
     "cat": "D-009",
     "url": "https://xueshu.baidu.com/s?wd=Superstar+Cities+Joseph+Gyourko",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "住房价格",
+      "土地供给弹性",
+      "城市分层"
+    ]
   },
   {
     "n": 95,
@@ -2195,9 +2670,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "建筑高度",
-      "城市天际线",
-      "跨国比较"
+      "土地供给弹性",
+      "住房供给弹性",
+      "空间均衡"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献5-1：Cities Without Skylines Worldwide Building-Height Gaps and theirPossible Determinants and Implications.pdf",
@@ -2205,7 +2680,12 @@
     "copies": 1,
     "cat": "D-010",
     "url": "https://xueshu.baidu.com/s?wd=Cities+Without+Skylines%3A+Worldwide+Building-Height+Gaps+and+Their+Possible+Determinants+and+Implications+Remi+Jedwab",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "建筑高度",
+      "城市天际线",
+      "跨国比较"
+    ]
   },
   {
     "n": 94,
@@ -2218,9 +2698,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "摩天大楼",
-      "建筑高度",
-      "土地价格"
+      "竞租理论",
+      "集聚经济",
+      "外部性"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献5-2：The economics of skyscrapers A synthesis.pdf",
@@ -2228,7 +2708,12 @@
     "copies": 1,
     "cat": "D-011",
     "url": "https://xueshu.baidu.com/s?wd=The+Economics+of+Skyscrapers%3A+A+Synthesis+Gabriel+M.+Ahlfeldt",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "摩天大楼",
+      "建筑高度",
+      "土地价格"
+    ]
   },
   {
     "n": 93,
@@ -2241,9 +2726,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "高层建筑",
-      "城市空间史",
-      "历史数据"
+      "竞租理论",
+      "地价梯度",
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献2-2：Viewing urban spatial history from tall buildings.pdf",
@@ -2251,7 +2736,12 @@
     "copies": 1,
     "cat": "D-012",
     "url": "https://doi.org/10.1016/j.regsciurbeco.2020.103618",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "高层建筑",
+      "城市空间史",
+      "历史数据"
+    ]
   },
   {
     "n": 97,
@@ -2264,9 +2754,9 @@
     "venue": "Review of Economics and Statistics",
     "type": "期刊论文",
     "keywords": [
-      "建筑高度",
-      "土地价值",
-      "建设成本"
+      "替代弹性",
+      "竞租理论",
+      "单中心模型"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献2-1：Tall Buildings and Land Values Height and Construction Cost Elasticities in Chicago, 1870 – 2010.pdf",
@@ -2274,7 +2764,12 @@
     "copies": 1,
     "cat": "D-013",
     "url": "https://xueshu.baidu.com/s?wd=Tall+Buildings+and+Land+Values%3A+Height+and+Construction+Cost+Elasticities+in+Chicago%2C+1870-2010+Gabriel+M.+Ahlfeldt",
-    "linkKind": "search"
+    "linkKind": "search",
+    "rawKeywords": [
+      "建筑高度",
+      "土地价值",
+      "建设成本"
+    ]
   },
   {
     "n": 87,
@@ -2287,9 +2782,9 @@
     "venue": "Journal of Public Economics",
     "type": "期刊论文",
     "keywords": [
-      "土地冲突",
-      "贫民窟",
-      "纵火"
+      "产权",
+      "竞租理论",
+      "外部性"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献8-Pucci - 2025 - To burn a slum Urban land conflicts and the use of arson against Favelas.pdf",
@@ -2297,6 +2792,11 @@
     "copies": 1,
     "cat": "D-014",
     "url": "https://doi.org/10.1016/j.jpubeco.2025.105436",
-    "linkKind": "doi"
+    "linkKind": "doi",
+    "rawKeywords": [
+      "土地冲突",
+      "贫民窟",
+      "纵火"
+    ]
   }
 ]
