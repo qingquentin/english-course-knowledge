@@ -1333,6 +1333,8 @@ function netShowNode(id) {
 
   $('#net-panel').innerHTML = `
     <h2>${esc(n.term)}</h2>
+    ${n.en ? `<p class="net-en">${esc(n.en)}</p>` : ''}
+    ${n.handbook ? `<p class="net-src">HANDBOOK · ${esc(n.handbook)}</p>` : ''}
     <p class="net-hint">${n.count} 篇文献使用 · 主要来自 ${esc(modOf(n.module).name)}</p>
     <div class="net-dist">${mods.map(([m, c]) =>
       `<span><i style="background:${modOf(m).color}"></i>${esc(modOf(m).name)} ${c}</span>`).join('')}</div>

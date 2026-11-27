@@ -30,6 +30,7 @@
 │   ├── daodu.json            67 篇学生文献导读（仅后端保留，网页不展示）
 │   ├── guides/               100 篇 AI 文献导读（每篇一个 JSON）
 │   ├── theory_keywords.json  每篇导读的 3 个理论关键词
+│   ├── handbook_terms.json   手册术语对照（中文、英文、章节）
 │   └── papers_fulltext.json  文献全文（从 PDF 提取，随仓库发布）
 ├── scripts/
 │   ├── extract_site_data.py  从线上页面提取 DATA，拆成 modules/papers 与模板
@@ -85,6 +86,8 @@ python scripts/build.py
 - **文献关联**：节点是文献，连线表示两篇文献共享理论关键词；默认只画共享 2 个以上的强关联，可切换显示弱关联。
 
 颜色对应四个模块，点开节点可看具体文献或相关理论。数据来自 `data/theory_keywords.json`，由 `scripts/gen_theory_keywords.py` 按每篇导读的理论基础与核心机制生成；接口为 `/api/theory-network`。
+
+其中 45 个核心概念已在 `data/handbook_terms.json` 中与 Handbook of Regional and Urban Economics vol.6 的术语对齐，节点详情会显示英文原名和对应章节；其余为论文自身的扩展概念。
 
 ## 数据字段
 

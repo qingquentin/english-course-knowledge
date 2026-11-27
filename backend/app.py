@@ -37,6 +37,18 @@ def _load_theory_keywords():
 
 THEORY_KEYWORDS = _load_theory_keywords()
 
+
+def _load_handbook_terms():
+    try:
+        rows = json.loads((ROOT / "data" / "handbook_terms.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return {x["zh"]: x for x in rows
+            if isinstance(x, dict) and isinstance(x.get("zh"), str)}
+
+
+HANDBOOK_TERMS = _load_handbook_terms()
+
 # 原始 PDF 不在仓库里，优先读项目内的课程资料目录，其次读上一级同名目录。
 # 部署到没有这些文件的机器时，详情页显示「没有可读的 PDF」，不影响题录浏览。
 _REPO_PDFS = ROOT / "papers_pdf"          # 随仓库提交的 97 篇 PDF，线上用这个
@@ -313,6 +325,10 @@ def theory_network():
     node_list = []
     for n in nodes.values():
         n["module"] = max(n["modules"], key=n["modules"].get)
+        h = HANDBOOK_TERMS.get(n["term"])
+        if h:
+            n["en"] = h.get("en") or ""
+            n["handbook"] = h.get("chapter") or ""
         node_list.append(n)
     paper_meta = {
         cat: {"title": p["title"], "cn": p.get("cn"), "year": p.get("year"), "sub": p.get("sub")}
