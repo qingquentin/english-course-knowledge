@@ -99,6 +99,14 @@ data: {}
 
 单篇详情：书目 + 完整导读。没有导读时 `guide` 为 `null`。
 
+### `GET /api/theory-network`
+
+知识网络数据，同时供「理论概念」和「文献关联」两种视图使用。
+
+- `nodes` / `links`：理论概念共现。`count` 为使用该概念的文献数，`modules` 为模块分布，`module` 为占比最高的模块；连线的 `weight` 为同一篇文献中共同出现的次数。
+- `papers` / `paperLinks`：文献关联。每篇含 `theories` 数组；`paperLinks` 的 `weight` 为两篇文献共享的理论数，`shared` 为具体共享的理论。
+- `paperMeta`：编目号到标题、年份、课程主题的映射。
+
 ## 其他
 
 ### `GET /api/stats`

@@ -158,8 +158,10 @@ function route() {
     $('#view-ask').hidden = true;
     $('#view-literature').hidden = true;
     $('#view-lit-detail').hidden = true;
+    $('#view-network').hidden = true;
     $('#ask-link').classList.remove('is-active');
     $('#lit-link').classList.remove('is-active');
+    $('#net-link').classList.remove('is-active');
   };
 
   if (parts[0] === 'ask') {
@@ -176,6 +178,10 @@ function route() {
   }
   if (parts[0] === 'literature') {
     showLiterature();
+    return;
+  }
+  if (parts[0] === 'network') {
+    showNetwork();
     return;
   }
   if (parts[0] === 'lit' && parts[1]) {
@@ -342,8 +348,10 @@ async function showDetail(kind, id) {
   $('#view-ask').hidden = true;
   $('#view-literature').hidden = true;
   $('#view-lit-detail').hidden = true;
+  $('#view-network').hidden = true;
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.remove('is-active');
+  $('#net-link').classList.remove('is-active');
   const view = $('#view-detail');
   view.hidden = false;
   view.innerHTML = '<div class="loading">LOADING</div>';
@@ -528,8 +536,10 @@ async function showLiterature() {
   $('#view-detail').hidden = true;
   $('#view-ask').hidden = true;
   $('#view-lit-detail').hidden = true;
+  $('#view-network').hidden = true;
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.add('is-active');
+  $('#net-link').classList.remove('is-active');
   const view = $('#view-literature');
   view.hidden = false;
   $('#crumb').innerHTML = `<a href="#/">全部材料</a><span class="slash">/</span><b>文献导读</b>`;
@@ -691,8 +701,10 @@ async function showLitDetail(cat) {
   $('#view-detail').hidden = true;
   $('#view-ask').hidden = true;
   $('#view-literature').hidden = true;
+  $('#view-network').hidden = true;
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.add('is-active');
+  $('#net-link').classList.remove('is-active');
   const view = $('#view-lit-detail');
   view.hidden = false;
   view.innerHTML = '<div class="loading">LOADING</div>';
@@ -804,6 +816,653 @@ function bindLitDetail(cat) {
   }
 }
 
+/* ---------------- 理论网络 ---------------- */
+
+const NET = {
+  data: null, mode: 'theory', coreOnly: true, weak: false,
+  module: '', selected: null, layoutKeys: new Set(),
+};
+
+async function showNetwork() {
+  $('#view-home').hidden = true;
+  $('#view-detail').hidden = true;
+  $('#view-ask').hidden = true;
+  $('#view-literature').hidden = true;
+  $('#view-lit-detail').hidden = true;
+  $('#ask-link').classList.remove('is-active');
+  $('#lit-link').classList.remove('is-active');
+  $('#net-link').classList.add('is-active');
+  const view = $('#view-network');
+  view.hidden = false;
+  $('#crumb').innerHTML = `<a href="#/">全部材料</a><span class="slash">/</span><b>知识网络</b>`;
+  window.scrollTo({ top: 0 });
+
+  if (!view.dataset.ready) {
+    view.innerHTML = netHTML();
+    bindNetControls();
+    view.dataset.ready = '1';
+  }
+  if (!NET.data) await loadNet();
+  renderNet();
+}
+
+function netHTML() {
+  return `
+    <div class="net-wrap">
+      <div class="net-head">
+        <div>
+          <p class="eyebrow" id="net-eyebrow">KNOWLEDGE NETWORK · 100 PAPERS</p>
+          <h1>知识网络</h1>
+          <p class="lede">两种看法：<b>理论概念</b>视图里，节点是理论，连线表示同一篇文献同时使用两个理论；<b>文献关联</b>视图里，节点是文献，连线表示两篇文献共享理论。颜色对应四个模块。</p>
+        </div>
+        <div class="net-stats" id="net-stats"></div>
+      </div>
+
+      <div class="net-overview">
+        <div class="net-overview-head">
+          <span class="net-overview-label">OVERVIEW / 总体结构</span>
+          <span class="net-overview-hint" id="net-overview-hint">四个模块由共享理论连接；点模块可以只看该模块。</span>
+        </div>
+        <svg id="net-overview-svg" role="img" aria-label="四个模块的总体知识网络"></svg>
+      </div>
+
+      <div class="net-toolbar">
+        <div class="net-mode" id="net-mode">
+          <button data-mode="theory" class="is-on">理论概念</button>
+          <button data-mode="paper">文献关联</button>
+        </div>
+        <div class="net-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          <input id="net-q" type="search" placeholder="查找理论概念，如：空间均衡" aria-label="查找理论概念">
+        </div>
+        <label class="net-check" id="net-all-wrap"><input type="checkbox" id="net-all"> 显示全部理论词</label>
+        <label class="net-check" id="net-weak-wrap" hidden><input type="checkbox" id="net-weak"> 显示弱关联（共享 1 个理论）</label>
+        <div class="net-legend" id="net-legend"></div>
+      </div>
+
+      <div class="net-body">
+        <div class="net-graph"><svg id="net-svg" role="img" aria-label="理论关键词共现网络"></svg></div>
+        <aside class="net-panel" id="net-panel"></aside>
+      </div>
+
+      <div class="net-modules" id="net-modules"></div>
+    </div>`;
+}
+
+function setNetMode(mode) {
+  NET.mode = mode;
+  NET.selected = null;
+  $$('#net-mode button').forEach(b => b.classList.toggle('is-on', b.dataset.mode === mode));
+  $('#net-all-wrap').hidden = mode !== 'theory';
+  $('#net-weak-wrap').hidden = mode !== 'paper';
+  $('#net-q').placeholder = mode === 'theory'
+    ? '查找理论概念，如：空间均衡' : '查找文献标题、作者或编目号';
+}
+
+function bindNetControls() {
+  $$('#net-mode button').forEach(btn => btn.addEventListener('click', () => {
+    if (NET.mode === btn.dataset.mode) return;
+    setNetMode(btn.dataset.mode);
+    renderNet();
+  }));
+  $('#net-all').addEventListener('change', e => {
+    NET.coreOnly = !e.target.checked;
+    NET.selected = null;
+    renderNet();
+  });
+  $('#net-weak').addEventListener('change', e => {
+    NET.weak = e.target.checked;
+    NET.selected = null;
+    renderNet();
+  });
+  let t;
+  $('#net-q').addEventListener('input', e => {
+    clearTimeout(t);
+    const q = e.target.value.trim();
+    t = setTimeout(() => netSearch(q), 200);
+  });
+}
+
+async function loadNet() {
+  try {
+    NET.data = await api('/theory-network');
+  } catch (e) {
+    $('#net-panel').innerHTML = `<p class="answer-err">载入失败：${esc(e.message)}</p>`;
+  }
+}
+
+function netGraph() {
+  if (!NET.data) return { nodes: [], links: [] };
+  let nodes = NET.data.nodes;
+  if (NET.coreOnly) nodes = nodes.filter(n => n.count >= 2);
+  // 按模块筛选时保留所有在该模块出现过的概念，而不只看主导模块
+  if (NET.module) nodes = nodes.filter(n => (n.modules[NET.module] || 0) > 0);
+  const ids = new Set(nodes.map(n => n.id));
+  const links = NET.data.links.filter(l => ids.has(l.source) && ids.has(l.target));
+  return { nodes, links };
+}
+
+function netLayout(nodes, links, W, H) {
+  const key = NET.mode + '|' + W + 'x' + H + '|' + nodes.map(n => n.id).sort().join('|');
+  if (NET.layoutKeys.has(key)) return;
+  NET.layoutKeys.add(key);
+
+  const centers = {
+    A: [W * 0.30, H * 0.30], B: [W * 0.72, H * 0.28],
+    C: [W * 0.30, H * 0.72], D: [W * 0.72, H * 0.72],
+  };
+  const idx = new Map();
+  nodes.forEach((n, i) => {
+    idx.set(n.id, i);
+    if (typeof n.x !== 'number') {
+      const c = centers[n.module] || [W / 2, H / 2];
+      n.x = c[0] + (Math.random() - 0.5) * W * 0.18;
+      n.y = c[1] + (Math.random() - 0.5) * H * 0.18;
+    }
+  });
+
+  const k = Math.sqrt((W * H) / Math.max(nodes.length, 1)) * 0.8;
+  for (let it = 0; it < 220; it++) {
+    const disp = nodes.map(() => ({ x: 0, y: 0 }));
+    for (let i = 0; i < nodes.length; i++) {
+      for (let j = i + 1; j < nodes.length; j++) {
+        let dx = nodes[i].x - nodes[j].x;
+        let dy = nodes[i].y - nodes[j].y;
+        let d2 = dx * dx + dy * dy || 0.01;
+        const d = Math.sqrt(d2);
+        const f = (k * k) / d2;
+        const ux = dx / d, uy = dy / d;
+        disp[i].x += ux * f; disp[i].y += uy * f;
+        disp[j].x -= ux * f; disp[j].y -= uy * f;
+      }
+    }
+    links.forEach(l => {
+      const ai = idx.get(l.source), bi = idx.get(l.target);
+      if (ai == null || bi == null) return;
+      const a = nodes[ai], b = nodes[bi];
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+      const f = (d - k * 0.85) * 0.025 * (1 + Math.min(l.weight, 4) * 0.4);
+      const ux = dx / d, uy = dy / d;
+      disp[ai].x += ux * f; disp[ai].y += uy * f;
+      disp[bi].x -= ux * f; disp[bi].y -= uy * f;
+    });
+    nodes.forEach((n, i) => {
+      const c = centers[n.module] || [W / 2, H / 2];
+      disp[i].x += (c[0] - n.x) * 0.010 + (W / 2 - n.x) * 0.004;
+      disp[i].y += (c[1] - n.y) * 0.010 + (H / 2 - n.y) * 0.004;
+      const cool = 1 - it / 260;
+      n.x += Math.max(-28, Math.min(28, disp[i].x)) * cool * 0.5;
+      n.y += Math.max(-28, Math.min(28, disp[i].y)) * cool * 0.5;
+    });
+  }
+
+  // 把结果铺满画布，避免挤在一角
+  const xs = nodes.map(n => n.x), ys = nodes.map(n => n.y);
+  const minX = Math.min(...xs), maxX = Math.max(...xs);
+  const minY = Math.min(...ys), maxY = Math.max(...ys);
+  const padX = 70, padY = 46;
+  const sx = (maxX - minX) > 1 ? (W - padX * 2) / (maxX - minX) : 1;
+  const sy = (maxY - minY) > 1 ? (H - padY * 2) / (maxY - minY) : 1;
+  nodes.forEach(n => {
+    n.x = padX + (n.x - minX) * sx;
+    n.y = padY + (n.y - minY) * sy;
+  });
+}
+
+function renderNet() {
+  if (!NET.data) return;
+  $('#net-eyebrow').textContent = `KNOWLEDGE NETWORK · ${NET.data.stats.papers} PAPERS`;
+  renderModuleOverview();
+  renderNetLegend();
+  renderNetModules();
+  if (NET.mode === 'paper') renderPaperNet();
+  else renderTheoryNet();
+}
+
+function renderTheoryNet() {
+  const d = NET.data;
+  $('#net-stats').innerHTML = `
+    <b>${d.stats.papers}</b> 篇文献<br>
+    <b>${d.stats.terms}</b> 个理论概念<br>
+    <b>${d.stats.links}</b> 条共现关系`;
+
+  const { nodes, links } = netGraph();
+  const W = 1000, H = 620;
+  netLayout(nodes, links, W, H);
+
+  const svg = $('#net-svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  if (!nodes.length) {
+    svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="net-empty">没有符合条件的理论概念</text>`;
+    $('#net-panel').innerHTML = '<p class="net-hint">换一个模块或勾选「显示全部理论词」。</p>';
+    return;
+  }
+
+  const pos = {};
+  nodes.forEach(n => { pos[n.id] = n; });
+  const linkHtml = links.map(l => {
+    const a = pos[l.source], b = pos[l.target];
+    if (!a || !b) return '';
+    return `<line class="net-link" data-s="${esc(l.source)}" data-t="${esc(l.target)}"
+      x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}"
+      stroke-width="${(0.7 + Math.min(l.weight, 4) * 0.5).toFixed(1)}"></line>`;
+  }).join('');
+
+  // 标签避让：按文献数从多到少放，放不下的先隐藏，悬停时再显示
+  const placed = [];
+  const labelFits = (n, r) => {
+    if (n.count < 2) return false;
+    const w = n.term.length * 10 + 6;
+    const rect = { x: n.x - w / 2, y: n.y + r + 4, w, h: 12 };
+    if (rect.x < 4 || rect.x + w > W - 4 || rect.y + 12 > H - 4) return false;
+    const hit = placed.some(p =>
+      !(rect.x > p.x + p.w || rect.x + rect.w < p.x ||
+        rect.y > p.y + p.h || rect.y + rect.h < p.y));
+    if (hit) return false;
+    placed.push(rect);
+    return true;
+  };
+  const showLabel = new Map();
+  [...nodes].sort((a, b) => b.count - a.count).forEach(n => {
+    showLabel.set(n.id, labelFits(n, 6 + Math.sqrt(n.count) * 3));
+  });
+
+  const nodeHtml = nodes.map(n => {
+    const r = 6 + Math.sqrt(n.count) * 3;
+    const color = modOf(n.module).color;
+    const cls = showLabel.get(n.id) ? '' : ' net-label-sm';
+    return `<g class="net-node" data-id="${esc(n.id)}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})">
+      <circle r="${r.toFixed(1)}" fill="${color}" fill-opacity=".82"></circle>
+      <text class="net-label${cls}" y="${(r + 12).toFixed(1)}">${esc(n.term)}</text></g>`;
+  }).join('');
+
+  svg.innerHTML = `<g class="net-links">${linkHtml}</g><g class="net-nodes">${nodeHtml}</g>`;
+  bindNetNodes(nodes, links);
+
+  if (!NET.selected) netPanelHome();
+  else netShowNode(NET.selected);
+}
+
+function renderPaperNet() {
+  const d = NET.data;
+  let nodes = d.papers.filter(p => !NET.module || p.m === NET.module);
+  const ids = new Set(nodes.map(p => p.id));
+  const minWeight = NET.weak ? 1 : 2;
+  let links = d.paperLinks.filter(l =>
+    ids.has(l.source) && ids.has(l.target) && l.weight >= minWeight);
+
+  const degree = {};
+  links.forEach(l => {
+    degree[l.source] = (degree[l.source] || 0) + 1;
+    degree[l.target] = (degree[l.target] || 0) + 1;
+  });
+  // 直接复用缓存里的文献对象，让布局坐标能跨渲染保留
+  nodes.forEach(p => { p.module = p.m; p.degree = degree[p.id] || 0; });
+
+  const connected = nodes.filter(p => p.degree > 0).length;
+  $('#net-stats').innerHTML = `
+    <b>${nodes.length}</b> 篇文献<br>
+    <b>${connected}</b> 篇有${NET.weak ? '' : '强'}关联<br>
+    <b>${links.length}</b> 条关联`;
+
+  const W = 1000, H = 620;
+  netLayout(nodes, links, W, H);
+  const svg = $('#net-svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  if (!nodes.length) {
+    svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="net-empty">没有符合条件的文献</text>`;
+    $('#net-panel').innerHTML = '<p class="net-hint">换一个模块，或清空搜索。</p>';
+    return;
+  }
+
+  const pos = {};
+  nodes.forEach(n => { pos[n.id] = n; });
+  const linkHtml = links.map(l => {
+    const a = pos[l.source], b = pos[l.target];
+    if (!a || !b) return '';
+    return `<line class="net-link" data-s="${esc(l.source)}" data-t="${esc(l.target)}"
+      x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}"
+      stroke-width="${(0.7 + l.weight * 0.5).toFixed(1)}"></line>`;
+  }).join('');
+
+  const placed = [];
+  const labelFits = (n, r) => {
+    const w = n.id.length * 6 + 6;
+    const rect = { x: n.x - w / 2, y: n.y + r + 3, w, h: 11 };
+    if (rect.x < 4 || rect.x + w > W - 4 || rect.y + 11 > H - 4) return false;
+    const hit = placed.some(p =>
+      !(rect.x > p.x + p.w || rect.x + rect.w < p.x ||
+        rect.y > p.y + p.h || rect.y + rect.h < p.y));
+    if (hit) return false;
+    placed.push(rect);
+    return true;
+  };
+  const showLabel = new Map();
+  [...nodes].sort((a, b) => b.degree - a.degree).forEach(n => {
+    showLabel.set(n.id, labelFits(n, 7 + Math.sqrt(n.degree + 1) * 2.4));
+  });
+
+  const nodeHtml = nodes.map(n => {
+    const r = 7 + Math.sqrt(n.degree + 1) * 2.4;
+    const color = modOf(n.module).color;
+    const cls = showLabel.get(n.id) ? '' : ' net-label-sm';
+    return `<g class="net-node" data-id="${esc(n.id)}" transform="translate(${n.x.toFixed(1)},${n.y.toFixed(1)})">
+      <circle r="${r.toFixed(1)}" fill="${color}" fill-opacity=".82"></circle>
+      <text class="net-label${cls}" y="${(r + 12).toFixed(1)}">${esc(n.id)}</text></g>`;
+  }).join('');
+
+  svg.innerHTML = `<g class="net-links">${linkHtml}</g><g class="net-nodes">${nodeHtml}</g>`;
+  bindNetNodes(nodes, links, netShowPaper);
+
+  if (!NET.selected) netPanelPaperHome();
+  else netShowPaper(NET.selected);
+}
+
+function renderModuleOverview() {
+  const svg = document.getElementById('net-overview-svg');
+  if (!svg) return;
+  const W = 1000, H = 300;
+  const pos = { A: [300, 80], B: [700, 80], C: [300, 220], D: [700, 220] };
+  const counts = {};
+  NET.data.papers.forEach(p => { counts[p.m] = (counts[p.m] || 0) + 1; });
+  const termCount = new Map(NET.data.nodes.map(n => [n.id, n.count]));
+
+  const top = [...NET.data.nodes].sort((a, b) => b.count - a.count).slice(0, 3);
+  const hint = document.getElementById('net-overview-hint');
+  if (hint) {
+    hint.textContent = `四个模块由共享理论连接。全库核心：${
+      top.map(n => `${n.term} ${n.count} 篇`).join('、')}。点模块可只看该模块。`;
+  }
+
+  const pairs = {};
+  NET.data.nodes.forEach(n => {
+    const ms = Object.keys(n.modules).filter(m => n.modules[m] > 0);
+    for (let i = 0; i < ms.length; i++) {
+      for (let j = i + 1; j < ms.length; j++) {
+        const key = [ms[i], ms[j]].sort().join('-');
+        const [a, b] = key.split('-');
+        const e = pairs[key] || (pairs[key] = { a, b, w: 0, terms: [] });
+        e.w += 1;
+        e.terms.push(n.term);
+      }
+    }
+  });
+  const edges = Object.values(pairs).map(e => {
+    e.terms.sort((x, y) => (termCount.get(y) || 0) - (termCount.get(x) || 0));
+    return e;
+  });
+
+  const edgeHtml = edges.map(e => {
+    const [x1, y1] = pos[e.a], [x2, y2] = pos[e.b];
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1;
+    // 两条交叉的对角线把标签放在 1/3 和 2/3 处，避免在中心重叠
+    const t = e.a + '-' + e.b === 'B-C' ? 0.33 : e.a + '-' + e.b === 'A-D' ? 0.67 : 0.5;
+    const mx = x1 + dx * t, my = y1 + dy * t;
+    const ox = (-dy / len) * 9, oy = (dx / len) * 9;
+    return `<g class="net-ov-edge" data-a="${e.a}" data-b="${e.b}">
+      <line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"
+        stroke-width="${Math.min(10, 1 + e.w * 0.35).toFixed(1)}"></line>
+      <text x="${(mx + ox).toFixed(1)}" y="${(my + oy).toFixed(1)}" text-anchor="middle">${e.w}</text>
+      <title>共享 ${e.w} 个理论：${esc(e.terms.slice(0, 8).join('、'))}</title></g>`;
+  }).join('');
+
+  const nodeHtml = (S.modules || []).map(m => {
+    const [x, y] = pos[m.id] || [500, 150];
+    const c = counts[m.id] || 0;
+    const r = 26 + Math.sqrt(c) * 5;
+    const top = m.id === 'A' || m.id === 'B';
+    return `<g class="net-ov-node ${NET.module === m.id ? 'is-on' : ''}" data-mod="${m.id}"
+        transform="translate(${x},${y})">
+      <circle r="${r.toFixed(1)}" fill="${m.color}" fill-opacity=".9"></circle>
+      <text class="net-ov-letter" y="-1">${m.id}</text>
+      <text class="net-ov-count" y="15">${c} 篇</text>
+      <text class="net-ov-name" y="${top ? -r - 10 : r + 20}">${esc(m.name)}</text></g>`;
+  }).join('');
+
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = `<g class="net-ov-edges">${edgeHtml}</g><g class="net-ov-nodes">${nodeHtml}</g>`;
+
+  $$('.net-ov-node', svg).forEach(g => g.addEventListener('click', () => {
+    NET.module = NET.module === g.dataset.mod ? '' : g.dataset.mod;
+    NET.selected = null;
+    renderNet();
+  }));
+}
+
+function renderNetLegend() {
+  const el = $('#net-legend');
+  el.innerHTML = (S.modules || []).map(m =>
+    `<button data-mod="${m.id}" class="${NET.module === m.id ? 'is-on' : ''}">
+      <i style="background:${m.color}"></i>${esc(m.name)}</button>`).join('');
+  $$('button', el).forEach(b => b.addEventListener('click', () => {
+    NET.module = NET.module === b.dataset.mod ? '' : b.dataset.mod;
+    NET.selected = null;
+    renderNet();
+  }));
+}
+
+function renderNetModules() {
+  const el = $('#net-modules');
+  el.innerHTML = (S.modules || []).map(m => {
+    const top = NET.data.nodes
+      .filter(n => (n.modules[m.id] || 0) > 0)
+      .sort((a, b) => (b.modules[m.id] || 0) - (a.modules[m.id] || 0))
+      .slice(0, 6);
+    return `<article class="net-mod" data-mod="${m.id}" style="border-top-color:${m.color}">
+      <span class="net-mod-id" style="color:${m.color}">${m.id}</span>
+      <h3>${esc(m.name)}</h3>
+      <p>${top.map(n => `${esc(n.term)}<em>${n.modules[m.id]}</em>`).join('')}</p>
+    </article>`;
+  }).join('');
+  $$('.net-mod', el).forEach(card => card.addEventListener('click', () => {
+    NET.module = card.dataset.mod;
+    NET.selected = null;
+    renderNet();
+  }));
+}
+
+function bindNetNodes(nodes, links, onSelect = netShowNode) {
+  const svg = $('#net-svg');
+  $$('.net-node', svg).forEach(g => {
+    const id = g.dataset.id;
+    g.addEventListener('mouseenter', () => netFocus(id));
+    g.addEventListener('mouseleave', () => {
+      const visible = NET.selected && [...$$('.net-node', svg)].some(x => x.dataset.id === NET.selected);
+      if (!visible) netReset(); else netFocus(NET.selected);
+    });
+    g.addEventListener('click', e => {
+      e.stopPropagation();
+      NET.selected = id;
+      netFocus(id);
+      onSelect(id);
+    });
+  });
+  svg.onclick = () => {
+    NET.selected = null;
+    netReset();
+    if (NET.mode === 'paper') netPanelPaperHome(); else netPanelHome();
+  };
+
+  function netFocus(id) {
+    const all = $$('.net-node', svg);
+    if (!all.some(g => g.dataset.id === id)) { netReset(); return; }
+    const near = new Set([id]);
+    links.forEach(l => {
+      if (l.source === id) near.add(l.target);
+      if (l.target === id) near.add(l.source);
+    });
+    $$('.net-node', svg).forEach(g => {
+      g.classList.toggle('is-dim', !near.has(g.dataset.id));
+      g.classList.toggle('is-hot', g.dataset.id === id);
+    });
+    $$('.net-link', svg).forEach(line => {
+      line.classList.toggle('is-hot', line.dataset.s === id || line.dataset.t === id);
+    });
+  }
+  function netReset() {
+    $$('.net-node', svg).forEach(g => g.classList.remove('is-dim', 'is-hot'));
+    $$('.net-link', svg).forEach(line => line.classList.remove('is-hot'));
+  }
+}
+
+function netPanelHome() {
+  const top = [...NET.data.nodes].sort((a, b) => b.count - a.count).slice(0, 6);
+  $('#net-panel').innerHTML = `
+    <h2>这张图怎么读</h2>
+    <p class="net-hint">点越大，说明用这个理论的文献越多；两个点之间的线，表示有一篇或几篇文献同时用到了它们。颜色和左侧模块一一对应。</p>
+    <h3>全库最常出现的理论</h3>
+    <ol class="net-top">${top.map(n => `<li><b>${esc(n.term)}</b><span>${n.count} 篇</span></li>`).join('')}</ol>
+    <p class="net-hint">点击任意节点，可以看到使用该理论的具体文献。</p>`;
+}
+
+function netShowNode(id) {
+  const n = NET.data.nodes.find(x => x.id === id);
+  if (!n) return;
+  const meta = NET.data.paperMeta || {};
+  const related = NET.data.links
+    .filter(l => l.source === id || l.target === id)
+    .map(l => ({ term: l.source === id ? l.target : l.source, weight: l.weight }))
+    .sort((a, b) => b.weight - a.weight)
+    .slice(0, 12);
+  const mods = Object.entries(n.modules).sort((a, b) => b[1] - a[1]);
+  const papers = n.papers
+    .map(cat => ({ cat, ...(meta[cat] || {}) }))
+    .sort((a, b) => String(a.cat).localeCompare(String(b.cat)));
+
+  $('#net-panel').innerHTML = `
+    <h2>${esc(n.term)}</h2>
+    <p class="net-hint">${n.count} 篇文献使用 · 主要来自 ${esc(modOf(n.module).name)}</p>
+    <div class="net-dist">${mods.map(([m, c]) =>
+      `<span><i style="background:${modOf(m).color}"></i>${esc(modOf(m).name)} ${c}</span>`).join('')}</div>
+    ${related.length ? `<h3>相关理论</h3><p class="net-chips">${related.map(r =>
+      `<button data-term="${esc(r.term)}">${esc(r.term)}<em>${r.weight}</em></button>`).join('')}</p>` : ''}
+    <h3>使用该理论的文献</h3>
+    <ul class="net-papers">${papers.map(p =>
+      `<li><a href="#/lit/${encodeURIComponent(p.cat)}">${esc(p.title || p.cat)}</a>
+        <span>${esc([p.year, p.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`;
+
+  $$('#net-panel [data-term]').forEach(b => b.addEventListener('click', () => {
+    NET.selected = b.dataset.term;
+    netShowNode(b.dataset.term);
+    const g = [...document.querySelectorAll('.net-node')].find(x => x.dataset.id === b.dataset.term);
+    if (g) g.dispatchEvent(new MouseEvent('mouseenter'));
+  }));
+}
+
+function netPanelPaperHome() {
+  const minW = NET.weak ? 1 : 2;
+  const deg = {};
+  NET.data.paperLinks.forEach(l => {
+    if (l.weight < minW) return;
+    deg[l.source] = (deg[l.source] || 0) + 1;
+    deg[l.target] = (deg[l.target] || 0) + 1;
+  });
+  const top = [...NET.data.papers]
+    .sort((a, b) => (deg[b.id] || 0) - (deg[a.id] || 0))
+    .slice(0, 6);
+  $('#net-panel').innerHTML = `
+    <h2>文献之间怎么连</h2>
+    <p class="net-hint">每个点是一篇文献，两点相连表示它们共享至少 ${minW} 个理论关键词，线越粗共享越多。颜色对应模块。</p>
+    <h3>关联最多的文献</h3>
+    <ol class="net-top">${top.map(p =>
+      `<li><b>${esc(p.id)}</b><span>${deg[p.id] || 0} 条</span></li>`).join('')}</ol>
+    <p class="net-hint">点开节点可看它和哪些文献共享什么理论；勾选「显示弱关联」可以看到只共享 1 个理论的关系。</p>`;
+}
+
+function netShowPaper(id) {
+  const p = NET.data.papers.find(x => x.id === id);
+  if (!p) return;
+  const byId = new Map(NET.data.papers.map(x => [x.id, x]));
+  const minW = NET.weak ? 1 : 2;
+  const rel = NET.data.paperLinks
+    .filter(l => (l.source === id || l.target === id) && l.weight >= minW)
+    .map(l => ({ id: l.source === id ? l.target : l.source, weight: l.weight, shared: l.shared || [] }))
+    .sort((a, b) => b.weight - a.weight);
+
+  $('#net-panel').innerHTML = `
+    <h2>${esc(p.id)}</h2>
+    <p class="net-paper-title">${esc(p.title)}</p>
+    ${p.cn ? `<p class="net-paper-cn">${esc(p.cn)}</p>` : ''}
+    <p class="net-hint">${esc([p.year, p.sub, modOf(p.m).name].filter(Boolean).join(' · '))}</p>
+    <h3>理论关键词</h3>
+    <p class="net-chips">${(p.theories || []).map(t =>
+      `<button data-term="${esc(t)}">${esc(t)}</button>`).join('')}</p>
+    <h3>相关文献（${rel.length}）</h3>
+    <ul class="net-papers">${rel.slice(0, 20).map(r => {
+      const o = byId.get(r.id) || {};
+      return `<li><button class="net-paper-link" data-paper="${esc(r.id)}">${esc(r.id)} ${esc(o.title || '')}</button>
+        <span>共享 ${r.weight} 个理论：${esc(r.shared.join('、'))}</span></li>`;
+    }).join('') || '<li class="net-hint">没有符合条件的关联文献。</li>'}</ul>
+    <p class="net-open"><a href="#/lit/${encodeURIComponent(p.id)}">打开这篇的导读 →</a></p>`;
+
+  $$('#net-panel [data-term]').forEach(b => b.addEventListener('click', () => {
+    setNetMode('theory');
+    NET.selected = b.dataset.term;
+    renderNet();
+  }));
+  $$('#net-panel [data-paper]').forEach(b => b.addEventListener('click', () => {
+    NET.selected = b.dataset.paper;
+    netShowPaper(b.dataset.paper);
+    const g = [...document.querySelectorAll('.net-node')].find(x => x.dataset.id === b.dataset.paper);
+    if (g) g.dispatchEvent(new MouseEvent('mouseenter'));
+  }));
+}
+
+function netSearchReset() {
+  const svg = $('#net-svg');
+  NET.selected = null;
+  $$('.net-node', svg).forEach(g => g.classList.remove('is-dim', 'is-hot'));
+  $$('.net-link', svg).forEach(l => l.classList.remove('is-hot'));
+  if (NET.mode === 'paper') netPanelPaperHome(); else netPanelHome();
+}
+
+function netSearch(q) {
+  const svg = $('#net-svg');
+  if (!NET.data) {
+    $('#net-panel').innerHTML = '<p class="net-hint">网络数据还没载入，稍后再试。</p>';
+    return;
+  }
+  if (!q) { netSearchReset(); return; }
+
+  if (NET.mode === 'paper') {
+    const ql = q.toLowerCase();
+    const visible = new Set($$('.net-node', svg).map(g => g.dataset.id));
+    const hit = NET.data.papers.find(p => visible.has(p.id) && (
+      p.id.toLowerCase().includes(ql) ||
+      (p.title || '').toLowerCase().includes(ql) ||
+      (p.cn || '').includes(q)));
+    if (!hit) {
+      netSearchReset();
+      const extra = NET.module ? '当前模块下没有找到，先取消模块筛选再试。' : '可以换一个标题词或编目号。';
+      $('#net-panel').innerHTML = `<p class="net-hint">没有找到「${esc(q)}」。${extra}</p>`;
+      return;
+    }
+    NET.selected = hit.id;
+    netShowPaper(hit.id);
+    $$('.net-node', svg).forEach(g => {
+      g.classList.toggle('is-dim', g.dataset.id !== hit.id);
+      g.classList.toggle('is-hot', g.dataset.id === hit.id);
+    });
+    return;
+  }
+
+  const { nodes } = netGraph();
+  const hit = nodes.find(n => n.term.includes(q)) || nodes.find(n => q.includes(n.term));
+  if (!hit) {
+    netSearchReset();
+    $('#net-panel').innerHTML = `<p class="net-hint">没有找到「${esc(q)}」。可以勾选「显示全部理论词」，或换一个说法。</p>`;
+    return;
+  }
+  NET.selected = hit.id;
+  netShowNode(hit.id);
+  $$('.net-node', svg).forEach(g => {
+    g.classList.toggle('is-dim', g.dataset.id !== hit.id);
+    g.classList.toggle('is-hot', g.dataset.id === hit.id);
+  });
+}
+
 /* ---------------- 问答 ---------------- */
 
 function showAsk() {
@@ -811,8 +1470,10 @@ function showAsk() {
   $('#view-detail').hidden = true;
   $('#view-literature').hidden = true;
   $('#view-lit-detail').hidden = true;
+  $('#view-network').hidden = true;
   $('#ask-link').classList.add('is-active');
   $('#lit-link').classList.remove('is-active');
+  $('#net-link').classList.remove('is-active');
   const view = $('#view-ask');
   view.hidden = false;
   $('#ask-link').classList.add('is-active');

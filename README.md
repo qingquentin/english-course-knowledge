@@ -77,6 +77,15 @@ python scripts/build.py
 网页不展示学生写好的导读；67 份导读保留在 `data/daodu.json` 和 `/api/daodu`，供后台备查，
 不进入静态页。提示词要求模型只依据所给材料作答，材料不足时明确说明，不编造文献、数据或结论。
 
+## 知识网络
+
+全栈版左侧「知识网络」顶部先给一张总体图：四个模块各一个节点，连线粗细表示两个模块共享多少个理论，点模块可以只看该模块。下面再给两种细粒度视图：
+
+- **理论概念**：节点是理论关键词，大小对应使用它的文献数；连线表示同一篇文献同时使用这两个理论。
+- **文献关联**：节点是文献，连线表示两篇文献共享理论关键词；默认只画共享 2 个以上的强关联，可切换显示弱关联。
+
+颜色对应四个模块，点开节点可看具体文献或相关理论。数据来自 `data/theory_keywords.json`，由 `scripts/gen_theory_keywords.py` 按每篇导读的理论基础与核心机制生成；接口为 `/api/theory-network`。
+
 ## 数据字段
 
 文献（papers.json）
@@ -170,6 +179,9 @@ copy ..\.env.example ..\.env                       # 填入 DEEPSEEK_API_KEY
 | GET | `/api/papers?m=&sub=&q=` | 文献筛选，`q` 匹配题录 |
 | GET | `/api/cases?m=&sub=&q=` | 案例筛选，`q` 覆盖正文 |
 | GET | `/api/daodu` | 文献导读卡片（摘要、关键词、阅读问题） |
+| GET | `/api/literature` | 文献导读列表，含课程主题与理论关键词 |
+| GET | `/api/literature/{cat}` | 单篇文献与完整导读 |
+| GET | `/api/theory-network` | 理论关键词共现网络 |
 | GET | `/api/papers/{cat}` | 单篇文献 |
 | GET | `/api/cases/{id}` | 单条案例，含正文段落 |
 | GET | `/api/recommend/{id}` | 相近条目 |

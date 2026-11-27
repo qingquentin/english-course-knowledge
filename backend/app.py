@@ -9,6 +9,7 @@ import os
 import re
 import time
 from collections import defaultdict, deque
+from functools import lru_cache
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -280,6 +281,79 @@ def literature_guide(cat: str):
     if not g:
         raise HTTPException(404, "该文献暂无导读")
     return g
+
+
+@app.get("/api/theory-network")
+@lru_cache(maxsize=1)
+def theory_network():
+    """理论关键词共现网络：节点是理论概念，边是同一篇文献中的共同出现。"""
+    papers = {p["id"]: p for p in db.list_papers()}
+    nodes = {}
+    links = {}
+    for cat, terms in THEORY_KEYWORDS.items():
+        p = papers.get(cat)
+        if not p or not isinstance(terms, list):
+            continue
+        m = p["m"]
+        for t in terms:
+            n = nodes.setdefault(t, {
+                "id": t, "term": t, "count": 0, "modules": {}, "papers": [],
+            })
+            n["count"] += 1
+            n["modules"][m] = n["modules"].get(m, 0) + 1
+            n["papers"].append(cat)
+        for i in range(len(terms)):
+            for j in range(i + 1, len(terms)):
+                a, b = sorted((terms[i], terms[j]))
+                e = links.setdefault((a, b), {
+                    "source": a, "target": b, "weight": 0, "papers": [],
+                })
+                e["weight"] += 1
+                e["papers"].append(cat)
+    node_list = []
+    for n in nodes.values():
+        n["module"] = max(n["modules"], key=n["modules"].get)
+        node_list.append(n)
+    paper_meta = {
+        cat: {"title": p["title"], "cn": p.get("cn"), "year": p.get("year"), "sub": p.get("sub")}
+        for cat, p in papers.items() if cat in THEORY_KEYWORDS
+    }
+
+    # 文献—文献：共享理论关键词的数量作为关联强度
+    paper_list = []
+    for cat in sorted(THEORY_KEYWORDS):
+        p = papers.get(cat)
+        terms = THEORY_KEYWORDS.get(cat)
+        if not p or not isinstance(terms, list):
+            continue
+        paper_list.append({
+            "id": cat, "title": p["title"], "cn": p.get("cn"),
+            "year": p.get("year"), "sub": p.get("sub"), "m": p["m"],
+            "theories": terms,
+        })
+    paper_links = []
+    for i in range(len(paper_list)):
+        a = paper_list[i]
+        for j in range(i + 1, len(paper_list)):
+            b = paper_list[j]
+            shared = sorted(set(a["theories"]) & set(b["theories"]))
+            if shared:
+                paper_links.append({
+                    "source": a["id"], "target": b["id"],
+                    "weight": len(shared), "shared": shared,
+                })
+
+    return {
+        "nodes": node_list,
+        "links": list(links.values()),
+        "papers": paper_list,
+        "paperLinks": paper_links,
+        "paperMeta": paper_meta,
+        "stats": {
+            "papers": len(paper_list), "terms": len(node_list),
+            "links": len(links), "paperLinks": len(paper_links),
+        },
+    }
 
 
 # ---------- 问答 ----------
