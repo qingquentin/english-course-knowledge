@@ -1,0 +1,168 @@
+{
+  "cat": "B-021",
+  "classification": {
+    "fields": [
+      "区域经济学",
+      "创新经济学",
+      "科学学",
+      "城市与区域研究"
+    ],
+    "keywords": [
+      "远程协作",
+      "突破性创新",
+      "D-score",
+      "知识分工",
+      "隐性知识",
+      "团队地理距离",
+      "面对面互动"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "过去半个世纪科学研究规模与复杂性上升，远程工作技术使分布式团队成为可能，重组增长理论预期更多协作机会应带来更多新发现，但近期研究显示「想法越来越难找」，形成表面悖论。作者试图从团队内部知识分工与空间距离的角度解释这一悖论。",
+      "research_question": "远程协作团队（成员分布在两个及以上城市）相比同地协作团队（所有成员在同一城市），是否更不可能产生突破性发现？若如此，其背后的团队角色分工机制是什么？",
+      "hypotheses": [
+        "远程团队相比同地团队更不可能产生突破性发现（D-score 更低）。",
+        "远程团队成员之间的协作集中于后期、技术性、知识更可编码化的任务，而在概念性任务（如构思新想法、设计研究）上较少合作，因为此类任务涉及隐性知识。",
+        "远程协作使资深与新兴研究者更不可能共同构思新想法，从而减少新人才接触突破性发现的机会。"
+      ],
+      "main_findings": [
+        "过去半个世纪，跨城市远程协作在所有科学领域和技术领域均上升，团队成员平均地理距离增加。",
+        "在所有领域、时期和团队规模下，远程团队相比同地团队始终更不可能产生突破性发现。",
+        "远程团队倾向于执行后期、技术性、涉及更多可编码知识的任务，而在涉及隐性知识的概念性任务上较少合作。",
+        "资深与新兴研究者远程合作时更不可能共同构思新想法，降低了新人才接触突破性发现的机会。",
+        "尽管数字技术显著进步，远程团队仍较少整合成员知识以产生新的颠覆性想法。"
+      ],
+      "contributions": [
+        "将研究焦点从个体科学家绩效转向团队内部角色，为创新减速之谜提供新解释：远程协作虽让更多人参与科技，但未必让其参与核心的构思研究任务。",
+        "补充了关于团队规模与颠覆性创新关系的文献，通过分析团队内部互动及其对融合突破性想法的重要性。",
+        "调和了远程工作提高常规活动生产率但阻碍创造性活动的两类发现，说明远程工作的比较优势随项目阶段推移而变化。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "重组增长理论（recombinant growth theory）、隐性知识理论（Polanyi 的 tacit knowledge）、团队知识分工与分布式协作的相互知识问题（mutual knowledge problem）。",
+      "key_assumptions": [
+        "知识在项目早期阶段更难以表达且为隐性，在后期阶段更可编码化。",
+        "远程协作在隐性知识密集的概念性任务上尤其困难，而在可编码知识的技术性任务上相对可行。",
+        "同地团队在融合知识与构思下一个突破性想法方面更具优势。",
+        "D-score 能够区分突破性发现与渐进性开发：后续工作引用焦点成果但忽略其参考文献，表明该成果具有颠覆性。"
+      ],
+      "mechanisms": [
+        "空间距离增加使隐性知识难以传递，从而阻碍团队在概念性任务上的协作。",
+        "远程团队将协作集中于后期、技术性、可编码化任务，形成「执行而非构思」的分工模式。",
+        "同地团队在项目早期阶段融合知识、构思突破性想法方面具有比较优势。",
+        "远程协作减少资深与新兴研究者共同构思新想法的机会，降低新人才接触突破性发现的 exposure。"
+      ],
+      "variable_relationships": "协作距离（团队成员城市间平均地理距离）与团队产出 D-score 负相关；远程团队在概念性任务上的协作比例较低，在技术性任务上的协作比例较高；团队角色分工随项目阶段和知识可编码程度变化。",
+      "flow": [
+        "远程协作上升 → 隐性知识传递困难 → 概念性任务协作减少 → 团队知识整合不足 → 突破性发现概率下降"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "（1）Microsoft Academic Graph（MAG）中 1960–2020 年 20,134,803 篇论文、22,566,650 位科学家、3,562 个城市；（2）PatentsView（USPTO）中 1976–2020 年 4,060,564 件专利、2,732,326 位发明人、87,937 个城市；（3）Nature、Science、PNAS、PLOS ONE 网站上 2003–2020 年 89,575 份作者贡献声明。",
+      "sample_period": "论文 1960–2020 年；专利 1976–2020 年；作者贡献声明 2003–2020 年。",
+      "variables": [
+        "协作距离：团队成员所在城市之间的平均地理距离。",
+        "D-score（Disruption）：取值 -1 到 1，基于后续引用模式区分颠覆性（D>0）与开发性（D<0）成果。",
+        "远程团队：成员分布在两个及以上城市；同地团队：所有成员在同一城市。",
+        "团队角色：基于作者贡献声明识别的概念性任务与技术性任务分工。",
+        "新科学概念论文与新科技代码专利：作为 D-score 的补充稳健性变量。"
+      ],
+      "econometric_models": "原文未说明（正文缺失 methods、results 章节，仅提及控制一系列潜在混杂因素并使用多向固定效应估计量 Correia 2016 的引用）。",
+      "identification_strategy": "原文未说明（正文缺失 methods 章节；仅提及三种稳健性思路：追踪同一科学家在同地与远程协作下的角色变化、对重复合作团队进行事件研究、用机器学习推断团队角色扩大样本）。",
+      "endogeneity_treatments": "原文未说明。",
+      "robustness_checks": "原文提及三类稳健性检验：（1）追踪同一科学家在同地与远程协作下的角色变化；（2）聚焦重复合作团队，以事件研究考察成员地理分离时角色如何变化；（3）使用机器学习技术推断未明确作者贡献论文的团队角色以扩大样本，检验同地与远程团队角色差异是否更广泛成立。此外以新科学概念和新科技代码作为 D-score 的补充度量。",
+      "key_tables_figures": [
+        "Fig. 1a：过去半个世纪论文与专利协作距离的变化。",
+        "Fig. 1b：团队产生突破性创新的概率（D-score）与协作距离的关系。",
+        "Extended Data Fig. 1：科学家与发明人的全球地理分布。",
+        "Extended Data Fig. 2：同地团队颠覆、远程团队开发（城市与城市对层面的 D>0 概率）。",
+        "Extended Data Fig. 3：所有科学与技术领域协作距离的增长。"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "将团队内部角色分工引入创新地理学与远程协作研究，把「创新减速」从个体绩效层面推进到团队空间组织层面，并以隐性知识—可编码知识的任务差异为机制提供统一解释框架。",
+      "methodological_strengths": "使用覆盖全球、跨半个世纪、跨科学与技术领域的大规模论文与专利数据；采用 D-score 这一被广泛验证的颠覆性度量；引入作者贡献声明直接观察团队内部角色，并结合同一科学家同地/远程切换、重复合作团队事件研究与机器学习推断等多种策略相互印证。",
+      "limitations": [
+        "正文为节选，缺失 theory、data、methods、results、robustness 章节，计量模型设定、控制变量清单、样本筛选规则与主要回归系数均无法从现有文本确认。",
+        "作者贡献声明仅覆盖四个期刊、2003–2020 年，样本代表性有限，且依赖作者自报。",
+        "D-score 基于引用模式，可能受引用惯例、领域差异与时间窗口影响。",
+        "远程与同地团队可能存在自选择，原文未说明内生性处理细节。"
+      ],
+      "identification_problems": "远程协作与突破性产出之间可能存在自选择（高风险项目更倾向同地合作）与遗漏变量（团队能力、资源、项目类型）问题；同一科学家切换同地/远程的追踪虽能缓解部分个体层面混杂，但项目层面的选择仍难以排除。原文未说明具体识别策略与内生性处理。",
+      "alternative_explanations": "远程团队可能承担更多常规性、后期开发任务，任务类型差异而非距离本身导致 D-score 较低。；远程团队可能由资源较少或声誉较低的机构组成，机构质量差异可解释突破性产出差异。；领域构成差异：远程协作更集中于某些可编码化程度高的领域，而这些领域本身突破率较低。；D-score 的引用模式可能受团队规模与自我引用行为影响。",
+      "unresolved_questions": [
+        "在控制项目类型与任务阶段后，距离本身对突破性产出的因果效应有多大？",
+        "数字技术（如视频会议、虚拟白板）的改进能否缩小远程团队在概念性任务上的劣势？",
+        "何种组织安排或协作协议可以缓解远程团队在隐性知识传递上的困难？",
+        "远程协作对新人才 exposure 的长期影响如何影响科学劳动力结构？"
+      ],
+      "follow_up_topics": [
+        "远程协作与团队角色分工的因果识别研究。",
+        "混合办公模式下项目阶段与协作距离的匹配设计。",
+        "远程协作对青年学者职业发展与突破性产出的长期追踪。",
+        "不同知识可编码程度领域中远程协作效果的异质性分析。"
+      ]
+    },
+    "key_concepts": [
+      "远程协作（remote collaboration）",
+      "同地协作（onsite collaboration）",
+      "突破性发现（breakthrough discovery）",
+      "D-score（Disruption score）",
+      "隐性知识（tacit knowledge）",
+      "可编码知识（codified knowledge）",
+      "知识分工（division of labor in knowledge production）",
+      "重组增长理论（recombinant growth theory）",
+      "协作距离（collaboration distance）"
+    ],
+    "reading_recommendations": [
+      "Wu, L., Wang, D. & Evans, J. A. Large teams develop and small teams disrupt science and technology. Nature 566, 378–382 (2019).",
+      "Park, M., Leahey, E. & Funk, R. J. Papers and patents are becoming less disruptive over time. Nature 613, 138–142 (2023).",
+      "Bloom, N., Jones, C. I., Van Reenen, J. & Webb, M. Are ideas getting harder to find? Am. Econ. Rev. 110, 1104–1144 (2020).",
+      "Weitzman, M. L. Recombinant growth. Q. J. Econ. 113, 331–360 (1998).",
+      "Polanyi, M. The Tacit Dimension. (University of Chicago Press, 1966).",
+      "Brucks, M. S. & Levav, J. Virtual communication curbs creative idea generation. Nature 605, 108–112 (2022).",
+      "Xu, F., Wu, L. & Evans, J. Flat teams drive scientific innovation. Proc. Natl. Acad. Sci. U. S. A. 119 (2022)."
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:10:35.048697+00:00",
+    "source_chars": 73280,
+    "processed_chars": 20908,
+    "completeness": "partial",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "intro"
+    ],
+    "missing_sections": [
+      "theory",
+      "data",
+      "methods",
+      "results",
+      "robustness"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 5638,
+    "output_tokens": 2555,
+    "duration_seconds": 12.8
+  }
+}

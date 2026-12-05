@@ -1,0 +1,155 @@
+{
+  "cat": "A-060",
+  "classification": {
+    "fields": [
+      "全球价值链治理",
+      "国际政治经济学",
+      "产业组织"
+    ],
+    "keywords": [
+      "全球价值链",
+      "治理模式",
+      "交易成本",
+      "模块化",
+      "供应商能力",
+      "编码化"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "理解全球经济中贸易和产业组织的变化性质，特别是全球价值链中治理模式的差异。",
+      "research_question": "哪些因素决定了全球价值链的治理模式？这些模式如何变化？",
+      "hypotheses": [
+        "交易复杂性、编码能力和供应商能力三个变量决定全球价值链治理模式。",
+        "治理模式包括市场型、模块型、关系型、俘获型和层级型五种。",
+        "治理模式会随着三个变量的变化而动态演变。"
+      ],
+      "main_findings": [
+        "提出了一个基于交易复杂性、编码能力和供应商能力的全球价值链治理理论框架。",
+        "识别了五种治理类型：市场、模块、关系、俘获和层级。",
+        "通过自行车、服装、新鲜蔬菜和电子产业案例展示了治理模式的动态变化。"
+      ],
+      "contributions": [
+        "构建了一个简约的理论框架来解释全球价值链治理模式。",
+        "整合了交易成本经济学、生产网络和技术能力与学习三个文献流。",
+        "提供了治理模式动态变化的分析。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "交易成本经济学、生产网络理论、技术能力和企业学习。",
+      "key_assumptions": [
+        "交易复杂性、编码能力和供应商能力是决定治理模式的关键变量。",
+        "每个变量可以取高或低两个值，组合产生五种实际观察到的治理模式。",
+        "治理模式不是静态的，会随着变量变化而演变。"
+      ],
+      "mechanisms": [
+        "交易复杂性高且编码能力低时，需要更多显性协调，可能导致关系型或层级型治理。",
+        "编码能力高时，信息可以标准化传递，降低交易成本，促进模块型或市场型治理。",
+        "供应商能力低时，领先企业需要更多干预和控制，导致俘获型治理。"
+      ],
+      "variable_relationships": "交易复杂性、编码能力和供应商能力共同决定治理模式；治理模式随变量变化而动态调整。",
+      "flow": [
+        "交易复杂性高 + 编码能力低 + 供应商能力高 → 关系型治理",
+        "交易复杂性高 + 编码能力高 + 供应商能力低 → 俘获型治理",
+        "交易复杂性低 + 编码能力高 + 供应商能力高 → 市场型治理",
+        "交易复杂性高 + 编码能力高 + 供应商能力高 → 模块型治理",
+        "交易复杂性高 + 编码能力低 + 供应商能力低 → 层级型治理"
+      ]
+    },
+    "methods": {
+      "paper_type": "theoretical",
+      "data_sources": "不适用（理论论文）",
+      "sample_period": "不适用（理论论文）",
+      "variables": [
+        "交易复杂性：交易中所需信息与知识转移的复杂程度。",
+        "编码能力：信息与知识可被编码并高效传输的程度。",
+        "供应商能力：实际或潜在供应商满足交易要求的能力。"
+      ],
+      "econometric_models": "不适用（理论论文）",
+      "identification_strategy": "不适用（理论论文）",
+      "endogeneity_treatments": "不适用（理论论文）",
+      "robustness_checks": "不适用（理论论文）",
+      "key_tables_figures": [
+        "表1：五种全球价值链治理类型及其决定变量值。",
+        "表2：全球价值链治理动态变化。",
+        "图1：五种全球价值链治理类型。"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "提出了一个整合多学科文献的全球价值链治理理论框架，强调了交易复杂性、编码能力和供应商能力三个关键变量，并识别了五种治理模式及其动态变化。",
+      "methodological_strengths": "理论框架简约，便于操作化；通过多个行业案例展示了框架的适用性和动态性。",
+      "limitations": [
+        "理论框架可能无法解释所有治理模式，作者承认需要更多研究。",
+        "案例研究基于二手资料，缺乏系统性的实证检验。",
+        "变量测量方法未充分开发，作者指出未来需要开发有效的代理指标。"
+      ],
+      "identification_problems": "不适用（理论论文）",
+      "alternative_explanations": "其他因素如历史、制度、地理和社会背景也可能影响治理模式，但作者在理论构建中暂时搁置了这些因素。",
+      "unresolved_questions": [
+        "如何有效测量交易复杂性、编码能力和供应商能力？",
+        "治理模式动态变化的定量验证。",
+        "理论框架在不同行业和国家的普适性。"
+      ],
+      "follow_up_topics": [
+        "开发关键变量的测量方法。",
+        "进行大样本实证检验。",
+        "研究制度环境对治理模式的影响。"
+      ]
+    },
+    "key_concepts": [
+      "全球价值链治理",
+      "交易复杂性",
+      "编码能力",
+      "供应商能力",
+      "市场型治理",
+      "模块型治理",
+      "关系型治理",
+      "俘获型治理",
+      "层级型治理"
+    ],
+    "reading_recommendations": [
+      "Gereffi, G. (1994) The organization of buyer-driven global commodity chains.",
+      "Humphrey, J. and Schmitz, H. (2002) How does insertion in global value chains affect upgrading in industrial clusters?",
+      "Sturgeon, T. (2002) Modular production networks: a new American model of industrial organization."
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:10:06.604516+00:00",
+    "source_chars": 76955,
+    "processed_chars": 21737,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "data",
+      "intro",
+      "theory"
+    ],
+    "missing_sections": [
+      "methods",
+      "results",
+      "robustness"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 5063,
+    "output_tokens": 1265,
+    "duration_seconds": 5.6
+  }
+}

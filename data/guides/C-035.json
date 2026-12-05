@@ -1,0 +1,169 @@
+{
+  "cat": "C-035",
+  "classification": {
+    "fields": [
+      "区域经济学",
+      "演化经济地理学",
+      "创新政策"
+    ],
+    "keywords": [
+      "智能专业化",
+      "关联性",
+      "知识复杂度",
+      "区域多样化",
+      "欧盟凝聚政策"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "智能专业化已成为欧盟凝聚政策的标志，但缺乏一套连贯的分析工具来指导政策指令，其操作化程度相当有限。",
+      "research_question": "关联性密度与知识复杂度如何影响区域进入新技术领域（entry）与技术增长（growth），并如何据此构建智能专业化政策框架？",
+      "hypotheses": [
+        "假说1：关联性密度对区域进入新技术领域有正向影响",
+        "假说2：关联性密度对技术增长有正向影响",
+        "假说3：知识复杂度对进入有负向影响",
+        "假说4：知识复杂度对增长有正向影响",
+        "假说6：关联性调节知识复杂度对技术增长的影响（高关联性下复杂度促进增长）"
+      ],
+      "main_findings": [
+        "关联性密度对区域获得新技术相对技术优势（RTA>1）的概率有正向显著影响；关联性密度提高10%对应进入概率相对提高23%至26%",
+        "知识复杂度对进入的影响方向不确定且幅度很小：最简单设定下为正且显著，加入控制变量后不显著，固定效应模型中为负且显著",
+        "关联性密度与知识复杂度对技术增长均有正向显著影响",
+        "在高关联性样本（前10%）中，知识复杂度提高10点使技术增长提高约2.27%至3.25%；在低关联性样本（后10%）中复杂度影响为负但多不显著（固定效应设定下显著但很小）",
+        "关联性调节知识复杂度对增长的作用，区域需依托相关的既有能力升级技术结构"
+      ],
+      "contributions": [
+        "将智能专业化文献与区域多样化、经济复杂度文献相连接，提出关联性与知识复杂度是智能专业化的关键构件",
+        "构建以关联性密度与知识复杂度为两轴的智能专业化政策框架（四象限：high road、slow road、casino、dead end）",
+        "用282个NUTS2区域、617项技术、1985-2009年的面板数据对上述关系进行计量检验"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "演化经济地理学中的区域多样化与关联性理论（Hidalgo et al. 2007; Neffke et al. 2011）、经济复杂度文献（Hidalgo and Hausmann 2009）、智能专业化文献（Foray et al. 2009, 2011），以及知识生产作为既有思想重组过程的观点（Weitzman 1998）",
+      "key_assumptions": [
+        "区域经济是体现地方性技术能力、惯例与制度安排的本地化实践共同体",
+        "知识生产是重组既有思想的过程，区域沿地方性技术轨迹演进",
+        "区域依托既有能力更新与升级经济结构（place-based policy）"
+      ],
+      "mechanisms": [
+        "关联性：与区域既有技术组合邻近度高的新技术更易被开发，进入成本更低",
+        "知识复杂度：复杂知识对区域更具吸引力但更难生产，形成『多样化困境』",
+        "关联性调节复杂度作用：只有当技术与区域能力相关时，复杂度才促进增长"
+      ],
+      "variable_relationships": "关联性密度↑→进入概率↑、增长↑；知识复杂度对进入方向不确定且效应小，对增长为正但受关联性调节；区域层面控制变量（人口、人均GDP、人口密度、技术存量）与技术层面控制变量（技术规模）共同影响进入与增长",
+      "flow": [
+        "关联性密度 → 进入概率↑",
+        "关联性密度 → 技术增长↑",
+        "知识复杂度 × 关联性 → 技术增长（高关联性下为正）",
+        "关联性密度与知识复杂度 → 政策框架四象限 → 区域技术机会识别"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "专利数据（技术领域按Schmoch 2008定义，技术分类为IPC）；知识复杂度指数采用Hidalgo & Hausmann (2009)与Balland & Rigby (2017)的网络方法；区域为NUTS2",
+      "sample_period": "1985-2009年，按不重叠的五年期平均（回归样本标注为1990-2009）",
+      "variables": [
+        "Entry：区域r在技术i上获得新的相对技术优势（RTA>1）取1，否则取0",
+        "Growth：区域r技术i从t到t+1的专利权利要求数增长率",
+        "Relatedness Density：给定技术与区域整体技术组合的关联性密度（0-100）",
+        "Knowledge Complexity：技术的知识复杂度指数（0-100）",
+        "Population (log)：区域人口对数",
+        "GDP per capita：区域人均GDP",
+        "Population Density：区域人口密度",
+        "Technological stock：区域技术存量（区域技术权利要求总数）",
+        "Technological size：技术规模（某技术的权利要求总数）"
+      ],
+      "econometric_models": "区域-技术层面的线性概率模型（LPM）估计进入概率，增长模型采用类似设定；基准为双向固定效应模型（区域固定效应与时间固定效应），标准误在区域与技术层面聚类；所有自变量均值中心化并滞后一期",
+      "identification_strategy": "双向固定效应加自变量滞后一期以缓解潜在内生性；原文未说明其他识别策略",
+      "endogeneity_treatments": "将所有自变量滞后一期以规避潜在内生性问题；原文未说明其他内生性处理",
+      "robustness_checks": "原文未说明（正文缺失稳健性章节）；仅通过分样本（高/低关联性前10%与后10%）与不同模型设定（基线、复杂度、控制变量、全模型、固定效应）进行比较",
+      "key_tables_figures": [
+        "Table 2 变量描述性统计",
+        "Table 3 进入模型（全样本）",
+        "Table 5 增长模型（全样本）",
+        "Table 6 按关联性水平分组的增长模型",
+        "Figure 3 智能专业化框架（关联性×复杂度四象限）",
+        "Figures 4-7 四个代表性NUTS2区域案例（Île-de-France、Noord-Brabant、Lancashire、Extremadura）"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "把关联性与知识复杂度整合为智能专业化的分析构件，并将计量结果转化为可操作的政策四象限框架，为place-based政策提供了理论化表达",
+      "methodological_strengths": "大样本区域-技术面板（282个NUTS2区域、617项技术）、双向固定效应与区域/技术层面聚类标准误、自变量滞后一期、分样本检验关联性的调节作用",
+      "limitations": [
+        "导读所依据的文本缺失引言、稳健性检验与结论章节，无法确认完整的理论动机、稳健性结果与政策结论",
+        "进入模型采用线性概率模型，因变量为0/1，函数形式设定值得商榷",
+        "知识复杂度对进入的系数在不同设定下符号翻转且幅度极小，结论稳健性存疑",
+        "增长模型R2很低（全样本固定效应模型约0.067），解释力有限",
+        "案例部分仅作图示说明，缺乏系统比较证据"
+      ],
+      "identification_problems": "双向固定效应与滞后一期只能缓解部分内生性；关联性密度与知识复杂度可能仍与未观测的区域-技术冲击相关；进入与增长可能互为因果；原文未说明工具变量或准实验设计",
+      "alternative_explanations": "进入与增长可能由未观测的区域政策、研发补贴或企业进入退出驱动，而非关联性与复杂度本身；专利指标可能反映创新活动的测量偏差而非技术能力",
+      "unresolved_questions": [
+        "知识复杂度对进入的非线性与区域异质性关系（『多样化困境』）如何被识别",
+        "智能专业化框架四象限的政策效果是否经过评估",
+        "不同区域类型（核心、高技术、老工业、落后边缘）在框架中的差异化含义"
+      ],
+      "follow_up_topics": [
+        "对智能专业化政策干预效果进行因果评估",
+        "引入企业层面或发明人层面数据检验微观机制",
+        "将框架扩展到非专利类知识与服务业技术",
+        "比较不同区域类型在关联性与复杂度上的政策路径选择"
+      ]
+    },
+    "key_concepts": [
+      "智能专业化（smart specialization）",
+      "关联性密度（relatedness density）",
+      "知识复杂度（knowledge complexity）",
+      "区域多样化（regional diversification）",
+      "相对技术优势（RTA）",
+      "place-based policy"
+    ],
+    "reading_recommendations": [
+      "Hidalgo et al. (2007) 产品空间与比较优势演化",
+      "Hidalgo and Hausmann (2009) 经济复杂度",
+      "Neffke et al. (2011) 关联性与区域产业进入退出",
+      "Foray et al. (2009, 2011) 智能专业化政策",
+      "Boschma (2014) 区域多样化与智能专业化",
+      "Hausmann et al. (2014) 国家未来经济机会识别策略"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:12:25.123538+00:00",
+    "source_chars": 80198,
+    "processed_chars": 23636,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "data",
+      "methods",
+      "results",
+      "theory"
+    ],
+    "missing_sections": [
+      "intro",
+      "robustness",
+      "conclusion"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 6819,
+    "output_tokens": 1839,
+    "duration_seconds": 10.2
+  }
+}

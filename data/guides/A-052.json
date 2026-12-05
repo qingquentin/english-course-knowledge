@@ -1,0 +1,157 @@
+{
+  "cat": "A-052",
+  "classification": {
+    "fields": [
+      "研究方法学",
+      "循证医学",
+      "研究综合（系统综述方法学）"
+    ],
+    "keywords": [
+      "PRISMA 2020",
+      "系统综述",
+      "报告指南",
+      "报告质量",
+      "Meta分析",
+      "循证决策"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "PRISMA 2009 声明自发布以来已过去十年，系统综述方法与术语出现诸多进展，原文指出这些进展使得更新该指南成为必要（'Over the last decade, there have been many advances in systematic review methodology and terminology, which have necessitated an update to the guideline'）。同时原文强调系统综述承担多种关键角色，作者应提供透明、完整、准确的报告，以确保综述对用户有价值。",
+      "research_question": "如何更新 PRISMA 2009 声明，形成适用于系统综述报告的新版指南（PRISMA 2020），以促进系统综述报告的透明、完整与准确。",
+      "hypotheses": [
+        "原文未说明（该文为报告指南制定类文献，未提出可检验的研究假说）"
+      ],
+      "main_findings": [
+        "制定了 PRISMA 2020 声明，用于系统综述的报告（'To develop the PRISMA 2020 statement for reporting systematic reviews'）。",
+        "制定过程包括：审查 60 份含系统综述报告指导的文件以生成对 PRISMA 2009 的修改建议；通过在线调查（110 名系统综述相关人员参与，具体表述在节选中被截断）征求对修改建议的反馈。",
+        "PRISMA 2020 相较 2009 版有多项值得注意的变更，例如：将摘要报告清单纳入 PRISMA 2020（见条目 #2 与 Table 2）；将'Protocol and registration'条目从 Methods 部分移至新的 Other 部分并增加关于登记或方案信息修订的子条目（#24a-24c）；修改'Search'条目，建议作者呈现所有检索数据库、注册库与网站的完整检索策略，而非仅至少一个数据库（#7）；修改 Methods 部分的'Study selection'条目，强调报告多少名综述作者筛选了每条记录。",
+        "作者预期 PRISMA 2020 将惠及系统综述的作者、编辑、同行评审者以及指南制定者、政策制定者、卫生服务提供者、患者等不同用户，并希望指南的采用能带来更透明、完整和准确的系统综述报告，从而促进循证决策。"
+      ],
+      "contributions": [
+        "提供了更新版的系统综述报告指南（PRISMA 2020），替代 2009 版声明。",
+        "将摘要报告清单纳入 PRISMA 2020，扩展了报告要求的覆盖范围。",
+        "基于对 60 份报告指导文件的审查与在线调查反馈形成修改建议，具有一定的方法学程序基础（原文仅给出概要描述）。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "原文未说明（该文为报告指南制定类文献，未提出理论模型或理论框架；节选中缺失 theory 章节）。",
+      "key_assumptions": [
+        "系统综述能够综合某领域知识现状、回答单个研究无法回答的问题、识别原始研究中应纠正的问题，并生成或评估关于现象发生原因的理论。",
+        "透明、完整、准确的报告是系统综述对用户具有价值的前提（'To ensure a systematic review is valuable to users, authors should prepare a transparent, complete and accurate account of why...'）。",
+        "系统综述方法与术语的进展使得 2009 版指南需要更新。"
+      ],
+      "mechanisms": [
+        "报告指南机制：通过提供结构化清单（含条目编号与报告要素）规范系统综述的报告内容，从而提升报告的透明性、完整性与准确性。",
+        "指南更新机制：通过审查既有报告指导文件生成修改建议，并经在线调查收集反馈，形成更新版声明。",
+        "预期传导链：指南采用 → 报告更透明、完整、准确 → 促进循证决策。"
+      ],
+      "variable_relationships": "原文未说明（无计量模型或变量设定；该文以清单条目与报告要素的形式组织内容，而非变量间因果或相关关系）。",
+      "flow": [
+        "系统综述方法与术语的进展 → 更新 PRISMA 2009 的必要性",
+        "审查 60 份报告指导文件 → 生成修改建议",
+        "在线调查（110 名参与者）收集反馈 → 修订建议",
+        "形成 PRISMA 2020 声明与清单 → 作者、编辑、评审者等采用 → 更透明、完整、准确的报告 → 循证决策"
+      ]
+    },
+    "methods": {
+      "paper_type": "theoretical",
+      "data_sources": "原文说明：审查了 60 份含系统综述报告指导的文件（'We reviewed 60 documents with reporting guidance for systematic reviews'）；并通过在线调查收集反馈（'an online survey of 110 systematic...'，节选文本在此处截断，调查对象的完整描述无法从现有文本确认）。",
+      "sample_period": "原文未说明",
+      "variables": [
+        "不适用（理论/指南制定类文献，非实证变量分析）"
+      ],
+      "econometric_models": "不适用（理论/指南制定类文献）",
+      "identification_strategy": "不适用（理论/指南制定类文献）",
+      "endogeneity_treatments": "不适用（理论/指南制定类文献）",
+      "robustness_checks": "原文未说明（节选标注缺失 robustness 章节）",
+      "key_tables_figures": [
+        "Table 2：PRISMA 2020 for Abstracts checklist（摘要报告清单）",
+        "Box 1：Glossary（术语表，含 Systematic review、Statistical synthesis、Meta-analysis of effect estimates 等定义）",
+        "Box 2：Noteworthy changes to the PRISMA 2009 statement（相较 2009 版的值得注意的变更）",
+        "Figure 1：研究筛选流程图（正文条目 16a 提及 'ideally using a flow diagram (see Figure 1)'）",
+        "PRISMA 2020 主清单（含条目编号，如 #2、#7、#24a-24c 等）"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "该文属报告指南制定类文献，其贡献在于方法学规范而非理论建构：它把系统综述的报告要求系统化为带编号的清单条目，并明确区分主清单与摘要清单，为后续报告质量评价提供了可操作的标准框架。原文未提出理论模型，因此不宜以理论贡献标准衡量。",
+      "methodological_strengths": "制定过程具有一定程序透明度：先审查 60 份报告指导文件生成修改建议，再通过在线调查收集反馈，并设置开发会议讨论（致谢中提及完成调查的贡献者参与开发会议讨论）。相较 2009 版，新版在检索策略报告（要求呈现所有数据库、注册库与网站的完整策略）、筛选过程报告（报告筛选人数）与方案修订披露（#24a-24c）等方面提高了要求。",
+      "limitations": [
+        "本文为指南声明而非实证研究，未提供指南采用效果的因果证据；原文仅表达对益处的预期（'We anticipate that...'）。",
+        "节选文本缺失 theory 与 robustness 章节，且 Methods 部分在'110 systematic...'处截断，调查对象构成、反馈处理方式、共识形成规则等关键程序细节无法从现有文本确认。",
+        "节选文本主要为清单条目与参考文献，缺少对各项修改建议取舍理由的完整论证。",
+        "作为报告指南，其效力依赖期刊、编辑与作者的采纳，原文未说明实施与监测机制的具体安排（现有文本无法确认）。"
+      ],
+      "identification_problems": "不适用（非因果识别类实证研究）。但需注意：指南制定过程本身涉及专家判断与共识形成，节选文本未说明调查反馈如何转化为最终条目，存在程序可复现性方面的信息缺口。",
+      "alternative_explanations": "原文将报告不透明归因于缺乏统一报告指南，并预期指南采用可改善报告质量。替代解释可能包括：报告质量受期刊编辑政策、同行评审强度、作者资源与训练等因素影响，单靠指南文本未必足以改变报告行为；但原文节选未提供检验这些替代机制的证据，此处仅为分析判断。",
+      "unresolved_questions": [
+        "PRISMA 2020 相较 2009 版在多大程度上改善了实际报告质量，原文未提供效果评估数据。",
+        "在线调查的参与者构成、反馈整合与共识形成规则，现有文本无法确认。",
+        "指南在不同类型系统综述（如定性证据综合、非健康领域综述）中的适用性边界，原文未说明。",
+        "如何监测与评价指南的采纳与依从性，原文未说明。"
+      ],
+      "follow_up_topics": [
+        "PRISMA 2020 采纳率与依从性的实证评价（前后对比或横断面研究）。",
+        "PRISMA 2020 与各扩展版（如 PRISMA-S、PRISMA-ScR、PRISMA-DTA 等，原文参考文献中列出）之间的衔接与一致性。",
+        "报告指南对同行评审与编辑决策影响的实验或准实验研究。",
+        "将 PRISMA 2020 报告要求应用于非健康领域系统综述的适用性研究。"
+      ]
+    },
+    "key_concepts": [
+      "系统综述（Systematic review）：使用明确、系统的方法汇集与综合针对清晰表述问题的研究发现的综述（Box 1）。",
+      "统计合成（Statistical synthesis）：合并两项或以上研究的定量结果，包括效应估计的 Meta 分析以及其他方法，如合并 P 值、计算观测效应的范围与分布、基于效应方向的投票计数（Box 1）。",
+      "效应估计的 Meta 分析（Meta-analysis of effect estimates）：当研究效应估计及其方差可得时用于合成结果的统计技术，产出定量汇总（Box 1）。",
+      "PRISMA 2020 清单：含条目编号与报告要素的结构化报告清单，另设 PRISMA 2020 for Abstracts 摘要清单（Table 2）。",
+      "PICO 框架：用于陈述将进行的比较（条目 4 提及）。",
+      "报告偏倚评估（Reporting bias assessment）：评估因缺失结果导致的合成偏倚风险的方法（条目 14）。",
+      "证据确定性评估（Certainty assessment）：评估某结局证据体确定性（或信心）的方法（条目 15）。"
+    ],
+    "reading_recommendations": [
+      "原文参考文献 4-7：Moher D, Liberati A, Tetzlaff J, Altman DG, Group P. The PRISMA 2009 statement（多期刊版本），用于对照 2009 版与 2020 版差异。",
+      "原文参考文献 31：Page MJ, McKenzie JE, Bossuyt PM, et al. Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement（指南更新制定过程）。",
+      "原文参考文献 37：Page MJ, Moher D, Bossuyt PM, et al. PRISMA 2020 explanation and elaboration（条目解释与示例）。",
+      "原文参考文献 38：Rethlefsen ML, Kirtley S, Waffenschmidt S, et al. PRISMA-S（文献检索报告扩展）。",
+      "原文参考文献 17：Page MJ, Moher D. Evaluations of the uptake and impact of PRISMA Statement and extensions: a scoping review（指南采纳与影响评价）。",
+      "原文参考文献 39：Cochrane Handbook for Systematic Reviews of Interventions（Version 6.0），系统综述方法学参考。"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:10:00.051640+00:00",
+    "source_chars": 89580,
+    "processed_chars": 25792,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "data",
+      "intro",
+      "methods",
+      "results"
+    ],
+    "missing_sections": [
+      "theory",
+      "robustness"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 7070,
+    "output_tokens": 2391,
+    "duration_seconds": 12.8
+  }
+}

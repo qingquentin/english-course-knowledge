@@ -979,6 +979,818 @@
     ]
   },
   {
+    "n": 102,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "The Diffusion of New Technologies",
+    "cn": "新技术的扩散",
+    "authors": "A. Kalyani, N. Bloom, M. Carvalho, T. Hassan, J. Lerner, A. Tahoun",
+    "year": 2025,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "技术扩散",
+      "知识溢出",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第14次·对读·复用第5次】[2] Kalyani et al (2025) The Diffusion of New Technologies（INET WP222）.pdf",
+    "note": "第5次主读，第14次复用（本地为 INET 工作论文版）",
+    "copies": 1,
+    "cat": "A-036",
+    "url": "https://doi.org/10.1093/qje/qjaf002",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术扩散",
+      "技术岗位",
+      "空间分布"
+    ]
+  },
+  {
+    "n": 107,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "Clusters and knowledge: local buzz, global pipelines and the process of knowledge creation",
+    "cn": "集群与知识：本地蜂鸣、全球管道与知识创造过程",
+    "authors": "H. Bathelt, A. Malmberg, P. Maskell",
+    "year": 2004,
+    "venue": "Progress in Human Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "社会网络",
+      "集聚经济"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-037.pdf",
+    "note": "第7次理论对读",
+    "copies": 1,
+    "cat": "A-037",
+    "url": "https://doi.org/10.1191/0309132504ph469oa",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "本地蜂鸣",
+      "全球管道",
+      "知识创造"
+    ]
+  },
+  {
+    "n": 108,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Divergent paths for green transition: regional disparities in technology diversification",
+    "cn": "绿色转型的分化路径：技术多样化的区域差距",
+    "authors": "N. Grashof, S. Basilico",
+    "year": 2025,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "技术扩散",
+      "关联性",
+      "路径依赖"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第8次主读",
+    "copies": 1,
+    "cat": "A-038",
+    "url": "https://doi.org/10.1080/00343404.2024.2363327",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "绿色技术",
+      "技术多样化",
+      "区域差距"
+    ]
+  },
+  {
+    "n": 109,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "Absorptive Capacity: A New Perspective on Learning and Innovation",
+    "cn": "吸收能力：学习与创新的新视角",
+    "authors": "W. M. Cohen, D. A. Levinthal",
+    "year": 1990,
+    "venue": "Administrative Science Quarterly",
+    "type": "期刊论文",
+    "keywords": [
+      "吸收能力",
+      "知识溢出",
+      "人力资本"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第8次理论对读",
+    "copies": 1,
+    "cat": "A-039",
+    "url": "https://doi.org/10.2307/2393553",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "吸收能力",
+      "学习",
+      "创新"
+    ]
+  },
+  {
+    "n": 110,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Functional upgrading and downgrading in global value chains: Evidence from EU regions using a relatedness/complexity framework",
+    "cn": "全球价值链中的功能升级与降级：基于关联性/复杂度框架的欧盟地区证据",
+    "authors": "E. Hernández-Rodríguez, R. Boschma, A. Morrison, X. Ye",
+    "year": 2025,
+    "venue": "Papers in Regional Science",
+    "type": "期刊论文",
+    "keywords": [
+      "功能升级",
+      "关联性",
+      "复杂度"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-040.pdf",
+    "note": "第9次主读",
+    "copies": 1,
+    "cat": "A-040",
+    "url": "https://doi.org/10.1016/j.pirs.2024.100072",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "全球价值链",
+      "功能升级",
+      "欧盟地区"
+    ]
+  },
+  {
+    "n": 113,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "The role of complementary interregional linkages for functional upgrading and downgrading of global value chains in EU regions",
+    "cn": "互补性区域间联系对欧盟地区全球价值链功能升级与降级的作用",
+    "authors": "E. Hernández-Rodríguez, R. Boschma, A. Morrison, X. Ye",
+    "year": 2025,
+    "venue": "Industry and Innovation",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "功能升级",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-041.pdf",
+    "note": "第10次对读",
+    "copies": 1,
+    "cat": "A-041",
+    "url": "https://doi.org/10.1080/13662716.2025.2480624",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "互补性联系",
+      "全球价值链",
+      "功能升级"
+    ]
+  },
+  {
+    "n": 125,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "Endogenous Technological Change",
+    "cn": "内生技术变迁",
+    "authors": "P. M. Romer",
+    "year": 1990,
+    "venue": "Journal of Political Economy",
+    "type": "期刊论文",
+    "keywords": [
+      "内生增长",
+      "规模报酬递增",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第1次选读（增长理论基础）",
+    "copies": 1,
+    "cat": "A-042",
+    "url": "https://doi.org/10.1086/261725",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "内生增长",
+      "研发激励",
+      "知识非竞争性"
+    ]
+  },
+  {
+    "n": 126,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "A Model of Growth Through Creative Destruction",
+    "cn": "创造性破坏的增长模型",
+    "authors": "P. Aghion, P. Howitt",
+    "year": 1992,
+    "venue": "Econometrica",
+    "type": "期刊论文",
+    "keywords": [
+      "创造性破坏",
+      "内生增长",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-043.pdf",
+    "note": "第1次选读（创新与替代机制）",
+    "copies": 1,
+    "cat": "A-043",
+    "url": "https://doi.org/10.2307/2951599",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创造性破坏",
+      "增长模型",
+      "创新与替代"
+    ]
+  },
+  {
+    "n": 127,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "R&D Spillovers and the Geography of Innovation and Production",
+    "cn": "研发溢出与创新和生产的地理",
+    "authors": "D. B. Audretsch, M. P. Feldman",
+    "year": 1996,
+    "venue": "American Economic Review",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "集聚经济",
+      "外部性"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-044.pdf",
+    "note": "第1次选读（创新地理实证起点）",
+    "copies": 1,
+    "cat": "A-044",
+    "url": "https://doi.org/10.2307/2118216",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "研发溢出",
+      "创新地理",
+      "空间分布"
+    ]
+  },
+  {
+    "n": 128,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Geographic Localization of Knowledge Spillovers as Evidenced by Patent Citations",
+    "cn": "专利引用所证实的知识溢出地理本地化",
+    "authors": "A. B. Jaffe, M. Trajtenberg, R. Henderson",
+    "year": 1993,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "集聚经济",
+      "外部性"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-045.pdf",
+    "note": "第2次选读（知识溢出识别）",
+    "copies": 1,
+    "cat": "A-045",
+    "url": "https://doi.org/10.2307/2118401",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "专利引用",
+      "知识溢出",
+      "地理本地化"
+    ]
+  },
+  {
+    "n": 129,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "Proximity and Innovation: A Critical Assessment",
+    "cn": "邻近性与创新：一项批判性评估",
+    "authors": "R. Boschma",
+    "year": 2005,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "集聚经济",
+      "社会网络"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第2次选读（多维邻近性）",
+    "copies": 1,
+    "cat": "A-046",
+    "url": "https://doi.org/10.1080/0034340052000320887",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "邻近性",
+      "创新",
+      "概念框架"
+    ]
+  },
+  {
+    "n": 130,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns",
+    "cn": "产业集聚的成因：来自共同集聚模式的证据",
+    "authors": "G. Ellison, E. L. Glaeser, W. R. Kerr",
+    "year": 2010,
+    "venue": "American Economic Review",
+    "type": "期刊论文",
+    "keywords": [
+      "集聚经济",
+      "马歇尔外部性",
+      "空间集中"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-047.pdf",
+    "note": "第2次选读（竞争性机制比较）",
+    "copies": 1,
+    "cat": "A-047",
+    "url": "https://doi.org/10.1257/aer.100.3.1195",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "产业集聚",
+      "共同集聚",
+      "竞争性机制"
+    ]
+  },
+  {
+    "n": 131,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy",
+    "cn": "从技术创新中获益：一体化、协作、许可与公共政策的影响",
+    "authors": "D. J. Teece",
+    "year": 1986,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "制度变迁",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第3次选读（创新收益获取）",
+    "copies": 1,
+    "cat": "A-048",
+    "url": "https://doi.org/10.1016/0048-7333(86)90027-2",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新收益",
+      "可占有性",
+      "互补性资产"
+    ]
+  },
+  {
+    "n": 132,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions",
+    "cn": "地区如何随时间多样化？产业关联性与地区新增长路径的发展",
+    "authors": "F. Neffke, M. Henning, R. Boschma",
+    "year": 2011,
+    "venue": "Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "路径依赖",
+      "集聚经济"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-049.pdf",
+    "note": "第3次选读（区域能力与产业进入）",
+    "copies": 1,
+    "cat": "A-049",
+    "url": "https://doi.org/10.1111/j.1944-8287.2011.01121.x",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "产业关联性",
+      "区域多样化",
+      "增长路径"
+    ]
+  },
+  {
+    "n": 133,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Relatedness as Driver of Regional Diversification: A Research Agenda",
+    "cn": "关联性作为区域多样化驱动：一项研究议程",
+    "authors": "R. Boschma",
+    "year": 2017,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "路径依赖",
+      "区域收敛"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第3次选读（区域多样化研究议程）",
+    "copies": 1,
+    "cat": "A-050",
+    "url": "https://doi.org/10.1080/00343404.2016.1254767",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "关联性",
+      "区域多样化",
+      "研究议程"
+    ]
+  },
+  {
+    "n": 134,
+    "m": "A",
+    "sub": "空间计量与因果推断",
+    "title": "Literature review as a research methodology: An overview and guidelines",
+    "cn": "文献综述作为一种研究方法：概览与指南",
+    "authors": "H. Snyder",
+    "year": 2019,
+    "venue": "Journal of Business Research",
+    "type": "期刊论文",
+    "keywords": [
+      "反事实",
+      "潜在结果",
+      "处理效应"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第4次选读（综述研究设计）",
+    "copies": 1,
+    "cat": "A-051",
+    "url": "https://doi.org/10.1016/j.jbusres.2019.07.039",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "文献综述",
+      "研究方法",
+      "综述设计"
+    ]
+  },
+  {
+    "n": 135,
+    "m": "A",
+    "sub": "空间计量与因果推断",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "cn": "PRISMA 2020 声明：系统综述报告更新指南",
+    "authors": "M. J. Page, et al.",
+    "year": 2021,
+    "venue": "BMJ",
+    "type": "期刊论文",
+    "keywords": [
+      "反事实",
+      "潜在结果",
+      "处理效应"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-052.pdf",
+    "note": "第4次选读（检索与筛选透明度）",
+    "copies": 1,
+    "cat": "A-052",
+    "url": "https://doi.org/10.1136/bmj.n71",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "系统综述",
+      "报告规范",
+      "检索透明"
+    ]
+  },
+  {
+    "n": 136,
+    "m": "A",
+    "sub": "空间计量与因果推断",
+    "title": "How to conduct a bibliometric analysis: An overview and guidelines",
+    "cn": "如何开展文献计量分析：概览与指南",
+    "authors": "N. Donthu, S. Kumar, D. Mukherjee, N. Pandey, W. M. Lim",
+    "year": 2021,
+    "venue": "Journal of Business Research",
+    "type": "期刊论文",
+    "keywords": [
+      "反事实",
+      "潜在结果",
+      "处理效应"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第4次选读（文献计量方法）",
+    "copies": 1,
+    "cat": "A-053",
+    "url": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "文献计量",
+      "引文分析",
+      "研究方法"
+    ]
+  },
+  {
+    "n": 137,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "An Exploration of Technology Diffusion",
+    "cn": "技术扩散的探索",
+    "authors": "D. Comin, B. Hobijn",
+    "year": 2010,
+    "venue": "American Economic Review",
+    "type": "期刊论文",
+    "keywords": [
+      "技术扩散",
+      "规模报酬递增",
+      "结构转型"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-054.pdf",
+    "note": "第5次选读（技术到达与采用）",
+    "copies": 1,
+    "cat": "A-054",
+    "url": "https://doi.org/10.1257/aer.100.5.2031",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术到达",
+      "技术采用",
+      "扩散速度"
+    ]
+  },
+  {
+    "n": 139,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "International Technology Diffusion",
+    "cn": "国际技术扩散",
+    "authors": "W. Keller",
+    "year": 2004,
+    "venue": "Journal of Economic Literature",
+    "type": "期刊论文",
+    "keywords": [
+      "技术扩散",
+      "知识溢出",
+      "贸易成本"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-055.pdf",
+    "note": "第5次选读（扩散渠道分类）",
+    "copies": 1,
+    "cat": "A-055",
+    "url": "https://doi.org/10.1257/0022051042177685",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "国际技术扩散",
+      "扩散渠道",
+      "知识溢出"
+    ]
+  },
+  {
+    "n": 145,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Beyond “buzz”: knowledge interactions, innovation, and neighborhood characteristics",
+    "cn": "超越“蜂鸣”：知识互动、创新与街区特征",
+    "authors": "N. Matsiuk, D. Doloreux, R. Shearmur",
+    "year": 2024,
+    "venue": "Journal of Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "集聚经济",
+      "社会资本"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第7次选读（微观空间与实际互动）",
+    "copies": 1,
+    "cat": "A-056",
+    "url": "https://doi.org/10.1093/jeg/lbae026",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "知识互动",
+      "街区特征",
+      "微观空间"
+    ]
+  },
+  {
+    "n": 146,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Technological Relatedness and Knowledge Space: Entry and Exit of US Cities from Patent Classes",
+    "cn": "技术关联性与知识空间：美国城市进入与退出专利类别",
+    "authors": "D. L. Rigby",
+    "year": 2015,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "路径依赖",
+      "技术扩散"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第8次选读（技术进入与退出测度）",
+    "copies": 1,
+    "cat": "A-057",
+    "url": "https://doi.org/10.1080/00343404.2013.854878",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术关联性",
+      "知识空间",
+      "专利类别"
+    ]
+  },
+  {
+    "n": 147,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Regional Branching and Key Enabling Technologies: Evidence from European Patent Data",
+    "cn": "区域分支与关键使能技术：来自欧洲专利数据的证据",
+    "authors": "S. Montresor, F. Quatraro",
+    "year": 2017,
+    "venue": "Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "技术扩散",
+      "路径依赖"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-058.pdf",
+    "note": "第8次选读（关键使能技术与能力重组）",
+    "copies": 1,
+    "cat": "A-058",
+    "url": "https://doi.org/10.1080/00130095.2017.1326810",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域分支",
+      "关键使能技术",
+      "专利"
+    ]
+  },
+  {
+    "n": 148,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "How to reach new technological specialisation: The role of related technological capabilities and complementary technological linkages",
+    "cn": "如何实现新的技术专业化：相关技术能力与互补性技术联系的作用",
+    "authors": "M. Xu, C. Tao",
+    "year": 2024,
+    "venue": "Technological Forecasting and Social Change",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "技术扩散",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第8次选读（中国情境比较研究）",
+    "copies": 1,
+    "cat": "A-059",
+    "url": "https://doi.org/10.1016/j.techfore.2023.123123",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术专业化",
+      "技术能力",
+      "互补性联系"
+    ]
+  },
+  {
+    "n": 149,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "The governance of global value chains",
+    "cn": "全球价值链的治理",
+    "authors": "G. Gereffi, J. Humphrey, T. Sturgeon",
+    "year": 2005,
+    "venue": "Review of International Political Economy",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "制度变迁",
+      "比较优势"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-060.pdf",
+    "note": "第9次选读（价值链治理基础）",
+    "copies": 1,
+    "cat": "A-060",
+    "url": "https://doi.org/10.1080/09692290500049805",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "全球价值链",
+      "治理类型",
+      "功能升级"
+    ]
+  },
+  {
+    "n": 150,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "An evolutionary approach to regional studies on global value chains",
+    "cn": "全球价值链区域研究的演化视角",
+    "authors": "R. Boschma",
+    "year": 2024,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "功能升级",
+      "路径依赖"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-061.pdf",
+    "note": "第9次选读（演化经济地理与价值链）",
+    "copies": 1,
+    "cat": "A-061",
+    "url": "https://doi.org/10.1080/00343404.2024.2323035",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "全球价值链",
+      "演化经济地理",
+      "地方能力"
+    ]
+  },
+  {
+    "n": 151,
+    "m": "A",
+    "sub": "城市与区域经济理论",
+    "title": "How does insertion in global value chains affect upgrading in industrial clusters?",
+    "cn": "嵌入全球价值链如何影响产业集群升级？",
+    "authors": "J. Humphrey, H. Schmitz",
+    "year": 2002,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "功能升级",
+      "制度变迁"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第9次选读（升级类型辨析）",
+    "copies": 1,
+    "cat": "A-062",
+    "url": "https://doi.org/10.1080/0034340022000022198",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "产业集群",
+      "全球价值链",
+      "升级类型"
+    ]
+  },
+  {
+    "n": 152,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "Complementary interregional linkages and Smart Specialisation: an empirical study on European regions",
+    "cn": "互补性区域间联系与智能专业化：欧洲地区实证研究",
+    "authors": "P.-A. Balland, R. Boschma",
+    "year": 2021,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "空间溢出",
+      "集聚经济"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/A-063.pdf",
+    "note": "第10次选读（互补性联系的测度）",
+    "copies": 1,
+    "cat": "A-063",
+    "url": "https://doi.org/10.1080/00343404.2020.1861240",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "互补性联系",
+      "智能专业化",
+      "欧洲地区"
+    ]
+  },
+  {
+    "n": 153,
+    "m": "A",
+    "sub": "集聚、创新与知识溢出",
+    "title": "The impact of relatedness and unrelatedness on breakthrough innovation in China: Examining the role of complementary interregional linkages",
+    "cn": "关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用",
+    "authors": "H. Chen, P. Chen, S. Hu, X. Cao, G. Zeng",
+    "year": 2025,
+    "venue": "Applied Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "知识溢出",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第10次选读（中国城市与突破性创新）",
+    "copies": 1,
+    "cat": "A-064",
+    "url": "https://doi.org/10.1016/j.apgeog.2025.103667",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "突破性创新",
+      "互补性联系",
+      "中国城市"
+    ]
+  },
+  {
     "n": 45,
     "m": "B",
     "sub": "区域增长与区域差距",
@@ -1452,6 +2264,902 @@
       "创业生态",
       "预测分析",
       "创业质量"
+    ]
+  },
+  {
+    "n": 101,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Unseen costs: the inequities of the geography of innovation",
+    "cn": "创新地理分布不均的隐性代价",
+    "authors": "R. Boschma, R. D. Fitjar, E. Giuliani, S. Iammarino",
+    "year": 2025,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "区域收敛",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-018.pdf",
+    "note": "第4次共同导读（议程性文章）",
+    "copies": 1,
+    "cat": "B-018",
+    "url": "https://doi.org/10.1080/00343404.2024.2445594",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新地理",
+      "区域不平等",
+      "创新成本"
+    ]
+  },
+  {
+    "n": 103,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "International knowledge connectivity and the increasing concentration of innovation in major global cities",
+    "cn": "国际知识连接与全球城市创新集中度的上升",
+    "authors": "J. Cantwell, S. Zaman",
+    "year": 2024,
+    "venue": "Journal of Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "集聚经济",
+      "城市体系"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第5次对读",
+    "copies": 1,
+    "cat": "B-019",
+    "url": "https://doi.org/10.1093/jeg/lbae013",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "知识连接",
+      "全球城市",
+      "创新集中"
+    ]
+  },
+  {
+    "n": 104,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Death of distance? Remote collaboration and scientific breakthroughs",
+    "cn": "距离之死？远程协作与科学突破",
+    "authors": "C. B. Frey, G. Presidente",
+    "year": 2026,
+    "venue": "Industrial and Corporate Change",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "空间溢出",
+      "网络外部性"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第6次主读",
+    "copies": 1,
+    "cat": "B-020",
+    "url": "https://doi.org/10.1093/icc/dtag012",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "远程协作",
+      "科学突破",
+      "地理距离"
+    ]
+  },
+  {
+    "n": 105,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Remote collaboration fuses fewer breakthrough ideas",
+    "cn": "远程协作产生的突破性想法更少",
+    "authors": "Y. Lin, C. B. Frey, L. Wu",
+    "year": 2023,
+    "venue": "Nature",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "网络外部性",
+      "社会网络"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-021.pdf",
+    "note": "第6次对读（较早比较基准）",
+    "copies": 1,
+    "cat": "B-021",
+    "url": "https://doi.org/10.1038/s41586-023-06767-1",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "远程协作",
+      "突破性创新",
+      "团队分工"
+    ]
+  },
+  {
+    "n": 106,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "When does international knowledge connectivity of global cities attract R&D investments? The role of concentrated ownership through organizational pipelines",
+    "cn": "全球城市的国际知识连接何时吸引研发投资？组织管道中集中所有权的作用",
+    "authors": "R. Belderbos, G. H. Lee, R. Mudambi, H. S. Du, D. Somers",
+    "year": 2024,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "企业区位选择",
+      "空间集中"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-022.pdf",
+    "note": "第7次主读",
+    "copies": 1,
+    "cat": "B-022",
+    "url": "https://doi.org/10.1016/j.respol.2024.105083",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "知识管道",
+      "研发投资",
+      "全球城市"
+    ]
+  },
+  {
+    "n": 114,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Technological invention and local labour markets: Evidence from France, Germany and the UK",
+    "cn": "技术发明与地方劳动力市场：来自法德英的证据",
+    "authors": "C. Ioramashvili",
+    "year": 2024,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "就业乘数",
+      "人力资本"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-023.pdf",
+    "note": "第11次主读",
+    "copies": 1,
+    "cat": "B-023",
+    "url": "https://doi.org/10.1016/j.respol.2024.105021",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术发明",
+      "地方劳动力市场",
+      "就业"
+    ]
+  },
+  {
+    "n": 115,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Employment imbalances in EU regions: technological dependence or high-tech trade centrality?",
+    "cn": "欧盟地区的就业失衡：技术依赖还是高科技贸易中心性？",
+    "authors": "A. L. Wirkierman, T. Ciarli, M. Savona",
+    "year": 2025,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "空间错配",
+      "比较优势"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-024.pdf",
+    "note": "第11次对读",
+    "copies": 1,
+    "cat": "B-024",
+    "url": "https://doi.org/10.1080/00343404.2024.2392794",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "就业失衡",
+      "技术依赖",
+      "高科技贸易"
+    ]
+  },
+  {
+    "n": 116,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Smile-and-go. Regional performance through global value chains in Europe",
+    "cn": "微笑与离开：欧洲通过全球价值链实现的地区表现",
+    "authors": "R. Capello, R. Dellisanti",
+    "year": 2024,
+    "venue": "Papers in Regional Science",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "功能升级",
+      "空间集中"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-025.pdf",
+    "note": "第12次主读",
+    "copies": 1,
+    "cat": "B-025",
+    "url": "https://doi.org/10.1016/j.pirs.2024.100018",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "全球价值链",
+      "地区表现",
+      "微笑曲线"
+    ]
+  },
+  {
+    "n": 117,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Gathering round Big Tech: How the market for acquisitions concentrates the digital sector",
+    "cn": "聚集于大型科技公司：并购市场如何集中数字部门",
+    "authors": "C. Ioramashvili, M. Feldman, F. Guy, S. Iammarino",
+    "year": 2024,
+    "venue": "Cambridge Journal of Regions, Economy and Society",
+    "type": "期刊论文",
+    "keywords": [
+      "企业异质性",
+      "空间集中",
+      "选择效应"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-026.pdf",
+    "note": "第12次机制对读",
+    "copies": 1,
+    "cat": "B-026",
+    "url": "https://doi.org/10.1093/cjres/rsae003",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "大型科技公司",
+      "并购",
+      "数字部门"
+    ]
+  },
+  {
+    "n": 118,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "The unequal effects of trade and automation across local labor markets",
+    "cn": "贸易与自动化对地方劳动力市场的不均等影响",
+    "authors": "S. Galle, L. Lorentzen",
+    "year": 2024,
+    "venue": "Journal of International Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "空间错配",
+      "迁移决策"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第13次·主读】[18] Galle & Lorentzen (2024) The Unequal Effects of Trade and Automation（出版版）.pdf",
+    "note": "第13次主读（本地为出版版）",
+    "copies": 1,
+    "cat": "B-027",
+    "url": "https://doi.org/10.1016/j.jinteco.2024.103912",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "贸易",
+      "自动化",
+      "地方劳动力市场"
+    ]
+  },
+  {
+    "n": 119,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Real Wage Inequality",
+    "cn": "实际工资不平等",
+    "authors": "E. Moretti",
+    "year": 2013,
+    "venue": "American Economic Journal: Applied Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "空间均衡",
+      "收入分布",
+      "享乐价格理论"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第13次·对读】[19] Moretti (2013) Real Wage Inequality（IZA工作论文版）.pdf",
+    "note": "第13次测度对读（本地为 IZA 工作论文版）",
+    "copies": 1,
+    "cat": "B-028",
+    "url": "https://doi.org/10.1257/app.5.1.65",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "实际工资",
+      "住房成本",
+      "城市间差距"
+    ]
+  },
+  {
+    "n": 120,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "An evolutionary approach to regional development traps in Europe",
+    "cn": "欧洲区域发展陷阱的演化视角",
+    "authors": "P.-A. Balland, R. Boschma",
+    "year": 2025,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "发展陷阱",
+      "路径依赖",
+      "区域收敛"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第14次·主读】[20] Balland & Boschma (2025) An Evolutionary Approach to Regional Development Traps（出版版）.pdf",
+    "note": "第14次主读（本地为出版版）",
+    "copies": 1,
+    "cat": "B-029",
+    "url": "https://doi.org/10.1080/00343404.2025.2586708",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "发展陷阱",
+      "区域追赶",
+      "演化经济地理"
+    ]
+  },
+  {
+    "n": 138,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "If Technology Has Arrived Everywhere, Why Has Income Diverged?",
+    "cn": "如果技术已无处不在，为何收入仍分化？",
+    "authors": "D. Comin, M. Mestieri",
+    "year": 2018,
+    "venue": "American Economic Journal: Macroeconomics",
+    "type": "期刊论文",
+    "keywords": [
+      "技术扩散",
+      "区域收敛",
+      "累积因果"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-030.pdf",
+    "note": "第5次选读（采用广度与使用强度）",
+    "copies": 1,
+    "cat": "B-030",
+    "url": "https://doi.org/10.1257/mac.20150175",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术采用",
+      "采用强度",
+      "收入分化"
+    ]
+  },
+  {
+    "n": 140,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Virtual communication curbs creative idea generation",
+    "cn": "虚拟沟通抑制创意的产生",
+    "authors": "M. S. Brucks, J. Levav",
+    "year": 2022,
+    "venue": "Nature",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "网络外部性",
+      "社会网络"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第6次选读（协作任务与认知机制）",
+    "copies": 1,
+    "cat": "B-031",
+    "url": "https://doi.org/10.1038/s41586-022-04643-y",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "虚拟沟通",
+      "创意生成",
+      "远程协作"
+    ]
+  },
+  {
+    "n": 141,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "The effects of remote work on collaboration among information workers",
+    "cn": "远程工作对信息工作者协作的影响",
+    "authors": "L. Yang, D. Holtz, S. Jaffe, et al.",
+    "year": 2022,
+    "venue": "Nature Human Behaviour",
+    "type": "期刊论文",
+    "keywords": [
+      "社会网络",
+      "网络外部性",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-032.pdf",
+    "note": "第6次选读（协作网络结构）",
+    "copies": 1,
+    "cat": "B-032",
+    "url": "https://doi.org/10.1038/s41562-021-01196-4",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "远程工作",
+      "协作网络",
+      "信息工作者"
+    ]
+  },
+  {
+    "n": 142,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Hybrid working from home improves retention without damaging performance",
+    "cn": "混合居家办公在不损害绩效的同时提高留任",
+    "authors": "N. Bloom, R. Han, J. Liang",
+    "year": 2024,
+    "venue": "Nature",
+    "type": "期刊论文",
+    "keywords": [
+      "网络外部性",
+      "知识溢出",
+      "城市舒适性"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-033.pdf",
+    "note": "第6次选读（混合办公比较证据）",
+    "copies": 1,
+    "cat": "B-033",
+    "url": "https://doi.org/10.1038/s41586-024-07500-2",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "混合办公",
+      "留任",
+      "工作绩效"
+    ]
+  },
+  {
+    "n": 143,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "Mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows",
+    "cn": "技能工人的流动与共同发明网络：本地化知识流动的剖析",
+    "authors": "S. Breschi, F. Lissoni",
+    "year": 2009,
+    "venue": "Journal of Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "社会网络",
+      "人力资本"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第7次选读（人员流动与网络渠道）",
+    "copies": 1,
+    "cat": "B-034",
+    "url": "https://doi.org/10.1093/jeg/lbp008",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "人员流动",
+      "共同发明网络",
+      "知识流动"
+    ]
+  },
+  {
+    "n": 144,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "Regional innovation networks & high-growth entrepreneurship",
+    "cn": "区域创新网络与高增长创业",
+    "authors": "M. E. Araki, D. L. Bennett, G. A. Wagner",
+    "year": 2024,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "知识网络",
+      "创业发现",
+      "企业异质性"
+    ],
+    "archive": "2026",
+    "path": "",
+    "note": "第7次选读（网络与创业转化）",
+    "copies": 1,
+    "cat": "B-035",
+    "url": "https://doi.org/10.1016/j.respol.2023.104900",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域创新网络",
+      "高增长创业",
+      "创业转化"
+    ]
+  },
+  {
+    "n": 154,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "The role of collaborative networks in supporting the innovation performances of lagging-behind European regions",
+    "cn": "协作网络在支撑欧洲落后地区创新绩效中的作用",
+    "authors": "I. De Noni, L. Orsi, F. Belussi",
+    "year": 2018,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "社会网络",
+      "知识溢出",
+      "吸收能力"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-036.pdf",
+    "note": "第10次选读（后发地区网络条件）",
+    "copies": 1,
+    "cat": "B-036",
+    "url": "https://doi.org/10.1016/j.respol.2017.09.006",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "协作网络",
+      "落后地区",
+      "创新绩效"
+    ]
+  },
+  {
+    "n": 155,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Robots and Jobs: Evidence from US Labor Markets",
+    "cn": "机器人与就业：来自美国劳动力市场的证据",
+    "authors": "D. Acemoglu, P. Restrepo",
+    "year": 2020,
+    "venue": "Journal of Political Economy",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "空间错配",
+      "就业乘数"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-037.pdf",
+    "note": "第11次选读（地方自动化冲击）",
+    "copies": 1,
+    "cat": "B-037",
+    "url": "https://doi.org/10.1086/705716",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "工业机器人",
+      "就业",
+      "劳动力市场"
+    ]
+  },
+  {
+    "n": 156,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "New Frontiers: The Origins and Content of New Work, 1940–2018",
+    "cn": "新前沿：新工作的起源与内容（1940—2018）",
+    "authors": "D. Autor, C. Chin, A. Salomons, B. Seegmiller",
+    "year": 2024,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "结构转型",
+      "就业乘数"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-038.pdf",
+    "note": "第11次选读（新任务与岗位创造）",
+    "copies": 1,
+    "cat": "B-038",
+    "url": "https://doi.org/10.1093/qje/qjae008",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "新工作",
+      "任务创造",
+      "岗位替代"
+    ]
+  },
+  {
+    "n": 157,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "What Happens to Workers at Firms that Automate?",
+    "cn": "自动化企业中的工人会怎样？",
+    "authors": "J. Bessen, M. Goos, A. Salomons, W. van den Berge",
+    "year": 2025,
+    "venue": "The Review of Economics and Statistics",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "空间错配",
+      "人力资本"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-039.pdf",
+    "note": "第11次选读（劳动者调整路径）",
+    "copies": 1,
+    "cat": "B-039",
+    "url": "https://doi.org/10.1162/rest_a_01284",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "自动化",
+      "劳动者调整",
+      "收入"
+    ]
+  },
+  {
+    "n": 158,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Who profits from innovation in global value chains?: a study of the iPod and notebook PCs",
+    "cn": "谁从全球价值链的创新中获益？对 iPod 与笔记本电脑的研究",
+    "authors": "J. Dedrick, K. L. Kraemer, G. Linden",
+    "year": 2010,
+    "venue": "Industrial and Corporate Change",
+    "type": "期刊论文",
+    "keywords": [
+      "价值链治理",
+      "空间集中",
+      "收入分布"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-040.pdf",
+    "note": "第12次选读（产品价值与收益拆分）",
+    "copies": 1,
+    "cat": "B-040",
+    "url": "https://doi.org/10.1093/icc/dtp032",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "全球价值链",
+      "利润分配",
+      "产品价值"
+    ]
+  },
+  {
+    "n": 159,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Innovation and Top Income Inequality",
+    "cn": "创新与顶端收入不平等",
+    "authors": "P. Aghion, U. Akcigit, A. Bergeaud, R. Blundell, D. Hémous",
+    "year": 2019,
+    "venue": "The Review of Economic Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "收入分布",
+      "内生增长",
+      "创造性破坏"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-041.pdf",
+    "note": "第12次选读（收益分配的群体差异）",
+    "copies": 1,
+    "cat": "B-041",
+    "url": "https://doi.org/10.1093/restud/rdy027",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新",
+      "顶端收入",
+      "收入不平等"
+    ]
+  },
+  {
+    "n": 160,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Artificial intelligence, firm growth, and product innovation",
+    "cn": "人工智能、企业成长与产品创新",
+    "authors": "T. Babina, A. Fedyk, A. He, J. Hodson",
+    "year": 2024,
+    "venue": "Journal of Financial Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "企业异质性",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-042.pdf",
+    "note": "第12次选读（人工智能与企业收益）",
+    "copies": 1,
+    "cat": "B-042",
+    "url": "https://doi.org/10.1016/j.jfineco.2023.103745",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "人工智能",
+      "企业成长",
+      "产品创新"
+    ]
+  },
+  {
+    "n": 161,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Tasks, Automation, and the Rise in U.S. Wage Inequality",
+    "cn": "任务、自动化与美国工资不平等的上升",
+    "authors": "D. Acemoglu, P. Restrepo",
+    "year": 2022,
+    "venue": "Econometrica",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "收入分布",
+      "空间错配"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第13次·选读】[E37] Acemoglu & Restrepo (2022) Tasks, Automation and US Wage Inequality.pdf",
+    "note": "第13次选读（任务结构与工资分化）",
+    "copies": 1,
+    "cat": "B-043",
+    "url": "https://doi.org/10.3982/ECTA19815",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "任务",
+      "自动化",
+      "工资不平等"
+    ]
+  },
+  {
+    "n": 162,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Generative AI at Work",
+    "cn": "工作中的生成式人工智能",
+    "authors": "E. Brynjolfsson, D. Li, L. R. Raymond",
+    "year": 2025,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "人力资本",
+      "知识溢出"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第13次·选读】[E38] Brynjolfsson, Li & Raymond (2025) Generative AI at Work（NBER工作论文版）.pdf",
+    "note": "第13次选读（技术使用收益异质性，本地为 NBER 工作论文版）",
+    "copies": 1,
+    "cat": "B-044",
+    "url": "https://doi.org/10.1093/qje/qjae044",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "生成式人工智能",
+      "生产率",
+      "技能异质性"
+    ]
+  },
+  {
+    "n": 163,
+    "m": "B",
+    "sub": "数字经济与数字地理",
+    "title": "Artificial intelligence and jobs: evidence from US commuting zones",
+    "cn": "人工智能与就业：来自美国通勤区的证据",
+    "authors": "A. Bonfiglioli, R. Crinò, G. Gancia, I. Papadakis",
+    "year": 2025,
+    "venue": "Economic Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "技能偏向型技术变迁",
+      "空间错配",
+      "就业乘数"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/B-045.pdf",
+    "note": "第13次选读（AI 的地方劳动力市场证据，无本地全文）",
+    "copies": 1,
+    "cat": "B-045",
+    "url": "https://doi.org/10.1093/epolic/eiae059",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "人工智能",
+      "就业",
+      "通勤区"
+    ]
+  },
+  {
+    "n": 164,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Regional inequality in Europe: evidence, theory and policy implications",
+    "cn": "欧洲的区域不平等：证据、理论与政策含义",
+    "authors": "S. Iammarino, A. Rodríguez-Pose, M. Storper",
+    "year": 2019,
+    "venue": "Journal of Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "区域收敛",
+      "累积因果",
+      "空间均衡"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第14次·选读】[E40] Iammarino et al (2019) Regional inequality in Europe.pdf",
+    "note": "第14次选读（区域差距的解释背景）",
+    "copies": 1,
+    "cat": "B-046",
+    "url": "https://doi.org/10.1093/jeg/lby021",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域不平等",
+      "欧洲",
+      "发展路径"
+    ]
+  },
+  {
+    "n": 165,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "The Regional Development Trap in Europe",
+    "cn": "欧洲的区域发展陷阱",
+    "authors": "A. Diemer, S. Iammarino, A. Rodríguez-Pose, M. Storper",
+    "year": 2022,
+    "venue": "Economic Geography",
+    "type": "期刊论文",
+    "keywords": [
+      "发展陷阱",
+      "区域收敛",
+      "路径依赖"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第14次·选读】[E41] Diemer et al (2022) The Regional Development Trap in Europe.pdf",
+    "note": "第14次选读（发展陷阱概念与识别）",
+    "copies": 1,
+    "cat": "B-047",
+    "url": "https://doi.org/10.1080/00130095.2022.2080655",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "发展陷阱",
+      "地区轨迹",
+      "欧洲"
+    ]
+  },
+  {
+    "n": 166,
+    "m": "B",
+    "sub": "区域增长与区域差距",
+    "title": "Technological complexity and economic growth of regions",
+    "cn": "地区的技术复杂度与经济增长",
+    "authors": "L. Mewes, T. Broekel",
+    "year": 2022,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "复杂度",
+      "区域收敛",
+      "关联性"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第13-14次文献/【第14次·选读】[E42] Mewes & Broekel (2022) Technological complexity and regional growth（PEEG工作论文版）.pdf",
+    "note": "第14次选读（复杂度与地区经济结果，本地为 PEEG 工作论文版）",
+    "copies": 1,
+    "cat": "B-048",
+    "url": "https://doi.org/10.1016/j.respol.2020.104156",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "技术复杂度",
+      "区域增长",
+      "专利"
+    ]
+  },
+  {
+    "n": 168,
+    "m": "B",
+    "sub": "创业、知识网络与区域创新",
+    "title": "Accelerating Innovation Ecosystems: The Promise and Challenges of Regional Innovation Engines",
+    "cn": "加速创新生态系统：区域创新引擎的机遇与挑战",
+    "authors": "J. Guzman, F. Murray, S. Stern, H. Williams",
+    "year": 2024,
+    "venue": "Entrepreneurship and Innovation Policy and the Economy",
+    "type": "期刊论文",
+    "keywords": [
+      "区域创新系统",
+      "创业发现",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第15次·选读】[E44] Guzman et al (2024) Accelerating Innovation Ecosystems（NBER WP31541）.pdf",
+    "note": "第15次选读（区域创新生态系统，本地为 NBER 工作论文版）",
+    "copies": 1,
+    "cat": "B-049",
+    "url": "https://doi.org/10.1086/727744",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新生态系统",
+      "区域创新引擎",
+      "创业"
     ]
   },
   {
@@ -2404,6 +4112,314 @@
       "人口阈值",
       "地方公共政策",
       "策略行为"
+    ]
+  },
+  {
+    "n": 111,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Smart specialization policy in the European Union: relatedness, knowledge complexity and regional diversification",
+    "cn": "欧盟智能专业化政策：关联性、知识复杂度与区域多样化",
+    "authors": "P.-A. Balland, R. Boschma, J. Crespo, D. L. Rigby",
+    "year": 2019,
+    "venue": "Regional Studies",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "复杂度",
+      "区域收敛"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/C-035.pdf",
+    "note": "第9次理论与方法对读",
+    "copies": 1,
+    "cat": "C-035",
+    "url": "https://doi.org/10.1080/00343404.2018.1437900",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "智能专业化",
+      "区域多样化",
+      "欧盟"
+    ]
+  },
+  {
+    "n": 112,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Interregional collaboration and the internationalisation of place-based innovation policy",
+    "cn": "区域间协作与地方导向创新政策的国际化",
+    "authors": "R. Boschma, S. Iammarino, A. Olechnicka",
+    "year": 2026,
+    "venue": "Journal of International Business Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "区域创新系统",
+      "制度变迁",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "papers_pdf/C-036.pdf",
+    "note": "第10次主读",
+    "copies": 1,
+    "cat": "C-036",
+    "url": "https://doi.org/10.1057/s42214-026-00242-0",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域间协作",
+      "地方导向政策",
+      "创新政策"
+    ]
+  },
+  {
+    "n": 121,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Does public R&D funding reinforce regional disparities? Exploring the changing geography of public and business R&D expenditure in Europe",
+    "cn": "公共研发资助是否加剧区域差距？欧洲公共与企业研发支出地理格局的变迁",
+    "authors": "R. D. Fitjar",
+    "year": 2025,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "区域收敛",
+      "空间溢出",
+      "财政外部性"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第15次·主读】[21] Fitjar (2025) Does Public R&D Funding Reinforce Regional Disparities（Research Policy 正式版）.pdf",
+    "note": "第15次主读（本地为正式版）",
+    "copies": 1,
+    "cat": "C-037",
+    "url": "https://doi.org/10.1016/j.respol.2025.105312",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "公共研发资助",
+      "区域差距",
+      "研发支出"
+    ]
+  },
+  {
+    "n": 122,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "One size fits all? Towards a differentiated regional innovation policy approach",
+    "cn": "一刀切？走向差异化的区域创新政策路径",
+    "authors": "F. Tödtling, M. Trippl",
+    "year": 2005,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "区域创新系统",
+      "制度变迁",
+      "次优理论"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第15次·对读】[22] Tödtling & Trippl (2005) One Size Fits All（SRE-Discussion 2004-01会议稿）.pdf",
+    "note": "第15次理论对读（本地为会议草稿）",
+    "copies": 1,
+    "cat": "C-038",
+    "url": "https://doi.org/10.1016/j.respol.2005.01.018",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "区域创新政策",
+      "差异化",
+      "政策设计"
+    ]
+  },
+  {
+    "n": 123,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "The impact of innovation policy on the regional economies of Europe",
+    "cn": "创新政策对欧洲区域经济的影响",
+    "authors": "P. Casas, T. Christou, A. García-Rodríguez, N. J. Lazarou, P. Lecca, P. Monfort, S. Salotti",
+    "year": 2025,
+    "venue": "Cambridge Journal of Regions, Economy and Society",
+    "type": "期刊论文",
+    "keywords": [
+      "区域收敛",
+      "空间均衡",
+      "空间溢出"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第16次·主读】[23] Casas et al (2025) The Impact of Innovation Policy on the Regional Economies of Europe（CJRES 正式版）.pdf",
+    "note": "第16次主读（本地为正式版）",
+    "copies": 1,
+    "cat": "C-039",
+    "url": "https://doi.org/10.1093/cjres/rsaf012",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新政策",
+      "空间一般均衡",
+      "区域经济"
+    ]
+  },
+  {
+    "n": 124,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "A Toolkit of Policies to Promote Innovation",
+    "cn": "促进创新的政策工具箱",
+    "authors": "N. Bloom, J. Van Reenen, H. Williams",
+    "year": 2019,
+    "venue": "Journal of Economic Perspectives",
+    "type": "期刊论文",
+    "keywords": [
+      "次优理论",
+      "财政外部性",
+      "外部性"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第16次·对读】[24] Bloom, Van Reenen & Williams (2019) A Toolkit of Policies to Promote Innovation（LSE接受稿）.pdf",
+    "note": "第16次政策证据对读（本地为接受稿）",
+    "copies": 1,
+    "cat": "C-040",
+    "url": "https://doi.org/10.1257/jep.33.3.163",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "创新政策",
+      "政策工具",
+      "政策评价"
+    ]
+  },
+  {
+    "n": 167,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Financing Innovation: Evidence from R&D Grants",
+    "cn": "创新融资：来自研发资助的证据",
+    "authors": "S. T. Howell",
+    "year": 2017,
+    "venue": "American Economic Review",
+    "type": "期刊论文",
+    "keywords": [
+      "挤出效应",
+      "反事实",
+      "处理效应"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第15次·选读】[E43] Howell (2017) Financing Innovation Evidence from R&D Grants（AER 正式版）.pdf",
+    "note": "第15次选读（研发资助的效果识别，本地为正式版）",
+    "copies": 1,
+    "cat": "C-041",
+    "url": "https://doi.org/10.1257/aer.20150808",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "研发资助",
+      "创新融资",
+      "政策评价"
+    ]
+  },
+  {
+    "n": 169,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "European regions transitioning to green markets: the role of related capabilities and public procurement policies",
+    "cn": "欧洲地区向绿色市场的转型：相关能力与公共采购政策的作用",
+    "authors": "C. Castaldi, M. Abbasiharofteh, S. Petralia",
+    "year": 2026,
+    "venue": "Research Policy",
+    "type": "期刊论文",
+    "keywords": [
+      "关联性",
+      "技术扩散",
+      "财政外部性"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第15次·选读】[E45] Castaldi et al (2026) European Regions Transitioning to Green Markets（PEEG 25-12工作论文）.pdf",
+    "note": "第15次选读（需求侧政策与地方能力，本地为 PEEG 工作论文版）",
+    "copies": 1,
+    "cat": "C-042",
+    "url": "https://doi.org/10.1016/j.respol.2025.105374",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "绿色市场",
+      "公共采购",
+      "相关能力"
+    ]
+  },
+  {
+    "n": 170,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority",
+    "cn": "地方经济发展、集聚经济与大推动：田纳西河流域管理局的百年证据",
+    "authors": "P. Kline, E. Moretti",
+    "year": 2014,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "集聚经济",
+      "空间溢出",
+      "反事实"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第16次·选读】[E46] Kline & Moretti (2014) Local Economic Development and the Big Push TVA（NBER WP19293）.pdf",
+    "note": "第16次选读（长期地方政策评价，本地为 NBER 工作论文版）",
+    "copies": 1,
+    "cat": "C-043",
+    "url": "https://doi.org/10.1093/qje/qjt034",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "地方经济发展",
+      "大推动",
+      "集聚经济"
+    ]
+  },
+  {
+    "n": 171,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "Optimal Spatial Policies, Geography, and Sorting",
+    "cn": "最优空间政策、地理与分类",
+    "authors": "P. D. Fajgelbaum, C. Gaubert",
+    "year": 2020,
+    "venue": "The Quarterly Journal of Economics",
+    "type": "期刊论文",
+    "keywords": [
+      "空间均衡",
+      "最优税收",
+      "迁移决策"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第16次·选读】[E47] Fajgelbaum & Gaubert (2020) Optimal Spatial Policies, Geography and Sorting（NBER WP24632）.pdf",
+    "note": "第16次选读（空间均衡与人员选择，本地为 NBER 工作论文版）",
+    "copies": 1,
+    "cat": "C-044",
+    "url": "https://doi.org/10.1093/qje/qjaa001",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "空间政策",
+      "人员分类",
+      "空间均衡"
+    ]
+  },
+  {
+    "n": 172,
+    "m": "C",
+    "sub": "区域政策与地方导向政策",
+    "title": "The Intellectual Spoils of War? Defense R&D, Productivity, and International Spillovers",
+    "cn": "战争的知识红利？国防研发、生产率与国际溢出",
+    "authors": "E. Moretti, C. Steinwender, J. Van Reenen",
+    "year": 2025,
+    "venue": "The Review of Economics and Statistics",
+    "type": "期刊论文",
+    "keywords": [
+      "知识溢出",
+      "空间溢出",
+      "财政外部性"
+    ],
+    "archive": "2026",
+    "path": "2026年文献/第15-16次文献/【第16次·选读】[E48] Moretti, Steinwender & Van Reenen (2025) The Intellectual Spoils of War（NBER WP26483）.pdf",
+    "note": "第16次选读（公共研发与跨境溢出，本地为 NBER 工作论文版）",
+    "copies": 1,
+    "cat": "C-045",
+    "url": "https://doi.org/10.1162/rest_a_01293",
+    "linkKind": "doi",
+    "rawKeywords": [
+      "国防研发",
+      "生产率",
+      "国际溢出"
     ]
   },
   {

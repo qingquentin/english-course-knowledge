@@ -1,0 +1,298 @@
+{
+  "A-037": {
+    "doi": "10.1191/0309132504ph469oa",
+    "status": "ok",
+    "source": "https://utoronto.scholaris.ca/bitstreams/7bb7a50f-4228-4afd-9ea2-6719622aec7d/download",
+    "bytes": 341686
+  },
+  "A-038": {
+    "doi": "10.1080/00343404.2024.2363327",
+    "status": "fail",
+    "tried": 4
+  },
+  "A-039": {
+    "doi": "10.2307/2393553",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-040": {
+    "doi": "10.1016/j.pirs.2024.100072",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg2316.pdf",
+    "bytes": 848111
+  },
+  "A-041": {
+    "doi": "10.1080/13662716.2025.2480624",
+    "status": "ok",
+    "source": "https://idus.us.es/bitstreams/d523d800-4cf4-45e7-8ebe-01becb1bb1f8/download",
+    "bytes": 3497410
+  },
+  "A-042": {
+    "doi": "10.1086/261725",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-043": {
+    "doi": "10.2307/2951599",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-044": {
+    "doi": "10.2307/2118216",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w4147/w4147.pdf",
+    "bytes": 3323536
+  },
+  "A-045": {
+    "doi": "10.2307/2118401",
+    "status": "ok",
+    "source": "https://www.nber.org/papers/w3993.pdf",
+    "bytes": 333389
+  },
+  "A-046": {
+    "doi": "10.1080/0034340052000320887",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-047": {
+    "doi": "10.1257/aer.100.3.1195",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w13068/w13068.pdf",
+    "bytes": 439369
+  },
+  "A-048": {
+    "doi": "10.1016/0048-7333(86)90027-2",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-049": {
+    "doi": "10.1111/j.1944-8287.2011.01121.x",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg0916.pdf",
+    "bytes": 1846325
+  },
+  "A-050": {
+    "doi": "10.1080/00343404.2016.1254767",
+    "status": "fail",
+    "tried": 2
+  },
+  "A-051": {
+    "doi": "10.1016/j.jbusres.2019.07.039",
+    "status": "fail",
+    "tried": 3
+  },
+  "A-052": {
+    "doi": "10.1136/bmj.n71",
+    "status": "ok",
+    "source": "https://osf.io/v7gm2/download",
+    "bytes": 616500
+  },
+  "A-053": {
+    "doi": "10.1016/j.jbusres.2021.04.070",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-054": {
+    "doi": "10.1257/aer.100.5.2031",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w11932/w11932.pdf",
+    "bytes": 577674
+  },
+  "A-055": {
+    "doi": "10.1257/0022051042177685",
+    "status": "ok",
+    "tried": 0,
+    "bytes": 538418
+  },
+  "A-056": {
+    "doi": "10.1093/jeg/lbae026",
+    "status": "fail",
+    "tried": 2
+  },
+  "A-057": {
+    "doi": "10.1080/00343404.2013.854878",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-058": {
+    "doi": "10.1080/00130095.2017.1326810",
+    "status": "ok",
+    "source": "https://iris.unito.it/bitstream/2318/1649752/1/Montresor%20Quatraro%20%28EG%202017%29.pdf",
+    "bytes": 1011748
+  },
+  "A-059": {
+    "doi": "10.1016/j.techfore.2023.123123",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-060": {
+    "doi": "10.1080/09692290500049805",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-061": {
+    "doi": "10.1080/00343404.2024.2323035",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg2402.pdf",
+    "bytes": 784101
+  },
+  "A-062": {
+    "doi": "10.1080/0034340022000022198",
+    "status": "fail",
+    "tried": 0
+  },
+  "A-063": {
+    "doi": "10.1080/00343404.2020.1861240",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg2023.pdf",
+    "bytes": 818586
+  },
+  "A-064": {
+    "doi": "10.1016/j.apgeog.2025.103667",
+    "status": "fail",
+    "tried": 0
+  },
+  "B-018": {
+    "doi": "10.1080/00343404.2024.2445594",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg2428.pdf",
+    "bytes": 446732
+  },
+  "B-019": {
+    "doi": "10.1093/jeg/lbae013",
+    "status": "fail",
+    "tried": 0
+  },
+  "B-020": {
+    "doi": "10.1093/icc/dtag012",
+    "status": "fail",
+    "tried": 0
+  },
+  "B-021": {
+    "doi": "10.1038/s41586-023-06767-1",
+    "status": "ok",
+    "source": "https://ora.ox.ac.uk/objects/uuid:e7bbc792-25da-4caf-9c7d-fc0684f7dcf5/files/sk0698917m",
+    "bytes": 4697388
+  },
+  "B-022": {
+    "doi": "10.1016/j.respol.2024.105083",
+    "status": "ok",
+    "source": "https://cris.maastrichtuniversity.nl/ws/files/215114078/Belderbos-2024-When-does-international-knowledge-connectivity.pdf",
+    "bytes": 724956
+  },
+  "B-023": {
+    "doi": "10.1016/j.respol.2024.105021",
+    "status": "ok",
+    "source": "https://eprints.lse.ac.uk/123630/1/Ioramashvili_Technological-invention-and-local-labour-markets--published.pdf",
+    "bytes": 4806199
+  },
+  "B-024": {
+    "doi": "10.1080/00343404.2024.2392794",
+    "status": "ok",
+    "source": "https://research.gold.ac.uk/id/eprint/37510/1/2024.Wirkierman-Ciarli-Savona.Employment-imbalances-in-EU-regions.pdf",
+    "bytes": 3392518
+  },
+  "B-025": {
+    "doi": "10.1016/j.pirs.2024.100018",
+    "status": "ok",
+    "source": "https://re.public.polimi.it/bitstream/11311/1268661/1/Capello%20%26%20Dellisanti%20%282024%29%20-%20Smile%20and%20go%20-%20Papers%20in%20Regional%20Science.pdf",
+    "bytes": 2967497
+  },
+  "B-026": {
+    "doi": "10.1093/cjres/rsae003",
+    "status": "ok",
+    "source": "https://eprints.bbk.ac.uk/id/eprint/44705/2/Paper_28_gathering_round_big_tech.pdf",
+    "bytes": 1652642
+  },
+  "B-030": {
+    "doi": "10.1257/mac.20150175",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w19055/w19055.pdf",
+    "bytes": 880913
+  },
+  "B-031": {
+    "doi": "10.1038/s41586-022-04643-y",
+    "status": "fail",
+    "tried": 0
+  },
+  "B-032": {
+    "doi": "10.1038/s41562-021-01196-4",
+    "status": "ok",
+    "source": "https://arxiv.org/pdf/2007.15584",
+    "bytes": 391201
+  },
+  "B-033": {
+    "doi": "10.1038/s41586-024-07500-2",
+    "status": "ok",
+    "source": "https://www.nature.com/articles/s41586-024-07500-2.pdf",
+    "bytes": 7773266
+  },
+  "B-034": {
+    "doi": "10.1093/jeg/lbp008",
+    "status": "fail",
+    "tried": 1
+  },
+  "B-035": {
+    "doi": "10.1016/j.respol.2023.104900",
+    "status": "fail",
+    "tried": 0
+  },
+  "B-036": {
+    "doi": "10.1016/j.respol.2017.09.006",
+    "status": "ok",
+    "tried": 1,
+    "bytes": 1098329
+  },
+  "B-037": {
+    "doi": "10.1086/705716",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w23285/w23285.pdf",
+    "bytes": 7323009
+  },
+  "B-038": {
+    "doi": "10.1093/qje/qjae008",
+    "status": "ok",
+    "source": "https://poid.lse.ac.uk/textonly/publications/downloads/poidwp049.pdf",
+    "bytes": 8612615
+  },
+  "B-039": {
+    "doi": "10.1162/rest_a_01284",
+    "status": "fail",
+    "tried": 2
+  },
+  "B-040": {
+    "doi": "10.1093/icc/dtp032",
+    "status": "fail",
+    "tried": 3
+  },
+  "B-041": {
+    "doi": "10.1093/restud/rdy027",
+    "status": "ok",
+    "source": "https://doi.org/10.3386/w21247",
+    "bytes": 581600
+  },
+  "B-042": {
+    "doi": "10.1016/j.jfineco.2023.103745",
+    "status": "ok",
+    "source": "https://www.nber.org/system/files/working_papers/w29820/w29820.pdf",
+    "bytes": 2473081
+  },
+  "B-045": {
+    "doi": "10.1093/epolic/eiae059",
+    "status": "ok",
+    "source": "https://www.econstor.eu/bitstream/10419/282373/1/cesifo1_wp10685.pdf",
+    "bytes": 2197475
+  },
+  "C-035": {
+    "doi": "10.1080/00343404.2018.1437900",
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg1717.pdf",
+    "bytes": 2058240
+  },
+  "C-036": {
+    "doi": "10.1057/s42214-026-00242-0",
+    "status": "ok",
+    "tried": 0,
+    "bytes": 1862160
+  }
+}

@@ -559,7 +559,7 @@ function litHTML() {
     <div class="lit-wrap">
       <div class="lit-head">
         <div>
-          <p class="eyebrow">LITERATURE GUIDE · 100 PAPERS</p>
+          <p class="eyebrow">LITERATURE GUIDE · 172 PAPERS</p>
           <h1>文献导读</h1>
           <p class="lede">按主题发现文献，逐篇精读研究问题、机制、方法与评述。有导读的文献可进入四栏精读，其余可直接读原文。</p>
         </div>
@@ -852,7 +852,7 @@ function netHTML() {
     <div class="net-wrap">
       <div class="net-head">
         <div>
-          <p class="eyebrow" id="net-eyebrow">KNOWLEDGE NETWORK · 100 PAPERS</p>
+          <p class="eyebrow" id="net-eyebrow">KNOWLEDGE NETWORK · 172 PAPERS</p>
           <h1>知识网络</h1>
           <p class="lede">两种看法：<b>理论概念</b>视图里，节点是理论，连线表示同一篇文献同时使用两个理论；<b>文献关联</b>视图里，节点是文献，连线表示两篇文献共享理论。颜色对应四个模块。</p>
         </div>

@@ -1,0 +1,174 @@
+{
+  "cat": "B-027",
+  "classification": {
+    "fields": [
+      "国际经济学",
+      "区域经济学",
+      "劳动经济学"
+    ],
+    "keywords": [
+      "国际贸易",
+      "自动化",
+      "中国冲击",
+      "不平等",
+      "地方劳动力市场",
+      "引力模型",
+      "通勤区"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "量化中国冲击和自动化对地方劳动力市场（美国通勤区）的联合影响，弥补简化式文献难以同时分析总体和横截面矩的不足。",
+      "research_question": "贸易（中国冲击）和自动化冲击如何共同影响美国通勤区的收入、就业和制造业份额？各自的贡献和分布效应如何？",
+      "hypotheses": [
+        "原文未说明"
+      ],
+      "main_findings": [
+        "联合冲击对美国总体实际收入有正效应（3.96%），但跨通勤区差异大（标准差1.5%）。",
+        "自动化冲击的总体影响（2.90%）大于中国冲击（0.86%），但中国冲击的分布效应更强（标准差0.8% vs 自动化0.5%），且导致制造业就业下降0.6个百分点。",
+        "联合冲击的影响比两个单独冲击之和多0.20个百分点。",
+        "模型预测与通勤区收入、小时工资、工作时间、就业率、制造业就业份额等变化高度吻合。",
+        "单独冲击无法同时匹配进口份额和劳动份额的变化，联合校准后模型拟合良好。"
+      ],
+      "contributions": [
+        "构建多部门引力模型，联合量化贸易和自动化对地方劳动力市场的影响。",
+        "估计劳动供给弹性（κ、μ、χ），并校准自动化参数υ。",
+        "提供可观测的shift-share近似，连接模型与简化式估计。",
+        "展示联合冲击比单独冲击更能解释横截面变异。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "多部门引力模型（Eaton-Kortum类型），结合Roy模型式的工人分类选择、Fréchet productivity分布、Nash bargaining、Cobb-Douglas匹配函数和CES生产函数（含自动化设备）。",
+      "key_assumptions": [
+        "工人按Fréchet分布抽取有效劳动单位，组间（通勤区）生产率分布不同。",
+        "工人选择部门以最大化期望效用，部门间劳动供给弹性由κ决定。",
+        "工资通过Nash bargaining决定，工人获得收入份额ν。",
+        "失业由匹配函数决定，就业率是劳动力市场紧度的函数。",
+        "自动化通过设备生产率ξ影响劳动份额和生产率，参数υ调节生产率增益。",
+        "贸易成本遵循冰山成本，贸易弹性θ=5。"
+      ],
+      "mechanisms": [
+        "贸易冲击（中国生产率提升）改变进口份额和部门工资，通过部门间劳动再配置影响地方收入。",
+        "自动化冲击（设备生产率提升）降低劳动份额、提高生产率，通过部门工资和就业影响地方收入。",
+        "两种冲击通过部门工资变化和劳动再配置相互作用，产生非叠加效应。"
+      ],
+      "variable_relationships": "部门工资̂w_os变化影响通勤区工资指数Φ_og，进而影响小时收入、工作时间、就业率和实际收入；贸易和自动化冲击通过部门层面影响工资和劳动份额。",
+      "flow": [
+        "贸易/自动化冲击 → 部门工资变化 → 通勤区工资指数 → 收入、就业、福利变化"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "IPUMS worker-level data（美国），WIOD（世界投入产出表），EU-KLEMS（11个制造业部门），以及文献参数。",
+      "sample_period": "2000–2007",
+      "variables": [
+        "通勤区（CZ）平均收入变化",
+        "小时工资变化",
+        "工作时间变化",
+        "就业率变化",
+        "制造业就业份额变化",
+        "部门就业份额（π_gs）",
+        "进口渗透率",
+        "劳动份额"
+      ],
+      "econometric_models": "两阶段最小二乘（2SLS）估计劳动供给参数：ln ĥ_og = α_μ + β_μ ln î_og + ε（估计μ）；ln î_og = ln ŵ_os - (1/κ) ln π̂_og + ...（估计κ）；ln(î_og/ĥ_og) = ...（估计χ）。使用shift-share工具变量。",
+      "identification_strategy": "使用基于部门份额和全国工资变化的shift-share工具变量，遵循Goldsmith-Pinkham等（2020）框架。",
+      "endogeneity_treatments": "使用shift-share工具变量处理部门份额的内生性；控制变量包括人口普查区划、离岸性指数、制造业就业比例等。",
+      "robustness_checks": "改变替代弹性ρ（0.72 vs 1.28）、替代贸易弹性θ_s、不同教育群体异质性、替代冲击校准（使用欧洲共同趋势）、工具变量水平与对数形式。",
+      "key_tables_figures": [
+        "Table 1: 模型隐含的shift-share近似估计",
+        "Table 2: 参数估计结果（μ, κ, χ）",
+        "Table 3: 联合冲击的总体和分布影响",
+        "Table 4: 模型拟合回归",
+        "Table 5: 单独冲击的总体和分布影响",
+        "Table 6: 单独冲击的模型拟合",
+        "Table 8: 教育群体异质性",
+        "Fig. 1: 进口份额变化",
+        "Fig. 2: 地理影响分布",
+        "Fig. 3: 单独冲击的模型拟合",
+        "Fig. 4: 制造业增加值变化预测"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "将贸易和自动化冲击纳入统一的多部门引力框架，允许联合校准和反事实分析，扩展了地方劳动力市场不平等的研究。",
+      "methodological_strengths": "结构模型与简化式估计结合，参数估计透明，模型拟合检验全面，反事实分析考虑一般均衡效应。",
+      "limitations": [
+        "样本期截至2007年，未涵盖后续年份。",
+        "模型未包含名义刚性，可能低估中国冲击的就业效应。",
+        "自动化仅通过设备生产率建模，未区分技能群体。",
+        "数据限制：EU-KLEMS仅有11个制造业部门，可能低估中国冲击。",
+        "未考虑贸易赤字（已通过平衡贸易处理）。"
+      ],
+      "identification_problems": "shift-share工具变量的排他性可能受质疑；参数估计可能受测量误差影响（如小时工资的分母偏差）。",
+      "alternative_explanations": "其他因素如结构性变化、离岸外包、贸易赤字等也可能影响地方劳动力市场，但模型通过控制变量和平衡贸易处理部分因素。",
+      "unresolved_questions": [
+        "名义刚性如何影响联合冲击的就业效应？",
+        "自动化对技能群体的异质性影响是否需要更细分的模型？",
+        "长期动态效应如何？"
+      ],
+      "follow_up_topics": [
+        "引入名义刚性分析贸易和自动化的联合效应",
+        "扩展模型以区分技能群体和任务",
+        "研究其他国家的类似冲击"
+      ]
+    },
+    "key_concepts": [
+      "中国冲击",
+      "自动化",
+      "地方劳动力市场",
+      "通勤区",
+      "引力模型",
+      "shift-share工具变量",
+      "劳动供给弹性",
+      "Fréchet分布",
+      "Nash bargaining",
+      "匹配函数"
+    ],
+    "reading_recommendations": [
+      "Autor, Dorn, Hanson (2013) 中国冲击的简化式研究",
+      "Acemoglu and Restrepo (2020) 机器人化冲击",
+      "Goldsmith-Pinkham et al. (2020) shift-share工具变量",
+      "Burstein and Vogel (2017) 贸易与技能溢价",
+      "Kim and Vogel (2021) 贸易与劳动力市场"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:10:56.001867+00:00",
+    "source_chars": 112121,
+    "processed_chars": 30781,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "data",
+      "methods",
+      "results",
+      "robustness",
+      "theory"
+    ],
+    "missing_sections": [
+      "intro"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 8843,
+    "output_tokens": 1780,
+    "duration_seconds": 9.4
+  }
+}

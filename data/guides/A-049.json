@@ -1,0 +1,181 @@
+{
+  "cat": "A-049",
+  "classification": {
+    "fields": [
+      "演化经济地理学",
+      "区域经济学",
+      "产业经济学"
+    ],
+    "keywords": [
+      "产业关联性",
+      "区域分支",
+      "区域多样化",
+      "创造性破坏",
+      "产业空间",
+      "显性关联性",
+      "路径依赖",
+      "区域增长路径"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "作者指出，新区域增长路径如何涌现是经济地理学的核心问题之一（引Scott 1988；Storper and Walker 1989；Martin and Sunley 2006；Simmie and Carpenter 2007）。既有研究（如相关多样性文献、Hausmann and Klinger 2007、Hidalgo et al. 2007）多将区域产业基础视为稳定属性，关注既有产业的增量增长，而较少考察产业关联性如何驱动区域生产结构的剧烈变动，即新产业进入与旧产业退出这一区域层面的创造性破坏过程。",
+      "research_question": "产业关联性（technological relatedness）如何影响区域产业组合的结构变迁，具体而言：产业与区域既有产业组合的技术邻近程度如何影响该产业在区域中的存在（membership）、进入（entry）与退出（exit）概率？区域如何随时间通过分支进入与自身产业相关的产业而实现多样化？",
+      "hypotheses": [
+        "与区域既有产业组合技术关联性越高的产业，越可能存在于该区域（membership概率更高）。",
+        "与区域既有产业组合技术关联性越高的产业，越可能进入该区域（entry概率更高）。",
+        "处于区域产业组合技术边缘的产业，越可能退出该区域（exit概率更高）。",
+        "若与某产业强关联的产业在区域中缺失，该产业更可能不出现、更少进入、更易退出（原文未以正式假说形式列出，但由closeness(non-PF)变量的分析体现）。"
+      ],
+      "main_findings": [
+        "区域多样化是强路径依赖过程：区域通过分支进入与现有产业相关的产业实现多样化。",
+        "产业若在技术上接近区域产业组合，则更可能进入该区域；但进入的产业通常比既有组合成员之间的平均技术邻近度更低，因此进入会降低区域技术一致性，类似演化中的突变。",
+        "产业在区域组合中越处于技术边缘，退出概率越高；退出提高区域技术一致性，类似选择带来的多样性减少。",
+        "若区域缺失与某产业强关联的产业，该产业也更可能退出，可能引发连锁退出（多米诺效应），导致整个技术集群离开区域；Linköping地区纺织产业集群的逐个流失即为案例。",
+        "显性关联性（revealed relatedness）与产业空间可作为案例分析和区域政策的有力工具。"
+      ],
+      "contributions": [
+        "提出并运用新的技术关联性指标——显性关联性（revealed relatedness, RR）方法，基于瑞典制造业工厂产品组合的共现数据估计产业间关联。",
+        "将产业关联性研究从既有产业的增量增长拓展到区域产业组合的进入与退出，即区域层面的创造性破坏过程。",
+        "以瑞典区域为对象系统检验关联性对membership、entry、exit的影响，并结合Linköping案例展示多米诺退出效应。",
+        "提出“区域分支”（regional branching）视角下的未来研究议程，包括集群兴起、区域韧性、分支机制、桥接产业与跨区域溢出。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "演化经济地理学框架，强调路径依赖与创造性破坏；借鉴Nelson and Winter（1982）的企业能力与不确定性论述、Boschma and Frenken（2009）的“区域分支”概念，以及相关多样性文献（Frenken et al. 2007）关于关联产业间学习机会与知识溢出的观点。",
+      "key_assumptions": [
+        "新产业可通过多种知识转移机制与既有产业连接，从而支持其出现与成长。",
+        "这些知识转移机制主要（虽非 exclusively）在区域（次国家）层面运作，因此分支过程本质上是区域现象。",
+        "企业多元化倾向于依托既有能力，因为进入新市场与新技术面临根本不确定性（Nelson and Winter 1982）。",
+        "区域产业组合在年度尺度上变化缓慢，但关联性可能驱动更剧烈的结构变动。",
+        "原文承认区域多样化还有其他途径（如FDI进入不相关产业），但本文聚焦关联性驱动的多样化。"
+      ],
+      "mechanisms": [
+        "企业多元化（firm diversification）：企业依托既有能力向相关产业扩展。",
+        "创业/衍生（entrepreneurship in the form of spinoffs）：新企业从既有企业衍生。",
+        "劳动力流动（labour mobility）：知识随劳动力在产业间流动。",
+        "社会网络（social networking）：产业间社会网络促进知识转移。",
+        "上述机制主要在区域层面运作，使新产业与既有相关产业连接，支持其出现与成长；同时，缺失相关产业会提高退出概率，可能引发连锁退出。"
+      ],
+      "variable_relationships": "产业与区域产业组合的技术邻近度（closeness(PF)）正向影响membership与entry概率、负向影响exit概率；产业与区域中缺失产业（non-PF）的邻近度负向影响membership与entry、正向影响exit；区域与产业就业规模（log(emp(r))、log(emp(i))）作为控制变量纳入回归。",
+      "flow": [
+        "区域既有产业组合 → 知识转移机制（企业多元化、衍生、劳动力流动、社会网络） → 相关新产业进入 → 区域技术一致性短期下降（突变）",
+        "产业处于组合技术边缘 → 退出概率上升 → 区域技术一致性提高（选择）",
+        "区域缺失强关联产业 → 相关产业更易退出 → 连锁退出/多米诺效应 → 整个技术集群离开区域"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "瑞典统计局（Statistics Sweden）两套数据集：用于估计产业关联性的数据包含1969—2002年瑞典制造业工厂生产的产品信息，产品被转换为标准产业代码（SNI69）并用于定义工厂产品组合；两产品分属产业i与j即计为产业i与j的一次共现。",
+      "sample_period": "关联性估计数据为1969—2002年；回归分析采用五年期样本（原文提及five-yearly sample，具体年份区间原文未完整说明）。",
+      "variables": [
+        "membership虚拟变量：产业i在时间t属于区域r的产业组合时取1。",
+        "entry虚拟变量：产业i在t不属于区域r组合、但在t+5进入时取1。",
+        "exit虚拟变量：产业i在t属于区域r组合、但在t+5离开时取1。",
+        "closeness(PF)：产业与区域产业组合的接近度（基于RR指数）。",
+        "closeness(non-PF)：产业与区域中缺失产业的接近度。",
+        "log(emp(r))：区域就业规模（对数）。",
+        "log(emp(i))：产业就业规模（对数）。",
+        "RR指数：基于共现观测值与基于盈利能力、雇员数、工厂数预测的基线共现数之比，再乘以常数得到的产业关联性指标。"
+      ],
+      "econometric_models": "以membership、entry、exit虚拟变量为因变量的OLS、probit与logit回归；表中报告系数与标准误，并比较probit与logit在closeness变量均值处的平均边际效应。",
+      "identification_strategy": "原文未说明（现有文本未呈现明确的因果识别策略，主要为控制区域与产业就业规模后的概率模型估计）。",
+      "endogeneity_treatments": "原文未说明。",
+      "robustness_checks": "原文未说明（现有文本仅展示OLS、probit、logit不同模型设定的估计结果比较，未明确称为稳健性检验）。",
+      "key_tables_figures": [
+        "Figure 1：产业空间网络图，节点为174个6位产业，连线表示RR关联。",
+        "Table 1：membership、entry、exit与接近度变量的相关系数（member 0.278，entry 0.142，exit -0.112，均p<0.001）。",
+        "Table 2：membership概率回归（OLS、probit、logit）。",
+        "Table 3：entry概率回归（OLS、probit、logit）。",
+        "Table 4：exit概率回归（OLS、probit、logit）。",
+        "Figure 9：Linköping地区接近度指标演化。"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "将产业关联性从静态的产业组合属性拓展为解释区域产业组合进入与退出的动态机制，把相关多样性与区域分支文献同区域层面的创造性破坏联系起来；提出多米诺退出效应这一机制性洞见，对理解区域集群瓦解与区域韧性具有理论意义。",
+      "methodological_strengths": "基于工厂产品组合共现构建显性关联性指标，避免直接依赖SIC层级结构；同时使用OLS、probit、logit多种设定并比较边际效应；结合大样本回归与Linköping单案例，形成统计证据与案例证据的互补。",
+      "limitations": [
+        "现有文本缺失intro、methods、robustness章节，导读对识别策略、内生性处理与稳健性检验的说明受限，相关字段只能标注原文未说明。",
+        "关联性指标基于瑞典制造业产品共现，可能受采样机制变化与制造业向服务业转移的影响（原文提及注册工厂数随时间下降）。",
+        "回归以五年期虚拟变量为主，未在现有文本中呈现明确的因果识别设计。",
+        "案例研究仅Linköping一例，外部效度有限。",
+        "原文承认研究聚焦区域内部组合，忽视跨区域效应。"
+      ],
+      "identification_problems": "现有文本未呈现工具变量、自然实验或断点等因果识别策略；closeness变量与entry/exit可能互为因果（如产业进入改变组合接近度），且存在遗漏变量（如区域政策、要素禀赋、需求冲击）问题，原文未说明相应处理。",
+      "alternative_explanations": "产业进入与退出可能由比较优势、要素价格、市场需求、区域政策或FDI等非关联性因素驱动；原文虽在回归中控制区域与产业就业规模，并在概念上承认FDI等非关联多样化途径，但现有文本未系统排除这些替代解释。",
+      "unresolved_questions": [
+        "区域分支的四种机制（企业多元化、衍生、劳动力流动、社会网络）各自的相对重要性尚未被检验。",
+        "桥接两个技术集群的新产业进入对区域长期发展的影响缺乏实证证据。",
+        "跨区域关联性与知识溢出如何影响区域分支过程尚待研究。",
+        "关联性视角如何用于理解空间集群兴起与老工业区重构/区域韧性，仍需进一步研究。"
+      ],
+      "follow_up_topics": [
+        "空间集群兴起与区域分支",
+        "老工业区重构与区域韧性（尤其在经济危机背景下）",
+        "区域分支具体机制的实证识别",
+        "桥接型产业的长期区域影响",
+        "跨区域关联性与知识溢出",
+        "将显性关联性与产业空间用于区域政策工具开发"
+      ]
+    },
+    "key_concepts": [
+      "产业关联性（industry relatedness）",
+      "显性关联性（revealed relatedness, RR）",
+      "产业空间（industry space）",
+      "区域分支（regional branching）",
+      "相关多样性（related variety）",
+      "创造性破坏（creative destruction）",
+      "路径依赖（path dependence）",
+      "产业组合（industrial portfolio）",
+      "多米诺效应（domino effect）"
+    ],
+    "reading_recommendations": [
+      "Boschma and Frenken (2009)：区域分支概念",
+      "Frenken et al. (2007)：相关多样性与区域就业增长",
+      "Hausmann and Klinger (2007)：出口组合与产品空间中的多样化",
+      "Hidalgo et al. (2007)：产品空间与经济发展",
+      "Nelson and Winter (1982)：企业能力与不确定性",
+      "Martin and Sunley (2006)：区域增长路径与新路径涌现",
+      "原文引用的Linköping案例相关文献与瑞典制造业数据说明"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:09:57.389360+00:00",
+    "source_chars": 74059,
+    "processed_chars": 21905,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "data",
+      "results",
+      "theory"
+    ],
+    "missing_sections": [
+      "intro",
+      "methods",
+      "robustness"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 6077,
+    "output_tokens": 2475,
+    "duration_seconds": 12.9
+  }
+}
