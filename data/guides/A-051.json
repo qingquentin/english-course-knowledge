@@ -1,0 +1,161 @@
+{
+  "cat": "A-051",
+  "classification": {
+    "fields": [
+      "研究方法论",
+      "商业研究",
+      "文献综述方法"
+    ],
+    "keywords": [
+      "文献综述",
+      "研究方法",
+      "系统综述",
+      "整合性综述",
+      "半系统综述",
+      "研究设计"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "知识生产日益复杂，研究者需要准确地将研究建立在已有知识基础上，但如何规范地开展文献综述缺乏统一指导。",
+      "research_question": "如何将文献综述作为一种规范的研究方法来进行设计、实施、分析与撰写，以及如何评估其质量？",
+      "hypotheses": [
+        "不适用（方法论指南类论文，无研究假说）"
+      ],
+      "main_findings": [
+        "文献综述要成为规范的研究方法，必须遵循适当的步骤和行动以确保准确性、精确性和可信度。",
+        "常见的文献综述方法包括系统综述、半系统综述和整合性综述，三者适用于不同的研究目的和研究问题。",
+        "研究问题和综述的具体目的决定应选择哪种综述策略。",
+        "文献综述过程可分为四个阶段：设计综述、实施综述、分析与撰写综述。",
+        "文献综述应像实证文章一样被严格评估，评估标准涵盖设计、实施、数据提取与分析等阶段。"
+      ],
+      "contributions": [
+        "概述了三种主要文献综述方法（系统综述、半系统综述、整合性综述）及其适用条件。",
+        "提出了开展文献综述的四阶段流程（设计、实施、分析、撰写）。",
+        "提供了评估文献综述质量的指南（Table 4）。",
+        "总结了文献综述发表中的常见错误及改进建议。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "基于既有文献综述方法论文献（如 Liberati et al., 2009; Tranfield et al., 2003; Wong et al., 2013; Torraco, 2005）的综合与提炼，属于方法论规范研究而非理论建模。",
+      "key_assumptions": [
+        "文献综述可以且应当作为独立的研究方法被规范地设计和评估。",
+        "不同综述方法适用于不同研究目的，方法选择应由研究问题和目的决定。",
+        "综述过程的透明性和可重复性是其质量的核心。"
+      ],
+      "mechanisms": [
+        "研究问题与目的 → 决定综述方法类型（系统/半系统/整合性）",
+        "方法类型 → 决定搜索策略、纳入排除标准与分析方式",
+        "透明记录决策 → 提升综述的可信度与可评估性",
+        "严格的质量评估 → 提升综述的学术贡献与发表可能性"
+      ],
+      "variable_relationships": "研究目的与问题决定综述方法选择；方法选择决定搜索策略、纳入排除标准和分析技术；过程透明度影响综述质量与贡献评估。",
+      "flow": [
+        "研究问题与目的 → 综述方法选择",
+        "综述方法选择 → 搜索策略与纳入排除标准",
+        "搜索策略与纳入排除标准 → 文献样本",
+        "文献样本 → 数据提取与分析",
+        "数据提取与分析 → 综述撰写与贡献"
+      ]
+    },
+    "methods": {
+      "paper_type": "theoretical",
+      "data_sources": "不适用（方法论指南类论文，基于既有方法论文献的综合）",
+      "sample_period": "不适用（理论论文）",
+      "variables": [
+        "不适用（理论论文）"
+      ],
+      "econometric_models": "不适用（理论论文）",
+      "identification_strategy": "不适用（理论论文）",
+      "endogeneity_treatments": "不适用（理论论文）",
+      "robustness_checks": "不适用（理论论文）",
+      "key_tables_figures": [
+        "Table 1：现有文献综述指南示例（作者、学科、综述类型、贡献）",
+        "Table 2：三种主要综述方法（系统综述、半系统综述、整合性综述）的概述",
+        "Table 3：开展文献综述各阶段的重要问题",
+        "Table 4：评估文献综述质量的指南（按设计、实施、数据提取与分析等阶段）"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "该文将文献综述从辅助性写作环节提升为一种独立的研究方法，系统梳理了三种综述类型的适用条件，并提出了四阶段操作流程和质量评估框架，对商业研究领域的方法论规范化具有整合性贡献。",
+      "methodological_strengths": "文章结构清晰，将综述方法按目的分类并给出选择依据；提出的四阶段流程具有可操作性；质量评估表（Table 4）为审稿人和作者提供了具体检查清单；强调透明性和可重复性，符合方法论研究的基本规范。",
+      "limitations": [
+        "本文为方法论指南而非系统综述本身，未提供对各方法的系统比较证据或元分析。",
+        "四阶段流程基于作者实践经验和对既有指南的综合，原文未说明其经过实证检验或专家共识验证。",
+        "正文为部分节选，缺失 results、robustness、conclusion 等章节，无法确认作者是否提供了案例演示或效果评估。",
+        "对半系统综述和整合性综述的操作细节描述相对简略，原文未说明其具体分析技术。"
+      ],
+      "identification_problems": "不适用（理论论文，无因果识别问题）。但作为方法论指南，其建议的有效性缺乏实证检验，属于规范性主张而非因果推断。",
+      "alternative_explanations": "文献综述质量的差异可能不仅取决于是否遵循四阶段流程，还受作者领域知识、期刊审稿标准、综述团队经验等因素影响，原文未讨论这些替代性解释。",
+      "unresolved_questions": [
+        "四阶段流程在不同学科（如区域经济学）中的适用性如何？",
+        "如何量化评估文献综述的质量和贡献？",
+        "半系统综述和整合性综述的分析技术具体有哪些？",
+        "综述团队中两位评审者的分歧如何解决？"
+      ],
+      "follow_up_topics": [
+        "在区域经济学等特定学科中应用和检验该四阶段流程。",
+        "开发文献综述质量的量化评估工具。",
+        "比较不同综述方法对同一研究问题的结论差异。",
+        "研究人工智能辅助文献综述对方法规范的影响。"
+      ]
+    },
+    "key_concepts": [
+      "系统综述（Systematic Review）",
+      "半系统综述（Semi-systematic Review）",
+      "整合性综述（Integrative Review）",
+      "元分析（Meta-analysis）",
+      "PRISMA",
+      "RAMSES",
+      "纳入与排除标准",
+      "综述质量评估"
+    ],
+    "reading_recommendations": [
+      "Liberati et al. (2009) PRISMA 声明",
+      "Tranfield et al. (2003) 管理研究中的系统综述指南",
+      "Wong et al. (2013) 半系统综述（meta-narrative review）指南",
+      "Torraco (2005) 整合性文献综述指南",
+      "Palmatier et al. (2018) 综述论文的目的、过程与结构",
+      "Davis et al. (2014) 社会科学中的系统综述与元分析指南"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-05T08:50:32.703890+00:00",
+    "source_chars": 55728,
+    "processed_chars": 22217,
+    "completeness": "partial",
+    "included_sections": [
+      "abstract",
+      "data",
+      "intro",
+      "methods",
+      "theory"
+    ],
+    "missing_sections": [
+      "results",
+      "robustness",
+      "conclusion"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 5365,
+    "output_tokens": 1575,
+    "duration_seconds": 7.3
+  }
+}
