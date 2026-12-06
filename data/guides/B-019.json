@@ -1,0 +1,178 @@
+{
+  "cat": "B-019",
+  "classification": {
+    "fields": [
+      "区域经济学",
+      "城市经济学",
+      "创新经济学",
+      "经济地理学"
+    ],
+    "keywords": [
+      "国际知识连接",
+      "全球城市",
+      "创新集中",
+      "专利引用",
+      "知识网络",
+      "区域不平等"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "全球城市作为全球经济网络的主要节点，其国际连接性对本地创新的影响日益受到关注。已有研究关注发明者合作或科学家迁移对本地创新能力的刺激，但国际知识连接如何影响全球城市创新集中度以及区域间不平等，尚需系统检验。",
+      "research_question": "国际知识连接（以专利引用为指示器）是否以及如何影响全球城市本地发明者社区的创新绩效，并进而导致创新活动在全球城市中的集中度上升和区域间不平等加剧？",
+      "hypotheses": [
+        "本地与非本地技术知识连接的兼容性（Compatibility）对全球城市的创新绩效有正向影响。",
+        "知识连接的地理多样性（Geographical Diversity）对全球城市的创新绩效有正向影响。"
+      ],
+      "main_findings": [
+        "专利发明已变得更加集中在国际连接性最强的全球城市，加剧了区域间不平等。",
+        "兼容性对创新绩效有正向且显著的影响（标准化系数0.031）。",
+        "地理多样性对创新绩效有正向且高度显著的影响（标准化系数0.141），且效应强于兼容性。",
+        "ICT知识来源的引入与非ICT发明专利的地理多样性正相关。",
+        "全球城市创新排名存在显著波动，部分亚洲城市排名明显上升。"
+      ],
+      "contributions": [
+        "提出并检验了知识连接的两个维度：技术知识轮廓相似性之间的兼容性，以及不同专业化全球城市之间知识连接的地理多样性。",
+        "论证了本地与国际发明者认知社区之间的互动是全球城市本地创新及区域间不平等的重要驱动力。",
+        "将全球城市文献从物理连接和组织连接拓展到知识连接维度。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "全球城市理论（Sassen 1991等）将全球城市定义为全球经济网络的主要节点；社会网络分析视角将全球城市间关系视为网络结构；知识溢出与发明者社区理论强调社会邻近性、移民侨民和认知社区（invisible college）对知识传播的作用。",
+      "key_assumptions": [
+        "全球城市是流动经过的节点，而非由本地物理特征（如基础设施或人口密度）定义。",
+        "专利引用可以作为技术知识连接的代理指标。",
+        "本地与非本地引用兼容性越高，本地与非本地发明者认知社区之间知识互动的可能性越大。",
+        "知识来源地理多样性越高，发明者社区创新绩效越强。"
+      ],
+      "mechanisms": [
+        "国际知识连接通过提高本地与非本地认知社区之间知识交换的可能性，促进新知识组合的构建，从而提升本地创新绩效。",
+        "地理多样性使发明者接触非本地专业化领域的知识，促进更激进的跨领域知识组合，可能产生突破性发明并刺激后续本地创新。",
+        "ICT技术融合促进知识组合的地理多样性，从而扩大知识搜索的空间范围。"
+      ],
+      "variable_relationships": "创新绩效（城市专利份额）是兼容性和地理多样性的函数，并控制初始专利份额、引用倾向、城市规模、知识产权保护、快速增长领域专业化、科学出版物、高等教育人口比例、美国城市和亚洲城市虚拟变量。地理多样性本身又受非ICT专利中ICT引用份额、计算技术专业化、全球城市排名得分等因素影响。",
+      "flow": [
+        "国际知识连接（专利引用）→ 本地与非本地认知社区互动 → 知识组合与创新绩效提升 → 全球城市创新集中度上升 → 区域间不平等加剧"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "USPTO专利数据（1976–2014年），涵盖62个全球城市；城市人口数据来自Macrotrends；知识产权保护指数来自Ginarte and Park (1997)及Park (2008)更新；科学出版物数据来自Csomós (2018)；高等教育人口比例数据来自美国人口普查局、OECD数据库、日本人口普查、印度地方政府网站和北京城市网站。",
+      "sample_period": "1976–2014年",
+      "variables": [
+        "创新绩效（Innovative Performance）：某城市当年发明的美国专利占当年全球美国专利总数的份额。",
+        "兼容性（Compatibility）：城市本地专利引用在56个技术领域的分布与其非本地引用在56个技术领域分布之间的相关系数。",
+        "地理多样性（Geographical Diversity）：城市对其他61个全球城市引用份额的标准差的倒数。",
+        "初始专利份额（Initial Patent Share）：城市在时期开始时的专利份额。",
+        "引用倾向（Citation Tendency）：城市技术专业化轮廓与各技术领域平均每件引用专利的引用数量分布之间的相关性，使用RTA指数调整。",
+        "城市规模（City Size）：城市人口。",
+        "知识产权保护（Intellectual Property Rights）：Ginarte-Park指数。",
+        "快速增长领域专业化（Specialization in the fastest growing fields）：城市RTA跨领域分布与56个技术领域全球增长率之间的相关性。",
+        "科学出版物（Scientific Publications）：科学出版物数量。",
+        "高等教育人口比例（Percentage of population with tertiary education）：受过高等教育的人口百分比。",
+        "美国城市虚拟变量（US city）：是否为美国城市。",
+        "亚洲城市虚拟变量（Asian city）：是否为亚洲城市。",
+        "非ICT专利中ICT引用份额（Share of ICT citations in non-ICT patents）：非ICT专利引用ICT专利的比例。",
+        "计算技术专业化（Specialization in computing technologies）：城市在计算技术领域的专业化程度。",
+        "全球城市排名得分（Global city ranking score）：全球城市排名得分。",
+        "各城市专利总数（Total patents for each city）：城市专利总数。"
+      ],
+      "econometric_models": "OLS回归模型。模型1：创新绩效 = f(兼容性, 地理多样性, 控制变量)；模型2：地理多样性 = f(非ICT专利中ICT引用份额, 控制变量)。",
+      "identification_strategy": "原文未说明",
+      "endogeneity_treatments": "原文未说明",
+      "robustness_checks": "原文提到对北美或欧洲等不同区域或子时期进行了各种可能的估计，结果相似且对各种样本分割稳健，但未报告这些结果。",
+      "key_tables_figures": [
+        "图1：1976–2016年欧洲和美国城市专利份额的变异系数。",
+        "图2：1976–2014年全球62个城市专利份额的变异系数。",
+        "表2：从美国专利分类系统衍生的56个技术领域列表。",
+        "表3：描述性统计。",
+        "表5：兼容性和地理多样性对创新绩效影响的OLS回归结果（1976–2014年）。",
+        "表6：非ICT专利中ICT引用份额对地理多样性影响的OLS回归结果（1976–2014年）。"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "本文将全球城市理论与知识连接理论相结合，提出知识连接的两个维度（兼容性和地理多样性）作为全球城市创新绩效的解释因素，拓展了全球城市文献中主要关注物理连接和组织连接的视角，并强调了认知社区在跨空间知识互动中的作用。",
+      "methodological_strengths": "使用长时期（1976–2014年）的USPTO专利数据覆盖62个全球城市，构建了基于专利引用的知识连接指标；采用标准化变量使系数可比；控制变量较为全面，包括初始专利份额、引用倾向、城市规模、知识产权保护、科学出版物和高等教育等。",
+      "limitations": [
+        "研究仅涵盖技术突出的全球城市，作者明确表示结果不适用于一般大都市区。",
+        "使用专利引用作为知识连接的代理指标，作者承认这可能是不完美的度量。",
+        "全球城市边界定义在不同国家之间存在差异，作者虽尝试用等效最大通勤时间调和，但仍存在局限。",
+        "原文未说明识别策略和内生性处理，无法从现有文本确认因果推断的可靠性。",
+        "原文未报告稳健性检验的具体结果，仅提及结果相似且稳健。"
+      ],
+      "identification_problems": "原文未说明识别策略，OLS回归可能面临遗漏变量、反向因果和测量误差等问题。例如，创新绩效高的城市可能吸引更多国际知识连接，而非知识连接导致创新绩效提升。",
+      "alternative_explanations": "城市创新绩效的提升可能由其他因素驱动，如本地研发投入、产业结构、政策支持或大学研究质量等，这些因素在原文中未被完全控制。此外，专利份额的变化可能反映专利制度或技术领域分类的变化，而非知识连接的真实效应。",
+      "unresolved_questions": [
+        "知识连接通过何种具体微观机制（如发明者流动、合作网络、认知社区互动）影响创新绩效？",
+        "地理多样性促进的突破性发明是否确实存在，以及其长期影响如何？",
+        "全球城市创新排名的波动（如亚洲城市上升）在多大程度上由国际知识连接差异解释？",
+        "ICT技术融合促进地理多样性的机制在不同城市或技术领域是否存在异质性？"
+      ],
+      "follow_up_topics": [
+        "使用工具变量或自然实验方法识别知识连接对创新绩效的因果效应。",
+        "探究知识连接影响创新的微观机制，如发明者流动、合作网络和认知社区互动。",
+        "检验地理多样性对突破性发明（如高被引专利）的影响。",
+        "比较不同区域（如北美、欧洲、亚洲）全球城市知识连接效应的异质性。",
+        "研究全球城市与非全球城市之间知识连接差异对区域不平等的影响。"
+      ]
+    },
+    "key_concepts": [
+      "全球城市（Global cities）",
+      "知识连接（Knowledge connectivity）",
+      "兼容性（Compatibility）",
+      "地理多样性（Geographical diversity）",
+      "认知社区（Epistemic communities）",
+      "专利引用（Patent citations）",
+      "区域不平等（Interregional inequality）",
+      "技术专业化（Technological specialization）",
+      "显示性技术优势（RTA）"
+    ],
+    "reading_recommendations": [
+      "Sassen (1991) The Global City",
+      "Cantwell and Iammarino (2000) 关于USPTO专利分类与技术领域映射",
+      "Athreye and Cantwell (2007) 关于亚洲技术追赶",
+      "Storper (2018) 关于区域不平等",
+      "Bathelt et al. (2018) 关于跨城市知识组合的制度嵌入性",
+      "Feldman et al. (2021) 关于全球城市连接与非全球城市脱节"
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v1",
+    "generated_at": "2026-12-06T06:58:13.855896+00:00",
+    "source_chars": 110710,
+    "processed_chars": 37744,
+    "completeness": "full",
+    "included_sections": [
+      "abstract",
+      "conclusion",
+      "data",
+      "results"
+    ],
+    "missing_sections": [
+      "intro",
+      "theory",
+      "methods",
+      "robustness"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 9588,
+    "output_tokens": 2370,
+    "duration_seconds": 11.0
+  }
+}
