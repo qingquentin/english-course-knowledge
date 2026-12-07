@@ -2,7 +2,7 @@
 
 > 数据源：`data/theory_keywords.json`（170 篇文献各 1–3 个词）、`data/handbook_terms.json`（78 词）。
 > 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经人工审定；本清单由 `scripts/gen_theory_keywords_doc.py` 重算。
-> 统计：170 篇文献、99 个不同概念、421 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
+> 统计：170 篇文献、99 个不同概念、424 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
 
 ## 一、概念清单（按使用文献数降序）
 
@@ -17,7 +17,7 @@
 | 5 | 空间溢出 | 13 | A7 C6 | spatial spillovers | Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics |
 | 6 | 关联性 | 12 | A9 C3 | — | — |
 | 7 | 技能偏向型技术变迁 | 11 | A2 B9 | skill-biased technological change | Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone? |
-| 8 | 人力资本 | 9 | A2 B5 C2 | human capital | Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets |
+| 8 | 人力资本 | 10 | A3 B5 C2 | human capital | Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets |
 | 9 | 企业区位选择 | 9 | B2 C7 | location choice | Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics |
 | 10 | 挤出效应 | 9 | A2 C7 | crowding out | Vol.5 Place-Based Policies |
 | 11 | 空间均衡 | 9 | A1 B1 C6 D1 | spatial equilibrium | Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
@@ -29,9 +29,9 @@
 | 17 | 资本化 | 7 | A1 C4 D2 | capitalization | Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability |
 | 18 | 通勤成本 | 7 | A4 B1 C1 D1 | commuting costs | Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
 | 19 | 马歇尔外部性 | 7 | A6 B1 | Marshallian externalities | Vol.4 Evidence on the Nature and Sources of Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 20 | 单中心模型 | 6 | A2 B1 D3 | monocentric city model | Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics |
-| 21 | 公共资本 | 5 | C4 D1 | public capital | Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation |
-| 22 | 内生增长 | 5 | A2 B1 C2 | endogenous growth | Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities |
+| 20 | 内生增长 | 6 | A3 B1 C2 | endogenous growth | Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities |
+| 21 | 单中心模型 | 6 | A2 B1 D3 | monocentric city model | Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics |
+| 22 | 公共资本 | 5 | C4 D1 | public capital | Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation |
 | 23 | 区域创新系统 | 5 | A3 B2 | — | — |
 | 24 | 吸收能力 | 5 | A3 B1 C1 | — | — |
 | 25 | 外部性 | 5 | A2 B1 D2 | externalities | Vol.2 Ch.33 外部性和最优城市规模; Vol.4 Micro-foundations of Urban Agglomeration |
@@ -53,20 +53,20 @@
 | 41 | 税收归宿 | 4 | C4 | tax incidence | Vol.2 Ch.29 地方公共经济学; Vol.5 Taxes in Cities; Vol.6 Spatial Sorting and Inequality |
 | 42 | 空间集中 | 4 | A2 B2 | geographic concentration | Vol.4 Spatial Distribution of Economic Activities in North America / EU |
 | 43 | 金融摩擦 | 4 | B1 C2 D1 | financial frictions | Vol.5 Housing, Finance and the Macroeconomy |
-| 44 | 享乐价格理论 | 3 | C1 D2 | hedonic pricing | Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability |
-| 45 | 劳动供给弹性 | 3 | B1 C2 | labor supply elasticity | Vol.6 Local Labor Markets |
-| 46 | 劳动池共享 | 3 | A3 | labor pooling | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 47 | 发展陷阱 | 3 | B3 | — | — |
-| 48 | 城市舒适性 | 3 | A3 | amenities | Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs |
-| 49 | 多重均衡 | 3 | A1 C2 | multiple equilibria | Vol.4 Agglomeration and Economic Geography |
-| 50 | 就业乘数 | 3 | B1 C2 | local employment multiplier | Vol.5 Place-Based Policies; Vol.6 Local Labor Markets |
-| 51 | 机会成本 | 3 | B1 D2 | — | — |
-| 52 | 社会资本 | 3 | A2 B1 | social capital | Vol.5 Neighborhood and Network Effects |
-| 53 | 空间错配 | 3 | A1 C2 | spatial mismatch | Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality |
-| 54 | 系统失灵 | 3 | A2 C1 | — | — |
-| 55 | 网络外部性 | 3 | B2 C1 | — | — |
-| 56 | 迁移决策 | 3 | A1 B1 C1 | migration decisions | Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics |
-| 57 | 产品差异化 | 2 | A1 B1 | product differentiation | Vol.1 Ch.2 生产活动区位; Vol.4 Agglomeration and Economic Geography |
+| 44 | 产品差异化 | 3 | A2 B1 | product differentiation | Vol.1 Ch.2 生产活动区位; Vol.4 Agglomeration and Economic Geography |
+| 45 | 享乐价格理论 | 3 | C1 D2 | hedonic pricing | Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability |
+| 46 | 劳动供给弹性 | 3 | B1 C2 | labor supply elasticity | Vol.6 Local Labor Markets |
+| 47 | 劳动池共享 | 3 | A3 | labor pooling | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
+| 48 | 发展陷阱 | 3 | B3 | — | — |
+| 49 | 城市舒适性 | 3 | A3 | amenities | Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs |
+| 50 | 多重均衡 | 3 | A1 C2 | multiple equilibria | Vol.4 Agglomeration and Economic Geography |
+| 51 | 就业乘数 | 3 | B1 C2 | local employment multiplier | Vol.5 Place-Based Policies; Vol.6 Local Labor Markets |
+| 52 | 机会成本 | 3 | B1 D2 | — | — |
+| 53 | 社会资本 | 3 | A2 B1 | social capital | Vol.5 Neighborhood and Network Effects |
+| 54 | 空间错配 | 3 | A1 C2 | spatial mismatch | Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality |
+| 55 | 系统失灵 | 3 | A2 C1 | — | — |
+| 56 | 网络外部性 | 3 | B2 C1 | — | — |
+| 57 | 迁移决策 | 3 | A1 B1 C1 | migration decisions | Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics |
 | 58 | 信息不对称 | 2 | A1 C1 | — | — |
 | 59 | 公共选择 | 2 | A1 C1 | public choice | Vol.2 Ch.29; Vol.3 Ch.47 分类与投票; Vol.4 Urban Political Economics |
 | 60 | 城市规模分布 | 2 | B2 | city size distribution | Vol.3 Ch.35 城市区域规模和结构变化趋势; Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics |
@@ -167,8 +167,8 @@
 | A-051 | 2019 | 文献综述作为一种研究方法：概览与指南 | 知识网络 |
 | A-052 | 2021 | PRISMA 2020 声明：系统综述报告更新指南 | 信息不对称 |
 | A-053 | 2021 | 如何开展文献计量分析：概览与指南 | 知识网络 |
-| A-054 | 2010 | 技术扩散的探索 | 技术扩散 |
-| A-055 | 2004 | 国际技术扩散 | 技术扩散、知识溢出 |
+| A-054 | 2010 | 技术扩散的探索 | 技术扩散、产品差异化、人力资本 |
+| A-055 | 2004 | 国际技术扩散 | 技术扩散、内生增长、知识溢出 |
 | A-056 | 2024 | 超越“蜂鸣”：知识互动、创新与街区特征 | 知识溢出、邻里外部性、城市舒适性 |
 | A-057 | 2015 | 技术关联性与知识空间：美国城市进入与退出专利类别 | 关联性、路径依赖 |
 | A-058 | 2017 | 区域分支与关键使能技术：来自欧洲专利数据的证据 | 关联性、空间溢出、技术扩散 |

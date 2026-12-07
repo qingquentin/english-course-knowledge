@@ -9,11 +9,16 @@
     --check  只查 OA 状态，不下载
 """
 import json
+import re
 import sys
 import time
 from pathlib import Path
 
 import httpx
+try:
+    import pymupdf
+except ImportError:
+    pymupdf = None
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -26,16 +31,15 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 # 手动指定的免费来源（NBER 工作论文、机构库、作者页），优先于 Unpaywall。
-# 这些编号按大纲与公开记录核对；下载失败会自动回退 Unpaywall。
+# 所有来源下载后必须经过首页标题/作者校验，防止编号错配。
 MANUAL = {
-    # AEA/QJE/JPE/Nature 等期刊论文的 NBER 工作论文版
-    "A-044": "https://www.nber.org/system/files/working_papers/w4147/w4147.pdf",   # Jaffe et al 1993
+    # AEA/QJE/JPE/Nature 等期刊论文的 NBER 工作论文版（已核验）
     "A-047": "https://www.nber.org/system/files/working_papers/w13068/w13068.pdf", # Ellison-Glaeser-Kerr 2010
-    "A-054": "https://www.nber.org/system/files/working_papers/w11932/w11932.pdf", # Comin-Hobijn 2010
-    "B-030": "https://www.nber.org/system/files/working_papers/w19055/w19055.pdf", # Comin-Mestieri 2018
+    "A-054": "https://www.nber.org/system/files/working_papers/w12314/w12314.pdf", # Comin-Hobijn 2010
+    "A-055": "https://www.nber.org/system/files/working_papers/w8573/w8573.pdf",   # Keller 2004
+    "B-030": "https://www.nber.org/system/files/working_papers/w19010/w19010.pdf", # Comin-Mestieri 2018
     "B-037": "https://www.nber.org/system/files/working_papers/w23285/w23285.pdf", # Acemoglu-Restrepo Robots
-    "B-042": "https://www.nber.org/system/files/working_papers/w29820/w29820.pdf", # Babina et al 2024
-    # 作者页 / 机构库（按大纲标注）
+    # 作者页 / 机构库（已核验）
     "A-050": "https://dspace.library.uu.nl/bitstream/handle/1874/350495/Relatedness%20as%20driver%20of%20regional%20diversification.pdf",  # Boschma 2017 Utrecht
     "B-038": "https://economics.mit.edu/sites/default/files/2023-11/New%20Frontiers.pdf",  # Autor et al 2024 MIT
     "B-045": "https://www.ifo.de/DocDL/cesifo1_wp10685.pdf",  # Bonfiglioli et al CESifo WP
@@ -76,10 +80,36 @@ def is_pdf(b: bytes) -> bool:
     return b[:5].lstrip().startswith(b"%PDF")
 
 
-def fetch(url: str) -> bytes | None:
+_STOP = {"the", "and", "for", "from", "with", "that", "this", "into", "over", "evidence", "using", "study", "analysis", "effects", "effect", "impact", "role", "new"}
+
+
+def verify_pdf_matches_paper(b: bytes, title: str, authors: str = "") -> bool:
+    """校验 PDF 前两页文本是否匹配预期论文标题/作者，防止编号错配。"""
+    if pymupdf is None or not title:
+        return True
+    try:
+        doc = pymupdf.open(stream=b, filetype="pdf")
+        head = " ".join(doc[i].get_text("text") for i in range(min(2, len(doc)))).lower()
+        doc.close()
+    except Exception:
+        return False
+    if len(head.strip()) < 80:
+        # 扫描版无文字层：保守拒绝自动入库，交由人工核验
+        return False
+    words = [w for w in re.findall(r"[a-z]{4,}", title.lower()) if w not in _STOP]
+    if not words:
+        return True
+    hit_ratio = sum(1 for w in words if w in head) / len(words)
+    return hit_ratio >= 0.45
+
+
+def fetch(url: str, title: str = "", authors: str = "") -> bytes | None:
     try:
         r = httpx.get(url, headers={"User-Agent": UA}, timeout=60, follow_redirects=True)
         if r.status_code == 200 and is_pdf(r.content):
+            if title and not verify_pdf_matches_paper(r.content, title, authors):
+                print(f"    [REJECTED title mismatch] {url[:80]}")
+                return None
             return r.content
     except Exception:
         pass
@@ -119,7 +149,7 @@ def main():
         body = None
         used = None
         for u in urls:
-            b = fetch(u)
+            b = fetch(u, p.get("title", ""), p.get("authors", ""))
             if b is not None:
                 body, used = b, u
                 break

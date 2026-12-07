@@ -16,9 +16,9 @@ LOG = ROOT / "data" / "pdf_download_log.json"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-# 已知免费版（大纲已注明）
+# 已知免费版（已核验）
 KNOWN = {
-    "A-055": ["https://www.nber.org/system/files/working_papers/w9604/w9604.pdf"],
+    "A-055": ["https://www.nber.org/system/files/working_papers/w8573/w8573.pdf"],
     "C-036": ["http://econ.geo.uu.nl/peeg/peeg2603.pdf"],
 }
 

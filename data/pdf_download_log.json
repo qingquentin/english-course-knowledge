@@ -39,9 +39,9 @@
   },
   "A-044": {
     "doi": "10.2307/2118216",
-    "status": "ok",
-    "source": "https://www.nber.org/system/files/working_papers/w4147/w4147.pdf",
-    "bytes": 3323536
+    "status": "fail",
+    "tried": 2,
+    "note": "removed mismatched PDF"
   },
   "A-045": {
     "doi": "10.2307/2118401",
@@ -273,9 +273,9 @@
   },
   "B-042": {
     "doi": "10.1016/j.jfineco.2023.103745",
-    "status": "ok",
-    "source": "https://www.nber.org/system/files/working_papers/w29820/w29820.pdf",
-    "bytes": 2473081
+    "status": "fail",
+    "tried": 4,
+    "note": "removed mismatched PDF"
   },
   "B-045": {
     "doi": "10.1093/epolic/eiae059",

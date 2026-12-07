@@ -7,15 +7,15 @@
 
 | 指标 | 数值 | 说明 |
 |---|---:|---|
-| 总标注条数 | 421 | 170 篇文献的理论词总出现次数 |
+| 总标注条数 | 424 | 170 篇文献的理论词总出现次数 |
 | 需归并的同义碎片标注 | 0 | 命中 `merge_map`，可直接合并到规范词 |
 | 应剥离的非理论/方法标注 | 0 | 命中 `method_migrate_map`，建议移入独立方法字段 |
 | 同篇「父词 + 子词」重复占名额 | 0 | 如同时标了「集聚经济」和「知识溢出/劳动池共享」 |
 | 原文标题/关键词显性命中 | 76 | 英文术语或其词根直接出现在标题或 `rawKeywords` |
-| 原文正文显性命中 | 309 | 标题未现，但英文术语或其词根在全文出现 |
-| **有全文但 0 命中（高风险待复核）** | **29** | 全文未找到对应英文表达（可能是隐性机制，也可能是过度拔高） |
-| 无全文无法核验 | 7 | 4 篇缺 PDF 文献中标题未命中的标注 |
-| **有全文条目的原文显性贴合率** | **93.0%** | (76+309) / 414 |
+| 原文正文显性命中 | 315 | 标题未现，但英文术语或其词根在全文出现 |
+| **有全文但 0 命中（高风险待复核）** | **24** | 全文未找到对应英文表达（可能是隐性机制，也可能是过度拔高） |
+| 无全文无法核验 | 9 | 4 篇缺 PDF 文献中标题未命中的标注 |
+| **有全文条目的原文显性贴合率** | **94.2%** | (76+315) / 415 |
 
 ## 二、需归并的同义碎片词（可直接清洗）
 
@@ -34,7 +34,7 @@
 | 编目 | 父词 | 子词 | 文献标题 |
 |---|---|---|---|
 
-## 五、高风险待复核清单：原文全文 0 命中（共 29 条）
+## 五、高风险待复核清单：原文全文 0 命中（共 24 条）
 
 最容易出现 0 命中的高频概念 Top 15：
 
@@ -44,17 +44,17 @@
 | 多重均衡 | 3 |
 | 马歇尔外部性 | 2 |
 | 知识网络 | 2 |
-| 知识溢出 | 2 |
 | 空间竞争 | 1 |
 | 邻里外部性 | 1 |
 | 通勤成本 | 1 |
 | 交易成本 | 1 |
 | 选择效应 | 1 |
 | 中心—外围 | 1 |
-| 技术扩散 | 1 |
-| 区域收敛 | 1 |
-| 产品差异化 | 1 |
-| 企业异质性 | 1 |
+| 知识溢出 | 1 |
+| 公共资本 | 1 |
+| 激励扭曲 | 1 |
+| 财政联邦主义 | 1 |
+| 税收归宿 | 1 |
 
 具体条目清单（建议在第 3 步重标时重点核查是否属于「过度拔高」或「硬凑第 3 词」）：
 
@@ -68,15 +68,10 @@
 | A-045 | 1993 | 马歇尔外部性 | Marshallian externalities | Geographic Localization of Knowledge Spillovers as Evidenced by Patent |
 | A-048 | 1986 | 交易成本 | transaction costs | Profiting from Technological Innovation: Implications for Integration, |
 | A-051 | 2019 | 知识网络 | knowledge networks | Literature review as a research methodology: An overview and guideline |
-| A-055 | 2004 | 知识溢出 | knowledge spillovers | International Technology Diffusion |
 | B-017 | 2021 | 选择效应 | selection effect | The Startup Cartography Project: Measuring and Mapping Entrepreneurial |
 | B-018 | 2025 | 中心—外围 | core-periphery model | Unseen costs: the inequities of the geography of innovation |
 | B-021 | 2023 | 知识溢出 | knowledge spillovers | Remote collaboration fuses fewer breakthrough ideas |
 | B-024 | 2025 | 知识网络 | knowledge networks | Employment imbalances in EU regions: technological dependence or high- |
-| B-030 | 2018 | 技术扩散 | technology diffusion | If Technology Has Arrived Everywhere, Why Has Income Diverged? |
-| B-030 | 2018 | 区域收敛 | regional convergence | If Technology Has Arrived Everywhere, Why Has Income Diverged? |
-| B-042 | 2024 | 产品差异化 | product differentiation | Artificial intelligence, firm growth, and product innovation |
-| B-042 | 2024 | 企业异质性 | firm heterogeneity | Artificial intelligence, firm growth, and product innovation |
 | C-005 | 2019 | 多重均衡 | multiple equilibria | Some Causal Effects of an Industrial Policy |
 | C-006 | 2018 | 企业区位选择 | location choice | Regional Development through Place-Based Policies: Evidence from a Spa |
 | C-006 | 2018 | 公共资本 | public capital | Regional Development through Place-Based Policies: Evidence from a Spa |

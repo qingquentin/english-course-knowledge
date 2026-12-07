@@ -837,12 +837,12 @@
       {
         "term": "知识溢出",
         "basis": "explicit",
-        "evidence": "题录聚焦研发溢出与创新地理，揭示知识溢出驱动创新空间集聚"
+        "evidence": "题录聚焦研发溢出（R&D spillovers）与创新活动的空间集聚（本地暂缺原文 PDF，仅题录）。"
       },
       {
         "term": "空间集中",
         "basis": "explicit",
-        "evidence": "考察研发与生产活动的地理集中度差异及创新空间分布特征"
+        "evidence": "题录研究创新与生产活动的地理集中度差异（本地暂缺原文 PDF，仅题录）。"
       }
     ],
     "methods": [
@@ -1006,10 +1006,21 @@
       {
         "term": "技术扩散",
         "basis": "explicit",
-        "evidence": "⚠️本地PDF错配待替换；原题录探讨跨国技术采用时滞与技术扩散规律"
+        "evidence": "原文构建并估计跨国技术采用滞后模型，基于 1870–1998 年 21 国 19 项技术数据。"
+      },
+      {
+        "term": "产品差异化",
+        "basis": "explicit",
+        "evidence": "原文区分资本代际质量（embodiment）与品种扩张（variety）两类边际，发现品种扩张贡献更大。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "原文摘要指出教育水平不足与贸易封闭是导致技术采用滞后的核心决定因素。"
       }
     ],
     "methods": [
+      "qsm",
       "reduced_form"
     ]
   },
@@ -1018,12 +1029,17 @@
       {
         "term": "技术扩散",
         "basis": "explicit",
-        "evidence": "⚠️本地PDF错配待替换；原题录综述国际技术扩散渠道与空间衰减规律"
+        "evidence": "原文以国际技术扩散（international technology diffusion）为核心，系统评估贸易与 FDI 传导渠道。"
+      },
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "原文摘要明确从内生技术变迁（endogenous technological change）视角综述跨国知识扩散与增长。"
       },
       {
         "term": "知识溢出",
-        "basis": "implicit",
-        "evidence": "原题录系统评估贸易与FDI等渠道引致的跨国技术知识溢出效应"
+        "basis": "explicit",
+        "evidence": "原文重点分析技术知识的空间分布与随地理距离衰减的跨境研发溢出效应。"
       }
     ],
     "methods": [
@@ -1799,12 +1815,12 @@
       {
         "term": "技术扩散",
         "basis": "explicit",
-        "evidence": "⚠️ 本地PDF错配待替换；原论文测度跨国技术采用时滞与采用强度分化。"
+        "evidence": "原文区分技术采用滞后与长期渗透强度两个边际，度量近两百年跨国技术扩散模式演变。"
       },
       {
         "term": "区域收敛",
         "basis": "explicit",
-        "evidence": "⚠️ 本地PDF错配待替换；原论文解释技术普及下跨国人均收入持续发散。"
+        "evidence": "原文揭示采用滞后收敛而渗透强度发散，可解释 1820 年以来 80% 的跨国收入大分流。"
       }
     ],
     "methods": [
@@ -2020,18 +2036,18 @@
     "theories": [
       {
         "term": "技能偏向型技术变迁",
-        "basis": "implicit",
-        "evidence": "⚠️ 本地PDF错配待替换；原题录研究企业AI人力资本投入对企业成长与创新的影响"
+        "basis": "explicit",
+        "evidence": "题录研究企业级 AI 投资对就业与增长的影响（本地暂缺原文 PDF，仅题录）。"
       },
       {
         "term": "产品差异化",
-        "basis": "implicit",
-        "evidence": "⚠️ 本地PDF错配待替换；原题录聚焦AI投资通过产品创新而非降本驱动企业增长"
+        "basis": "explicit",
+        "evidence": "题录核心机制为 AI 投资通过产品创新（product innovation）驱动企业扩张（暂缺 PDF）。"
       },
       {
         "term": "企业异质性",
         "basis": "implicit",
-        "evidence": "⚠️ 本地PDF错配待替换；原题录考察头部企业AI投入优势带来的成长分化与集中"
+        "evidence": "题录及文献综述指出 AI 增长红利向大企业集中并推高行业集中度（暂缺 PDF）。"
       }
     ],
     "methods": [

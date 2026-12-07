@@ -1455,7 +1455,9 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "技术扩散"
+      "技术扩散",
+      "产品差异化",
+      "人力资本"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-054.pdf",
@@ -1482,6 +1484,7 @@
     "type": "期刊论文",
     "keywords": [
       "技术扩散",
+      "内生增长",
       "知识溢出"
     ],
     "archive": "2026",
