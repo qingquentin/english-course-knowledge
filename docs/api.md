@@ -101,11 +101,12 @@ data: {}
 
 ### `GET /api/theory-network`
 
-知识网络数据，同时供「理论概念」和「文献关联」两种视图使用。
+知识网络数据，同时供「理论概念」和「文献关联」两种视图使用，数据源为 `data/taxonomy.json`、`data/theory_keywords_v2.json`、`data/paper_methods.json` 与 `data/case_theory_keywords.json`。
 
-- `nodes` / `links`：理论概念共现。`count` 为使用该概念的文献数，`modules` 为模块分布，`module` 为占比最高的模块；连线的 `weight` 为同一篇文献中共同出现的次数。与手册对齐的概念额外带 `en`（英文原名）和 `handbook`（章节名），对照表在 `data/handbook_terms.json`。
-- `papers` / `paperLinks`：文献关联。每篇含 `theories` 数组；`paperLinks` 的 `weight` 为两篇文献共享的理论数，`shared` 为具体共享的理论。
-- `paperMeta`：编目号到标题、年份、课程主题的映射。
+- `nodes` / `links`：理论概念共现。`count` 为使用该概念的文献数，`modules` 为模块分布，`module` 为占比最高的模块，`entropy` 为跨模块归一化分布熵（0–1，识别跨模块桥梁概念）；每个概念带 `en`（标准英文）、`source`（手册卷次 `Vol.1–6` 或 `EEG`）、`handbook`（手册章节出处）、`definition`（一句话定义）、`parent` / `children`（理论上下位层级）以及 `cases`（对应中国政策案例 ID 列表）。连线带 `weight`（原始共现次数）、`jaccard` 与 `pmi` 归一化强度。
+- `papers` / `paperLinks`：文献关联。每篇含 `theories`（规范理论词）、`methods`（独立实证/研究方法 ID）与 `evidence`（每条理论词的 `explicit`/`implicit` 与原文依据）；`paperLinks` 的 `weight` 为共享理论数、`idfScore` 为 IDF 加权精准相似度、`shared` 为具体共享理论。
+- `paperMeta` / `caseMeta` / `methodsMap`：文献摘要元数据、44 个政策案例元数据、实证方法 ID 到中文名映射。
+- `stats`：含 `papers`、`cases`、`terms`、`links`、`paperLinks`。
 
 ## 其他
 

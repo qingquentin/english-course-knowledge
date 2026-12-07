@@ -1,0 +1,3372 @@
+{
+  "A-001": {
+    "theories": [
+      {
+        "term": "中心—外围",
+        "basis": "explicit",
+        "evidence": "运输成本下降触发累积因果过程，导致经济活动集聚形成核心—外围空间格局。"
+      },
+      {
+        "term": "规模报酬递增",
+        "basis": "explicit",
+        "evidence": "以规模经济与Dixit-Stiglitz不完全竞争作为新经济地理学的核心建模基础。"
+      },
+      {
+        "term": "冰山成本",
+        "basis": "explicit",
+        "evidence": "采用Samuelson(1952)冰山运输成本刻画空间摩擦与市场准入向心力。"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "theory_model"
+    ]
+  },
+  "A-002": {
+    "theories": [],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-003": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "基于集聚经济文献，考察商业建筑内同行业专业化集聚与锚定租户效应。"
+      },
+      {
+        "term": "外部性",
+        "basis": "explicit",
+        "evidence": "以购物外部性与面对面交流溢出解释锚定租户提升同行业非锚定租户利润。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-004": {
+    "theories": [
+      {
+        "term": "空间竞争",
+        "basis": "explicit",
+        "evidence": "零售竞争具高度本地性，超级中心进入对邻近现有超市产生随距离衰减的需求冲击。"
+      },
+      {
+        "term": "产品差异化",
+        "basis": "explicit",
+        "evidence": "指出超市定价能力来自战略差异化，以覆盖密集门店网络的固定成本。"
+      },
+      {
+        "term": "成本加成定价",
+        "basis": "explicit",
+        "evidence": "以成本加成与规则化定价惯例解释超市面对进入冲击时不调整价格的现象。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "A-005": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "基于城市经济学集聚经济框架，分析荷兰购物街零售集中与人流效应。"
+      },
+      {
+        "term": "外部性",
+        "basis": "explicit",
+        "evidence": "购物外部性因商铺所有权分散而无法内部化，从而引发零售市场失灵。"
+      },
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "采用租金资本化模型，检验人流量与邻近商店数量如何资本化为商铺租金。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "A-006": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "检验马歇尔三类集聚微观基础在不同产业对共同集聚中的异质性作用。"
+      },
+      {
+        "term": "劳动池共享",
+        "basis": "explicit",
+        "evidence": "以产业间职业构成相似性度量劳动池匹配与共享对共同集聚的驱动。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "以产业间专利引用等技术联系度量知识溢出对产业共同集聚的影响。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-007": {
+    "theories": [
+      {
+        "term": "科斯定理",
+        "basis": "explicit",
+        "evidence": "以Coase定理为核心框架，探讨产权清晰时私人部门内部化零售外部性的机制。"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "检验地方政府零售补贴是否挤出购物中心交叉补贴与BID等私人内部化机制。"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "大型零售商作为人流锚点对周边商铺产生正溢出，其辖区捕获份额受城镇形状影响。"
+      }
+    ],
+    "methods": [
+      "did",
+      "iv"
+    ]
+  },
+  "A-008": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "引用Henderson地方化经济，解释纽约制造业与服务业持续集聚的规模优势。"
+      },
+      {
+        "term": "运输成本",
+        "basis": "explicit",
+        "evidence": "港口枢纽地位与运输技术变迁降低运输成本，促使制造业向纽约集中。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "早期港口优势吸引移民并形成社会政治基础设施，持续强化纽约最大城市地位。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-009": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "以同伴技术采纳为代理，检验联合办公空间内物理邻近性对知识溢出的影响。"
+      },
+      {
+        "term": "社会网络",
+        "basis": "explicit",
+        "evidence": "物理邻近降低启动成本并促进社会互动与信任形成，推动初创企业间信息传递。"
+      },
+      {
+        "term": "吸收能力",
+        "basis": "explicit",
+        "evidence": "援引吸收能力理论，指出社会互动帮助理解同伴背景并提升外部知识处理能力。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-010": {
+    "theories": [
+      {
+        "term": "社会资本",
+        "basis": "explicit",
+        "evidence": "基于第三空间与Putnam社区理论，星巴克作为共享场所促进邻里社交与创业。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "关联创业邻近性与集聚文献，考察星巴克进入社区对新企业注册的因果效应。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "A-011": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "基于集聚经济与学习机制，第三空间增加面对面互动机会并推动高科技创业知识溢出。"
+      },
+      {
+        "term": "社会资本",
+        "basis": "implicit",
+        "evidence": "第三空间作为城市连接纽带与中性场所，便利跨雇主非正式交流与合作规划。"
+      },
+      {
+        "term": "城市舒适性",
+        "basis": "explicit",
+        "evidence": "引用Florida创意阶层与便利设施论述，考察咖啡馆、酒吧与餐馆可达性的作用。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "A-012": {
+    "theories": [
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "通过空间计量模型识别地理邻近性引发的邻近省份创业生态系统空间溢出效应。"
+      },
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "利用增长回归与分布动态检验落后省份创业生态系统随时间向发达省份收敛。"
+      },
+      {
+        "term": "区域创新系统",
+        "basis": "implicit",
+        "evidence": "基于Stam创业生态系统框架，强调区域内创新与文化要素交互支持创业活动。"
+      }
+    ],
+    "methods": [
+      "spatial_econ"
+    ]
+  },
+  "A-013": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "将科技园视为技术与创新政策工具，强调大学与研究机构参与促进科研商业化。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "科技园作为非自发型集聚，通过园区管理与产学研合作促进知识转移与企业成长。"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "reduced_form"
+    ]
+  },
+  "A-014": {
+    "theories": [
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "苏联时期科学城的高技能配置形成持久路径依赖，在转型冲击后仍保持长期优势。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "将科学城长期绩效解释为历史持久性与知识溢出、劳动池等集聚力量的交互作用。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "初始高技能人力资本优势通过集聚机制自我强化，带来更高的创新、生产率与工资。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-015": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "同领域发明家地理集中产生本地化知识溢出，显著提高个体专利数量与质量。"
+      },
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "基于MAR外部性与本地化生产率溢出理论，量化高科技集群规模对发明家的影响。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "A-016": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "以马歇尔集聚三力与Duranton-Puga共享匹配重构框架系统解析科技集群机制。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "强调企业通过专利引用、发明人网络等本地正式与非正式渠道获取隐性知识。"
+      },
+      {
+        "term": "劳动池共享",
+        "basis": "explicit",
+        "evidence": "指出高技能劳动力市场池与跨境移民网络是科技集群形成与运转的关键力量。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-017": {
+    "theories": [
+      {
+        "term": "社会网络",
+        "basis": "explicit",
+        "evidence": "基于社会网络理论与发明生产函数，检验禁酒令打断酒吧非正式互动对专利的影响。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "酒吧作为社会枢纽促进信息交流与新想法传播，关闭后互动减少导致发明产出下降。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "A-018": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "基于集群共同区位带来的匹配、共享与学习等集聚经济，评估Tech City政策成效。"
+      },
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "集群扩张推高租金等拥挤成本，可能对原有小企业产生置换与挤出效应。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "A-019": {
+    "theories": [
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "检验IRGC研发补贴是否替代企业原本的私人研发投入从而产生挤出与无谓损失。"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "评估受补贴集群合作是否对同区域其他非受补贴创新企业产生间接溢出效应。"
+      },
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "结合创新系统与地方导向创新政策评估文献，考察东德区域增长极计划的综合效果。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "A-020": {
+    "theories": [
+      {
+        "term": "创业发现",
+        "basis": "explicit",
+        "evidence": "以智慧专业化战略的创业发现过程EDP为核心治理机制，剖析政策组合方向性。"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "政策组合多层级协调失败需要新的硬治理与软治理制度安排及社会学习演化。"
+      },
+      {
+        "term": "公共选择",
+        "basis": "implicit",
+        "evidence": "聚焦多层级与多部门利益冲突、利益相关者赋权评估等政策治理政治经济挑战。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-021": {
+    "theories": [
+      {
+        "term": "空间错配",
+        "basis": "explicit",
+        "evidence": "剖析创新地理与失业地理长期空间错配的成因及空间定向创新政策的权衡。"
+      },
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "技能偏向型技术变迁与资本深化使创新者不再需要邻近大量低技能劳动力。"
+      },
+      {
+        "term": "庇古税",
+        "basis": "explicit",
+        "evidence": "基于全国知识外部性与庇古式就业外部性构建最优公共研发支出空间配置框架。"
+      }
+    ],
+    "methods": [
+      "theory_model",
+      "review_bib"
+    ]
+  },
+  "A-022": {
+    "theories": [
+      {
+        "term": "系统失灵",
+        "basis": "explicit",
+        "evidence": "基于集群政策与系统失灵/网络失灵理论，评估公共研发合作激励的治理效果。"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "运用地方网络方法刻画公共研发补贴如何重塑航空航天谷集群知识网络结构。"
+      }
+    ],
+    "methods": [
+      "spatial_econ"
+    ]
+  },
+  "A-023": {
+    "theories": [
+      {
+        "term": "系统失灵",
+        "basis": "explicit",
+        "evidence": "构建地方导向的系统失灵框架，区分结构性失灵与转型系统失灵以指导创新政策。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "基于演化经济学路径依赖与认知/功能锁定机制，分析区域打破旧路径的障碍。"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "explicit",
+        "evidence": "指出强制度对齐固化旧体制而弱制度整合限制制度创业，影响新增长路径培育。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-024": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "以集聚经济理论为基础，比较不同城市经济密度测度对家庭收入与工资的弹性。"
+      },
+      {
+        "term": "迁移决策",
+        "basis": "explicit",
+        "evidence": "探讨城市集聚带来的收入溢价如何作为拉力因素影响发展中国家农村向城市迁移。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "A-025": {
+    "theories": [
+      {
+        "term": "邻里外部性",
+        "basis": "explicit",
+        "evidence": "构建含摩擦租赁市场模型，贫困租户的负邻里外部性降低富人对受灾街区的支付意愿。"
+      },
+      {
+        "term": "多重均衡",
+        "basis": "explicit",
+        "evidence": "房东价格筛选、重新谈判摩擦与邻里外部性相互作用导致街区格局出现多重均衡。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "19世纪霍乱局部收入冲击引发的街区房价分化在随后160年间持续存在。"
+      }
+    ],
+    "methods": [
+      "rdd",
+      "theory_model"
+    ]
+  },
+  "A-026": {
+    "theories": [
+      {
+        "term": "城市舒适性",
+        "basis": "explicit",
+        "evidence": "年轻大学毕业生对餐厅、夜生活等非贸易消费舒适性的偏好上升驱动美国城市复兴。"
+      },
+      {
+        "term": "空间均衡",
+        "basis": "implicit",
+        "evidence": "在离散选择居住模型中权衡房价、工作密度与消费设施，解释人口向市中心回流。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "聚焦2000年后年轻大学毕业生高技能群体在大城市中心占比显著上升的趋势。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "qsm"
+    ]
+  },
+  "A-027": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "系统综合不同空间分辨率下集聚经济与非经济对城市密度多维产出的弹性证据。"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "分析更高密度通过缩短平均通勤距离降低交通与能源成本的经济收益。"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "reduced_form"
+    ]
+  },
+  "A-028": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "以马歇尔外部性及交互匹配机制梳理紧凑城市经济密度对生产率与创新的实证证据。"
+      },
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "援引Alonso-Mills-Muth单中心城市模型与紧凑城市理论框架分类整理实证文献。"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "总结经济与形态密度通过缩短通勤距离、支持公共交通改善就业可达性的证据。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-029": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "以生产外部性与居住外部性刻画城市内部集聚力，利用柏林墙外生冲击量化密度效应。"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "通勤成本与缺乏弹性的土地供给构成分散力，并用引力方程结构估计通勤参数。"
+      },
+      {
+        "term": "城市空间结构",
+        "basis": "explicit",
+        "evidence": "构建可处理的城市内部空间结构定量模型，解释柏林分割与统一后的地价与就业重塑。"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "did"
+    ]
+  },
+  "A-030": {
+    "theories": [
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "以AMM经典单中心土地利用理论及Baum-Snow交通扩展模型为分析基础。"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "高速公路与铁路改善提高通勤速度，推动巴塞罗那人口郊区化并使密度梯度趋平。"
+      }
+    ],
+    "methods": [
+      "iv"
+    ]
+  },
+  "A-031": {
+    "theories": [
+      {
+        "term": "次优理论",
+        "basis": "explicit",
+        "evidence": "检验CBD与SBD双中心交叉通勤下城市增长边界何时不再是拥堵收费的次优政策。"
+      },
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "分析未定价交通拥堵外部性如何通过通勤与地租调整扭曲城市空间规模与福利。"
+      },
+      {
+        "term": "庇古税",
+        "basis": "explicit",
+        "evidence": "以拥堵收费作为最优定价基准，比较收费与城市增长边界对不同通勤者的影响。"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-032": {
+    "theories": [
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "针对处理效应随距离衰减的空间溢出情形，形式化地理编码数据的环状双重差分估计。"
+      }
+    ],
+    "methods": [
+      "did",
+      "spatial_econ"
+    ]
+  },
+  "A-033": {
+    "theories": [
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "分析空间依赖、空间乘数与邻州处理溢出如何违反SUTVA并重塑政策评估反事实。"
+      }
+    ],
+    "methods": [
+      "spatial_econ",
+      "did"
+    ]
+  },
+  "A-034": {
+    "theories": [],
+    "methods": [
+      "review_bib",
+      "did"
+    ]
+  },
+  "A-035": {
+    "theories": [
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "回顾空间计量演进，指出社会与空间互动激发空间溢出建模需求"
+      }
+    ],
+    "methods": [
+      "spatial_econ",
+      "review_bib"
+    ]
+  },
+  "A-036": {
+    "theories": [
+      {
+        "term": "技术扩散",
+        "basis": "explicit",
+        "evidence": "追踪新技术在地理、职业与产业维度的扩散及技能要求演化"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "借鉴知识溢出文献，解释新技术研发在硅谷等先驱地高度集中"
+      },
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "implicit",
+        "evidence": "新技术早期集中于高技能研发岗位，成熟后向低技能岗位拓宽"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "A-037": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "本地蜂鸣促进集群内隐性知识交流与非正式学习溢出"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "全球管道构建跨地域知识联系，与本地蜂鸣互补推动知识创造"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-038": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "区域既有绿色技术相关能力降低认知距离，促进绿色技术多样化"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "棕色技术强专业化引发路径依赖与锁定，抑制区域绿色转型"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-039": {
+    "theories": [
+      {
+        "term": "吸收能力",
+        "basis": "explicit",
+        "evidence": "提出吸收能力概念，分析企业识别、消化并商业化外部新知识的机制"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "企业研发提升吸收能力，决定其利用产业内外部知识溢出的效率"
+      }
+    ],
+    "methods": [
+      "theory_model",
+      "reduced_form"
+    ]
+  },
+  "A-040": {
+    "theories": [
+      {
+        "term": "功能升级",
+        "basis": "explicit",
+        "evidence": "研究欧盟地区在全球价值链中实现功能升级与避免功能降级的机制"
+      },
+      {
+        "term": "复杂度",
+        "basis": "explicit",
+        "evidence": "基于关联性/复杂度框架，检验区域向高复杂功能升级的能力约束"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-041": {
+    "theories": [
+      {
+        "term": "功能升级",
+        "basis": "explicit",
+        "evidence": "检验互补性区域间价值链联系对欧盟地区功能升级与降级的影响"
+      },
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "比较本地相关度密度与非本地互补相关度密度对功能升级的替代作用"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "中间品与增加值贸易流作为知识管道，将外部互补能力溢出至本地"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-042": {
+    "theories": [
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "构建三部门内生技术变迁模型，将研发创新内生化为长期增长引擎"
+      },
+      {
+        "term": "规模报酬递增",
+        "basis": "explicit",
+        "evidence": "知识非竞争性与固定研发成本产生非凸性，带来市场规模收益"
+      },
+      {
+        "term": "垄断竞争",
+        "basis": "explicit",
+        "evidence": "中间品耐用品部门采用垄断竞争与加价定价以回收固定设计成本"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-043": {
+    "theories": [
+      {
+        "term": "创造性破坏",
+        "basis": "explicit",
+        "evidence": "建立熊彼特创造性破坏模型，刻画新创新替代旧技术与垄断租金"
+      },
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "在一般均衡内生增长框架中将研发投入与泊松创新到达率内生化"
+      },
+      {
+        "term": "垄断竞争",
+        "basis": "explicit",
+        "evidence": "预期垄断租金现值决定研发激励，垄断竞争支撑创新回报"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-044": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "题录聚焦研发溢出与创新地理，揭示知识溢出驱动创新空间集聚"
+      },
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "考察研发与生产活动的地理集中度差异及创新空间分布特征"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-045": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "以专利引用匹配控制组检验知识溢出在国家、州与都市区的地理本地化"
+      },
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "以马歇尔产业集聚三因素及MAR模型为背景，识别纯知识溢出效应"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "A-046": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "批判性评估地理、认知、组织、社会与制度邻近性对互动学习的作用"
+      },
+      {
+        "term": "吸收能力",
+        "basis": "explicit",
+        "evidence": "指出认知邻近决定吸收效率，过大或过小认知距离均制约创新"
+      },
+      {
+        "term": "社会网络",
+        "basis": "explicit",
+        "evidence": "分析社会嵌入与社会邻近对互动学习及过度嵌入锁定的双重影响"
+      }
+    ],
+    "methods": [
+      "theory_model",
+      "review_bib"
+    ]
+  },
+  "A-047": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "检验货物投入产出、劳动力池与技术溢出三种马歇尔集聚力量"
+      },
+      {
+        "term": "劳动池共享",
+        "basis": "explicit",
+        "evidence": "通过行业职业相关性检验企业共享劳动力池对共同集聚的贡献"
+      },
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "基于EG共同集聚指数测度美国制造业行业对的空间共同集中模式"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "A-048": {
+    "theories": [
+      {
+        "term": "产权",
+        "basis": "explicit",
+        "evidence": "以专属性体制与法律保护有效性分析创新者防止模仿并获利的机制"
+      },
+      {
+        "term": "交易成本",
+        "basis": "implicit",
+        "evidence": "分析创新者通过纵向一体化或契约协作获取专用互补资产的边界选择"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-049": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "构建产业技术关联度指标，证明区域倾向分支进入与既有产业相关领域"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "在演化经济地理框架下揭示区域产业组合演化与新增长路径的路径依赖"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-050": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "系统梳理关联性作为区域多样化核心驱动力的机制与未来研究议程"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "讨论本地能力对相关与非相关多样化的约束及演化分支过程"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "theory_model"
+    ]
+  },
+  "A-051": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "聚焦跨学科碎片化知识整合与文献综述方法论规范（方法论指南）"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-052": {
+    "theories": [
+      {
+        "term": "信息不对称",
+        "basis": "implicit",
+        "evidence": "以PRISMA清单规范系统综述报告，降低研究证据传递中的信息不透明"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-053": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "以性能分析与科学映射刻画引文、共被引及科研合作知识网络结构"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-054": {
+    "theories": [
+      {
+        "term": "技术扩散",
+        "basis": "explicit",
+        "evidence": "⚠️本地PDF错配待替换；原题录探讨跨国技术采用时滞与技术扩散规律"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-055": {
+    "theories": [
+      {
+        "term": "技术扩散",
+        "basis": "explicit",
+        "evidence": "⚠️本地PDF错配待替换；原题录综述国际技术扩散渠道与空间衰减规律"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "原题录系统评估贸易与FDI等渠道引致的跨国技术知识溢出效应"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "A-056": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "考察蒙特利尔街区面对面接触与本地“蜂鸣”对企业知识交换与创新的影响"
+      },
+      {
+        "term": "邻里外部性",
+        "basis": "explicit",
+        "evidence": "分析密集、可步行、高教育街区环境对企业知识互动与创新绩效的作用"
+      },
+      {
+        "term": "城市舒适性",
+        "basis": "implicit",
+        "evidence": "街区生活环境功能影响员工效用与流动，进而作用于企业创新绩效"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-057": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "题录以技术关联性与知识空间框架分析美国城市进入与退出专利类别"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "城市技术演化受既有知识空间结构与历史路径依赖约束"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "A-058": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "检验关键使能技术（KETs）能否减弱技术关联性对区域分支的约束"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "考察领先区域KETs知识通过跨区域空间溢出惠及邻近落后区域"
+      },
+      {
+        "term": "技术扩散",
+        "basis": "implicit",
+        "evidence": "将KETs视为通用目的技术，分析其横向应用与区域技术多样化扩散"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "spatial_econ"
+    ]
+  },
+  "A-059": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "基于路径分支理论检验相关技术能力对区域实现新技术专业化的作用"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "考察跨区域互补性技术联系与本地相关能力对新技术生成的交互影响"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "A-060": {
+    "theories": [
+      {
+        "term": "价值链治理",
+        "basis": "explicit",
+        "evidence": "以交易复杂性、可编码性与供应商能力构建五类全球价值链治理框架"
+      },
+      {
+        "term": "交易成本",
+        "basis": "explicit",
+        "evidence": "借鉴交易成本经济学解释市场、模块、关系、俘获与层级治理的演化"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-061": {
+    "theories": [
+      {
+        "term": "功能升级",
+        "basis": "explicit",
+        "evidence": "构建演化视角的区域GVC分析框架，解释区域升级、多元化与降级"
+      },
+      {
+        "term": "复杂度",
+        "basis": "explicit",
+        "evidence": "结合关联性与经济复杂度，揭示区域被困低复杂度附加值陷阱的机制"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-062": {
+    "theories": [
+      {
+        "term": "功能升级",
+        "basis": "explicit",
+        "evidence": "分析嵌入全球价值链对产业集群过程升级与功能升级受阻的差异影响"
+      },
+      {
+        "term": "交易成本",
+        "basis": "explicit",
+        "evidence": "以交易成本与资产专用性解释链治理从市场向网络或层级演变的逻辑"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "A-063": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "检验本地相关能力与跨区域互补能力联系对欧洲地区新技术进入的影响"
+      },
+      {
+        "term": "创业发现",
+        "basis": "explicit",
+        "evidence": "将区域间互补联系纳入欧盟智能专业化战略（S3）政策框架分析"
+      },
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "以跨区域共同发明联系刻画获取外部互补知识、缓解锁定的知识网络"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "A-064": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "题录考察技术关联性与非关联性对中国城市突破性创新的影响"
+      },
+      {
+        "term": "创造性破坏",
+        "basis": "implicit",
+        "evidence": "聚焦突破性创新及其依托互补性区域间联系的实现机制"
+      },
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "分析互补性区域间联系作为跨城知识网络对突破性创新的调节作用"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-001": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "整合人类能动性分层本体论与区域创新系统，解释区域演化与RIS变迁"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "分析变革能动性与结构性前提条件交互重塑区域组织与制度环境"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "探讨结构性前提条件对区域发展路径的约束及能动性突破机制"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-002": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "基于收敛与追赶理论评估人力资本、制度等增长资产缩小区域差距的权重"
+      },
+      {
+        "term": "累积因果",
+        "basis": "explicit",
+        "evidence": "对照缪尔达尔与克鲁格曼累积因果机制，解释富裕地区优势自我强化"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "将人力资本与创新、可达性、制度质量纳入增长回归与资源分配模拟"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-003": {
+    "theories": [
+      {
+        "term": "制度变迁",
+        "basis": "explicit",
+        "evidence": "评估欧盟共同市场、单一市场、欧元与扩大等制度变迁对区域差异的影响"
+      },
+      {
+        "term": "累积因果",
+        "basis": "explicit",
+        "evidence": "结合累积因果与贸易理论解释一体化下国家间追赶与国内差异并存"
+      },
+      {
+        "term": "威廉姆森曲线",
+        "basis": "explicit",
+        "evidence": "以威廉姆森曲线框架检验欧盟一体化进程中国际收敛与国内发散"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "B-004": {
+    "theories": [
+      {
+        "term": "制度变迁",
+        "basis": "explicit",
+        "evidence": "基于诺斯制度传统检验殖民定居模式形成的长期制度差异对收入的因果效应"
+      },
+      {
+        "term": "产权",
+        "basis": "explicit",
+        "evidence": "以防征用风险测度产权保护质量，论证产权保障促进投资与经济增长"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "殖民时期确立的汲取型或包容型制度在独立后持续延续并决定当前绩效"
+      }
+    ],
+    "methods": [
+      "iv"
+    ]
+  },
+  "B-005": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "分析线上平台如何重塑第三空间的物理区位、CBD邻近度与城市空间分布特征。"
+      },
+      {
+        "term": "网络外部性",
+        "basis": "implicit",
+        "evidence": "数字平台通过导航、评价与预约服务增强低可达性场所客流与平台连接效应。"
+      },
+      {
+        "term": "社会资本",
+        "basis": "implicit",
+        "evidence": "以Oldenburg第三空间与城市社会活动理论探讨促进人际互动的公共场所。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-006": {
+    "theories": [
+      {
+        "term": "空间竞争",
+        "basis": "explicit",
+        "evidence": "原文检验附近新餐厅进入是否引发本地空间竞争与价格菜单调整。"
+      },
+      {
+        "term": "垄断竞争",
+        "basis": "explicit",
+        "evidence": "以Dixit-Stiglitz及VES垄断竞争全局模型作为基准假说检验。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "B-007": {
+    "theories": [
+      {
+        "term": "软信息",
+        "basis": "explicit",
+        "evidence": "检验封锁阻断面对面互动后软信息收集受阻及与硬信息的可替代性。"
+      },
+      {
+        "term": "金融摩擦",
+        "basis": "implicit",
+        "evidence": "软信息缺失削弱本地投资信息优势，导致基金组合再平衡与业绩受损。"
+      }
+    ],
+    "methods": [
+      "did",
+      "new_data"
+    ]
+  },
+  "B-008": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "从路网形态、功能多样与人口密度刻画新城区城市形态与空间活力。"
+      },
+      {
+        "term": "空间集中",
+        "basis": "implicit",
+        "evidence": "通过对比新老城区POI与人口密度的空间集中度识别全球鬼城。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "spatial_econ"
+    ]
+  },
+  "B-009": {
+    "theories": [
+      {
+        "term": "外部性",
+        "basis": "explicit",
+        "evidence": "原文聚焦农业露天秸秆焚烧造成空气污染负外部性的治理政策对比。"
+      },
+      {
+        "term": "机会成本",
+        "basis": "explicit",
+        "evidence": "生物质电厂收购秸秆提高农民焚烧的机会成本，从而激励减烧。"
+      }
+    ],
+    "methods": [
+      "did",
+      "rdd"
+    ]
+  },
+  "B-010": {
+    "theories": [
+      {
+        "term": "科斯定理",
+        "basis": "explicit",
+        "evidence": "采用科斯式外部性内部化逻辑，由生物质电厂付费收购秸秆减排。"
+      },
+      {
+        "term": "交易成本",
+        "basis": "explicit",
+        "evidence": "随距电厂距离增加，秸秆搜寻与运输交易成本上升削弱减火激励。"
+      }
+    ],
+    "methods": [
+      "did",
+      "new_data"
+    ]
+  },
+  "B-011": {
+    "theories": [
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "刻画发展中国家大城市技能充裕度与高技能劳动力空间集聚规律。"
+      },
+      {
+        "term": "齐普夫定律",
+        "basis": "explicit",
+        "evidence": "Keywords明确含Zipf's law，检验灯光城市规模位序分布。"
+      },
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "参照单中心城市模型分析城市内部高技能居民距市中心的居住梯度。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-012": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "识别印度城市市场空间边界与嵌套多中心城市形态结构。"
+      },
+      {
+        "term": "市场可达性",
+        "basis": "explicit",
+        "evidence": "以市场可达性公式应用检验卫星识别的城市市场范围。"
+      }
+    ],
+    "methods": [
+      "new_data"
+    ]
+  },
+  "B-013": {
+    "theories": [
+      {
+        "term": "齐普夫定律",
+        "basis": "explicit",
+        "evidence": "利用校正夜间灯光构建城市范围并重新检验Zipf定律。"
+      },
+      {
+        "term": "城市规模分布",
+        "basis": "explicit",
+        "evidence": "检验夜间灯光测度下的城市规模分布与Gibrat城市增长定律。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-014": {
+    "theories": [
+      {
+        "term": "城市规模分布",
+        "basis": "explicit",
+        "evidence": "检验机器学习自下而上划定城市边界对城市规模分布的影响。"
+      },
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "基于高精度建筑地理坐标与密度聚类刻画城市建成区空间形态。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-015": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "结合建筑密度、路网与便利设施等多维空间特征识别城乡连续谱。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-016": {
+    "theories": [
+      {
+        "term": "社会网络",
+        "basis": "explicit",
+        "evidence": "分析出生县社会网络扩张如何降低创业与出口进入门槛并产生悬垂。"
+      },
+      {
+        "term": "范围不经济",
+        "basis": "explicit",
+        "evidence": "扩展Melitz模型引入国内与出口工厂固定成本导致的范围不经济。"
+      },
+      {
+        "term": "结构转型",
+        "basis": "explicit",
+        "evidence": "解释中国经济结构转型过程中内销创业与出口模式的动态演化。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "B-017": {
+    "theories": [
+      {
+        "term": "创业发现",
+        "basis": "implicit",
+        "evidence": "测度美国各区域创业生态系统质量与成长潜力（EQI/RECPI）。"
+      },
+      {
+        "term": "选择效应",
+        "basis": "explicit",
+        "evidence": "基于Jovanovic企业选择演化视角，以创立特征预测高成长概率。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-018": {
+    "theories": [
+      {
+        "term": "创造性破坏",
+        "basis": "explicit",
+        "evidence": "以熊彼特创造性破坏视角剖析创新正负两面及其空间不平等代价。"
+      },
+      {
+        "term": "中心—外围",
+        "basis": "explicit",
+        "evidence": "指出创新能力在核心城市自我强化累积，加剧中心—外围区域分化。"
+      },
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "implicit",
+        "evidence": "分析新技术掏空中间岗位、拉大高薪与低薪服务就业极化与工资差距。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "B-019": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "以专利引用网络刻画全球城市间跨地域知识连接与发明人认知社区。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "探讨国际知识连接与地理多样性促进跨领域知识溢出与新知识组合。"
+      },
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "分析国际知识连接如何强化创新活动向主要全球城市的空间集中。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "B-020": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "从题录聚焦远程科研协作网络与地理距离对科学突破的影响。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "探讨地理距离是否随远程协作消逝及其对突破性知识交流的制约。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-021": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "比较跨城远程与同地科研协作网络在突破性创新产出上的差异。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "以Polanyi隐性知识理论解释空间距离阻碍早期概念融合。"
+      },
+      {
+        "term": "社会网络",
+        "basis": "explicit",
+        "evidence": "摘要指出创新理论强调社会网络与团队协作对突破性发现的作用。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-022": {
+    "theories": [
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "研究跨国公司在全球城市间进行海外研发投资的区位选择决策。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "分析集中所有权通过知识占有策略削弱跨国研发知识溢出潜力。"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "考察全球城市组织管道的国际知识连接深度与广度对研发吸引力的作用。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-023": {
+    "theories": [
+      {
+        "term": "就业乘数",
+        "basis": "explicit",
+        "evidence": "以Moretti创新乘数理论检验专利发明对本地多技能就业的带动。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "区分高校毕业生、中等职业资格与非毕业生检验创新就业效应。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "结合知识溢出本地化与国家教育体系分析发明创造对本地就业影响。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "B-024": {
+    "theories": [
+      {
+        "term": "中心—外围",
+        "basis": "explicit",
+        "evidence": "揭示欧盟区际高科技贸易网络呈现分形核心—边缘结构影响就业。"
+      },
+      {
+        "term": "累积因果",
+        "basis": "explicit",
+        "evidence": "依托Kaldor累积因果理论分析技术创新与区域就业失衡分化。"
+      },
+      {
+        "term": "知识网络",
+        "basis": "implicit",
+        "evidence": "度量区域在专利依赖与高科技投入品区际网络中的买方与卖方中心性。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "spatial_econ"
+    ]
+  },
+  "B-025": {
+    "theories": [
+      {
+        "term": "价值链治理",
+        "basis": "explicit",
+        "evidence": "分析欧洲区域全球价值链参与度及微笑曲线定位对区域增长的作用。"
+      },
+      {
+        "term": "比较优势",
+        "basis": "implicit",
+        "evidence": "机制指出区域借GVC发挥自然资源或技能稀缺禀赋优势获取附加值。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-026": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "以马歇尔集聚经济与集群理论分析科技中心吸引数字初创企业的向心力。"
+      },
+      {
+        "term": "网络外部性",
+        "basis": "explicit",
+        "evidence": "数字平台规模经济与网络效应带来垄断租金，驱动大型科技公司并购扩张。"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "初创企业为提高被大型科技公司并购或IPO概率而选址集聚于科技中心。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-027": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "量化自动化设备生产率提升对美国通勤区劳动份额与就业的不均影响。"
+      },
+      {
+        "term": "比较优势",
+        "basis": "explicit",
+        "evidence": "构建多部门Eaton-Kortum引力贸易模型分析中国进口竞争冲击。"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "评估贸易与自动化冲击交互作用对地方劳动力市场收入分配不均的影响。"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "iv"
+    ]
+  },
+  "B-028": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "基于Roback空间均衡模型分析名义工资、房价与舒适度对福利的影响。"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "比较考虑城市生活成本差异前后大学与高中学历实际工资不平等变化。"
+      },
+      {
+        "term": "住房供给弹性",
+        "basis": "explicit",
+        "evidence": "理论指出住房供给弹性决定地方技能需求冲击在工人与房东间的分配。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "B-029": {
+    "theories": [
+      {
+        "term": "发展陷阱",
+        "basis": "explicit",
+        "evidence": "从演化经济地理视角概念化并识别欧洲区域发展陷阱类型及空间分布。"
+      },
+      {
+        "term": "复杂度",
+        "basis": "explicit",
+        "evidence": "以产业复杂度度量区域可扩展活动收益上限并刻画低复杂度锁定陷阱。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "spatial_econ"
+    ]
+  },
+  "B-030": {
+    "theories": [
+      {
+        "term": "技术扩散",
+        "basis": "explicit",
+        "evidence": "⚠️ 本地PDF错配待替换；原论文测度跨国技术采用时滞与采用强度分化。"
+      },
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "⚠️ 本地PDF错配待替换；原论文解释技术普及下跨国人均收入持续发散。"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "reduced_form"
+    ]
+  },
+  "B-031": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "从题录聚焦虚拟沟通相对面对面交流对创意想法产生的抑制效应。"
+      },
+      {
+        "term": "社会网络",
+        "basis": "implicit",
+        "evidence": "探讨远程虚拟交互媒介如何改变人际协作沟通与创意生成表现。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-032": {
+    "theories": [
+      {
+        "term": "社会网络",
+        "basis": "implicit",
+        "evidence": "估计强制居家办公对信息工作者组织内协作网络与沟通媒介的因果影响。"
+      }
+    ],
+    "methods": [
+      "did",
+      "new_data"
+    ]
+  },
+  "B-033": {
+    "theories": [
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "机制指出混合办公节省通勤时间与成本，长通勤员工离职率下降更显著。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-034": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "沿用专利引用地理匹配方法剖析本地化知识溢出与隐性知识传播渠道。"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "剖析发明人共同发明合作网络如何沿短社会链传导本地化知识流动。"
+      },
+      {
+        "term": "迁移决策",
+        "basis": "implicit",
+        "evidence": "考察高技能发明人跨组织流动与低空间迁移意愿对知识本地化的解释力。"
+      }
+    ],
+    "methods": [
+      "new_data",
+      "reduced_form"
+    ]
+  },
+  "B-035": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "研究区域发明人创新网络强度通过降低知识过滤摩擦促进高增长创业。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "以知识溢出创业理论（KSTE）为框架解释区域创新向创业的商业化。"
+      },
+      {
+        "term": "吸收能力",
+        "basis": "implicit",
+        "evidence": "高创业资本区域更充分吸收并商业化网络扩散的知识，放大网络效应。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "B-036": {
+    "theories": [
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "考察落后地区本地组织激活的协作发明人网络密度与跨区开放性效应。"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "分析外部与核心区发明人参与带来多样知识重组与跨区域知识溢出。"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "new_data"
+    ]
+  },
+  "B-037": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "构建工业机器人替代劳动模型，估计自动化暴露对通勤区就业工资影响。"
+      },
+      {
+        "term": "劳动供给弹性",
+        "basis": "explicit",
+        "evidence": "自给自足均衡下本地就业与工资弹性取决于劳动供给弹性与机器人替代。"
+      },
+      {
+        "term": "贸易成本",
+        "basis": "implicit",
+        "evidence": "引入通勤区间Armington贸易框架区分机器人冲击的地方与总体效应。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "qsm"
+    ]
+  },
+  "B-038": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "区分劳动增强型新任务创造与任务替代型自动化对高低技能需求的影响。"
+      },
+      {
+        "term": "结构转型",
+        "basis": "implicit",
+        "evidence": "追踪1940—2018年新工作创造从制造业文员向高薪专业岗位的演进。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "new_data"
+    ]
+  },
+  "B-039": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "提及Acemoglu等任务替代框架，检验企业自动化投资对在职工人离职与收入的冲击"
+      },
+      {
+        "term": "人力资本",
+        "basis": "implicit",
+        "evidence": "分析不同受教育程度（中等教育）与年龄工人在企业自动化冲击下的异质性损失"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "B-040": {
+    "theories": [
+      {
+        "term": "价值链治理",
+        "basis": "explicit",
+        "evidence": "剖析全球价值链中领先企业借专有标准与互补资产主导产业架构并捕获核心利润"
+      },
+      {
+        "term": "成本加成定价",
+        "basis": "implicit",
+        "evidence": "拥有关键标准与专有知识的龙头及核心部件商可收取显著价格溢价并获取高利润率"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "B-041": {
+    "theories": [
+      {
+        "term": "创造性破坏",
+        "basis": "explicit",
+        "evidence": "构建熊彼特增长模型，区分进入者与在位者创新对顶端收入与社会流动性的影响"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "实证检验专利创新对美国各州顶端1%收入份额上升及社会流动性的因果效应"
+      },
+      {
+        "term": "进入壁垒",
+        "basis": "explicit",
+        "evidence": "模型与实证均考察游说等进入壁垒如何降低进入者创新成功率并削弱流动性效应"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "B-042": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "implicit",
+        "evidence": "⚠️ 本地PDF错配待替换；原题录研究企业AI人力资本投入对企业成长与创新的影响"
+      },
+      {
+        "term": "产品差异化",
+        "basis": "implicit",
+        "evidence": "⚠️ 本地PDF错配待替换；原题录聚焦AI投资通过产品创新而非降本驱动企业增长"
+      },
+      {
+        "term": "企业异质性",
+        "basis": "implicit",
+        "evidence": "⚠️ 本地PDF错配待替换；原题录考察头部企业AI投入优势带来的成长分化与集中"
+      }
+    ],
+    "methods": [
+      "iv",
+      "new_data"
+    ]
+  },
+  "B-043": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "基于任务模型刻画自动化扩展资本替代范围、引发常规任务位移的机制"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "量化任务位移对1980-2016年美国不同群体工资不平等上升的50%-70%解释力"
+      },
+      {
+        "term": "比较优势",
+        "basis": "explicit",
+        "evidence": "任务在资本与各类劳动间依比较优势配置，自动化侵蚀特定群体原有比较优势"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "B-044": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "直接对话技能偏向型技术变革文献，发现生成式AI反而相对更提升低技能工人生产率"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "引用Polanyi隐性知识理论，AI编码高绩效工人最佳实践并向低技能同事传播"
+      },
+      {
+        "term": "人力资本",
+        "basis": "implicit",
+        "evidence": "考察生成式AI如何改变客服代理的技能分布、学习曲线与员工留存"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "B-045": {
+    "theories": [
+      {
+        "term": "技能偏向型技术变迁",
+        "basis": "explicit",
+        "evidence": "构建基于任务的局部均衡模型，检验AI采用对美国通勤区就业的替代与互补效应"
+      }
+    ],
+    "methods": [
+      "iv"
+    ]
+  },
+  "B-046": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "系统剖析欧洲区域不平等持续分化现象，评述新古典收敛与增长理论的解释局限"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "指出集聚经济吸引高技能劳动力向大都市集中，强化核心与边缘区域差距"
+      },
+      {
+        "term": "发展陷阱",
+        "basis": "explicit",
+        "evidence": "提出落后地区因低技能、制度僵化与人口外流陷入长期发展陷阱"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "B-047": {
+    "theories": [
+      {
+        "term": "发展陷阱",
+        "basis": "explicit",
+        "evidence": "明确界定并构建DT1/DT2连续风险指数，测度欧洲陷入发展陷阱的区域特征"
+      },
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "依托追赶与收敛理论，比较区域增长相对于国家与欧洲平均水平的持续偏离"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "B-048": {
+    "theories": [
+      {
+        "term": "复杂度",
+        "basis": "explicit",
+        "evidence": "基于Hidalgo-Hausmann复杂度框架，检验区域技术复杂度对人均GDP增长的促进"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "指出复杂知识难以模仿与快速扩散，其创造高度依赖地理邻近与互动学习"
+      },
+      {
+        "term": "进入壁垒",
+        "basis": "explicit",
+        "evidence": "复杂知识的高模仿门槛构成进入壁垒，使掌握该能力的区域获得准垄断租金"
+      }
+    ],
+    "methods": [
+      "reduced_form",
+      "spatial_econ"
+    ]
+  },
+  "B-049": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "探讨区域创新引擎如何重新连接地方科研与创业生态，加速成果商业化转化"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "立足Jaffe等研发溢出地方化文献，论证研究增强型政策对地方创新的杠杆作用"
+      },
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "以Romer内生增长理论为基础，阐释地方研发投资驱动长期区域增长的机理"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-001": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "构建含异质性工人排序与不对称空间溢出的Rosen-Roback空间均衡模型"
+      },
+      {
+        "term": "最优税收",
+        "basis": "explicit",
+        "evidence": "求解规划者最优跨区域转移支付公式，评估美国现行空间配置的福利损失"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "刻画不对称生产率与舒适度溢出下，将正溢出工人配置至稀缺区的再配置收益"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "theory_model"
+    ]
+  },
+  "C-002": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "以大城市生产率优势与城市工资溢价为核心解释欧洲都市区收入差距"
+      },
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "指出城市规模推高房地产价格，影响实际工资差异与生产率收益的资本化"
+      },
+      {
+        "term": "空间均衡",
+        "basis": "implicit",
+        "evidence": "依托企业与工人在生产率优势与选址成本间权衡的城市经济学标准均衡框架"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "reduced_form"
+    ]
+  },
+  "C-003": {
+    "theories": [
+      {
+        "term": "就业乘数",
+        "basis": "explicit",
+        "evidence": "分析高科技集聚与本地需求如何放大地方就业乘数，构成政策外部收益来源"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "指出高科技产业集聚经济提高地方就业乘数并产生正外部性"
+      },
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "在福利经济学框架中权衡地方就业政策收益在本地就业与地价资本化间的分配"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-004": {
+    "theories": [
+      {
+        "term": "就业乘数",
+        "basis": "explicit",
+        "evidence": "扩展Moretti框架，检验公共部门岗位迁入通过本地服务需求带动的私营就业乘数"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "同时识别租金上升引发的本地企业挤出与跨区位移效应"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "利用质心距离带处理强度变量，测度政策效应随空间距离衰减的外溢范围"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-005": {
+    "theories": [
+      {
+        "term": "资本成本",
+        "basis": "explicit",
+        "evidence": "基于Hall-Jorgenson资本成本框架，论证投资补贴降低资本成本并刺激就业"
+      },
+      {
+        "term": "金融摩擦",
+        "basis": "explicit",
+        "evidence": "发现补贴效应仅存在于小企业，归因于小企业面临更强的金融摩擦与融资约束"
+      },
+      {
+        "term": "多重均衡",
+        "basis": "implicit",
+        "evidence": "检验补贴取消后就业收益是否持续以验证“大推动”式均衡跃迁，但未获支持"
+      }
+    ],
+    "methods": [
+      "iv"
+    ]
+  },
+  "C-006": {
+    "theories": [
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "考察税收豁免与基础设施改善如何刺激新企业进入及非正规企业正规化"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "检验集聚经济是否放大地方政策效应，发现其仅能解释一小部分产出增长"
+      },
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "强调电力等公共基础设施改善对提升企业生产率与家庭福利的关键作用"
+      }
+    ],
+    "methods": [
+      "rdd",
+      "new_data"
+    ]
+  },
+  "C-007": {
+    "theories": [
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "检验临时性边境补贴结束后的长期持久效应，归因于资本形成与地方税基延续"
+      },
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "引用冲击资本化进固定要素的理论，实证发现转移支付显著资本化进地租"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "implicit",
+        "evidence": "发现补贴引发周边控制区经济活动向受援区再配置，质疑政策净福利效应"
+      }
+    ],
+    "methods": [
+      "rdd"
+    ]
+  },
+  "C-008": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "系统梳理地方导向政策的理论依据，以集聚经济与产业本地化为核心效率理由"
+      },
+      {
+        "term": "空间错配",
+        "basis": "explicit",
+        "evidence": "专节评述居住地与就业机会地理脱节引发的空间错配假说及实证证据"
+      },
+      {
+        "term": "网络外部性",
+        "basis": "explicit",
+        "evidence": "专节讨论城市劳动力市场中的网络效应作为地方干预的理论基础"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-009": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "发现制造业收益在补贴结束后持续自我强化，验证制造业集聚经济与大推动效应"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "区分地方直接收益与跨区间接效应，发现TVA集聚收益被其他地区制造业流失抵消"
+      },
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "考察大坝、公路与防洪系统等大规模基础设施投资对长期区域发展的拉动"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "iv"
+    ]
+  },
+  "C-010": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "构建两城市空间均衡与福利经济学模型，分析地方政策在全国层面的净福利"
+      },
+      {
+        "term": "税收归宿",
+        "basis": "explicit",
+        "evidence": "揭示补贴收益在工人与房东间的归宿由住房供给弹性与工人区位黏性共同决定"
+      },
+      {
+        "term": "住房供给弹性",
+        "basis": "explicit",
+        "evidence": "明确指出住房供给弹性决定地价涨幅，进而决定地方补贴是否被房东捕获"
+      }
+    ],
+    "methods": [
+      "theory_model",
+      "review_bib"
+    ]
+  },
+  "C-011": {
+    "theories": [
+      {
+        "term": "农业区位论",
+        "basis": "explicit",
+        "evidence": "回溯冯·杜能农业土地利用模型与Alonso区位研究传统对区域规划的影响"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "explicit",
+        "evidence": "从制度主义与政治经济视角梳理区域规划权力下放与政策议题的时代演变"
+      },
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "讨论地方分权与参与式规划如何取代首都专家自上而下设定增长极的旧模式"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-012": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "评述集聚经济、地方化经济与大市场如何使核心区从区域一体化中获益"
+      },
+      {
+        "term": "累积因果",
+        "basis": "explicit",
+        "evidence": "引用累积因果与劣势累积效应，论证落后地区一体化进程中凝聚政策的必要性"
+      },
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "将内生增长理论与创新环境理论纳入“新”区域经济学的未来研究议程"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-013": {
+    "theories": [
+      {
+        "term": "累积因果",
+        "basis": "explicit",
+        "evidence": "系统阐述Myrdal与Kaldor累积因果理论如何解释发展中国家区域差距扩大"
+      },
+      {
+        "term": "中心—外围",
+        "basis": "explicit",
+        "evidence": "引入Friedmann核心—边缘模型剖析空间二元结构形成及其对迁移与投资的影响"
+      },
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "评述Perroux与Boudeville增长极与增长中心理论的政策工具与局限"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-014": {
+    "theories": [
+      {
+        "term": "激励扭曲",
+        "basis": "implicit",
+        "evidence": "揭示机会区资本利得税激励偏向高税前回报项目，诱导投资流向非最贫困区"
+      },
+      {
+        "term": "财政联邦主义",
+        "basis": "implicit",
+        "evidence": "对比联邦集中竞争分配（NMTC）与州长分散指定（OZ）两类治理模式的瞄准差异"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-015": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "梳理机会区政策的理论依据，以集聚外部性与非工作外部性为核心机制"
+      },
+      {
+        "term": "多重均衡",
+        "basis": "explicit",
+        "evidence": "探讨通过资本利得税优惠引导私人投资将困难地区从坏均衡推向好均衡的可能"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-016": {
+    "theories": [
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "分析所得税假期如何提高落后县区税后利润并诱导新工业企业选址进入"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "实证检验优惠税收政策对邻近县区是否产生空间溢出效应及结束后持续性"
+      }
+    ],
+    "methods": [
+      "rdd"
+    ]
+  },
+  "C-017": {
+    "theories": [
+      {
+        "term": "税收归宿",
+        "basis": "explicit",
+        "evidence": "基于工资税转嫁理论，检验劳动供需弹性如何决定税负在工资与就业间的分摊"
+      },
+      {
+        "term": "工资刚性",
+        "basis": "explicit",
+        "evidence": "讨论挪威制度下工资向下刚性导致工资税上升难以完全转嫁、进而引发就业减少"
+      },
+      {
+        "term": "劳动供给弹性",
+        "basis": "explicit",
+        "evidence": "理论指出劳动供给弹性与需求弹性共同决定工资税对区域就业的冲击幅度"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-018": {
+    "theories": [
+      {
+        "term": "财政外部性",
+        "basis": "explicit",
+        "evidence": "实证检验地方减税吸引邻近辖区企业流入所形成的“以邻为壑”财政外部性"
+      },
+      {
+        "term": "公共品",
+        "basis": "explicit",
+        "evidence": "考察地方公共品（PIGS）资本存量通过生产率与舒适度渠道对新企业创办的拉动"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "构建地方公共部门与企业选址模型，分析营业税与公共品供给对企业进入的影响"
+      }
+    ],
+    "methods": [
+      "iv",
+      "spatial_econ"
+    ]
+  },
+  "C-019": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "引用Roback与Moretti地方劳动力市场均衡框架，分析名义工资与房租调整"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "检验高生产率新企业进入是否带来集聚溢出，发现短期内现有企业TFP无显著提升"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "评估中央税收豁免与投资补贴对新企业进入及在位企业扩产的激励效应"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-020": {
+    "theories": [
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "检验底特律NEZ财产税豁免带来的年度税收节省是否被资本化进住宅销售价格"
+      },
+      {
+        "term": "享乐价格理论",
+        "basis": "explicit",
+        "evidence": "以Rosen享乐价格理论为框架，将政策税收优惠作为住宅特征估计隐含价格溢价"
+      },
+      {
+        "term": "税收归宿",
+        "basis": "implicit",
+        "evidence": "分析购房者是否通过更高房价为税收豁免买单，揭示政策红利的实际归宿"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-021": {
+    "theories": [
+      {
+        "term": "劳动供给弹性",
+        "basis": "explicit",
+        "evidence": "指出街区地理可达性决定地方劳动供给弹性，进而决定税收优惠能否创造就业"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "强调通勤困难导致隔离街区难以吸引外部劳动力与企业进入"
+      },
+      {
+        "term": "空间错配",
+        "basis": "implicit",
+        "evidence": "揭示空间隔离街区因地理阻隔使企业区政策难以同步化解高失业与低企业密度"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-022": {
+    "theories": [
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "突破均值评估，检验联邦赋权区税收激励对区内家庭收入完整分布及贫困率的影响"
+      },
+      {
+        "term": "迁移决策",
+        "basis": "explicit",
+        "evidence": "讨论政策可能引致家庭迁入或迁出，从而改变目标地区观测到的收入分布结构"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-023": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "拓展Rosen-Roback空间均衡与离散选择模型，区分居住地与工作地调整"
+      },
+      {
+        "term": "税收归宿",
+        "basis": "explicit",
+        "evidence": "评估EZ工资抵免在本地工人、通勤者与土地所有者间的归宿与租金反应"
+      },
+      {
+        "term": "无谓损失",
+        "basis": "explicit",
+        "evidence": "借鉴Chetty简约式弹性方法估算赋权区计划的效率成本与无谓损失"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-024": {
+    "theories": [
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "标题与导读明确评估ZFU地方税收豁免对邻近区域企业的挤出与迁移效应。"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "导读指出以地方税收豁免降低企业税负，从而直接影响企业区位选择。"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "导读明确检验对周边环形地带的负向空间外部性及长期正外部性。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "C-025": {
+    "theories": [
+      {
+        "term": "垄断竞争",
+        "basis": "explicit",
+        "evidence": "导读指出定量空间模型中的企业遵循Krugman(1980)式垄断竞争设定。"
+      },
+      {
+        "term": "贸易成本",
+        "basis": "explicit",
+        "evidence": "导读指出以Allen & Arkolakis含贸易与迁移成本的定量空间模型为基础。"
+      },
+      {
+        "term": "迁移成本",
+        "basis": "explicit",
+        "evidence": "导读指出定量空间模型包含工人内生选址决策与跨区迁移成本。"
+      }
+    ],
+    "methods": [
+      "did",
+      "qsm"
+    ]
+  },
+  "C-026": {
+    "theories": [
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "标题与导读明确指出集聚经济是支持中国经济特区政策并提升生产率的核心理由。"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "导读讨论企业跨区迁移套利政策优惠及新企业进入选址的净进入效应。"
+      }
+    ],
+    "methods": [
+      "did",
+      "rdd"
+    ]
+  },
+  "C-027": {
+    "theories": [
+      {
+        "term": "新经济地理学",
+        "basis": "explicit",
+        "evidence": "导读明确采用Krugman等人的新经济地理学（NEG）理论作为分析基础。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "导读强调SEZ投资流入吸引后续投资者并触发经济集聚过程。"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "导读明确引用Weber(1929)的产业区位与运输成本理论解释选址。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-028": {
+    "theories": [
+      {
+        "term": "空间均衡",
+        "basis": "explicit",
+        "evidence": "导读明确以Greenstone等与Redding的多区位空间均衡模型为分析框架。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "导读机制指出集聚外部性与本地生产率溢出提升城市TFP。"
+      },
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "导读机制指出企业流入推高本地地价与工资，形成拥挤成本抵消初始利润。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-029": {
+    "theories": [
+      {
+        "term": "公共选择",
+        "basis": "explicit",
+        "evidence": "导读明确采用Buchanan & Tullock等人的公共选择理论分析特区失败。"
+      },
+      {
+        "term": "激励扭曲",
+        "basis": "explicit",
+        "evidence": "摘要与导读提出“稳健政治经济学”中的激励扭曲解释非洲SEZ失灵。"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "C-030": {
+    "theories": [
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "导读机制指出路径依赖使经济特区成为新自由主义与既有监管的混合空间。"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "考察发展型国家既有制度与空间监管框架在新自由主义自由化下的重构。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-031": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "implicit",
+        "evidence": "评估欧盟凝聚政策转移支付对落后区域增长及区域同质化的促进效果。"
+      },
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "导读机制指出转移支付通过公共投资积累增加公共资本存量影响区域经济。"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "导读机制指出转移支付带动的公共投资可能挤出部分私人投资。"
+      }
+    ],
+    "methods": [
+      "rdd",
+      "iv"
+    ]
+  },
+  "C-032": {
+    "theories": [
+      {
+        "term": "边界效应",
+        "basis": "explicit",
+        "evidence": "标题与导读核心从供给侧测度欧洲跨境地区的边界效应及其制约。"
+      },
+      {
+        "term": "比较优势",
+        "basis": "implicit",
+        "evidence": "导读区分边界造成的本地资源利用低效率与资源禀赋不足两类供给限制。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-033": {
+    "theories": [
+      {
+        "term": "资源错配",
+        "basis": "explicit",
+        "evidence": "关键词与导读明确基于Hsieh & Klenow资源错配与总量TFP理论。"
+      },
+      {
+        "term": "财政联邦主义",
+        "basis": "explicit",
+        "evidence": "导读明确引用Qian & Weingast等财政联邦主义与分权理论分析集权改革。"
+      },
+      {
+        "term": "市场分割",
+        "basis": "explicit",
+        "evidence": "导读明确引用Young(2000)关于分权导致市场分割的理论论述。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "C-034": {
+    "theories": [
+      {
+        "term": "财政外部性",
+        "basis": "explicit",
+        "evidence": "导读引用Wilson等税收竞争理论，市政通过降税吸引家庭与企业扩大人口。"
+      },
+      {
+        "term": "委托代理",
+        "basis": "explicit",
+        "evidence": "关键词含Political agency，导读引用政治代理与问责理论分析官员策略行为。"
+      },
+      {
+        "term": "住房供给弹性",
+        "basis": "implicit",
+        "evidence": "导读指出市政当局通过放宽建筑许可与规划管制刺激住宅供给以吸引居民。"
+      }
+    ],
+    "methods": [
+      "rdd",
+      "reduced_form"
+    ]
+  },
+  "C-035": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "标题与导读明确以演化经济地理学关联性理论分析区域技术多样化进入。"
+      },
+      {
+        "term": "创业发现",
+        "basis": "explicit",
+        "evidence": "标题与导读核心围绕欧盟智能专业化（Smart Specialization）政策框架展开。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-036": {
+    "theories": [
+      {
+        "term": "吸收能力",
+        "basis": "explicit",
+        "evidence": "导读明确以演化经济地理学吸收能力为核心，分析其利用外部知识的作用。"
+      },
+      {
+        "term": "价值链治理",
+        "basis": "explicit",
+        "evidence": "导读明确结合国际商务中的全球价值链（GVC）与FDI理论。"
+      },
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "导读明确提及演化经济地理学中的相关性原则。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-037": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "关键词含Convergence，核心检验公共研发资助是否加剧区域差距或趋于收敛。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "导读机制指出区域人力资本水平高吸引研究团队并获得更多公共研发资助。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "引言指出大城市通过共享、匹配与学习机制强化人才与创新活动空间集聚。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-038": {
+    "theories": [
+      {
+        "term": "系统失灵",
+        "basis": "explicit",
+        "evidence": "导读明确以组织、制度与网络层面的系统失灵理论作为创新政策干预依据。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "导读机制指出老工业区锁定（lock-in）与狭窄技术轨迹构成创新障碍。"
+      }
+    ],
+    "methods": [
+      "theory_model"
+    ]
+  },
+  "C-039": {
+    "theories": [
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "导读明确基于Romer与Jones的半内生R&D增长模型刻画创新政策影响。"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "导读明确参照Coe & Helpman构建区域间R&D技术溢出机制。"
+      },
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "导读明确将基础研究资金形成的公共资本作为生产函数要素提升生产率。"
+      }
+    ],
+    "methods": [
+      "qsm",
+      "reduced_form"
+    ]
+  },
+  "C-040": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "导读明确以创新正外部性与知识溢出导致研发不足作为政府干预的理论依据。"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "导读机制讨论政府公共研发资助对私人研发投入的挤出或挤入效应。"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "导读核心评估人力资本供给政策对促进技术创新的有效性。"
+      }
+    ],
+    "methods": [
+      "review_bib"
+    ]
+  },
+  "C-041": {
+    "theories": [
+      {
+        "term": "金融摩擦",
+        "basis": "explicit",
+        "evidence": "导读明确基于金融摩擦与融资约束理论解释早期研发资助的因果效应。"
+      },
+      {
+        "term": "信息不对称",
+        "basis": "explicit",
+        "evidence": "导读机制指出资助支持概念验证，降低技术不确定性并缓解信息不对称。"
+      }
+    ],
+    "methods": [
+      "rdd"
+    ]
+  },
+  "C-042": {
+    "theories": [
+      {
+        "term": "关联性",
+        "basis": "explicit",
+        "evidence": "导读明确采用演化经济地理学相关性原则及技术-市场跨相关性概念。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "导读明确讨论路径依赖/地方依赖机制与绿色转型中的路径创造过程。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "C-045": {
+    "theories": [
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "导读基于Griliches研发知识存量框架，考察研发投入对TFP与技术外部性影响。"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "标题与导读核心检验国防研发跨越国界的国际溢出效应。"
+      },
+      {
+        "term": "挤出效应",
+        "basis": "explicit",
+        "evidence": "导读核心问题检验政府国防研发支出是挤出还是挤入私人研发。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "D-001": {
+    "theories": [
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "导读明确围绕州际公路最优资本存量与基础设施成本函数展开分析。"
+      },
+      {
+        "term": "资本成本",
+        "basis": "explicit",
+        "evidence": "导读机制指出公路用户成本中车道英里资本成本占主导地位。"
+      },
+      {
+        "term": "机会成本",
+        "basis": "explicit",
+        "evidence": "导读机制明确将路面质量的机会成本纳入州际公路稳态用户成本。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "D-002": {
+    "theories": [
+      {
+        "term": "市场可达性",
+        "basis": "explicit",
+        "evidence": "导读机制指出黄金四边形公路改善降低运输成本、扩大市场可达性并拉动贷款。"
+      },
+      {
+        "term": "金融摩擦",
+        "basis": "implicit",
+        "evidence": "导读基于Rajan & Zingales金融依赖度与地区金融发展水平分析银行信贷响应。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "D-003": {
+    "theories": [
+      {
+        "term": "市场可达性",
+        "basis": "explicit",
+        "evidence": "导读明确以网络中心性/市场准入（market access）指数衡量铁路撤资影响。"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "explicit",
+        "evidence": "导读明确结合路径依赖理论解释铁路撤资后人口空间分布的持久性。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "导读明确结合集聚经济理论分析可达性变化下的人口再分布与持久性。"
+      }
+    ],
+    "methods": [
+      "iv",
+      "reduced_form"
+    ]
+  },
+  "D-004": {
+    "theories": [
+      {
+        "term": "市场可达性",
+        "basis": "explicit",
+        "evidence": "导读明确基于重力模型框架构建并测度欧盟公路潜力可达性指标。"
+      },
+      {
+        "term": "边界效应",
+        "basis": "explicit",
+        "evidence": "导读机制通过比较同一网格国家侧与国际侧可达性差异识别边境效应。"
+      }
+    ],
+    "methods": [
+      "spatial_econ"
+    ]
+  },
+  "D-005": {
+    "theories": [
+      {
+        "term": "产权",
+        "basis": "explicit",
+        "evidence": "导读基于新制度主义方法，指出住房供应受产权与公共政策两套规则调节。"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "标题与导读核心解释城市加密项目间的家庭收入分布差异与分层。"
+      },
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "研究紧凑城市政策下城市加密与区位中心性对住房供应结构的影响。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "D-006": {
+    "theories": [
+      {
+        "term": "价格上限",
+        "basis": "explicit",
+        "evidence": "导读明确构建比较静态模型分析第二代租金管制（价格上限）的因果效应。"
+      },
+      {
+        "term": "市场分割",
+        "basis": "explicit",
+        "evidence": "标题与导读明确分析部分租金管制导致的受控部门与自由市场分割。"
+      },
+      {
+        "term": "资源错配",
+        "basis": "explicit",
+        "evidence": "标题与导读明确推导并实证检验租金管制引发的家庭—住房错配。"
+      }
+    ],
+    "methods": [
+      "did",
+      "rdd"
+    ]
+  },
+  "D-007": {
+    "theories": [
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "导读明确研究街道交通密度下降减少拥堵、噪声与污染等负外部性。"
+      },
+      {
+        "term": "享乐价格理论",
+        "basis": "explicit",
+        "evidence": "关键词含Hedonic approach，导读明确以特征价格法估计交通外部性估值。"
+      },
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "导读核心问题测度交通密度下降与居民支付意愿被资本化进房价的程度。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  },
+  "D-008": {
+    "theories": [
+      {
+        "term": "享乐价格理论",
+        "basis": "explicit",
+        "evidence": "导读明确以Rosen(1974)特征价格模型作为房价与区位属性关系的理论基础。"
+      },
+      {
+        "term": "外部性",
+        "basis": "explicit",
+        "evidence": "导读机制明确区分购物便利性与噪音、交通拥堵等负外部性渠道。"
+      },
+      {
+        "term": "资本化",
+        "basis": "implicit",
+        "evidence": "实证检验大型零售店进驻带来的正负区位效应在周边房价中的资本化表现。"
+      }
+    ],
+    "methods": [
+      "did"
+    ]
+  },
+  "D-009": {
+    "theories": [
+      {
+        "term": "土地供给弹性",
+        "basis": "explicit",
+        "evidence": "摘要与导读明确以独特区位土地供给无弹性解释大都市区长期房价分化。"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "导读明确分析高房价挤出低收入家庭并驱动跨城及城内收入分布分化。"
+      },
+      {
+        "term": "空间均衡",
+        "basis": "implicit",
+        "evidence": "基于两区位模型说明总需求增长与供给弹性差异决定均衡房价与居民分选。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "D-010": {
+    "theories": [
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "导读明确基于标准城市模型（SUM）分析建筑高度与中心地租、通勤成本权衡。"
+      },
+      {
+        "term": "住房供给弹性",
+        "basis": "explicit",
+        "evidence": "关键词含Housing Supply，以供给弹性较高国家为基准测度全球建筑高度差距。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "D-011": {
+    "theories": [
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "导读明确以Alonso-Mills-Muth单中心模型与量化空间模型整合垂直结构。"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "导读机制指出集聚提高中心区空间需求并推动城市向垂直方向扩张。"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "explicit",
+        "evidence": "导读机制指出交通创新降低通勤成本使建筑高度梯度变平并影响中心高度。"
+      }
+    ],
+    "methods": [
+      "theory_model",
+      "qsm"
+    ]
+  },
+  "D-012": {
+    "theories": [
+      {
+        "term": "竞租理论",
+        "basis": "explicit",
+        "evidence": "导读明确沿袭杜能与Alonso-Mills-Muth水平竞租框架推导高度与地价映射。"
+      },
+      {
+        "term": "地价梯度",
+        "basis": "explicit",
+        "evidence": "导读以高层建筑高度作为代理变量推断城市历史地价梯度与距离衰减率。"
+      }
+    ],
+    "methods": [
+      "review_bib",
+      "reduced_form"
+    ]
+  },
+  "D-013": {
+    "theories": [
+      {
+        "term": "单中心模型",
+        "basis": "explicit",
+        "evidence": "导读明确基于Alonso-Muth-Mills标准城市均衡模型分析芝加哥垂直结构。"
+      },
+      {
+        "term": "替代弹性",
+        "basis": "explicit",
+        "evidence": "摘要与导读核心基于CES生产函数估计建筑生产中土地与资本的替代弹性。"
+      }
+    ],
+    "methods": [
+      "reduced_form"
+    ]
+  },
+  "D-014": {
+    "theories": [
+      {
+        "term": "产权",
+        "basis": "explicit",
+        "evidence": "导读核心对比私人与公共土地所有权下战略纵火清除贫民窟的激励差异。"
+      },
+      {
+        "term": "机会成本",
+        "basis": "implicit",
+        "evidence": "土地价值上升提高贫民窟占用地块的替代开发收益，加大清除压力。"
+      },
+      {
+        "term": "外部性",
+        "basis": "explicit",
+        "evidence": "导读机制指出公共土地清除具有正外部性与协调问题，削弱清除激励。"
+      }
+    ],
+    "methods": [
+      "did",
+      "reduced_form"
+    ]
+  }
+}

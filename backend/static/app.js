@@ -1025,6 +1025,7 @@ function renderTheoryNet() {
   const d = NET.data;
   $('#net-stats').innerHTML = `
     <b>${d.stats.papers}</b> 篇文献<br>
+    <b>${d.stats.cases || 0}</b> 个政策案例<br>
     <b>${d.stats.terms}</b> 个理论概念<br>
     <b>${d.stats.links}</b> 条共现关系`;
 
@@ -1322,29 +1323,46 @@ function netShowNode(id) {
   const n = NET.data.nodes.find(x => x.id === id);
   if (!n) return;
   const meta = NET.data.paperMeta || {};
+  const caseMeta = NET.data.caseMeta || {};
   const related = NET.data.links
     .filter(l => l.source === id || l.target === id)
-    .map(l => ({ term: l.source === id ? l.target : l.source, weight: l.weight }))
-    .sort((a, b) => b.weight - a.weight)
+    .map(l => ({ term: l.source === id ? l.target : l.source, weight: l.weight, jaccard: l.jaccard || 0 }))
+    .sort((a, b) => (b.weight - a.weight) || (b.jaccard - a.jaccard))
     .slice(0, 12);
   const mods = Object.entries(n.modules).sort((a, b) => b[1] - a[1]);
   const papers = n.papers
     .map(cat => ({ cat, ...(meta[cat] || {}) }))
     .sort((a, b) => String(a.cat).localeCompare(String(b.cat)));
+  const cases = (n.cases || [])
+    .map(cid => caseMeta[cid])
+    .filter(Boolean)
+    .sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  const hasParent = n.parent && NET.data.nodes.some(x => x.id === n.parent);
+  const children = (n.children || []).filter(c => NET.data.nodes.some(x => x.id === c));
+  const isBridge = mods.length >= 3 || (n.entropy || 0) >= 0.65;
 
   $('#net-panel').innerHTML = `
     <h2>${esc(n.term)}</h2>
     ${n.en ? `<p class="net-en">${esc(n.en)}</p>` : ''}
-    ${n.handbook ? `<p class="net-src">HANDBOOK · ${esc(n.handbook)}</p>` : ''}
-    <p class="net-hint">${n.count} 篇文献使用 · 主要来自 ${esc(modOf(n.module).name)}</p>
+    ${n.handbook ? `<p class="net-src">${esc(n.source || 'HANDBOOK')} · ${esc(n.handbook)}</p>` : ''}
+    ${n.definition ? `<p class="net-hint" style="color:var(--ink)">${esc(n.definition)}</p>` : ''}
+    <p class="net-hint">${n.count} 篇文献${cases.length ? ` · ${cases.length} 个政策案例` : ''} · 主要来自 ${esc(modOf(n.module).name)}${isBridge ? ' · 跨模块桥梁概念' : ''}</p>
     <div class="net-dist">${mods.map(([m, c]) =>
       `<span><i style="background:${modOf(m).color}"></i>${esc(modOf(m).name)} ${c}</span>`).join('')}</div>
+    ${(hasParent || children.length) ? `<h3>理论层级</h3><p class="net-chips">
+      ${hasParent ? `<button data-term="${esc(n.parent)}">↑ 上位：${esc(n.parent)}</button>` : ''}
+      ${children.map(c => `<button data-term="${esc(c)}">↓ ${esc(c)}</button>`).join('')}
+    </p>` : ''}
     ${related.length ? `<h3>相关理论</h3><p class="net-chips">${related.map(r =>
       `<button data-term="${esc(r.term)}">${esc(r.term)}<em>${r.weight}</em></button>`).join('')}</p>` : ''}
-    <h3>使用该理论的文献</h3>
+    <h3>使用该理论的文献（${papers.length}）</h3>
     <ul class="net-papers">${papers.map(p =>
       `<li><a href="#/lit/${encodeURIComponent(p.cat)}">${esc(p.title || p.cat)}</a>
-        <span>${esc([p.year, p.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>`;
+        <span>${esc([p.year, p.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>
+    ${cases.length ? `<h3>对应的中国政策案例（${cases.length}）</h3>
+    <ul class="net-papers">${cases.map(c =>
+      `<li><a href="#/case/${encodeURIComponent(c.id)}">${esc(c.id)} ${esc(c.title)}</a>
+        <span>${esc([modOf(c.m).name, c.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>` : ''}`;
 
   $$('#net-panel [data-term]').forEach(b => b.addEventListener('click', () => {
     NET.selected = b.dataset.term;
@@ -1378,25 +1396,38 @@ function netShowPaper(id) {
   const p = NET.data.papers.find(x => x.id === id);
   if (!p) return;
   const byId = new Map(NET.data.papers.map(x => [x.id, x]));
+  const methodsMap = NET.data.methodsMap || {};
   const minW = NET.weak ? 1 : 2;
   const rel = NET.data.paperLinks
     .filter(l => (l.source === id || l.target === id) && l.weight >= minW)
-    .map(l => ({ id: l.source === id ? l.target : l.source, weight: l.weight, shared: l.shared || [] }))
-    .sort((a, b) => b.weight - a.weight);
+    .map(l => ({
+      id: l.source === id ? l.target : l.source,
+      weight: l.weight,
+      idfScore: l.idfScore || l.weight,
+      shared: l.shared || [],
+    }))
+    .sort((a, b) => (b.idfScore - a.idfScore) || (b.weight - a.weight));
+  const evMap = p.evidence || {};
+  const methodLabels = (p.methods || []).map(m => methodsMap[m] || m);
 
   $('#net-panel').innerHTML = `
     <h2>${esc(p.id)}</h2>
     <p class="net-paper-title">${esc(p.title)}</p>
     ${p.cn ? `<p class="net-paper-cn">${esc(p.cn)}</p>` : ''}
     <p class="net-hint">${esc([p.year, p.sub, modOf(p.m).name].filter(Boolean).join(' · '))}</p>
-    <h3>理论关键词</h3>
+    ${methodLabels.length ? `<h3>研究与实证方法</h3><p class="net-hint">${esc(methodLabels.join(' · '))}</p>` : ''}
+    <h3>理论关键词与原文依据</h3>
     <p class="net-chips">${(p.theories || []).map(t =>
       `<button data-term="${esc(t)}">${esc(t)}</button>`).join('')}</p>
-    <h3>相关文献（${rel.length}）</h3>
+    ${(p.theories || []).length ? `<ul class="net-papers">${p.theories.map(t => {
+      const ev = evMap[t];
+      return ev && ev.evidence ? `<li><b>${esc(t)}</b> <span>[${ev.basis === 'explicit' ? '原文直提' : '机制对应'}] ${esc(ev.evidence)}</span></li>` : '';
+    }).join('')}</ul>` : ''}
+    <h3>相关文献（${rel.length}，按 IDF 精准度排序）</h3>
     <ul class="net-papers">${rel.slice(0, 20).map(r => {
       const o = byId.get(r.id) || {};
       return `<li><button class="net-paper-link" data-paper="${esc(r.id)}">${esc(r.id)} ${esc(o.title || '')}</button>
-        <span>共享 ${r.weight} 个理论：${esc(r.shared.join('、'))}</span></li>`;
+        <span>共享 ${r.weight} 个理论（IDF ${r.idfScore}）：${esc(r.shared.join('、'))}</span></li>`;
     }).join('') || '<li class="net-hint">没有符合条件的关联文献。</li>'}</ul>
     <p class="net-open"><a href="#/lit/${encodeURIComponent(p.id)}">打开这篇的导读 →</a></p>`;
 

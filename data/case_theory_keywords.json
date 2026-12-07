@@ -1,0 +1,758 @@
+{
+  "CASE-001": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "检验蒙古与内蒙古σ-收敛与β-收敛，发现两地人均收入未呈现显著趋同趋势"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "explicit",
+        "evidence": "引入空间权重矩阵与边境虚拟变量回归，检验相邻地区间的直接空间溢出效应"
+      },
+      {
+        "term": "边界效应",
+        "basis": "implicit",
+        "evidence": "中蒙国界与政治经济制度差异阻隔资源禀赋相近的两地实现经济趋同"
+      }
+    ]
+  },
+  "CASE-002": {
+    "theories": [
+      {
+        "term": "内生增长",
+        "basis": "explicit",
+        "evidence": "融合内生增长理论剖析创新频率、技术前沿距离与研发对越南省际增长的作用"
+      },
+      {
+        "term": "区域收敛",
+        "basis": "explicit",
+        "evidence": "检验越南63省市收入相对收敛，发现高人力资本地区收敛而低质量地区两极分化"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "以劳动力培训比例衡量的高人力资源质量决定后发地区能否实现增长追赶"
+      }
+    ]
+  },
+  "CASE-003": {
+    "theories": [
+      {
+        "term": "区域收敛",
+        "basis": "implicit",
+        "evidence": "转型期各州人均GRP差距扩至11.6倍，呈现显著区域分化而非均衡收敛"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "地区间人均现金收入与平均工资悬殊，引发人口不合理流动与社会失衡隐患"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "计划经济向市场经济转型及国家调控减弱，放大各地区市场适应能力差异"
+      }
+    ]
+  },
+  "CASE-004": {
+    "theories": [
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "中央主导区域政策旨在复苏衰退地区并培育增长极，以增强区域竞争力"
+      },
+      {
+        "term": "公共品",
+        "basis": "explicit",
+        "evidence": "通过完善落后地区基础设施与扩大公共产品供给，缩小区域社会经济差距"
+      },
+      {
+        "term": "收入分布",
+        "basis": "explicit",
+        "evidence": "地区人均现金收入差3.2倍且贫困率城乡分化显著，高收入区生活成本更高"
+      }
+    ]
+  },
+  "CASE-005": {
+    "theories": [
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "建设瓜达尔港及公路铁路等大型跨境基础设施，突破巴方基建与资金短缺瓶颈"
+      },
+      {
+        "term": "运输成本",
+        "basis": "implicit",
+        "evidence": "经济走廊连通中巴物流与能源通道，降低跨境贸易运输摩擦与成本"
+      },
+      {
+        "term": "集聚经济",
+        "basis": "explicit",
+        "evidence": "借走廊基建完善吸引外资并培育产业集群，推动巴方工业化与规模扩张"
+      }
+    ]
+  },
+  "CASE-006": {
+    "theories": [
+      {
+        "term": "中心—外围",
+        "basis": "implicit",
+        "evidence": "针对长三角核心上海与边缘欠发达皖北六安的发展落差推进结对帮扶"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "implicit",
+        "evidence": "通过沪六对口合作与文旅产业协作，强化核心城市向边缘革命老区的辐射带动"
+      }
+    ]
+  },
+  "CASE-007": {
+    "theories": [
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "设立先进社会经济发展区作为增长点，带动周边并激发远东内生性发展"
+      },
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "俄联邦中央通过外生公共投资与优先产业基建弥补远东市场发育不足"
+      },
+      {
+        "term": "城市舒适性",
+        "basis": "implicit",
+        "evidence": "气候严寒与区位偏远导致远东人口稀少且持续外流，制约资源开发效率"
+      }
+    ]
+  },
+  "CASE-008": {
+    "theories": [
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "联邦设立TVA大规模投资水电大坝、航运与公共设施，推动落后流域开发"
+      },
+      {
+        "term": "空间溢出",
+        "basis": "implicit",
+        "evidence": "跨七州流域综合治理与电力普及产生广泛区域正向外溢并带动工业化"
+      }
+    ]
+  },
+  "CASE-009": {
+    "theories": [
+      {
+        "term": "财政联邦主义",
+        "basis": "implicit",
+        "evidence": "推行权力下放与行政区划重组，调整央地治理分工并增强基层决策参与"
+      },
+      {
+        "term": "庇古税",
+        "basis": "explicit",
+        "evidence": "实施国家气候和碳税政策以内部化环境外部性，推动经济低碳转型"
+      },
+      {
+        "term": "中心—外围",
+        "basis": "implicit",
+        "evidence": "首都阿克拉等“金三角”高度集聚，加剧与北方滞后地区的区域及城乡差距"
+      }
+    ]
+  },
+  "CASE-010": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "德国通过产学研联盟、创新载体与财政基金构建支持中小企业的区域创新体系"
+      },
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "依托尖端集群竞赛与创新区域战略，推动高端技术产业与创新要素空间集聚"
+      }
+    ]
+  },
+  "CASE-011": {
+    "theories": [
+      {
+        "term": "系统失灵",
+        "basis": "explicit",
+        "evidence": "运用基于地点的创新系统失效框架剖析挪威摩城创新系统障碍与政策干预"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "借个体与集体的变化能动性及软管理重塑地方治理，推动区域创新路径演化"
+      }
+    ]
+  },
+  "CASE-012": {
+    "theories": [
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "将宽带确立为国家战略性公共基础设施，通过政府引导加速信息网络投资"
+      },
+      {
+        "term": "网络外部性",
+        "basis": "implicit",
+        "evidence": "宽带覆盖与用户普及率跃升放大信息网络价值，赋能ICT与各行业数字化"
+      },
+      {
+        "term": "技术扩散",
+        "basis": "implicit",
+        "evidence": "信息基础设施完善促进信息技术向教育、医疗与农业等传统部门广泛渗透"
+      }
+    ]
+  },
+  "CASE-013": {
+    "theories": [
+      {
+        "term": "马歇尔外部性",
+        "basis": "explicit",
+        "evidence": "援引马歇尔集群理论，实证集群规模与劳动密度对发明家生产率的正向效应"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "柯达消亡缩减集群规模，削弱非柯达发明家间技术交流导致生产率显著下滑"
+      },
+      {
+        "term": "创造性破坏",
+        "basis": "implicit",
+        "evidence": "数码革命淘汰传统胶片巨头柯达，引发整个罗切斯特高科技集群衰落重构"
+      }
+    ]
+  },
+  "CASE-014": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "法国竞争力集群聚合企业与科研机构，构建以联合研发为核心的创新生态系统"
+      },
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "通过认证54个区域产业集群发挥主体间协同创新与产业空间集聚规模效应"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "成熟期集群出现扩张放缓与内向锁定，需借欧洲跨区域合作拓展演化边界"
+      }
+    ]
+  },
+  "CASE-015": {
+    "theories": [
+      {
+        "term": "迁移决策",
+        "basis": "implicit",
+        "evidence": "城乡推拉因素驱动农村人口大量涌入拉各斯，引发城市人口过快膨胀"
+      },
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "人口车辆密集叠加道路不足，造成严重交通拥堵及空气水土垃圾污染"
+      },
+      {
+        "term": "住房供给弹性",
+        "basis": "implicit",
+        "evidence": "规划滞后与供给不足引发严重住房短缺，催生大量贫民窟与非正式定居点"
+      }
+    ]
+  },
+  "CASE-016": {
+    "theories": [
+      {
+        "term": "财政联邦主义",
+        "basis": "explicit",
+        "evidence": "依宪推行地方政府分权与权力下放，但地方财政与基础设施供给能力仍不足"
+      },
+      {
+        "term": "结构转型",
+        "basis": "implicit",
+        "evidence": "大量劳动力滞留低生产率农业且部门升级缓慢，制约城市经济多元化发展"
+      },
+      {
+        "term": "人力资本",
+        "basis": "implicit",
+        "evidence": "劳动力市场技能供需失衡与青年高失业率导致人力资源未充分转化为产出"
+      }
+    ]
+  },
+  "CASE-017": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "explicit",
+        "evidence": "剖析俄罗斯城市地域分布格局及城内新老区功能分化与空间不均衡特征"
+      },
+      {
+        "term": "路径依赖",
+        "basis": "implicit",
+        "evidence": "苏联计划经济遗留的“单功能城市”结构锁定单一产业，限制城市多元转型"
+      },
+      {
+        "term": "空间错配",
+        "basis": "implicit",
+        "evidence": "城市新区设施完备却远离就业区，老区通勤短但设施陈旧，凸显职住失衡"
+      }
+    ]
+  },
+  "CASE-018": {
+    "theories": [
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "河内BRT促使私人车辆通勤者转向公交，显著缓解高峰道路拥堵与空气污染"
+      },
+      {
+        "term": "通勤成本",
+        "basis": "implicit",
+        "evidence": "BRT优化路线与首末公里可达性，有效提升高校通勤者出行时间效率"
+      }
+    ]
+  },
+  "CASE-019": {
+    "theories": [
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "车辆激增与基建滞后引发金边严重交通拥堵、空气恶化及城市内涝负外部性"
+      },
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "推进智能交通系统与海绵城市绿色基础设施建设，补齐快速城市化硬件短板"
+      }
+    ]
+  },
+  "CASE-020": {
+    "theories": [
+      {
+        "term": "拥堵外部性",
+        "basis": "explicit",
+        "evidence": "快速城市化导致交通拥堵与排放加剧，通过快速公交与智能信号缓解拥堵"
+      },
+      {
+        "term": "庇古税",
+        "basis": "explicit",
+        "evidence": "提出实施拥堵收费等价格手段以内部化道路拥堵成本并引导绿色出行"
+      },
+      {
+        "term": "公共品",
+        "basis": "implicit",
+        "evidence": "推进供水供电、贫民窟改造与医疗卫生等公共服务投资，应对人口激增压力"
+      }
+    ]
+  },
+  "CASE-021": {
+    "theories": [
+      {
+        "term": "外部性",
+        "basis": "implicit",
+        "evidence": "全球气候变化引发海平面上升与海洋酸化负外部性，威胁岛国生存与发展"
+      },
+      {
+        "term": "公共品",
+        "basis": "implicit",
+        "evidence": "统筹沿海防护、水安全与灾害管理等气候适应型公共服务供给与气候融资"
+      }
+    ]
+  },
+  "CASE-022": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "借KENTGES空间规划与土地管理引导快速城市化下的城市空间有序转型"
+      },
+      {
+        "term": "公共品",
+        "basis": "implicit",
+        "evidence": "统筹交通基建、保障住房与气候适应供给，并通过公私合作分担财政压力"
+      }
+    ]
+  },
+  "CASE-023": {
+    "theories": [
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "提出“榴莲模型”揭示越南河内、胡志明等增长极孤立发展的空间困境"
+      },
+      {
+        "term": "运输成本",
+        "basis": "implicit",
+        "evidence": "缺乏高效铁路与干线联通致增长极间时空成本高昂，制约区域协同发展"
+      },
+      {
+        "term": "城市体系",
+        "basis": "implicit",
+        "evidence": "对比中国高铁网串联多层级增长极与卫星城的经验，强调城市体系互联互通"
+      }
+    ]
+  },
+  "CASE-024": {
+    "theories": [
+      {
+        "term": "城市空间结构",
+        "basis": "implicit",
+        "evidence": "人口激增驱动拉合尔、费萨拉巴德等大城市向外蔓延并引发通勤与环境问题"
+      },
+      {
+        "term": "土地供给弹性",
+        "basis": "implicit",
+        "evidence": "城市扩张伴随土地住房昂贵与短缺，需通过总体规划优化土地利用供给"
+      }
+    ]
+  },
+  "CASE-025": {
+    "theories": [
+      {
+        "term": "网络外部性",
+        "basis": "implicit",
+        "evidence": "依托ICT、物联网与开放数据平台提升城市服务整合效率与智慧治理协同价值"
+      },
+      {
+        "term": "公共品",
+        "basis": "implicit",
+        "evidence": "借助数字化突破资源约束，优化交通、能源与应急等城市基本公共服务供给"
+      }
+    ]
+  },
+  "CASE-026": {
+    "theories": [
+      {
+        "term": "外部性",
+        "basis": "implicit",
+        "evidence": "针对城市化引发的碳排放与污染负外部性，推行约束与激励并重的低碳试点"
+      },
+      {
+        "term": "结构转型",
+        "basis": "implicit",
+        "evidence": "借低碳城市试点培育绿色低碳产业，推动城市产业结构与消费模式升级转型"
+      }
+    ]
+  },
+  "CASE-027": {
+    "theories": [
+      {
+        "term": "产权",
+        "basis": "implicit",
+        "evidence": "土地分配腐败与强拆非正式定居点暴露产权保护缺失，加剧城市住房危机"
+      },
+      {
+        "term": "资源错配",
+        "basis": "implicit",
+        "evidence": "裙带关系与滞后分区规则扭曲土地分配，导致城市空间浪费与利用效率低下"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "修订城乡规划法并引入参与式规划与问责制，革除殖民遗留土地管理体制"
+      }
+    ]
+  },
+  "CASE-028": {
+    "theories": [
+      {
+        "term": "资源错配",
+        "basis": "implicit",
+        "evidence": "工业用地过度扩张致园区占用率仅57.4%且大量闲置，造成严重土地低效配置"
+      },
+      {
+        "term": "结构转型",
+        "basis": "implicit",
+        "evidence": "城市化驱动大量农地与水田转为非农建设用地，重塑城乡产业与农民生计"
+      }
+    ]
+  },
+  "CASE-029": {
+    "theories": [
+      {
+        "term": "结构转型",
+        "basis": "implicit",
+        "evidence": "借工业园区政策推动依赖油气的单一经济体向制造业与高科技多元化转型"
+      },
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "机制分析表明园区基础设施投资是拉动GDP增长、吸引FDI与创新的主渠道"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "园区优惠与硬件改善使FDI增40%、就业增15%，有效吸引企业入驻欠发达区"
+      }
+    ]
+  },
+  "CASE-030": {
+    "theories": [
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "以多年免税抵免和产权用工监管特权降低运营成本，吸引13类产业入驻特区"
+      },
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "政府向10个边境省投入道路与口岸设施资金，夯实跨境物流与产业硬件基础"
+      },
+      {
+        "term": "边界效应",
+        "basis": "implicit",
+        "evidence": "依托陆路边境通道设立经济特区，力图将边疆区位转化为国际贸易增长节点"
+      }
+    ]
+  },
+  "CASE-031": {
+    "theories": [
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "通过差异化所得税减免等国家援助引导外资与企业向波兰落后老工业区落户"
+      },
+      {
+        "term": "区域收敛",
+        "basis": "implicit",
+        "evidence": "重点扶持人均GDP低于欧盟均值75%的贫困地区，矫正转型期投资分布失衡"
+      }
+    ]
+  },
+  "CASE-032": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "explicit",
+        "evidence": "依托苏联等科学城集聚高校、科研院所与龙头企业，构建产学研融合创新网络"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "在科学城空间集聚科研团队与高企，通过紧密协同互动催生原始技术创新"
+      }
+    ]
+  },
+  "CASE-033": {
+    "theories": [
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "深圳系统实施251条普适与专一型科技人才政策，大规模集聚高素质人力资本"
+      },
+      {
+        "term": "内生增长",
+        "basis": "implicit",
+        "evidence": "以科技人才为第一战略资源加大研发投入，驱动特区持续创新与高速增长"
+      }
+    ]
+  },
+  "CASE-034": {
+    "theories": [
+      {
+        "term": "公共资本",
+        "basis": "explicit",
+        "evidence": "多多马首期因基建滞后迁都受阻，二期靠大规模交通与市政投资方得以落成"
+      },
+      {
+        "term": "拥堵外部性",
+        "basis": "implicit",
+        "evidence": "迁都旨在疏解原经济中心达累斯萨拉姆的城市病与行政资源过度集中问题"
+      },
+      {
+        "term": "迁移成本",
+        "basis": "implicit",
+        "evidence": "公职人员因旧都条件优越且缺乏搬迁激励而不愿迁移，显著拖延迁都进程"
+      }
+    ]
+  },
+  "CASE-035": {
+    "theories": [
+      {
+        "term": "财政联邦主义",
+        "basis": "explicit",
+        "evidence": "缅甸缺乏财政联邦制，14个地方政府预算占比仅8%，区域发展高度受中央支配"
+      },
+      {
+        "term": "公共选择",
+        "basis": "implicit",
+        "evidence": "军政府未经民意程序基于政治军事安全考量强推迁都，偏离经济效率原则"
+      },
+      {
+        "term": "资源错配",
+        "basis": "implicit",
+        "evidence": "耗资近半GDP在山区新建低密度冷清首都，难以吸引居民并挤占民生投入"
+      }
+    ]
+  },
+  "CASE-036": {
+    "theories": [
+      {
+        "term": "信息不对称",
+        "basis": "explicit",
+        "evidence": "初创企业与投资者间缺乏可信质量信号，产生“柠檬溢价”推高外部融资成本"
+      },
+      {
+        "term": "资本成本",
+        "basis": "explicit",
+        "evidence": "州政府通过研发贷款与公共补贴分担风险，直接降低初创创新项目资本成本"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "研发知识产出具公共品成分与正溢出效应，社会回报高于私人回报构成补贴依据"
+      }
+    ]
+  },
+  "CASE-037": {
+    "theories": [
+      {
+        "term": "资本化",
+        "basis": "explicit",
+        "evidence": "聚焦底特律贫困社区住宅房产税豁免（NEZH）是否及如何资本化为房产价值"
+      },
+      {
+        "term": "税收归宿",
+        "basis": "implicit",
+        "evidence": "定向减免改造自用住宅财产税以降低居民生存成本，分析减税红利实际归宿"
+      },
+      {
+        "term": "发展陷阱",
+        "basis": "implicit",
+        "evidence": "汽车工业衰退令底特律陷入人口外流、失业激增与财政紧张的铁锈带困境"
+      }
+    ]
+  },
+  "CASE-038": {
+    "theories": [
+      {
+        "term": "财政外部性",
+        "basis": "explicit",
+        "evidence": "地方营业税变动对邻近辖区新企业设立产生显著“以邻为壑”的财政外部性"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "explicit",
+        "evidence": "实证分析德国地方商业税率与公共支出对新公司设立数量及空间分布的影响"
+      },
+      {
+        "term": "公共品",
+        "basis": "implicit",
+        "evidence": "德国市镇公共产品与服务支出（PIGS）对辖区新企业进入具有显著正向激励"
+      }
+    ]
+  },
+  "CASE-039": {
+    "theories": [
+      {
+        "term": "税收归宿",
+        "basis": "implicit",
+        "evidence": "雇主工资税率由南向北梯度降至0%，通过降低边际用工成本刺激北部落后区就业"
+      },
+      {
+        "term": "最优税收",
+        "basis": "implicit",
+        "evidence": "按员工所在地实施空间差异化工资税制，兼顾社保筹资与偏远地区稳就业目标"
+      }
+    ]
+  },
+  "CASE-040": {
+    "theories": [
+      {
+        "term": "挤出效应",
+        "basis": "implicit",
+        "evidence": "重点检验法国ZFU免税区是否以牺牲邻近地区企业为代价，产生空间替代与挤出"
+      },
+      {
+        "term": "企业区位选择",
+        "basis": "implicit",
+        "evidence": "对贫困城区企业免除5年营业税、所得税与社保税，吸引企业入驻并创造就业"
+      },
+      {
+        "term": "信贷约束",
+        "basis": "implicit",
+        "evidence": "政策定向瞄准50人以下小企业，因其面临更强财务约束而对税收优惠更敏感"
+      }
+    ]
+  },
+  "CASE-041": {
+    "theories": [
+      {
+        "term": "财政联邦主义",
+        "basis": "explicit",
+        "evidence": "印度财政联盟通过计划委员会向多山新邦北阿坎德提供十倍于北方邦的人均转移支付"
+      },
+      {
+        "term": "增长极",
+        "basis": "explicit",
+        "evidence": "设立专营公司建设工业园区并叠加免税与投资补贴，培育欠发达地区增长极"
+      },
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "将北阿坎德基础设施与电力支出扩大十倍，以对冲高山地形带来的地理劣势"
+      }
+    ]
+  },
+  "CASE-042": {
+    "theories": [
+      {
+        "term": "创业发现",
+        "basis": "implicit",
+        "evidence": "以《意大利初创企业法》定向扶持创新型初创企业，激活落后地区创业生态系统"
+      },
+      {
+        "term": "进入壁垒",
+        "basis": "implicit",
+        "evidence": "通过减轻行政与法律合规负担降低创业进入成本，释放生产性创业活力"
+      },
+      {
+        "term": "制度变迁",
+        "basis": "implicit",
+        "evidence": "构建有利于创业者的法律与监管制度，以政策改革弥补区域创业禀赋差距"
+      }
+    ]
+  },
+  "CASE-043": {
+    "theories": [
+      {
+        "term": "空间集中",
+        "basis": "explicit",
+        "evidence": "专利与联邦科研资金高度集中于圣克拉拉等少数地区，加剧州际科技发展分化"
+      },
+      {
+        "term": "空间错配",
+        "basis": "explicit",
+        "evidence": "要素流动性下降导致高创新地区与高失业地区呈现显著空间错位"
+      },
+      {
+        "term": "公共资本",
+        "basis": "implicit",
+        "evidence": "NSF借EPSCoR计划向科研弱势州倾斜联邦经费，补齐地方科研基础设施短板"
+      }
+    ]
+  },
+  "CASE-044": {
+    "theories": [
+      {
+        "term": "区域创新系统",
+        "basis": "implicit",
+        "evidence": "斯坦福大学与硅谷形成产学研良性互动，打造高校引领的科技创新与创业高地"
+      },
+      {
+        "term": "知识溢出",
+        "basis": "implicit",
+        "evidence": "高校基础研究与成果转化持续向周边企业溢出，催生思科、雅虎等科技企业"
+      },
+      {
+        "term": "人力资本",
+        "basis": "explicit",
+        "evidence": "斯坦福依托创新创业教育为硅谷持续供给高素质研发与创业型人力资本"
+      }
+    ]
+  }
+}

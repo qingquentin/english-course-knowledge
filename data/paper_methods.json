@@ -1,0 +1,589 @@
+{
+  "A-001": [
+    "review_bib",
+    "theory_model"
+  ],
+  "A-002": [
+    "review_bib"
+  ],
+  "A-003": [
+    "reduced_form"
+  ],
+  "A-004": [
+    "did"
+  ],
+  "A-005": [
+    "iv",
+    "reduced_form"
+  ],
+  "A-006": [
+    "reduced_form"
+  ],
+  "A-007": [
+    "did",
+    "iv"
+  ],
+  "A-008": [
+    "review_bib"
+  ],
+  "A-009": [
+    "reduced_form"
+  ],
+  "A-010": [
+    "did"
+  ],
+  "A-011": [
+    "iv",
+    "reduced_form"
+  ],
+  "A-012": [
+    "spatial_econ"
+  ],
+  "A-013": [
+    "review_bib",
+    "reduced_form"
+  ],
+  "A-014": [
+    "reduced_form"
+  ],
+  "A-015": [
+    "did",
+    "reduced_form"
+  ],
+  "A-016": [
+    "review_bib"
+  ],
+  "A-017": [
+    "did"
+  ],
+  "A-018": [
+    "did",
+    "reduced_form"
+  ],
+  "A-019": [
+    "did"
+  ],
+  "A-020": [
+    "review_bib"
+  ],
+  "A-021": [
+    "theory_model",
+    "review_bib"
+  ],
+  "A-022": [
+    "spatial_econ"
+  ],
+  "A-023": [
+    "review_bib"
+  ],
+  "A-024": [
+    "reduced_form",
+    "new_data"
+  ],
+  "A-025": [
+    "rdd",
+    "theory_model"
+  ],
+  "A-026": [
+    "iv",
+    "qsm"
+  ],
+  "A-027": [
+    "review_bib",
+    "reduced_form"
+  ],
+  "A-028": [
+    "review_bib"
+  ],
+  "A-029": [
+    "qsm",
+    "did"
+  ],
+  "A-030": [
+    "iv"
+  ],
+  "A-031": [
+    "theory_model"
+  ],
+  "A-032": [
+    "did",
+    "spatial_econ"
+  ],
+  "A-033": [
+    "spatial_econ",
+    "did"
+  ],
+  "A-034": [
+    "review_bib",
+    "did"
+  ],
+  "A-035": [
+    "spatial_econ",
+    "review_bib"
+  ],
+  "A-036": [
+    "new_data",
+    "reduced_form"
+  ],
+  "A-037": [
+    "theory_model"
+  ],
+  "A-038": [
+    "reduced_form"
+  ],
+  "A-039": [
+    "theory_model",
+    "reduced_form"
+  ],
+  "A-040": [
+    "reduced_form"
+  ],
+  "A-041": [
+    "reduced_form"
+  ],
+  "A-042": [
+    "theory_model"
+  ],
+  "A-043": [
+    "theory_model"
+  ],
+  "A-044": [
+    "reduced_form"
+  ],
+  "A-045": [
+    "reduced_form",
+    "new_data"
+  ],
+  "A-046": [
+    "theory_model",
+    "review_bib"
+  ],
+  "A-047": [
+    "iv",
+    "reduced_form"
+  ],
+  "A-048": [
+    "theory_model"
+  ],
+  "A-049": [
+    "reduced_form"
+  ],
+  "A-050": [
+    "review_bib",
+    "theory_model"
+  ],
+  "A-051": [
+    "review_bib"
+  ],
+  "A-052": [
+    "review_bib"
+  ],
+  "A-053": [
+    "review_bib"
+  ],
+  "A-054": [
+    "reduced_form"
+  ],
+  "A-055": [
+    "review_bib"
+  ],
+  "A-056": [
+    "reduced_form"
+  ],
+  "A-057": [
+    "reduced_form",
+    "new_data"
+  ],
+  "A-058": [
+    "reduced_form",
+    "spatial_econ"
+  ],
+  "A-059": [
+    "reduced_form",
+    "new_data"
+  ],
+  "A-060": [
+    "theory_model"
+  ],
+  "A-061": [
+    "theory_model"
+  ],
+  "A-062": [
+    "theory_model"
+  ],
+  "A-063": [
+    "reduced_form"
+  ],
+  "A-064": [
+    "reduced_form"
+  ],
+  "B-001": [
+    "reduced_form"
+  ],
+  "B-002": [
+    "reduced_form"
+  ],
+  "B-003": [
+    "did",
+    "reduced_form"
+  ],
+  "B-004": [
+    "iv"
+  ],
+  "B-005": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-006": [
+    "reduced_form",
+    "new_data"
+  ],
+  "B-007": [
+    "did",
+    "new_data"
+  ],
+  "B-008": [
+    "new_data",
+    "spatial_econ"
+  ],
+  "B-009": [
+    "did",
+    "rdd"
+  ],
+  "B-010": [
+    "did",
+    "new_data"
+  ],
+  "B-011": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-012": [
+    "new_data"
+  ],
+  "B-013": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-014": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-015": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-016": [
+    "iv",
+    "reduced_form"
+  ],
+  "B-017": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-018": [
+    "review_bib"
+  ],
+  "B-019": [
+    "reduced_form",
+    "new_data"
+  ],
+  "B-020": [
+    "reduced_form"
+  ],
+  "B-021": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-022": [
+    "reduced_form"
+  ],
+  "B-023": [
+    "reduced_form",
+    "new_data"
+  ],
+  "B-024": [
+    "reduced_form",
+    "spatial_econ"
+  ],
+  "B-025": [
+    "reduced_form"
+  ],
+  "B-026": [
+    "reduced_form"
+  ],
+  "B-027": [
+    "qsm",
+    "iv"
+  ],
+  "B-028": [
+    "iv",
+    "reduced_form"
+  ],
+  "B-029": [
+    "reduced_form",
+    "spatial_econ"
+  ],
+  "B-030": [
+    "qsm",
+    "reduced_form"
+  ],
+  "B-031": [
+    "reduced_form"
+  ],
+  "B-032": [
+    "did",
+    "new_data"
+  ],
+  "B-033": [
+    "reduced_form"
+  ],
+  "B-034": [
+    "new_data",
+    "reduced_form"
+  ],
+  "B-035": [
+    "iv",
+    "reduced_form"
+  ],
+  "B-036": [
+    "reduced_form",
+    "new_data"
+  ],
+  "B-037": [
+    "iv",
+    "qsm"
+  ],
+  "B-038": [
+    "iv",
+    "new_data"
+  ],
+  "B-039": [
+    "did"
+  ],
+  "B-040": [
+    "review_bib"
+  ],
+  "B-041": [
+    "iv",
+    "reduced_form"
+  ],
+  "B-042": [
+    "iv",
+    "new_data"
+  ],
+  "B-043": [
+    "iv",
+    "reduced_form"
+  ],
+  "B-044": [
+    "did"
+  ],
+  "B-045": [
+    "iv"
+  ],
+  "B-046": [
+    "review_bib"
+  ],
+  "B-047": [
+    "reduced_form"
+  ],
+  "B-048": [
+    "reduced_form",
+    "spatial_econ"
+  ],
+  "B-049": [
+    "review_bib"
+  ],
+  "C-001": [
+    "qsm",
+    "theory_model"
+  ],
+  "C-002": [
+    "review_bib",
+    "reduced_form"
+  ],
+  "C-003": [
+    "review_bib"
+  ],
+  "C-004": [
+    "reduced_form"
+  ],
+  "C-005": [
+    "iv"
+  ],
+  "C-006": [
+    "rdd",
+    "new_data"
+  ],
+  "C-007": [
+    "rdd"
+  ],
+  "C-008": [
+    "review_bib"
+  ],
+  "C-009": [
+    "qsm",
+    "iv"
+  ],
+  "C-010": [
+    "theory_model",
+    "review_bib"
+  ],
+  "C-011": [
+    "review_bib"
+  ],
+  "C-012": [
+    "review_bib"
+  ],
+  "C-013": [
+    "review_bib"
+  ],
+  "C-014": [
+    "reduced_form"
+  ],
+  "C-015": [
+    "review_bib"
+  ],
+  "C-016": [
+    "rdd"
+  ],
+  "C-017": [
+    "did"
+  ],
+  "C-018": [
+    "iv",
+    "spatial_econ"
+  ],
+  "C-019": [
+    "did"
+  ],
+  "C-020": [
+    "did"
+  ],
+  "C-021": [
+    "did"
+  ],
+  "C-022": [
+    "did"
+  ],
+  "C-023": [
+    "did"
+  ],
+  "C-024": [
+    "did",
+    "reduced_form"
+  ],
+  "C-025": [
+    "did",
+    "qsm"
+  ],
+  "C-026": [
+    "did",
+    "rdd"
+  ],
+  "C-027": [
+    "did"
+  ],
+  "C-028": [
+    "did"
+  ],
+  "C-029": [
+    "theory_model"
+  ],
+  "C-030": [
+    "review_bib"
+  ],
+  "C-031": [
+    "rdd",
+    "iv"
+  ],
+  "C-032": [
+    "reduced_form"
+  ],
+  "C-033": [
+    "did"
+  ],
+  "C-034": [
+    "rdd",
+    "reduced_form"
+  ],
+  "C-035": [
+    "reduced_form"
+  ],
+  "C-036": [
+    "review_bib"
+  ],
+  "C-037": [
+    "reduced_form"
+  ],
+  "C-038": [
+    "theory_model"
+  ],
+  "C-039": [
+    "qsm",
+    "reduced_form"
+  ],
+  "C-040": [
+    "review_bib"
+  ],
+  "C-041": [
+    "rdd"
+  ],
+  "C-042": [
+    "reduced_form"
+  ],
+  "C-045": [
+    "iv",
+    "reduced_form"
+  ],
+  "D-001": [
+    "reduced_form"
+  ],
+  "D-002": [
+    "did",
+    "reduced_form"
+  ],
+  "D-003": [
+    "iv",
+    "reduced_form"
+  ],
+  "D-004": [
+    "spatial_econ"
+  ],
+  "D-005": [
+    "reduced_form"
+  ],
+  "D-006": [
+    "did",
+    "rdd"
+  ],
+  "D-007": [
+    "did",
+    "reduced_form"
+  ],
+  "D-008": [
+    "did"
+  ],
+  "D-009": [
+    "reduced_form"
+  ],
+  "D-010": [
+    "reduced_form"
+  ],
+  "D-011": [
+    "theory_model",
+    "qsm"
+  ],
+  "D-012": [
+    "review_bib",
+    "reduced_form"
+  ],
+  "D-013": [
+    "reduced_form"
+  ],
+  "D-014": [
+    "did",
+    "reduced_form"
+  ]
+}

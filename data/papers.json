@@ -10,9 +10,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
+      "中心—外围",
       "规模报酬递增",
-      "冰山成本",
-      "中心—外围"
+      "冰山成本"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献1 Space the Final Frontier.pdf",
@@ -37,10 +37,7 @@
     "year": 1995,
     "venue": "International Regional Science Review",
     "type": "期刊论文",
-    "keywords": [
-      "区域科学",
-      "学科互补"
-    ],
+    "keywords": [],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献3 The History, Status, and Future of Regional Science-1995-Isserman.pdf",
     "note": "附中文译本 doc",
@@ -66,8 +63,7 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "外部性",
-      "垄断竞争"
+      "外部性"
     ],
     "archive": "2024",
     "path": "2024年/Agglomeration Economies and the Built Environment.pdf",
@@ -93,9 +89,9 @@
     "venue": "American Economic Journal: Applied Economics",
     "type": "期刊论文",
     "keywords": [
+      "空间竞争",
       "产品差异化",
-      "成本加成定价",
-      "进入壁垒"
+      "成本加成定价"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Arcidiacono-The Competitive Effects of Entry Evidence from Supercenter Expansion 2020.pdf",
@@ -121,8 +117,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "外部性",
       "集聚经济",
+      "外部性",
       "资本化"
     ],
     "archive": "2025",
@@ -149,9 +145,9 @@
     "venue": "Review of Economics and Statistics",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
-      "知识溢出",
-      "劳动池共享"
+      "马歇尔外部性",
+      "劳动池共享",
+      "知识溢出"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献5 Silva_Heterogeneous agglomeration_2016.pdf",
@@ -177,9 +173,9 @@
     "venue": "Review of Economics and Statistics",
     "type": "期刊论文",
     "keywords": [
-      "外部性",
       "科斯定理",
-      "公共品"
+      "挤出效应",
+      "空间溢出"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Shoag和Veuger - 2018 - Shops and the City Evidence on Local Externalities and Local Government Policy from Big-Box Bankrup.pdf",
@@ -262,8 +258,7 @@
     "type": "工作论文",
     "keywords": [
       "社会资本",
-      "集聚经济",
-      "知识溢出"
+      "集聚经济"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Third Place and Neighborhood Entrepreneurship.pdf",
@@ -290,8 +285,8 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "马歇尔外部性",
-      "集聚经济"
+      "社会资本",
+      "城市舒适性"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献9-Third places, the connective fibre of cities and high-tech entrepreneurship.pdf",
@@ -317,9 +312,9 @@
     "venue": "Journal of Technology Transfer",
     "type": "期刊论文",
     "keywords": [
-      "知识溢出",
-      "集聚经济",
-      "区域收敛"
+      "空间溢出",
+      "区域收敛",
+      "区域创新系统"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1023-2023-Space–time analysis of entrepreneurial ecosystems.pdf",
@@ -345,9 +340,8 @@
     "venue": "Journal of Technology Transfer",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
-      "知识溢出",
-      "规模报酬递增"
+      "区域创新系统",
+      "知识溢出"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1016-The effect of science and technology parks on tenant frms.pdf",
@@ -401,9 +395,8 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
       "知识溢出",
-      "规模报酬递增"
+      "马歇尔外部性"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1218-Moretti_2021_American Economic Review-The Effect of High-Tech Clusters on the Productivity.pdf",
@@ -429,7 +422,7 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
+      "马歇尔外部性",
       "知识溢出",
       "劳动池共享"
     ],
@@ -458,8 +451,7 @@
     "type": "工作论文",
     "keywords": [
       "社会网络",
-      "知识溢出",
-      "社会资本"
+      "知识溢出"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Bar Talk Informal Social Interactions, Alcohol Prohibition and Innovation.pdf",
@@ -486,8 +478,7 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "知识溢出",
-      "拥挤成本"
+      "拥堵外部性"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/06-Does light touch cluster policy work Evaluating the tech city programme（1人）.pdf",
@@ -513,9 +504,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
-      "知识溢出",
-      "挤出效应"
+      "挤出效应",
+      "空间溢出",
+      "区域创新系统"
     ],
     "archive": "2022、2023",
     "path": "2022年/2022年秋季学期专业英语研读文献/Falck et al_2019_Evaluating a place-based innovation policy-Regional Science and Urban Economics.pdf",
@@ -597,9 +588,8 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "网络失灵",
-      "社会资本",
-      "知识溢出"
+      "系统失灵",
+      "知识网络"
     ],
     "archive": "2023",
     "path": "2023年/专业英语精读文献2023/1211-2019_Research Policy-The visible hand of cluster policy makers.pdf",
@@ -625,8 +615,8 @@
     "venue": "Papers in Innovation Studies（工作论文）",
     "type": "工作论文",
     "keywords": [
-      "路径依赖",
       "系统失灵",
+      "路径依赖",
       "制度变迁"
     ],
     "archive": "2023",
@@ -654,7 +644,6 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "劳动供给弹性",
       "迁移决策"
     ],
     "archive": "2020",
@@ -682,8 +671,8 @@
     "type": "期刊论文",
     "keywords": [
       "邻里外部性",
-      "路径依赖",
-      "多重均衡"
+      "多重均衡",
+      "路径依赖"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/07-Loss in the Time of Cholera Long-run Impact of a Disease Epidemic on the Urban Landscape（2人）.pdf",
@@ -709,9 +698,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "空间均衡",
       "城市舒适性",
-      "迁移决策"
+      "空间均衡",
+      "人力资本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Urban Revival in America.pdf",
@@ -738,8 +727,7 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "规模报酬递增",
-      "城市体系"
+      "通勤成本"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/10-The economic effects of density A synthesis.pdf",
@@ -765,8 +753,8 @@
     "venue": "SERC Discussion Paper 215",
     "type": "工作论文",
     "keywords": [
-      "集聚经济",
       "马歇尔外部性",
+      "单中心模型",
       "通勤成本"
     ],
     "archive": "2024",
@@ -794,8 +782,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "生产外部性",
-      "通勤成本"
+      "通勤成本",
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/THE ECONOMICS OF DENSITY.pdf",
@@ -822,8 +810,7 @@
     "type": "期刊论文",
     "keywords": [
       "单中心模型",
-      "通勤成本",
-      "城市空间结构"
+      "通勤成本"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献7-2：Urban spatial structure, suburbanization and transportation in Barcelona.pdf",
@@ -877,9 +864,7 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "潜在结果",
-      "空间依赖",
-      "处理效应"
+      "空间溢出"
     ],
     "archive": "2024",
     "path": "2024年/Difference-in-differences with geocoded microdata.pdf",
@@ -905,9 +890,7 @@
     "venue": "International Regional Science Review",
     "type": "期刊论文",
     "keywords": [
-      "潜在结果",
-      "空间依赖",
-      "空间异质性"
+      "空间溢出"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/04-A Spatial Perspective on the Econometrics of Program Evaluation（2人，两篇04文章组合）.pdf",
@@ -932,11 +915,7 @@
     "year": 2010,
     "venue": "Journal of the American Statistical Association",
     "type": "期刊论文",
-    "keywords": [
-      "反事实",
-      "潜在结果",
-      "处理效应"
-    ],
+    "keywords": [],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Synthetic Control Methods.pdf",
     "note": "",
@@ -961,8 +940,6 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "空间依赖",
-      "空间异质性",
       "空间溢出"
     ],
     "archive": "2020",
@@ -991,7 +968,7 @@
     "keywords": [
       "技术扩散",
       "知识溢出",
-      "空间溢出"
+      "技能偏向型技术变迁"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第14次·对读·复用第5次】[2] Kalyani et al (2025) The Diffusion of New Technologies（INET WP222）.pdf",
@@ -1018,8 +995,7 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "社会网络",
-      "集聚经济"
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-037.pdf",
@@ -1045,7 +1021,6 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "技术扩散",
       "关联性",
       "路径依赖"
     ],
@@ -1074,8 +1049,7 @@
     "type": "期刊论文",
     "keywords": [
       "吸收能力",
-      "知识溢出",
-      "人力资本"
+      "知识溢出"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-039.pdf",
@@ -1102,7 +1076,6 @@
     "type": "期刊论文",
     "keywords": [
       "功能升级",
-      "关联性",
       "复杂度"
     ],
     "archive": "2026",
@@ -1129,8 +1102,8 @@
     "venue": "Industry and Innovation",
     "type": "期刊论文",
     "keywords": [
-      "关联性",
       "功能升级",
+      "关联性",
       "知识溢出"
     ],
     "archive": "2026",
@@ -1159,7 +1132,7 @@
     "keywords": [
       "内生增长",
       "规模报酬递增",
-      "知识溢出"
+      "垄断竞争"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-042.pdf",
@@ -1187,7 +1160,7 @@
     "keywords": [
       "创造性破坏",
       "内生增长",
-      "知识溢出"
+      "垄断竞争"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-043.pdf",
@@ -1214,8 +1187,7 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "集聚经济",
-      "外部性"
+      "空间集中"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-044.pdf",
@@ -1242,8 +1214,7 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "集聚经济",
-      "外部性"
+      "马歇尔外部性"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-045.pdf",
@@ -1270,7 +1241,7 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "集聚经济",
+      "吸收能力",
       "社会网络"
     ],
     "archive": "2026",
@@ -1297,8 +1268,8 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
       "马歇尔外部性",
+      "劳动池共享",
       "空间集中"
     ],
     "archive": "2026",
@@ -1325,9 +1296,8 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "价值链治理",
-      "制度变迁",
-      "知识溢出"
+      "产权",
+      "交易成本"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-048.pdf",
@@ -1354,8 +1324,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "路径依赖",
-      "集聚经济"
+      "路径依赖"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-049.pdf",
@@ -1382,8 +1351,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "路径依赖",
-      "区域收敛"
+      "路径依赖"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-050.pdf",
@@ -1409,9 +1377,7 @@
     "venue": "Journal of Business Research",
     "type": "期刊论文",
     "keywords": [
-      "反事实",
-      "潜在结果",
-      "处理效应"
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-051.pdf",
@@ -1437,9 +1403,7 @@
     "venue": "BMJ",
     "type": "期刊论文",
     "keywords": [
-      "反事实",
-      "潜在结果",
-      "处理效应"
+      "信息不对称"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-052.pdf",
@@ -1465,9 +1429,7 @@
     "venue": "Journal of Business Research",
     "type": "期刊论文",
     "keywords": [
-      "反事实",
-      "潜在结果",
-      "处理效应"
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-053.pdf",
@@ -1493,9 +1455,7 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "技术扩散",
-      "规模报酬递增",
-      "结构转型"
+      "技术扩散"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-054.pdf",
@@ -1522,8 +1482,7 @@
     "type": "期刊论文",
     "keywords": [
       "技术扩散",
-      "知识溢出",
-      "贸易成本"
+      "知识溢出"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-055.pdf",
@@ -1550,8 +1509,8 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "集聚经济",
-      "社会资本"
+      "邻里外部性",
+      "城市舒适性"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-056.pdf",
@@ -1578,8 +1537,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "路径依赖",
-      "技术扩散"
+      "路径依赖"
     ],
     "archive": "2026",
     "path": "",
@@ -1606,8 +1564,8 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "技术扩散",
-      "路径依赖"
+      "空间溢出",
+      "技术扩散"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-058.pdf",
@@ -1634,8 +1592,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "技术扩散",
-      "空间溢出"
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-059.pdf",
@@ -1662,8 +1619,7 @@
     "type": "期刊论文",
     "keywords": [
       "价值链治理",
-      "制度变迁",
-      "比较优势"
+      "交易成本"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-060.pdf",
@@ -1689,9 +1645,8 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "价值链治理",
       "功能升级",
-      "路径依赖"
+      "复杂度"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-061.pdf",
@@ -1717,9 +1672,8 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "价值链治理",
       "功能升级",
-      "制度变迁"
+      "交易成本"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-062.pdf",
@@ -1746,8 +1700,8 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "空间溢出",
-      "集聚经济"
+      "创业发现",
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-063.pdf",
@@ -1774,8 +1728,8 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "知识溢出",
-      "空间溢出"
+      "创造性破坏",
+      "知识网络"
     ],
     "archive": "2026",
     "path": "",
@@ -1830,8 +1784,8 @@
     "type": "期刊论文",
     "keywords": [
       "区域收敛",
-      "内生增长",
-      "比较优势"
+      "累积因果",
+      "人力资本"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/2020-Catching-up and regional disparities.pdf",
@@ -1857,7 +1811,7 @@
     "venue": "Economic Geography",
     "type": "期刊论文",
     "keywords": [
-      "比较优势",
+      "制度变迁",
       "累积因果",
       "威廉姆森曲线"
     ],
@@ -1885,8 +1839,8 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "产权",
       "制度变迁",
+      "产权",
       "路径依赖"
     ],
     "archive": "2020",
@@ -1913,9 +1867,9 @@
     "venue": "Cities",
     "type": "期刊论文",
     "keywords": [
+      "城市空间结构",
       "网络外部性",
-      "集聚经济",
-      "城市舒适性"
+      "社会资本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献4-Does digital space shape physical space.pdf",
@@ -1941,9 +1895,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "垄断竞争",
       "空间竞争",
-      "产品差异化"
+      "垄断竞争"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献4-1：Delivery in the city--Differentiated products competition among New York restaurants.pdf",
@@ -1969,9 +1922,8 @@
     "venue": "Working Paper",
     "type": "工作论文",
     "keywords": [
-      "信息不对称",
       "软信息",
-      "委托代理"
+      "金融摩擦"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献3-Is Hard and Soft Information Substitutable？Evidence from Lockdown.pdf",
@@ -1997,9 +1949,8 @@
     "venue": "Habitat International",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
-      "空间均衡",
-      "资源错配"
+      "城市空间结构",
+      "空间集中"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献6-Inferring ghost cities on the globe in newly developed urban areas based on urban vitality with multi-source data.pdf",
@@ -2026,7 +1977,6 @@
     "type": "期刊论文",
     "keywords": [
       "外部性",
-      "激励相容",
       "机会成本"
     ],
     "archive": "2025",
@@ -2054,8 +2004,7 @@
     "type": "期刊论文",
     "keywords": [
       "科斯定理",
-      "交易成本",
-      "外部性内部化"
+      "交易成本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献7-Cao和Ma - 2023 - Mitigating agricultural fires with carrot or stick Evidence from China.pdf",
@@ -2081,9 +2030,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "技能偏向型技术变迁",
-      "城市体系",
-      "齐普夫定律"
+      "人力资本",
+      "齐普夫定律",
+      "单中心模型"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献7-1：Cities, lights, and skills in developing economies.pdf",
@@ -2109,9 +2058,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "市场可达性",
-      "城市规模分布",
-      "城市体系"
+      "城市空间结构",
+      "市场可达性"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献8-2：Detecting Urban Markets with Satellite Imagery An Application to India.pdf",
@@ -2138,8 +2086,7 @@
     "type": "期刊论文",
     "keywords": [
       "齐普夫定律",
-      "城市规模分布",
-      "集聚经济"
+      "城市规模分布"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献8-1：Measuring the Size and Growth of Cities Using Nighttime Light.pdf",
@@ -2165,9 +2112,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市体系",
-      "集聚经济",
-      "齐普夫定律"
+      "城市规模分布",
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献6-1：Building(s and) cities Delineating urban areas with a machinelearning algorithm.pdf",
@@ -2193,9 +2139,7 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "城市体系",
-      "集聚经济",
-      "城市规模分布"
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献6-2：Identifying Urban Areas by Combining Human Judgment and Machine Learning.pdf",
@@ -2221,8 +2165,8 @@
     "venue": "NBER Working Paper No. 31477",
     "type": "工作论文",
     "keywords": [
+      "社会网络",
       "范围不经济",
-      "网络效应",
       "结构转型"
     ],
     "archive": "2023",
@@ -2250,7 +2194,6 @@
     "type": "期刊论文",
     "keywords": [
       "创业发现",
-      "企业异质性",
       "选择效应"
     ],
     "archive": "2025",
@@ -2277,9 +2220,9 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "知识溢出",
-      "区域收敛",
-      "空间溢出"
+      "创造性破坏",
+      "中心—外围",
+      "技能偏向型技术变迁"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-018.pdf",
@@ -2305,9 +2248,9 @@
     "venue": "Journal of Economic Geography",
     "type": "期刊论文",
     "keywords": [
+      "知识网络",
       "知识溢出",
-      "集聚经济",
-      "城市体系"
+      "空间集中"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-019.pdf",
@@ -2333,9 +2276,8 @@
     "venue": "Industrial and Corporate Change",
     "type": "期刊论文",
     "keywords": [
-      "知识溢出",
-      "空间溢出",
-      "网络外部性"
+      "知识网络",
+      "知识溢出"
     ],
     "archive": "2026",
     "path": "",
@@ -2361,8 +2303,8 @@
     "venue": "Nature",
     "type": "期刊论文",
     "keywords": [
+      "知识网络",
       "知识溢出",
-      "网络外部性",
       "社会网络"
     ],
     "archive": "2026",
@@ -2389,9 +2331,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "知识溢出",
       "企业区位选择",
-      "空间集中"
+      "知识溢出",
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-022.pdf",
@@ -2417,9 +2359,9 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "知识溢出",
       "就业乘数",
-      "人力资本"
+      "人力资本",
+      "知识溢出"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-023.pdf",
@@ -2445,9 +2387,9 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "技能偏向型技术变迁",
-      "空间错配",
-      "比较优势"
+      "中心—外围",
+      "累积因果",
+      "知识网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-024.pdf",
@@ -2474,8 +2416,7 @@
     "type": "期刊论文",
     "keywords": [
       "价值链治理",
-      "功能升级",
-      "空间集中"
+      "比较优势"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-025.pdf",
@@ -2501,9 +2442,9 @@
     "venue": "Cambridge Journal of Regions, Economy and Society",
     "type": "期刊论文",
     "keywords": [
-      "企业异质性",
-      "空间集中",
-      "选择效应"
+      "马歇尔外部性",
+      "网络外部性",
+      "企业区位选择"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-026.pdf",
@@ -2530,8 +2471,8 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "空间错配",
-      "迁移决策"
+      "比较优势",
+      "收入分布"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第13次·主读】[18] Galle & Lorentzen (2024) The Unequal Effects of Trade and Automation（出版版）.pdf",
@@ -2559,7 +2500,7 @@
     "keywords": [
       "空间均衡",
       "收入分布",
-      "享乐价格理论"
+      "住房供给弹性"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第13次·对读】[19] Moretti (2013) Real Wage Inequality（IZA工作论文版）.pdf",
@@ -2586,8 +2527,7 @@
     "type": "期刊论文",
     "keywords": [
       "发展陷阱",
-      "路径依赖",
-      "区域收敛"
+      "复杂度"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第14次·主读】[20] Balland & Boschma (2025) An Evolutionary Approach to Regional Development Traps（出版版）.pdf",
@@ -2614,8 +2554,7 @@
     "type": "期刊论文",
     "keywords": [
       "技术扩散",
-      "区域收敛",
-      "累积因果"
+      "区域收敛"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-030.pdf",
@@ -2642,7 +2581,6 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "网络外部性",
       "社会网络"
     ],
     "archive": "2026",
@@ -2669,9 +2607,7 @@
     "venue": "Nature Human Behaviour",
     "type": "期刊论文",
     "keywords": [
-      "社会网络",
-      "网络外部性",
-      "空间溢出"
+      "社会网络"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-032.pdf",
@@ -2697,9 +2633,7 @@
     "venue": "Nature",
     "type": "期刊论文",
     "keywords": [
-      "网络外部性",
-      "知识溢出",
-      "城市舒适性"
+      "通勤成本"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-033.pdf",
@@ -2726,8 +2660,8 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "社会网络",
-      "人力资本"
+      "知识网络",
+      "迁移决策"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-034.pdf",
@@ -2754,8 +2688,8 @@
     "type": "期刊论文",
     "keywords": [
       "知识网络",
-      "创业发现",
-      "企业异质性"
+      "知识溢出",
+      "吸收能力"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-035.pdf",
@@ -2781,9 +2715,8 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "社会网络",
-      "知识溢出",
-      "吸收能力"
+      "知识网络",
+      "知识溢出"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-036.pdf",
@@ -2810,8 +2743,8 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "空间错配",
-      "就业乘数"
+      "劳动供给弹性",
+      "贸易成本"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-037.pdf",
@@ -2838,8 +2771,7 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "结构转型",
-      "就业乘数"
+      "结构转型"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-038.pdf",
@@ -2866,7 +2798,6 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "空间错配",
       "人力资本"
     ],
     "archive": "2026",
@@ -2894,8 +2825,7 @@
     "type": "期刊论文",
     "keywords": [
       "价值链治理",
-      "空间集中",
-      "收入分布"
+      "成本加成定价"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-040.pdf",
@@ -2921,9 +2851,9 @@
     "venue": "The Review of Economic Studies",
     "type": "期刊论文",
     "keywords": [
+      "创造性破坏",
       "收入分布",
-      "内生增长",
-      "创造性破坏"
+      "进入壁垒"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-041.pdf",
@@ -2950,8 +2880,8 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "企业异质性",
-      "知识溢出"
+      "产品差异化",
+      "企业异质性"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-042.pdf",
@@ -2979,7 +2909,7 @@
     "keywords": [
       "技能偏向型技术变迁",
       "收入分布",
-      "空间错配"
+      "比较优势"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第13次·选读】[E37] Acemoglu & Restrepo (2022) Tasks, Automation and US Wage Inequality.pdf",
@@ -3006,8 +2936,8 @@
     "type": "期刊论文",
     "keywords": [
       "技能偏向型技术变迁",
-      "人力资本",
-      "知识溢出"
+      "知识溢出",
+      "人力资本"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第13次·选读】[E38] Brynjolfsson, Li & Raymond (2025) Generative AI at Work（NBER工作论文版）.pdf",
@@ -3033,9 +2963,7 @@
     "venue": "Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "技能偏向型技术变迁",
-      "空间错配",
-      "就业乘数"
+      "技能偏向型技术变迁"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-045.pdf",
@@ -3062,8 +2990,8 @@
     "type": "期刊论文",
     "keywords": [
       "区域收敛",
-      "累积因果",
-      "空间均衡"
+      "集聚经济",
+      "发展陷阱"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第14次·选读】[E40] Iammarino et al (2019) Regional inequality in Europe.pdf",
@@ -3090,8 +3018,7 @@
     "type": "期刊论文",
     "keywords": [
       "发展陷阱",
-      "区域收敛",
-      "路径依赖"
+      "区域收敛"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第14次·选读】[E41] Diemer et al (2022) The Regional Development Trap in Europe.pdf",
@@ -3118,8 +3045,8 @@
     "type": "期刊论文",
     "keywords": [
       "复杂度",
-      "区域收敛",
-      "关联性"
+      "知识溢出",
+      "进入壁垒"
     ],
     "archive": "2026",
     "path": "2026年文献/第13-14次文献/【第14次·选读】[E42] Mewes & Broekel (2022) Technological complexity and regional growth（PEEG工作论文版）.pdf",
@@ -3146,8 +3073,8 @@
     "type": "期刊论文",
     "keywords": [
       "区域创新系统",
-      "创业发现",
-      "空间溢出"
+      "知识溢出",
+      "内生增长"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第15次·选读】[E44] Guzman et al (2024) Accelerating Innovation Ecosystems（NBER WP31541）.pdf",
@@ -3174,8 +3101,8 @@
     "type": "期刊论文",
     "keywords": [
       "空间均衡",
-      "集聚经济",
-      "最优税收"
+      "最优税收",
+      "空间溢出"
     ],
     "archive": "2020",
     "path": "2020年文献/OPTIMAL SPATIAL POLICIES, GEOGRAPHY AND SORTING.pdf",
@@ -3202,8 +3129,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "空间均衡",
-      "工资刚性"
+      "资本化",
+      "空间均衡"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ehrlich_Overman_2Place-Based Policies and Spatial _020_Journal of Economic Perspectives.pdf",
@@ -3229,8 +3156,8 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
       "就业乘数",
+      "集聚经济",
       "资本化"
     ],
     "archive": "2022",
@@ -3287,7 +3214,7 @@
     "keywords": [
       "资本成本",
       "金融摩擦",
-      "信贷约束"
+      "多重均衡"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Some Causal Effects of an Industrial Policy.pdf",
@@ -3313,9 +3240,9 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "集聚经济",
       "企业区位选择",
-      "空间溢出"
+      "集聚经济",
+      "公共资本"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Shenoy_2018_Regional development through place-based policies_Journal of Development Economics.pdf",
@@ -3341,9 +3268,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
+      "路径依赖",
       "资本化",
-      "集聚经济",
-      "路径依赖"
+      "挤出效应"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ehrlich_Seidel_2018_The Persistent Effects of Place-Based Policy-American Economic Journal Economic Policy.pdf",
@@ -3370,8 +3297,8 @@
     "type": "专著章节",
     "keywords": [
       "集聚经济",
-      "知识溢出",
-      "空间错配"
+      "空间错配",
+      "网络外部性"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Place-Based Policies（v5c18）.pdf",
@@ -3398,8 +3325,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "规模报酬递增",
-      "空间均衡"
+      "挤出效应",
+      "公共资本"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Kline_Moretti_2014_-LOCAL ECONOMIC DEVELOPMENT, AGGLOMERATION-The Quarterly Journal of Economics.pdf",
@@ -3427,7 +3354,7 @@
     "keywords": [
       "空间均衡",
       "税收归宿",
-      "无谓损失"
+      "住房供给弹性"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Kline_Moretti_2014_People, Places, and Public Policy Some Simple Welfare Economics of Local Economic Development Program_Annual Review of Economics.pdf",
@@ -3455,7 +3382,7 @@
     "keywords": [
       "农业区位论",
       "制度变迁",
-      "路径依赖"
+      "增长极"
     ],
     "archive": "2020",
     "path": "2020年文献/新建文件夹/文献13 Continuity and change in regional planning and policy.pdf",
@@ -3482,8 +3409,8 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "内生增长",
-      "知识溢出"
+      "累积因果",
+      "内生增长"
     ],
     "archive": "2020",
     "path": "2020年文献/新建文件夹/文献6 Regional Science, Regional Policy, and the ''New'' Regional Economics-1995-Hansen.pdf",
@@ -3537,9 +3464,8 @@
     "venue": "NBER Working Paper No. 33414",
     "type": "工作论文",
     "keywords": [
-      "税收归宿",
-      "信息不对称",
-      "委托代理"
+      "激励扭曲",
+      "财政联邦主义"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Corinth 等 - 2025 - The Targeting of Place-Based Policies The New Markets Tax Credit Versus Opportunity Zones.pdf",
@@ -3566,8 +3492,7 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "多重均衡",
-      "外部性"
+      "多重均衡"
     ],
     "archive": "2024",
     "path": "2024年/corinth-feldman-2024-are-opportunity-zones-an-effective-place-based-policy.pdf",
@@ -3593,7 +3518,6 @@
     "venue": "Journal of Development Economics",
     "type": "期刊论文",
     "keywords": [
-      "税收归宿",
       "企业区位选择",
       "空间溢出"
     ],
@@ -3621,9 +3545,9 @@
     "venue": "Journal of Public Economics",
     "type": "期刊论文",
     "keywords": [
+      "税收归宿",
       "工资刚性",
-      "劳动供给弹性",
-      "税收归宿"
+      "劳动供给弹性"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Ku et al_2020_Do place-based tax incentives create jobs-Journal of Public Economics.pdf",
@@ -3679,7 +3603,7 @@
     "keywords": [
       "空间均衡",
       "集聚经济",
-      "税收归宿"
+      "企业区位选择"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Chaurey_2017_Location-Based Tax Incentives-Journal of Public Economics.pdf",
@@ -3734,8 +3658,8 @@
     "type": "期刊论文",
     "keywords": [
       "劳动供给弹性",
-      "空间错配",
-      "通勤成本"
+      "通勤成本",
+      "空间错配"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Briant et al_2015_Can Tax Breaks Beat Geography-American Economic Journal Economic Policy.pdf",
@@ -3762,8 +3686,7 @@
     "type": "期刊论文",
     "keywords": [
       "收入分布",
-      "迁移决策",
-      "空间集中"
+      "迁移决策"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Reynolds_Rohlin_2015_The effects of location-based tax policies on the distribution of household income-Journal of Urban Economics.pdf",
@@ -3817,8 +3740,8 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "税收归宿",
       "挤出效应",
+      "企业区位选择",
       "空间溢出"
     ],
     "archive": "2022",
@@ -3846,8 +3769,8 @@
     "type": "期刊论文",
     "keywords": [
       "垄断竞争",
-      "迁移成本",
-      "贸易成本"
+      "贸易成本",
+      "迁移成本"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/Rothenberg 等 - 2025 - When regional policies fail An evaluation of Indonesia’s Integrated Economic Development Zones.pdf",
@@ -3874,8 +3797,7 @@
     "type": "期刊论文",
     "keywords": [
       "集聚经济",
-      "企业区位选择",
-      "空间均衡"
+      "企业区位选择"
     ],
     "archive": "2021",
     "path": "2021年/2021学年专业英语文献/Place-Based Policies, Creation, and Agglomeration Economies Evidence from China's Economic Zone Program.pdf",
@@ -3903,7 +3825,7 @@
     "keywords": [
       "新经济地理学",
       "集聚经济",
-      "产业区位"
+      "企业区位选择"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/ambroziak2017-The impact of investments in special economic zones on regional development the case of Poland.pdf",
@@ -3930,8 +3852,8 @@
     "type": "期刊论文",
     "keywords": [
       "空间均衡",
-      "内生增长",
-      "集聚经济"
+      "集聚经济",
+      "拥堵外部性"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/alder2016-Economic reforms and industrial policy in a panel of Chinese cities.pdf",
@@ -3958,8 +3880,7 @@
     "type": "工作论文",
     "keywords": [
       "公共选择",
-      "激励扭曲",
-      "制度变迁"
+      "激励扭曲"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/wp2014-152-It worked in China, so why not in Africa.pdf",
@@ -3986,8 +3907,7 @@
     "type": "期刊论文",
     "keywords": [
       "路径依赖",
-      "制度变迁",
-      "财政联邦主义"
+      "制度变迁"
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/park2005-Spatially selective liberalization and graduated sovereignty.pdf",
@@ -4014,8 +3934,8 @@
     "type": "期刊论文",
     "keywords": [
       "区域收敛",
-      "财政联邦主义",
-      "公共品"
+      "公共资本",
+      "挤出效应"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/01-Effects of EU Regional Policy 1989-2013（1人）.pdf",
@@ -4041,9 +3961,8 @@
     "venue": "Regional Studies",
     "type": "期刊论文",
     "keywords": [
-      "贸易成本",
-      "比较优势",
-      "集聚经济"
+      "边界效应",
+      "比较优势"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/08-Measuring border effects in European crossborder regions（1人）.pdf",
@@ -4071,7 +3990,7 @@
     "keywords": [
       "资源错配",
       "财政联邦主义",
-      "制度变迁"
+      "市场分割"
     ],
     "archive": "2020",
     "path": "2020年文献/2020.09-精读翻译文献/02-Centralization and regional development（1人）.pdf",
@@ -4097,9 +4016,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "财政联邦主义",
-      "公共选择",
-      "委托代理"
+      "财政外部性",
+      "委托代理",
+      "住房供给弹性"
     ],
     "archive": "2020",
     "path": "2020年文献/Strategic public policy around population thresholds.pdf",
@@ -4126,8 +4045,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "复杂度",
-      "区域收敛"
+      "创业发现"
     ],
     "archive": "2026",
     "path": "papers_pdf/C-035.pdf",
@@ -4153,9 +4071,9 @@
     "venue": "Journal of International Business Policy",
     "type": "期刊论文",
     "keywords": [
-      "区域创新系统",
-      "制度变迁",
-      "空间溢出"
+      "吸收能力",
+      "价值链治理",
+      "关联性"
     ],
     "archive": "2026",
     "path": "papers_pdf/C-036.pdf",
@@ -4182,8 +4100,8 @@
     "type": "期刊论文",
     "keywords": [
       "区域收敛",
-      "空间溢出",
-      "财政外部性"
+      "人力资本",
+      "集聚经济"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第15次·主读】[21] Fitjar (2025) Does Public R&D Funding Reinforce Regional Disparities（Research Policy 正式版）.pdf",
@@ -4209,9 +4127,8 @@
     "venue": "Research Policy",
     "type": "期刊论文",
     "keywords": [
-      "区域创新系统",
-      "制度变迁",
-      "次优理论"
+      "系统失灵",
+      "路径依赖"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第15次·对读】[22] Tödtling & Trippl (2005) One Size Fits All（SRE-Discussion 2004-01会议稿）.pdf",
@@ -4237,9 +4154,9 @@
     "venue": "Cambridge Journal of Regions, Economy and Society",
     "type": "期刊论文",
     "keywords": [
-      "区域收敛",
-      "空间均衡",
-      "空间溢出"
+      "内生增长",
+      "空间溢出",
+      "公共资本"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第16次·主读】[23] Casas et al (2025) The Impact of Innovation Policy on the Regional Economies of Europe（CJRES 正式版）.pdf",
@@ -4265,9 +4182,9 @@
     "venue": "Journal of Economic Perspectives",
     "type": "期刊论文",
     "keywords": [
-      "次优理论",
-      "财政外部性",
-      "外部性"
+      "知识溢出",
+      "挤出效应",
+      "人力资本"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第16次·对读】[24] Bloom, Van Reenen & Williams (2019) A Toolkit of Policies to Promote Innovation（LSE接受稿）.pdf",
@@ -4293,9 +4210,8 @@
     "venue": "American Economic Review",
     "type": "期刊论文",
     "keywords": [
-      "挤出效应",
-      "反事实",
-      "处理效应"
+      "金融摩擦",
+      "信息不对称"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第15次·选读】[E43] Howell (2017) Financing Innovation Evidence from R&D Grants（AER 正式版）.pdf",
@@ -4322,8 +4238,7 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "技术扩散",
-      "财政外部性"
+      "路径依赖"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第15次·选读】[E45] Castaldi et al (2026) European Regions Transitioning to Green Markets（PEEG 25-12工作论文）.pdf",
@@ -4351,7 +4266,7 @@
     "keywords": [
       "知识溢出",
       "空间溢出",
-      "财政外部性"
+      "挤出效应"
     ],
     "archive": "2026",
     "path": "2026年文献/第15-16次文献/【第16次·选读】[E48] Moretti, Steinwender & Van Reenen (2025) The Intellectual Spoils of War（NBER WP26483）.pdf",
@@ -4377,9 +4292,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "规模报酬递增",
-      "自然垄断",
-      "公共资本"
+      "公共资本",
+      "资本成本",
+      "机会成本"
     ],
     "archive": "2024",
     "path": "2024年/Does the US have an infrastructure cost problem.pdf",
@@ -4405,9 +4320,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "金融深化",
-      "贸易成本",
-      "市场可达性"
+      "市场可达性",
+      "金融摩擦"
     ],
     "archive": "2024",
     "path": "2024年/Infrastructure and Finance Evidence from India’s GQ highway network.pdf",
@@ -4433,9 +4347,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
+      "市场可达性",
       "路径依赖",
-      "集聚经济",
-      "市场可达性"
+      "集聚经济"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献3-1：The spatial impacts of amassive rail disinvestment program.pdf",
@@ -4461,9 +4375,8 @@
     "venue": "Sustainability",
     "type": "期刊论文",
     "keywords": [
-      "贸易成本",
-      "边界效应",
-      "市场可达性"
+      "市场可达性",
+      "边界效应"
     ],
     "archive": "2020",
     "path": "2020年文献/Measuring_Cross-Border_Road_Accessibility_in_the_E.pdf",
@@ -4490,8 +4403,8 @@
     "type": "期刊论文",
     "keywords": [
       "产权",
-      "空间均衡",
-      "收入分布"
+      "收入分布",
+      "城市空间结构"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献1-2：For whom do we densify.pdf",
@@ -4545,9 +4458,9 @@
     "venue": "Regional Science and Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "外部性",
+      "拥堵外部性",
       "享乐价格理论",
-      "支付意愿"
+      "资本化"
     ],
     "archive": "2019",
     "path": "2019年专业英语文献翻译与解读/翻译文献4 Urban traffic externalities Quasi-experimental evidence from housing prices.pdf",
@@ -4573,8 +4486,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "外部性",
       "享乐价格理论",
+      "外部性",
       "资本化"
     ],
     "archive": "2025",
@@ -4601,9 +4514,9 @@
     "venue": "American Economic Journal: Economic Policy",
     "type": "期刊论文",
     "keywords": [
-      "住房供给弹性",
-      "空间均衡",
-      "收入分布"
+      "土地供给弹性",
+      "收入分布",
+      "空间均衡"
     ],
     "archive": "2025",
     "path": "2025年专业英语作业/文献研读2025/泛读文献2-Superstar Cities.pdf",
@@ -4629,9 +4542,8 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "土地供给弹性",
-      "住房供给弹性",
-      "空间均衡"
+      "单中心模型",
+      "住房供给弹性"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献5-1：Cities Without Skylines Worldwide Building-Height Gaps and theirPossible Determinants and Implications.pdf",
@@ -4657,9 +4569,9 @@
     "venue": "Journal of Urban Economics",
     "type": "期刊论文",
     "keywords": [
-      "竞租理论",
+      "单中心模型",
       "集聚经济",
-      "外部性"
+      "通勤成本"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献5-2：The economics of skyscrapers A synthesis.pdf",
@@ -4686,8 +4598,7 @@
     "type": "期刊论文",
     "keywords": [
       "竞租理论",
-      "地价梯度",
-      "城市空间结构"
+      "地价梯度"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献2-2：Viewing urban spatial history from tall buildings.pdf",
@@ -4713,9 +4624,8 @@
     "venue": "Review of Economics and Statistics",
     "type": "期刊论文",
     "keywords": [
-      "替代弹性",
-      "竞租理论",
-      "单中心模型"
+      "单中心模型",
+      "替代弹性"
     ],
     "archive": "2024",
     "path": "2024年/阅读文献/文献2-1：Tall Buildings and Land Values Height and Construction Cost Elasticities in Chicago, 1870 – 2010.pdf",
@@ -4742,7 +4652,7 @@
     "type": "期刊论文",
     "keywords": [
       "产权",
-      "竞租理论",
+      "机会成本",
       "外部性"
     ],
     "archive": "2025",

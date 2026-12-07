@@ -1,0 +1,1917 @@
+{
+  "version": "1.0-draft",
+  "description": "区域与城市经济学专业英语知识库受控本体词表（锚定 Handbook Vol.1-6 + EEG 扩展支线）",
+  "domains": [
+    {
+      "id": "agglomeration",
+      "zh": "集聚经济与城市空间结构",
+      "en": "Agglomeration & Urban Spatial Structure",
+      "modules": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "spatial_trade",
+      "zh": "空间均衡、贸易与交通",
+      "en": "Spatial Equilibrium, Trade & Transport",
+      "modules": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "labor_inequality",
+      "zh": "地方劳动力市场、迁移与空间不平等",
+      "en": "Local Labor Markets, Migration & Inequality",
+      "modules": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "public_policy",
+      "zh": "地方公共财政、区位政策与政治经济",
+      "en": "Local Public Finance, Place-Based Policy & Political Economy",
+      "modules": [
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "housing_env_fin",
+      "zh": "住房、土地、环境与金融",
+      "en": "Housing, Land, Environment & Finance",
+      "modules": [
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "regional_growth",
+      "zh": "区域增长与长期空间动态",
+      "en": "Regional Growth & Spatial Dynamics",
+      "modules": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "id": "eeg_innovation",
+      "zh": "演化经济地理与创新地理（扩展支线）",
+      "en": "Evolutionary Economic Geography & Innovation",
+      "modules": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "T001",
+      "zh": "集聚经济",
+      "en": "agglomeration economies",
+      "domain": "agglomeration",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics",
+      "definition": "企业和人口在空间上集中所带来的生产率提升与成本节约。",
+      "aliases_en": [
+        "agglomeration",
+        "urbanization econom",
+        "localization econom",
+        "density econom",
+        "spatial concentration"
+      ]
+    },
+    {
+      "id": "T002",
+      "zh": "知识溢出",
+      "en": "knowledge spillovers",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics",
+      "definition": "知识与技术在邻近主体间通过交流、模仿和人员流动产生的非市场外部效应。",
+      "aliases_en": [
+        "knowledge spillover",
+        "learning spillover",
+        "idea flow",
+        "tacit knowledge",
+        "knowledge diffusion",
+        "patent citation",
+        "technological spillover"
+      ]
+    },
+    {
+      "id": "T003",
+      "zh": "劳动池共享",
+      "en": "labor pooling",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics",
+      "definition": "厚劳动力市场提升企业与工人的匹配效率并缓冲局部需求冲击。",
+      "aliases_en": [
+        "labor pooling",
+        "labour pooling",
+        "labor market pooling",
+        "thick labor market",
+        "matching"
+      ]
+    },
+    {
+      "id": "T004",
+      "zh": "马歇尔外部性",
+      "en": "Marshallian externalities",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Evidence on the Nature and Sources of Agglomeration Economies; Vol.6 Quantitative Regional Economics",
+      "definition": "同行业集聚带来的投入共享、劳动力池与知识溢出三类地方化外部性。",
+      "aliases_en": [
+        "marshallian",
+        "mar externalit",
+        "localization econom",
+        "input sharing"
+      ]
+    },
+    {
+      "id": "T005",
+      "zh": "规模报酬递增",
+      "en": "increasing returns",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "产出随要素投入按更大比例扩张，是空间集聚与内生城市形成的核心驱动力。",
+      "aliases_en": [
+        "increasing returns",
+        "economies of scale",
+        "scale econom"
+      ]
+    },
+    {
+      "id": "T006",
+      "zh": "企业异质性",
+      "en": "firm heterogeneity",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Agglomeration Theory with Heterogeneous Agents",
+      "definition": "企业在生产率、规模与技术上的差异决定了其区位选择与集聚收益分化。",
+      "aliases_en": [
+        "firm heterogeneit",
+        "heterogeneous firm",
+        "melitz",
+        "productivity dispersion"
+      ]
+    },
+    {
+      "id": "T007",
+      "zh": "选择效应",
+      "en": "selection effect",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Agglomeration Theory with Heterogeneous Agents; Vol.5 The Empirics of Agglomeration Economics",
+      "definition": "大市场更激烈的竞争淘汰低效企业，从而抬高局部平均生产率。",
+      "aliases_en": [
+        "selection effect",
+        "firm selection",
+        "spatial sorting",
+        "worker sorting",
+        "sorting"
+      ]
+    },
+    {
+      "id": "T008",
+      "zh": "空间集中",
+      "en": "geographic concentration",
+      "domain": "agglomeration",
+      "parent": "集聚经济",
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 Spatial Distribution of Economic Activities in North America / EU",
+      "definition": "产业或经济活动在特定地理区域内呈现非均匀聚集的空间分布特征。",
+      "aliases_en": [
+        "geographic concentration",
+        "spatial concentration",
+        "industrial concentration",
+        "clustering",
+        "cluster"
+      ]
+    },
+    {
+      "id": "T009",
+      "zh": "城市体系",
+      "en": "system of cities",
+      "domain": "agglomeration",
+      "parent": null,
+      "source": "Vol.2 / Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.23 城市体系的一般均衡模型设计; Vol.4 Theories of Systems of Cities; Vol.6 Quantitative Urban Economics",
+      "definition": "多个城市在分工、规模与功能层级上相互依存形成的空间网络体系。",
+      "aliases_en": [
+        "system of cities",
+        "systems of cities",
+        "urban hierarchy",
+        "city system",
+        "urban system"
+      ]
+    },
+    {
+      "id": "T010",
+      "zh": "城市规模分布",
+      "en": "city size distribution",
+      "domain": "agglomeration",
+      "parent": "城市体系",
+      "source": "Vol.3 / Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.3 Ch.35 城市区域规模和结构变化趋势; Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics",
+      "definition": "一个国家或区域内不同规模城市的统计分布规律及其动态演化。",
+      "aliases_en": [
+        "city size distribution",
+        "city-size distribution",
+        "gibrat",
+        "rank-size",
+        "urban primacy"
+      ]
+    },
+    {
+      "id": "T011",
+      "zh": "齐普夫定律",
+      "en": "Zipf's law",
+      "domain": "agglomeration",
+      "parent": "城市体系",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics",
+      "definition": "城市人口规模与其排名近似呈指数为 1 的幂律反比关系。",
+      "aliases_en": [
+        "zipf",
+        "power law",
+        "pareto exponent",
+        "rank-size"
+      ]
+    },
+    {
+      "id": "T012",
+      "zh": "城市空间结构",
+      "en": "urban spatial structure",
+      "domain": "agglomeration",
+      "parent": null,
+      "source": "Vol.2 / Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.20 城市均衡的结构; Vol.3 Ch.36 分散化就业的城市区域; Vol.6 Quantitative Urban Economics",
+      "definition": "城市内部人口、就业、土地利用与交通的空间组织形态（单中心/多中心）。",
+      "aliases_en": [
+        "urban spatial structure",
+        "spatial structure",
+        "polycentric",
+        "suburbanization",
+        "urban form",
+        "sprawl"
+      ]
+    },
+    {
+      "id": "T013",
+      "zh": "单中心模型",
+      "en": "monocentric city model",
+      "domain": "agglomeration",
+      "parent": "城市空间结构",
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics",
+      "definition": "假设就业集中于中央商务区（CBD），通过通勤成本与地租权衡决定城市形态的基准模型。",
+      "aliases_en": [
+        "monocentric",
+        "alonso-muth-mills",
+        "muth-mills",
+        "central business district",
+        "cbd"
+      ]
+    },
+    {
+      "id": "T014",
+      "zh": "竞租理论",
+      "en": "bid-rent theory",
+      "domain": "agglomeration",
+      "parent": "城市空间结构",
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.18 城市住宅区位理论; Vol.6 Quantitative Urban Economics",
+      "definition": "不同主体为获取区位可达性而愿意支付的最高土地租金梯度决定土地配置。",
+      "aliases_en": [
+        "bid-rent",
+        "bid rent",
+        "land rent",
+        "alonso"
+      ]
+    },
+    {
+      "id": "T015",
+      "zh": "地价梯度",
+      "en": "land price gradient",
+      "domain": "agglomeration",
+      "parent": "城市空间结构",
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.18 城市住宅区位理论; Vol.6 Quantitative Urban Economics",
+      "definition": "土地或住房价格随距市中心距离增加而递减的空间变化率。",
+      "aliases_en": [
+        "land price gradient",
+        "rent gradient",
+        "price gradient",
+        "density gradient"
+      ]
+    },
+    {
+      "id": "T016",
+      "zh": "农业区位论",
+      "en": "agricultural location theory",
+      "domain": "agglomeration",
+      "parent": "城市空间结构",
+      "source": "Vol.2 / Vol.5",
+      "handbook_chapter": "Vol.2 Ch.17 城市经济的沿革; Vol.5 Urban Land Use",
+      "definition": "杜能经典区位模型：运输成本与土地租金权衡决定农业与土地利用的同心圆分布。",
+      "aliases_en": [
+        "thunen",
+        "thünen",
+        "agricultural location",
+        "land use"
+      ]
+    },
+    {
+      "id": "T017",
+      "zh": "空间均衡",
+      "en": "spatial equilibrium",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.1 / Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries",
+      "definition": "在人口或要素可自由流动条件下，不同地区工资、房价与舒适度调整至跨区无套利效用相等。",
+      "aliases_en": [
+        "spatial equilibrium",
+        "rosen-roback",
+        "roback",
+        "utility equalization",
+        "no-arbitrage"
+      ]
+    },
+    {
+      "id": "T018",
+      "zh": "多重均衡",
+      "en": "multiple equilibria",
+      "domain": "spatial_trade",
+      "parent": "空间均衡",
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography",
+      "definition": "由于规模报酬递增与路径依赖，相同地理基本面可能对应多个不同的稳定空间分布。",
+      "aliases_en": [
+        "multiple equilibria",
+        "multiple equilibrium",
+        "equilibrium selection",
+        "lock-in"
+      ]
+    },
+    {
+      "id": "T019",
+      "zh": "空间溢出",
+      "en": "spatial spillovers",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics",
+      "definition": "某一地区的经济活动、政策或冲击对邻近地区产出、价格或福利产生的外溢影响。",
+      "aliases_en": [
+        "spatial spillover",
+        "geographic spillover",
+        "regional spillover",
+        "spillover"
+      ]
+    },
+    {
+      "id": "T020",
+      "zh": "新经济地理学",
+      "en": "new economic geography",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "以垄断竞争、规模报酬递增与冰山贸易成本解释产业集聚与核心—外围结构的一般均衡框架。",
+      "aliases_en": [
+        "new economic geography",
+        "krugman",
+        "core-periphery",
+        "home market effect"
+      ]
+    },
+    {
+      "id": "T021",
+      "zh": "中心—外围",
+      "en": "core-periphery model",
+      "domain": "spatial_trade",
+      "parent": "新经济地理学",
+      "source": "Vol.1 / Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.1 Ch.16; Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "当贸易成本下降至临界值时，制造业向中心地区集聚而外围退化为农业/低端部门的结构。",
+      "aliases_en": [
+        "core-periphery",
+        "core periphery",
+        "center-periphery"
+      ]
+    },
+    {
+      "id": "T022",
+      "zh": "贸易成本",
+      "en": "trade costs",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.4 / Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.4 The Empirics of Agglomeration and Trade; Vol.5 Transportation Costs; Vol.6 Quantitative Regional Economics",
+      "definition": "商品跨区域流动所面临的运输、关税、边界与信息摩擦成本总和。",
+      "aliases_en": [
+        "trade cost",
+        "trading cost",
+        "shipping cost",
+        "freight cost",
+        "gravity"
+      ]
+    },
+    {
+      "id": "T023",
+      "zh": "冰山成本",
+      "en": "iceberg trade costs",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "萨缪尔森提出的建模假设：商品在跨区运输中按比例损耗，简化一般均衡贸易分析。",
+      "aliases_en": [
+        "iceberg"
+      ]
+    },
+    {
+      "id": "T024",
+      "zh": "运输成本",
+      "en": "transport costs",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.1 / Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.1 Ch.2; Vol.5 Transportation Costs and Spatial Organization; Vol.6 Transport Infrastructure and Policy Evaluation",
+      "definition": "人流与物流在地理空间移动所需的货币与时间成本。",
+      "aliases_en": [
+        "transport cost",
+        "transportation cost",
+        "shipping cost",
+        "travel cost",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "T025",
+      "zh": "通勤成本",
+      "en": "commuting costs",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries",
+      "definition": "劳动者在居住地与工作地之间往返耗费的时间与交通支出。",
+      "aliases_en": [
+        "commuting cost",
+        "commute cost",
+        "commuting time",
+        "commute"
+      ]
+    },
+    {
+      "id": "T026",
+      "zh": "市场可达性",
+      "en": "market access",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.4 / Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.4 The Empirics of Agglomeration and Trade; Vol.5 Transportation Costs; Vol.6 Quantitative Regional Economics",
+      "definition": "一个地区经贸易或交通成本折算后所能触达的外部市场规模与供给潜力（市场潜力）。",
+      "aliases_en": [
+        "market access",
+        "market potential",
+        "accessibility",
+        "donaldson"
+      ]
+    },
+    {
+      "id": "T027",
+      "zh": "边界效应",
+      "en": "border effects",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 The Empirics of Agglomeration and Trade",
+      "definition": "行政边界或国界在地理距离之外对贸易、价格整合与要素流动造成的额外阻隔。",
+      "aliases_en": [
+        "border effect",
+        "administrative border",
+        "market segmentation",
+        "home bias"
+      ]
+    },
+    {
+      "id": "T028",
+      "zh": "市场分割",
+      "en": "market segmentation",
+      "domain": "spatial_trade",
+      "parent": "贸易成本",
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 The Empirics of Agglomeration and Trade",
+      "definition": "地方保护或制度壁垒导致区域间商品与要素市场无法充分套利整合。",
+      "aliases_en": [
+        "market segmentation",
+        "market fragmentation",
+        "local protection",
+        "price dispersion"
+      ]
+    },
+    {
+      "id": "T029",
+      "zh": "比较优势",
+      "en": "comparative advantage",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "不同地区基于禀赋或技术相对差异开展专业化分工与贸易的古典/李嘉图机制。",
+      "aliases_en": [
+        "comparative advantage",
+        "ricardian",
+        "factor endowment",
+        "specialization"
+      ]
+    },
+    {
+      "id": "T030",
+      "zh": "垄断竞争",
+      "en": "monopolistic competition",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics",
+      "definition": "存在产品差异化与自由进入的市场结构（如 Dixit-Stiglitz 框架），是空间一般均衡的标准设定。",
+      "aliases_en": [
+        "monopolistic competition",
+        "dixit-stiglitz",
+        "ces",
+        "markup"
+      ]
+    },
+    {
+      "id": "T031",
+      "zh": "产品差异化",
+      "en": "product differentiation",
+      "domain": "spatial_trade",
+      "parent": "垄断竞争",
+      "source": "Vol.1 / Vol.4",
+      "handbook_chapter": "Vol.1 Ch.2 生产活动区位; Vol.4 Agglomeration and Economic Geography",
+      "definition": "企业通过品种、质量或空间区位差异获得一定市场势力。",
+      "aliases_en": [
+        "product differentiation",
+        "differentiated product",
+        "variety",
+        "love of variety"
+      ]
+    },
+    {
+      "id": "T032",
+      "zh": "成本加成定价",
+      "en": "markup pricing",
+      "domain": "spatial_trade",
+      "parent": "垄断竞争",
+      "source": "Micro/General",
+      "handbook_chapter": "Vol.1 Ch.2 空间定价; 产业组织与空间竞争",
+      "definition": "具有市场势力的企业在边际成本之上加价定价的行为。",
+      "aliases_en": [
+        "markup",
+        "mark-up",
+        "price-cost margin",
+        "market power"
+      ]
+    },
+    {
+      "id": "T033",
+      "zh": "进入壁垒",
+      "en": "barriers to entry",
+      "domain": "spatial_trade",
+      "parent": "垄断竞争",
+      "source": "Micro/General",
+      "handbook_chapter": "产业组织与空间竞争",
+      "definition": "阻碍新企业进入特定市场或区位的固定成本、管制或先发优势障碍。",
+      "aliases_en": [
+        "barrier to entry",
+        "barriers to entry",
+        "entry barrier",
+        "entry cost"
+      ]
+    },
+    {
+      "id": "T034",
+      "zh": "空间竞争",
+      "en": "spatial competition",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.1",
+      "handbook_chapter": "Vol.1 Ch.2 生产活动区位（空间寡头垄断）",
+      "definition": "企业在地理空间中就区位和价格展开的策略性博弈（如霍特林模型）。",
+      "aliases_en": [
+        "spatial competition",
+        "hotelling",
+        "spatial oligopoly",
+        "local competition"
+      ]
+    },
+    {
+      "id": "T035",
+      "zh": "企业区位选择",
+      "en": "location choice",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.1 / Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics",
+      "definition": "企业在市场规模、要素成本、集聚收益与政策激励之间权衡最优生产选址的决策。",
+      "aliases_en": [
+        "location choice",
+        "firm location",
+        "plant location",
+        "industrial location",
+        "siting"
+      ]
+    },
+    {
+      "id": "T036",
+      "zh": "替代弹性",
+      "en": "elasticity of substitution",
+      "domain": "spatial_trade",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Quantitative Regional Economics",
+      "definition": "刻画不同产品、要素或区位之间相互替代难易程度的关键结构参数。",
+      "aliases_en": [
+        "elasticity of substitution",
+        "ces",
+        "armington"
+      ]
+    },
+    {
+      "id": "T037",
+      "zh": "人力资本",
+      "en": "human capital",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.4 / Vol.6",
+      "handbook_chapter": "Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets",
+      "definition": "劳动者通过教育、培训与经验积累的技能存量及其在城市中的外部性收益。",
+      "aliases_en": [
+        "human capital",
+        "college share",
+        "educated worker",
+        "skill",
+        "schooling"
+      ]
+    },
+    {
+      "id": "T038",
+      "zh": "技能偏向型技术变迁",
+      "en": "skill-biased technological change",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?",
+      "definition": "技术进步（如自动化、AI、ICT）相对提高高技能劳动需求并重塑地区工资与就业极化。",
+      "aliases_en": [
+        "skill-biased",
+        "skill biased",
+        "routine-biased",
+        "polarization",
+        "automation",
+        "artificial intelligence",
+        "ai ",
+        "robots"
+      ]
+    },
+    {
+      "id": "T039",
+      "zh": "空间错配",
+      "en": "spatial mismatch",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality",
+      "definition": "劳动者居住地与就业机会在地理空间上的脱节，导致高失业或低匹配效率。",
+      "aliases_en": [
+        "spatial mismatch",
+        "job-housing",
+        "jobs-housing",
+        "mismatch"
+      ]
+    },
+    {
+      "id": "T040",
+      "zh": "就业乘数",
+      "en": "local employment multiplier",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.5 Place-Based Policies; Vol.6 Local Labor Markets",
+      "definition": "可贸易部门每新增一个岗位通过本地消费与投入产出联动带动的非贸易部门就业增量。",
+      "aliases_en": [
+        "multiplier",
+        "local multiplier",
+        "employment multiplier",
+        "tradable"
+      ]
+    },
+    {
+      "id": "T041",
+      "zh": "劳动供给弹性",
+      "en": "labor supply elasticity",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Local Labor Markets",
+      "definition": "地区劳动力供给对实际工资变动的敏感程度，决定地方冲击的工资与就业分摊比例。",
+      "aliases_en": [
+        "labor supply",
+        "labour supply",
+        "elasticity of labor"
+      ]
+    },
+    {
+      "id": "T042",
+      "zh": "工资刚性",
+      "en": "wage rigidity",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.3",
+      "handbook_chapter": "Vol.3 Ch.39 城市劳动力市场",
+      "definition": "名义或实际工资难以随地方劳动力需求冲击充分向下调整的制度或契约摩擦。",
+      "aliases_en": [
+        "wage rigidity",
+        "sticky wage",
+        "downward wage",
+        "minimum wage"
+      ]
+    },
+    {
+      "id": "T043",
+      "zh": "收入分布",
+      "en": "income distribution",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Sorting and Inequality",
+      "definition": "收入在个体、技能群体或地区之间的分配格局与空间不平等程度。",
+      "aliases_en": [
+        "income distribution",
+        "inequality",
+        "wage gap",
+        "wage dispersion",
+        "earnings distribution"
+      ]
+    },
+    {
+      "id": "T044",
+      "zh": "迁移决策",
+      "en": "migration decisions",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics",
+      "definition": "个体权衡跨区收入差距、迁移成本与舒适度后的区际人口流动选择。",
+      "aliases_en": [
+        "migration",
+        "migrant",
+        "mobility",
+        "hukou",
+        "relocation"
+      ]
+    },
+    {
+      "id": "T045",
+      "zh": "迁移成本",
+      "en": "migration costs",
+      "domain": "labor_inequality",
+      "parent": "迁移决策",
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Economics for Low- and Middle-Income Countries",
+      "definition": "人口跨区迁移面临的货币、户籍制度、社会关系断裂与心理摩擦成本。",
+      "aliases_en": [
+        "migration cost",
+        "mobility cost",
+        "moving cost",
+        "hukou"
+      ]
+    },
+    {
+      "id": "T046",
+      "zh": "城市舒适性",
+      "en": "amenities",
+      "domain": "labor_inequality",
+      "parent": "迁移决策",
+      "source": "Vol.2 / Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs",
+      "definition": "气候、环境、文化与公共服务等影响居民效用和吸引人口的非工资区位特征。",
+      "aliases_en": [
+        "amenit",
+        "quality of life",
+        "livability",
+        "consumption city"
+      ]
+    },
+    {
+      "id": "T047",
+      "zh": "社会网络",
+      "en": "social networks",
+      "domain": "labor_inequality",
+      "parent": null,
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Neighborhood and Network Effects",
+      "definition": "人际与组织关系网络通过信息传递、信任和同伴效应影响就业、迁移与创新。",
+      "aliases_en": [
+        "social network",
+        "network",
+        "peer effect",
+        "co-author",
+        "collaboration",
+        "social interaction"
+      ]
+    },
+    {
+      "id": "T048",
+      "zh": "社会资本",
+      "en": "social capital",
+      "domain": "labor_inequality",
+      "parent": "社会网络",
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Neighborhood and Network Effects",
+      "definition": "嵌入社区或网络中的信任、规范与互惠关系，降低交易成本并促进合作与创业。",
+      "aliases_en": [
+        "social capital",
+        "trust",
+        "civic",
+        "third place",
+        "informal interaction"
+      ]
+    },
+    {
+      "id": "T049",
+      "zh": "邻里外部性",
+      "en": "neighborhood effects",
+      "domain": "labor_inequality",
+      "parent": "社会网络",
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Neighborhood and Network Effects",
+      "definition": "社区环境与邻里特征对居民教育、就业、犯罪及代际流动的外溢影响。",
+      "aliases_en": [
+        "neighborhood effect",
+        "neighbourhood effect",
+        "peer effect",
+        "neighborhood externality"
+      ]
+    },
+    {
+      "id": "T050",
+      "zh": "税收归宿",
+      "en": "tax incidence",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.2 / Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.29 地方公共经济学; Vol.5 Taxes in Cities; Vol.6 Spatial Sorting and Inequality",
+      "definition": "税收负担经市场价格、工资与地租调整后最终在消费者、劳动者与资本所有者间的实际分摊。",
+      "aliases_en": [
+        "tax incidence",
+        "incidence",
+        "tax burden",
+        "pass-through"
+      ]
+    },
+    {
+      "id": "T051",
+      "zh": "最优税收",
+      "en": "optimal taxation",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.5 Taxes in Cities; Vol.6 Optimal Spatial Policies",
+      "definition": "在存在空间外部性、迁移弹性与财政需求约束下实现社会福利最大化的税制与空间补贴设计。",
+      "aliases_en": [
+        "optimal tax",
+        "optimal spatial polic",
+        "ramsey",
+        "spatial transfer"
+      ]
+    },
+    {
+      "id": "T052",
+      "zh": "财政外部性",
+      "en": "fiscal externality",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.5 Taxes in Cities; Vol.6 Optimal Spatial Policies",
+      "definition": "一地税率、公共支出或人口迁入对本地区或其他辖区财政收支与税基产生的外溢影响。",
+      "aliases_en": [
+        "fiscal externalit",
+        "tax competition",
+        "tax base",
+        "fiscal spillover"
+      ]
+    },
+    {
+      "id": "T053",
+      "zh": "财政联邦主义",
+      "en": "fiscal federalism",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.4 / Vol.5",
+      "handbook_chapter": "Vol.4 Fiscal Decentralization; Vol.5 Taxes in Cities",
+      "definition": "中央与地方各级政府间财权、事权与转移支付的制度划分及其激励效应。",
+      "aliases_en": [
+        "fiscal federalism",
+        "fiscal decentralization",
+        "intergovernmental",
+        "tiebout",
+        "local government"
+      ]
+    },
+    {
+      "id": "T054",
+      "zh": "公共品",
+      "en": "public goods",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.2 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.29 地方公共经济学; Vol.6 Optimal Spatial Policies",
+      "definition": "具有非排他性与非竞争性的地方公共服务与设施供给问题。",
+      "aliases_en": [
+        "public good",
+        "local public",
+        "tiebout",
+        "public service"
+      ]
+    },
+    {
+      "id": "T055",
+      "zh": "公共资本",
+      "en": "public capital",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation",
+      "definition": "政府投资形成的交通、通信与市政基础设施存量及其对私人部门生产率的影响。",
+      "aliases_en": [
+        "public capital",
+        "public infrastructure",
+        "infrastructure investment"
+      ]
+    },
+    {
+      "id": "T056",
+      "zh": "公共选择",
+      "en": "public choice",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.2 / Vol.3 / Vol.4",
+      "handbook_chapter": "Vol.2 Ch.29; Vol.3 Ch.47 分类与投票; Vol.4 Urban Political Economics",
+      "definition": "从投票、利益集团与地方治理机制分析地方政府政策形成与公共资源配置。",
+      "aliases_en": [
+        "public choice",
+        "political econom",
+        "voting",
+        "median voter",
+        "governance",
+        "lobbying"
+      ]
+    },
+    {
+      "id": "T057",
+      "zh": "委托代理",
+      "en": "principal-agent problem",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 Fiscal Decentralization; Vol.4 Urban Political Economics",
+      "definition": "上下级政府或政企之间因目标不一致与信息不对称产生的激励扭曲与道德风险。",
+      "aliases_en": [
+        "principal-agent",
+        "agency problem",
+        "incentive",
+        "promotion tournament",
+        "moral hazard"
+      ]
+    },
+    {
+      "id": "T058",
+      "zh": "激励相容",
+      "en": "incentive compatibility",
+      "domain": "public_policy",
+      "parent": "委托代理",
+      "source": "Micro/General",
+      "handbook_chapter": "机制设计与地方治理",
+      "definition": "制度或合约安排使参与方在追求自身利益时自觉采取符合设计者目标的行动。",
+      "aliases_en": [
+        "incentive compatib",
+        "mechanism design"
+      ]
+    },
+    {
+      "id": "T059",
+      "zh": "激励扭曲",
+      "en": "incentive distortion",
+      "domain": "public_policy",
+      "parent": "委托代理",
+      "source": "Vol.4 / Vol.5",
+      "handbook_chapter": "Vol.4 Fiscal Decentralization; Vol.5 Place-Based Policies",
+      "definition": "考核指标、补贴或税制设计缺陷诱导地方政府或企业偏离社会最优行为。",
+      "aliases_en": [
+        "distortion",
+        "misaligned incentive",
+        "rent-seeking",
+        "gaming"
+      ]
+    },
+    {
+      "id": "T060",
+      "zh": "挤出效应",
+      "en": "crowding out",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Place-Based Policies",
+      "definition": "区位导向补贴或公共支出在拉动目标区域的同时对非目标区或私人投资造成的替代与虹吸。",
+      "aliases_en": [
+        "crowding out",
+        "crowd out",
+        "displacement",
+        "reallocation",
+        "cannibalization"
+      ]
+    },
+    {
+      "id": "T061",
+      "zh": "次优理论",
+      "en": "theory of the second best",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Optimal Spatial Policies",
+      "definition": "当经济体存在多重市场扭曲时，单独消除某一扭曲未必改善整体社会福利。",
+      "aliases_en": [
+        "second best",
+        "second-best",
+        "distortion",
+        "welfare"
+      ]
+    },
+    {
+      "id": "T062",
+      "zh": "无谓损失",
+      "en": "deadweight loss",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.5 Taxes in Cities; Vol.6 Optimal Spatial Policies",
+      "definition": "税收、管制或垄断扭曲资源配置所导致的社会总剩余净损失。",
+      "aliases_en": [
+        "deadweight loss",
+        "excess burden",
+        "welfare loss",
+        "efficiency loss"
+      ]
+    },
+    {
+      "id": "T063",
+      "zh": "资源错配",
+      "en": "spatial misallocation",
+      "domain": "public_policy",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Economics for LMICs; Vol.6 Optimal Spatial Policies",
+      "definition": "制度摩擦或要素扭曲使资本与劳动力未能流向边际产出最高的地区或企业。",
+      "aliases_en": [
+        "misallocation",
+        "allocative efficiency",
+        "hsieh",
+        "klenow",
+        "distortion"
+      ]
+    },
+    {
+      "id": "T064",
+      "zh": "住房供给弹性",
+      "en": "housing supply elasticity",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.5 / Vol.6",
+      "handbook_chapter": "Vol.5 Regulation and Housing Supply; Vol.6 Housing Supply and Housing Affordability",
+      "definition": "住房建设量对房价变动的反应程度，受地理约束与土地用途管制共同决定。",
+      "aliases_en": [
+        "housing supply",
+        "supply elasticity",
+        "saiz",
+        "zoning",
+        "land use regulation"
+      ]
+    },
+    {
+      "id": "T065",
+      "zh": "土地供给弹性",
+      "en": "land supply elasticity",
+      "domain": "housing_env_fin",
+      "parent": "住房供给弹性",
+      "source": "Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.3 Ch.42 土地市场和政府干预; Vol.6 Housing Supply and Housing Affordability",
+      "definition": "可开发建设用地供给对地价与城市扩张需求的响应弹性。",
+      "aliases_en": [
+        "land supply",
+        "land quota",
+        "land regulation",
+        "developable land"
+      ]
+    },
+    {
+      "id": "T066",
+      "zh": "享乐价格理论",
+      "en": "hedonic pricing",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.2 / Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability",
+      "definition": "将住房等异质性商品价格分解为区位、环境与公共服务等隐含特征的边际支付意愿。",
+      "aliases_en": [
+        "hedonic",
+        "rosen",
+        "implicit price"
+      ]
+    },
+    {
+      "id": "T067",
+      "zh": "资本化",
+      "en": "capitalization",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.2 / Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability",
+      "definition": "地方税负、交通可达性、学区或环境质量等未来流收益折现并反映在当下房价与地价中。",
+      "aliases_en": [
+        "capitalization",
+        "capitalized",
+        "house price",
+        "property value",
+        "land value"
+      ]
+    },
+    {
+      "id": "T068",
+      "zh": "支付意愿",
+      "en": "willingness to pay",
+      "domain": "housing_env_fin",
+      "parent": "享乐价格理论",
+      "source": "Vol.3",
+      "handbook_chapter": "Vol.3 Ch.41 住房市场的享乐分析",
+      "definition": "居民为获取特定区位属性、环境改善或公共服务所愿支付的最高货币价值。",
+      "aliases_en": [
+        "willingness to pay",
+        "wtp",
+        "marginal willingness"
+      ]
+    },
+    {
+      "id": "T069",
+      "zh": "产权",
+      "en": "property rights",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.3 / Vol.5",
+      "handbook_chapter": "Vol.3 Ch.44 发展中国家住房市场; Vol.5 Cities in Developing Countries",
+      "definition": "土地、住房或知识产权的清晰界定与保障对投资激励、融资与城市更新的基础作用。",
+      "aliases_en": [
+        "property right",
+        "tenure security",
+        "land right",
+        "intellectual property",
+        "titling"
+      ]
+    },
+    {
+      "id": "T070",
+      "zh": "价格上限",
+      "en": "price ceiling",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.3 / Vol.5",
+      "handbook_chapter": "Vol.3 Ch.40 城市住房市场（租金控制）; Vol.5 Regulation and Housing Supply",
+      "definition": "政府对租金或商品设定最高限价所引发的短缺、质量下降与配置扭曲。",
+      "aliases_en": [
+        "price ceiling",
+        "rent control",
+        "price cap",
+        "price limit"
+      ]
+    },
+    {
+      "id": "T071",
+      "zh": "外部性",
+      "en": "externalities",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.2 / Vol.4",
+      "handbook_chapter": "Vol.2 Ch.33 外部性和最优城市规模; Vol.4 Micro-foundations of Urban Agglomeration",
+      "definition": "个体或企业行为未经市场价格机制直接影响他人福利或生产函数的正负外溢效应。",
+      "aliases_en": [
+        "externalit",
+        "spillover"
+      ]
+    },
+    {
+      "id": "T072",
+      "zh": "拥堵外部性",
+      "en": "congestion externality",
+      "domain": "housing_env_fin",
+      "parent": "外部性",
+      "source": "Vol.3 / Vol.6",
+      "handbook_chapter": "Vol.3 Ch.46 城市交通; Vol.6 Transport Infrastructure and Policy Evaluation",
+      "definition": "城市规模扩张或出行增加引发的交通拥堵、空气污染与生活成本上升等负外部性。",
+      "aliases_en": [
+        "congestion",
+        "crowding",
+        "traffic delay",
+        "urban cost",
+        "disamenity"
+      ]
+    },
+    {
+      "id": "T073",
+      "zh": "庇古税",
+      "en": "Pigouvian taxation",
+      "domain": "housing_env_fin",
+      "parent": "外部性",
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Environmental Economics",
+      "definition": "通过对产生负外部性的活动征收等于边际外部损害的税费以实现社会最优配置。",
+      "aliases_en": [
+        "pigouvian",
+        "pigovian",
+        "carbon tax",
+        "congestion pricing",
+        "environmental tax",
+        "corrective tax"
+      ]
+    },
+    {
+      "id": "T074",
+      "zh": "科斯定理",
+      "en": "Coase theorem",
+      "domain": "housing_env_fin",
+      "parent": "外部性",
+      "source": "Micro/General",
+      "handbook_chapter": "新制度经济学与产权分析",
+      "definition": "在产权清晰且交易成本为零时，市场主体可通过自愿协商解决外部性问题。",
+      "aliases_en": [
+        "coase",
+        "coasian",
+        "bargaining",
+        "transaction cost"
+      ]
+    },
+    {
+      "id": "T075",
+      "zh": "网络外部性",
+      "en": "network externalities",
+      "domain": "housing_env_fin",
+      "parent": "外部性",
+      "source": "Micro/General",
+      "handbook_chapter": "产业组织、数字平台与通信网络经济",
+      "definition": "产品或平台的价值随接入用户规模扩大而递增的直接或间接外部效应。",
+      "aliases_en": [
+        "network externalit",
+        "network effect",
+        "two-sided",
+        "platform",
+        "broadband",
+        "digital"
+      ]
+    },
+    {
+      "id": "T076",
+      "zh": "信息不对称",
+      "en": "information asymmetry",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "信息经济学与金融/劳动力市场",
+      "definition": "交易双方掌握信息不均导致的逆向选择、道德风险与市场摩擦。",
+      "aliases_en": [
+        "information asymmetr",
+        "asymmetric information",
+        "adverse selection",
+        "screening",
+        "signaling",
+        "soft information"
+      ]
+    },
+    {
+      "id": "T077",
+      "zh": "信贷约束",
+      "en": "credit constraints",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 How Mortgage Finance Affects the Urban Landscape; Vol.5 Housing, Finance and the Macroeconomy",
+      "definition": "家庭或企业因抵押品不足或金融摩擦无法按市场利率借入所需资金的限制。",
+      "aliases_en": [
+        "credit constraint",
+        "borrowing constraint",
+        "financing constraint",
+        "liquidity constraint",
+        "mortgage",
+        "collateral"
+      ]
+    },
+    {
+      "id": "T078",
+      "zh": "金融摩擦",
+      "en": "financial frictions",
+      "domain": "housing_env_fin",
+      "parent": "信贷约束",
+      "source": "Vol.5",
+      "handbook_chapter": "Vol.5 Housing, Finance and the Macroeconomy",
+      "definition": "金融市场中的信息障碍、违约风险与监管约束阻碍资本跨区与跨企业有效配置。",
+      "aliases_en": [
+        "financial friction",
+        "financial market",
+        "capital market",
+        "banking",
+        "credit market"
+      ]
+    },
+    {
+      "id": "T079",
+      "zh": "交易成本",
+      "en": "transaction costs",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "新制度经济学与市场微结构（Vol.5 Microstructure of Housing Markets）",
+      "definition": "市场交易中搜寻、谈判、签约与履约所耗费的资源成本。",
+      "aliases_en": [
+        "transaction cost",
+        "search cost",
+        "bargaining cost",
+        "brokerage"
+      ]
+    },
+    {
+      "id": "T080",
+      "zh": "软信息",
+      "en": "soft information",
+      "domain": "housing_env_fin",
+      "parent": "信息不对称",
+      "source": "Micro/General",
+      "handbook_chapter": "关系型融资与空间距离经济学",
+      "definition": "难以编码和远程传递、依赖面对面互动与地理邻近获取的局部隐性信息。",
+      "aliases_en": [
+        "soft information",
+        "hard information",
+        "distance",
+        "face-to-face"
+      ]
+    },
+    {
+      "id": "T081",
+      "zh": "资本成本",
+      "en": "cost of capital",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "企业投融资与地方税收激励",
+      "definition": "企业筹集债务或股权资本所需支付的综合回报率，受税收折旧与金融条件影响。",
+      "aliases_en": [
+        "cost of capital",
+        "user cost",
+        "interest rate",
+        "investment"
+      ]
+    },
+    {
+      "id": "T082",
+      "zh": "自然垄断",
+      "en": "natural monopoly",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "基础设施与公用事业管制",
+      "definition": "因巨额固定成本与次可加性，由单一主体供给比多家竞争更具成本效率的行业结构。",
+      "aliases_en": [
+        "natural monopoly",
+        "utility",
+        "network industry"
+      ]
+    },
+    {
+      "id": "T083",
+      "zh": "机会成本",
+      "en": "opportunity cost",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "基础微观经济学",
+      "definition": "选择某一方案而放弃的次优替代方案的价值。",
+      "aliases_en": [
+        "opportunity cost"
+      ]
+    },
+    {
+      "id": "T084",
+      "zh": "范围不经济",
+      "en": "diseconomies of scope",
+      "domain": "housing_env_fin",
+      "parent": null,
+      "source": "Micro/General",
+      "handbook_chapter": "产业组织与多产品企业理论",
+      "definition": "同一主体同时开展多项业务导致协调成本上升、效率低于专业化分工的现象。",
+      "aliases_en": [
+        "diseconomies of scope",
+        "economies of scope"
+      ]
+    },
+    {
+      "id": "T085",
+      "zh": "区域收敛",
+      "en": "regional convergence",
+      "domain": "regional_growth",
+      "parent": null,
+      "source": "Vol.4",
+      "handbook_chapter": "Vol.4 Regional (Di)Convergence",
+      "definition": "落后地区人均收入或生产率随时间追赶发达地区的趋势（绝对/条件/俱乐部收敛）或发散。",
+      "aliases_en": [
+        "convergence",
+        "divergence",
+        "regional disparit",
+        "regional inequality",
+        "catching up"
+      ]
+    },
+    {
+      "id": "T086",
+      "zh": "内生增长",
+      "en": "endogenous growth",
+      "domain": "regional_growth",
+      "parent": null,
+      "source": "Vol.1 / Vol.4",
+      "handbook_chapter": "Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities",
+      "definition": "将知识积累、研发创新与人力资本内生化为长期经济增长引擎的理论框架。",
+      "aliases_en": [
+        "endogenous growth",
+        "romer",
+        "lucas",
+        "r&d",
+        "innovation-led growth"
+      ]
+    },
+    {
+      "id": "T087",
+      "zh": "结构转型",
+      "en": "structural transformation",
+      "domain": "regional_growth",
+      "parent": null,
+      "source": "Vol.6",
+      "handbook_chapter": "Vol.6 Spatial Dynamics",
+      "definition": "经济增长过程中要素与产出在农业、制造业和服务业之间及城乡空间的长期再配置。",
+      "aliases_en": [
+        "structural transformation",
+        "structural change",
+        "industrialization",
+        "deindustrialization",
+        "sectoral shift"
+      ]
+    },
+    {
+      "id": "T088",
+      "zh": "累积因果",
+      "en": "cumulative causation",
+      "domain": "regional_growth",
+      "parent": null,
+      "source": "Vol.1",
+      "handbook_chapter": "Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型）",
+      "definition": "初始优势通过规模经济与要素流入自我强化，导致区域差距持续扩大的正反馈过程。",
+      "aliases_en": [
+        "cumulative causation",
+        "myrdal",
+        "kaldor",
+        "backwash",
+        "self-reinforcing"
+      ]
+    },
+    {
+      "id": "T089",
+      "zh": "增长极",
+      "en": "growth poles",
+      "domain": "regional_growth",
+      "parent": null,
+      "source": "Vol.1",
+      "handbook_chapter": "Vol.1 Ch.16 发展中国家的区域政策",
+      "definition": "通过主导产业在特定节点空间集聚形成极化效应并向腹地扩散带动区域发展的理论。",
+      "aliases_en": [
+        "growth pole",
+        "perroux",
+        "pole"
+      ]
+    },
+    {
+      "id": "T090",
+      "zh": "威廉姆森曲线",
+      "en": "Williamson hypothesis",
+      "domain": "regional_growth",
+      "parent": "区域收敛",
+      "source": "Vol.1 / Vol.4",
+      "handbook_chapter": "Vol.1 Ch.16; Vol.4 Regional (Di)Convergence",
+      "definition": "区域发展差距随经济发展水平呈现先扩大后缩小的倒 U 型演变假说。",
+      "aliases_en": [
+        "williamson",
+        "inverted-u",
+        "kuznets"
+      ]
+    },
+    {
+      "id": "T091",
+      "zh": "路径依赖",
+      "en": "path dependence",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence",
+      "definition": "历史事件与既有产业/制度基础持续约束并塑造区域未来的技术与经济演化轨道。",
+      "aliases_en": [
+        "path dependen",
+        "historical persistence",
+        "lock-in",
+        "persistence",
+        "history"
+      ]
+    },
+    {
+      "id": "T092",
+      "zh": "关联性",
+      "en": "technological relatedness",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "Evolutionary Economic Geography (Boschma / Hidalgo / Balland)",
+      "definition": "产业或技术间的知识与能力邻近度，决定区域进入新产业（相关多元化）的概率。",
+      "aliases_en": [
+        "relatedness",
+        "related variety",
+        "unrelated variety",
+        "product space",
+        "knowledge space",
+        "branching"
+      ]
+    },
+    {
+      "id": "T093",
+      "zh": "制度变迁",
+      "en": "institutional change",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "制度经济学与演化经济地理",
+      "definition": "正式规则与非正式规范的演化如何塑造区域治理能力、产权保护与长期发展路径。",
+      "aliases_en": [
+        "institution",
+        "institutional change",
+        "governance",
+        "reform",
+        "policy regime"
+      ]
+    },
+    {
+      "id": "T094",
+      "zh": "技术扩散",
+      "en": "technology diffusion",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "创新地理; 衔接 Vol.1 Ch.6 区域增长模型中的技术创新与扩散",
+      "definition": "新技术在地理空间、企业与产业之间传播、采纳和再适应的动态过程。",
+      "aliases_en": [
+        "technology diffusion",
+        "technological diffusion",
+        "adoption",
+        "diffusion",
+        "knowledge transfer"
+      ]
+    },
+    {
+      "id": "T095",
+      "zh": "价值链治理",
+      "en": "global value chain governance",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "Global Value Chains (Gereffi) & 经济地理",
+      "definition": "跨国生产网络中主导企业协调分工、分配附加值与控制技术标准的权力与组织模式。",
+      "aliases_en": [
+        "value chain",
+        "gvc",
+        "global production network",
+        "gpn",
+        "supply chain"
+      ]
+    },
+    {
+      "id": "T096",
+      "zh": "功能升级",
+      "en": "functional upgrading",
+      "domain": "eeg_innovation",
+      "parent": "价值链治理",
+      "source": "EEG",
+      "handbook_chapter": "Global Value Chains & 区域产业升级",
+      "definition": "区域或企业沿价值链从低附加值加工制造向研发、设计与品牌等高附加值环节跃迁。",
+      "aliases_en": [
+        "upgrading",
+        "functional upgrading",
+        "industrial upgrading",
+        "value added"
+      ]
+    },
+    {
+      "id": "T097",
+      "zh": "区域创新系统",
+      "en": "regional innovation system",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "Innovation Geography (Cooke / Asheim / Tödtling)",
+      "definition": "区域内企业、高校、科研院所与政府中介构成的互动创新网络与制度生态。",
+      "aliases_en": [
+        "innovation system",
+        "ris",
+        "innovation ecosystem",
+        "triple helix",
+        "science park"
+      ]
+    },
+    {
+      "id": "T098",
+      "zh": "创业发现",
+      "en": "entrepreneurial discovery",
+      "domain": "eeg_innovation",
+      "parent": "区域创新系统",
+      "source": "EEG",
+      "handbook_chapter": "Smart Specialisation (Foray / McCann & Ortega-Argilés)",
+      "definition": "政企协同识别区域既有优势与新兴技术机会、引导地方创新政策聚焦的探索过程。",
+      "aliases_en": [
+        "entrepreneurial discovery",
+        "smart speciali",
+        "s3",
+        "entrepreneurial ecosystem"
+      ]
+    },
+    {
+      "id": "T099",
+      "zh": "吸收能力",
+      "en": "absorptive capacity",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "创新经济学与演化经济地理 (Cohen & Levinthal)",
+      "definition": "企业或区域识别、消化并商业化外部新知识的能力，决定技术溢出的实际转化率。",
+      "aliases_en": [
+        "absorptive capacity",
+        "absorption capacity",
+        "learning capacity"
+      ]
+    },
+    {
+      "id": "T100",
+      "zh": "复杂度",
+      "en": "economic complexity",
+      "domain": "eeg_innovation",
+      "parent": "关联性",
+      "source": "EEG",
+      "handbook_chapter": "Economic & Technological Complexity (Hidalgo & Hausmann / Balland)",
+      "definition": "基于区域产业或技术组合的多样性与稀缺性度量其隐性知识能力水平的指标框架。",
+      "aliases_en": [
+        "complexity",
+        "economic complexity",
+        "technological complexity",
+        "eci",
+        "ubiquity"
+      ]
+    },
+    {
+      "id": "T101",
+      "zh": "发展陷阱",
+      "en": "regional development trap",
+      "domain": "eeg_innovation",
+      "parent": "路径依赖",
+      "source": "EEG",
+      "handbook_chapter": "Evolutionary Economic Geography (Iammarino / Rodríguez-Pose / Balland & Boschma)",
+      "definition": "曾经繁荣或中等收入地区因产业锁定与创新乏力陷入长期增长停滞的结构性困境。",
+      "aliases_en": [
+        "development trap",
+        "middle-income trap",
+        "stagnation",
+        "left-behind",
+        "lock-in"
+      ]
+    },
+    {
+      "id": "T102",
+      "zh": "创造性破坏",
+      "en": "creative destruction",
+      "domain": "eeg_innovation",
+      "parent": null,
+      "source": "EEG",
+      "handbook_chapter": "熊彼特增长与创新地理 (Schumpeter / Aghion & Howitt)",
+      "definition": "突破性创新不断替代旧技术、旧企业与旧产业并驱动经济结构更新的动态过程。",
+      "aliases_en": [
+        "creative destruction",
+        "schumpeter",
+        "breakthrough innovation",
+        "disruptive"
+      ]
+    },
+    {
+      "id": "T103",
+      "zh": "系统失灵",
+      "en": "system failure",
+      "domain": "eeg_innovation",
+      "parent": "区域创新系统",
+      "source": "EEG",
+      "handbook_chapter": "创新政策理论（市场失灵的扩展）",
+      "definition": "创新系统中制度、能力、基础设施或交互缺位导致技术升级受阻，构成政策干预依据。",
+      "aliases_en": [
+        "system failure",
+        "systemic failure",
+        "network failure",
+        "policy mix"
+      ]
+    },
+    {
+      "id": "T104",
+      "zh": "知识网络",
+      "en": "knowledge networks",
+      "domain": "eeg_innovation",
+      "parent": "区域创新系统",
+      "source": "EEG",
+      "handbook_chapter": "创新地理与演化经济地理（衔接 Vol.5 Social Networks）",
+      "definition": "发明人、企业与科研机构跨地域合作形成的知识生产与流动网络。",
+      "aliases_en": [
+        "knowledge network",
+        "collaboration network",
+        "co-inventor",
+        "co-patent",
+        "remote collaboration"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "did",
+      "zh": "双重差分 / 事件研究",
+      "en": "Difference-in-Differences / Event Study",
+      "handbook": "Vol.5 Causal Inference in Urban and Regional Economics",
+      "aliases_en": [
+        "difference-in-difference",
+        "diff-in-diff",
+        "event study",
+        "staggered"
+      ]
+    },
+    {
+      "id": "iv",
+      "zh": "工具变量 / 巴蒂克冲击",
+      "en": "Instrumental Variables / Shift-Share (Bartik)",
+      "handbook": "Vol.5 Causal Inference in Urban and Regional Economics",
+      "aliases_en": [
+        "instrumental variable",
+        "shift-share",
+        "bartik",
+        "2sls",
+        "historical instrument"
+      ]
+    },
+    {
+      "id": "rdd",
+      "zh": "断点回归 / 边界设计",
+      "en": "Regression Discontinuity / Spatial Boundary Design",
+      "handbook": "Vol.5 Causal Inference in Urban and Regional Economics",
+      "aliases_en": [
+        "regression discontinuity",
+        "boundary discontinuity",
+        "spatial rdd",
+        "border discontinuity"
+      ]
+    },
+    {
+      "id": "spatial_econ",
+      "zh": "空间计量与空间统计",
+      "en": "Spatial Econometrics & Spatial Statistics",
+      "handbook": "Vol.5 Spatial Methods",
+      "aliases_en": [
+        "spatial econometrics",
+        "spatial autocorrelation",
+        "moran",
+        "spatial lag",
+        "spatial dependence",
+        "spatial heterogeneity"
+      ]
+    },
+    {
+      "id": "qsm",
+      "zh": "量化空间结构模型",
+      "en": "Quantitative Spatial / Structural Estimation",
+      "handbook": "Vol.5 Structural Estimation; Vol.6 Quantitative Regional/Urban Economics",
+      "aliases_en": [
+        "quantitative spatial",
+        "structural estimation",
+        "counterfactual",
+        "general equilibrium model",
+        "calibration"
+      ]
+    },
+    {
+      "id": "new_data",
+      "zh": "新型空间大数据与机器学习",
+      "en": "New Spatial Data (Satellite / Mobile / Text / ML)",
+      "handbook": "Vol.6 New Data and Insights in Regional and Urban Economics",
+      "aliases_en": [
+        "nighttime light",
+        "satellite",
+        "machine learning",
+        "mobile phone",
+        "cell phone",
+        "remote sensing",
+        "text analysis",
+        "patent data"
+      ]
+    },
+    {
+      "id": "reduced_form",
+      "zh": "简约式 / 面板固定效应回归",
+      "en": "Reduced-Form / Panel Fixed-Effects Regression",
+      "handbook": "Vol.4–5 Empirical Chapters",
+      "aliases_en": [
+        "fixed effects",
+        "panel regression",
+        "ols",
+        "probit",
+        "logit",
+        "quantile regression"
+      ]
+    },
+    {
+      "id": "theory_model",
+      "zh": "纯理论建模",
+      "en": "Theoretical Modeling",
+      "handbook": "Vol.1–6 Theoretical Chapters",
+      "aliases_en": [
+        "proposition",
+        "theorem",
+        "equilibrium exists"
+      ]
+    },
+    {
+      "id": "review_bib",
+      "zh": "综述 / 文献计量 / 方法论",
+      "en": "Survey / Bibliometrics / Methodology",
+      "handbook": "Survey & Meta-analysis",
+      "aliases_en": [
+        "literature review",
+        "systematic review",
+        "bibliometric",
+        "survey",
+        "meta-analysis"
+      ]
+    }
+  ],
+  "merge_map": {
+    "拥挤成本": "拥堵外部性",
+    "网络效应": "网络外部性",
+    "产业区位": "企业区位选择",
+    "生产外部性": "马歇尔外部性",
+    "外部性内部化": "庇古税",
+    "网络失灵": "系统失灵",
+    "金融深化": "金融摩擦"
+  },
+  "method_migrate_map": {
+    "潜在结果": "did",
+    "处理效应": "did",
+    "反事实": "qsm",
+    "空间依赖": "spatial_econ",
+    "空间异质性": "spatial_econ",
+    "文献计量": "review_bib",
+    "系统综述": "review_bib",
+    "报告规范": "review_bib",
+    "区域科学": "review_bib",
+    "学科互补": "review_bib"
+  }
+}
