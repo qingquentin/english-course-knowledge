@@ -1,125 +1,134 @@
 # 理论关键词清单
 
-> 数据源：`data/theory_keywords.json`（100 篇文献各 2–3 个词）、`data/handbook_terms.json`（45 词）。
-> 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经两轮人工审定（`6c5f5fe`、`b70612e`）。
-> 统计：100 篇文献、110 个不同概念、299 次出现；其中 45 个对齐 Handbook of Regional and Urban Economics vol.6，65 个为论文自身扩展概念。
+> 数据源：`data/theory_keywords.json`（172 篇文献各 1–3 个词）、`data/handbook_terms.json`（45 词）。
+> 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经人工审定；本清单由 `scripts/gen_theory_keywords_doc.py` 重算。
+> 统计：172 篇文献、119 个不同概念、509 次出现；其中 45 个对齐 Handbook of Regional and Urban Economics vol.6，74 个为论文自身扩展概念。
 
 ## 一、概念清单（按使用文献数降序）
 
-「—」表示该概念不在 Handbook 45 词表内，无官方英文与章节对照。
+「—」表示该概念不在 Handbook 词表内，无官方英文与章节对照。
 
 | # | 概念 | 频次 | 模块分布 | Handbook 英文 | 章节 |
 |---|---|---|---|---|---|
-| 1 | 集聚经济 | 38 | A17 B5 C14 D2 | agglomeration economies | Quantitative Regional Economics |
-| 2 | 知识溢出 | 14 | A12 C2 | knowledge spillovers | Quantitative Regional Economics |
-| 3 | 空间均衡 | 13 | A1 B1 C8 D3 | spatial equilibrium | Spatial Economics for Low- and Middle-Income Countries |
-| 4 | 路径依赖 | 10 | A4 B2 C3 D1 | — | — |
-| 5 | 外部性 | 9 | A3 B1 C1 D4 | — | — |
-| 6 | 制度变迁 | 8 | A2 B2 C4 | — | — |
-| 7 | 税收归宿 | 8 | C8 | tax incidence | Spatial Sorting and Inequality |
-| 8 | 规模报酬递增 | 6 | A4 C1 D1 | increasing returns | Quantitative Regional Economics |
-| 9 | 城市体系 | 5 | A1 B4 | system of cities | Quantitative Urban Economics |
-| 10 | 空间溢出 | 5 | A1 C4 | spatial spillovers | Quantitative Regional Economics |
-| 11 | 资本化 | 5 | A1 C3 D1 | capitalization | Housing Supply and Housing Affordability |
-| 12 | 企业区位选择 | 4 | C4 | location choice | Quantitative Regional Economics |
-| 13 | 市场可达性 | 4 | B1 D3 | market access | Quantitative Regional Economics |
-| 14 | 竞租理论 | 4 | D4 | bid-rent theory | Quantitative Urban Economics |
-| 15 | 财政联邦主义 | 4 | C4 | — | — |
-| 16 | 贸易成本 | 4 | C2 D2 | trade costs | Quantitative Regional Economics |
-| 17 | 通勤成本 | 4 | A3 C1 | commuting costs | Spatial Economics for Low- and Middle-Income Countries |
-| 18 | 产权 | 3 | B1 D2 | — | — |
-| 19 | 享乐价格理论 | 3 | C1 D2 | hedonic pricing | Housing Supply and Housing Affordability |
-| 20 | 公共品 | 3 | A1 C2 | public goods | Optimal Spatial Policies |
-| 21 | 公共选择 | 3 | A1 C2 | — | — |
-| 22 | 内生增长 | 3 | B1 C2 | — | — |
-| 23 | 劳动供给弹性 | 3 | A1 C2 | labor supply elasticity | Local Labor Markets |
-| 24 | 区域收敛 | 3 | A1 B1 C1 | — | — |
-| 25 | 垄断竞争 | 3 | A1 B1 C1 | monopolistic competition | Quantitative Regional Economics |
-| 26 | 城市规模分布 | 3 | B3 | city size distribution | Quantitative Urban Economics |
-| 27 | 委托代理 | 3 | B1 C2 | — | — |
-| 28 | 挤出效应 | 3 | A1 C2 | — | — |
-| 29 | 收入分布 | 3 | C1 D2 | income distribution | Spatial Sorting and Inequality |
-| 30 | 比较优势 | 3 | B2 C1 | comparative advantage | Quantitative Regional Economics |
-| 31 | 潜在结果 | 3 | A3 | — | — |
-| 32 | 社会资本 | 3 | A3 | — | — |
-| 33 | 空间依赖 | 3 | A3 | — | — |
-| 34 | 空间错配 | 3 | A1 C2 | spatial mismatch | Spatial Sorting and Inequality |
-| 35 | 资源错配 | 3 | B1 C1 D1 | — | — |
-| 36 | 迁移决策 | 3 | A2 C1 | migration decisions | Spatial Dynamics |
-| 37 | 齐普夫定律 | 3 | B3 | Zipf's law | Quantitative Urban Economics |
-| 38 | 中心—外围 | 2 | A1 C1 | core-periphery model | Quantitative Regional Economics |
-| 39 | 产品差异化 | 2 | A1 B1 | — | — |
-| 40 | 住房供给弹性 | 2 | D2 | housing supply elasticity | Housing Supply and Housing Affordability |
-| 41 | 信息不对称 | 2 | B1 C1 | — | — |
-| 42 | 创业发现 | 2 | A1 B1 | — | — |
-| 43 | 劳动池共享 | 2 | A2 | labor pooling | Quantitative Regional Economics |
-| 44 | 单中心模型 | 2 | A1 D1 | monocentric city model | Quantitative Urban Economics |
-| 45 | 城市空间结构 | 2 | A1 D1 | urban spatial structure | Quantitative Urban Economics |
-| 46 | 城市舒适性 | 2 | A1 B1 | amenities | Spatial Economics for Low- and Middle-Income Countries |
-| 47 | 处理效应 | 2 | A2 | — | — |
-| 48 | 多重均衡 | 2 | A1 C1 | — | — |
-| 49 | 就业乘数 | 2 | C2 | — | — |
-| 50 | 工资刚性 | 2 | C2 | — | — |
-| 51 | 庇古税 | 2 | A2 | Pigouvian taxation | Spatial Environmental Economics |
-| 52 | 技能偏向型技术变迁 | 2 | A1 B1 | skill-biased technological change | Spatial Sorting and Inequality |
-| 53 | 无谓损失 | 2 | C2 | — | — |
-| 54 | 社会网络 | 2 | A2 | — | — |
-| 55 | 科斯定理 | 2 | A1 B1 | — | — |
-| 56 | 空间异质性 | 2 | A2 | — | — |
-| 57 | 累积因果 | 2 | B1 C1 | — | — |
-| 58 | 马歇尔外部性 | 2 | A2 | Marshallian externalities | Quantitative Regional Economics |
-| 59 | 交易成本 | 1 | B1 | — | — |
-| 60 | 产业区位 | 1 | C1 | — | — |
-| 61 | 人力资本 | 1 | A1 | human capital | Local Labor Markets |
-| 62 | 价格上限 | 1 | D1 | — | — |
-| 63 | 企业异质性 | 1 | B1 | — | — |
-| 64 | 信贷约束 | 1 | C1 | — | — |
-| 65 | 公共资本 | 1 | D1 | public capital | Transport Infrastructure and Policy Evaluation |
-| 66 | 农业区位论 | 1 | C1 | — | — |
-| 67 | 冰山成本 | 1 | A1 | iceberg trade costs | Quantitative Regional Economics |
-| 68 | 区域创新系统 | 1 | B1 | — | — |
-| 69 | 区域科学 | 1 | A1 | — | — |
-| 70 | 反事实 | 1 | A1 | counterfactual analysis | Quantitative Regional Economics |
-| 71 | 吸收能力 | 1 | A1 | — | — |
-| 72 | 土地供给弹性 | 1 | D1 | land supply elasticity | Housing Supply and Housing Affordability |
-| 73 | 地价梯度 | 1 | D1 | land price gradient | Quantitative Urban Economics |
-| 74 | 增长极 | 1 | C1 | — | — |
-| 75 | 外部性内部化 | 1 | B1 | — | — |
-| 76 | 威廉姆森曲线 | 1 | B1 | — | — |
-| 77 | 学科互补 | 1 | A1 | — | — |
-| 78 | 市场分割 | 1 | D1 | — | — |
-| 79 | 成本加成定价 | 1 | A1 | — | — |
-| 80 | 拥堵外部性 | 1 | A1 | congestion externality | Transport Infrastructure and Policy Evaluation |
-| 81 | 拥挤成本 | 1 | A1 | — | — |
-| 82 | 支付意愿 | 1 | D1 | — | — |
-| 83 | 新经济地理学 | 1 | C1 | new economic geography | Quantitative Regional Economics |
-| 84 | 替代弹性 | 1 | D1 | — | — |
-| 85 | 最优税收 | 1 | C1 | optimal taxation | Optimal Spatial Policies |
-| 86 | 机会成本 | 1 | B1 | — | — |
-| 87 | 次优理论 | 1 | A1 | — | — |
-| 88 | 激励扭曲 | 1 | C1 | — | — |
-| 89 | 激励相容 | 1 | B1 | — | — |
-| 90 | 生产外部性 | 1 | A1 | — | — |
-| 91 | 空间竞争 | 1 | B1 | — | — |
-| 92 | 空间集中 | 1 | C1 | — | — |
-| 93 | 系统失灵 | 1 | A1 | — | — |
-| 94 | 结构转型 | 1 | B1 | structural transformation | Spatial Dynamics |
-| 95 | 网络外部性 | 1 | B1 | — | — |
-| 96 | 网络失灵 | 1 | A1 | — | — |
-| 97 | 网络效应 | 1 | B1 | — | — |
-| 98 | 自然垄断 | 1 | D1 | — | — |
-| 99 | 范围不经济 | 1 | B1 | — | — |
-| 100 | 财政外部性 | 1 | C1 | fiscal externality | Optimal Spatial Policies |
-| 101 | 资本成本 | 1 | C1 | — | — |
-| 102 | 软信息 | 1 | B1 | — | — |
-| 103 | 边界效应 | 1 | D1 | — | — |
-| 104 | 迁移成本 | 1 | C1 | migration costs | Spatial Economics for Low- and Middle-Income Countries |
-| 105 | 运输成本 | 1 | A1 | transport costs | Transport Infrastructure and Policy Evaluation |
-| 106 | 进入壁垒 | 1 | A1 | — | — |
-| 107 | 选择效应 | 1 | B1 | — | — |
-| 108 | 邻里外部性 | 1 | A1 | — | — |
-| 109 | 金融摩擦 | 1 | C1 | — | — |
-| 110 | 金融深化 | 1 | D1 | — | — |
+| 1 | 集聚经济 | 48 | A25 B6 C15 D2 | agglomeration economies | Quantitative Regional Economics |
+| 2 | 知识溢出 | 40 | A25 B12 C3 | knowledge spillovers | Quantitative Regional Economics |
+| 3 | 空间溢出 | 18 | A5 B4 C9 | spatial spillovers | Quantitative Regional Economics |
+| 4 | 路径依赖 | 18 | A10 B4 C3 D1 | — | — |
+| 5 | 空间均衡 | 17 | A1 B3 C10 D3 | spatial equilibrium | Spatial Economics for Low- and Middle-Income Countries |
+| 6 | 关联性 | 13 | A10 B1 C2 | — | — |
+| 7 | 制度变迁 | 13 | A5 B2 C6 | — | — |
+| 8 | 区域收敛 | 13 | A2 B7 C4 | — | — |
+| 9 | 外部性 | 12 | A5 B1 C2 D4 | — | — |
+| 10 | 技能偏向型技术变迁 | 11 | A1 B10 | skill-biased technological change | Spatial Sorting and Inequality |
+| 11 | 技术扩散 | 9 | A7 B1 C1 | — | — |
+| 12 | 社会网络 | 9 | A4 B5 | — | — |
+| 13 | 空间错配 | 9 | A1 B6 C2 | spatial mismatch | Spatial Sorting and Inequality |
+| 14 | 税收归宿 | 8 | C8 | tax incidence | Spatial Sorting and Inequality |
+| 15 | 规模报酬递增 | 8 | A6 C1 D1 | increasing returns | Quantitative Regional Economics |
+| 16 | 收入分布 | 7 | B4 C1 D2 | income distribution | Spatial Sorting and Inequality |
+| 17 | 人力资本 | 6 | A2 B4 | human capital | Local Labor Markets |
+| 18 | 价值链治理 | 6 | A4 B2 | — | — |
+| 19 | 内生增长 | 6 | A2 B2 C2 | — | — |
+| 20 | 城市体系 | 6 | A1 B5 | system of cities | Quantitative Urban Economics |
+| 21 | 就业乘数 | 6 | B4 C2 | — | — |
+| 22 | 空间集中 | 6 | A1 B4 C1 | — | — |
+| 23 | 网络外部性 | 6 | B6 | — | — |
+| 24 | 企业区位选择 | 5 | B1 C4 | location choice | Quantitative Regional Economics |
+| 25 | 功能升级 | 5 | A4 B1 | — | — |
+| 26 | 比较优势 | 5 | A1 B3 C1 | comparative advantage | Quantitative Regional Economics |
+| 27 | 财政外部性 | 5 | C5 | fiscal externality | Optimal Spatial Policies |
+| 28 | 贸易成本 | 5 | A1 C2 D2 | trade costs | Quantitative Regional Economics |
+| 29 | 资本化 | 5 | A1 C3 D1 | capitalization | Housing Supply and Housing Affordability |
+| 30 | 迁移决策 | 5 | A2 B1 C2 | migration decisions | Spatial Dynamics |
+| 31 | 享乐价格理论 | 4 | B1 C1 D2 | hedonic pricing | Housing Supply and Housing Affordability |
+| 32 | 企业异质性 | 4 | B4 | — | — |
+| 33 | 创业发现 | 4 | A1 B3 | — | — |
+| 34 | 区域创新系统 | 4 | B2 C2 | — | — |
+| 35 | 市场可达性 | 4 | B1 D3 | market access | Quantitative Regional Economics |
+| 36 | 挤出效应 | 4 | A1 C3 | — | — |
+| 37 | 社会资本 | 4 | A4 | — | — |
+| 38 | 竞租理论 | 4 | D4 | bid-rent theory | Quantitative Urban Economics |
+| 39 | 累积因果 | 4 | B3 C1 | — | — |
+| 40 | 财政联邦主义 | 4 | C4 | — | — |
+| 41 | 通勤成本 | 4 | A3 C1 | commuting costs | Spatial Economics for Low- and Middle-Income Countries |
+| 42 | 产权 | 3 | B1 D2 | — | — |
+| 43 | 公共品 | 3 | A1 C2 | public goods | Optimal Spatial Policies |
+| 44 | 公共选择 | 3 | A1 C2 | — | — |
+| 45 | 劳动供给弹性 | 3 | A1 C2 | labor supply elasticity | Local Labor Markets |
+| 46 | 反事实 | 3 | A1 C2 | counterfactual analysis | Quantitative Regional Economics |
+| 47 | 吸收能力 | 3 | A2 B1 | — | — |
+| 48 | 垄断竞争 | 3 | A1 B1 C1 | monopolistic competition | Quantitative Regional Economics |
+| 49 | 城市舒适性 | 3 | A1 B2 | amenities | Spatial Economics for Low- and Middle-Income Countries |
+| 50 | 城市规模分布 | 3 | B3 | city size distribution | Quantitative Urban Economics |
+| 51 | 处理效应 | 3 | A2 C1 | — | — |
+| 52 | 复杂度 | 3 | A1 B1 C1 | — | — |
+| 53 | 委托代理 | 3 | B1 C2 | — | — |
+| 54 | 次优理论 | 3 | A1 C2 | — | — |
+| 55 | 潜在结果 | 3 | A3 | — | — |
+| 56 | 研究方法 | 3 | A3 | — | — |
+| 57 | 空间依赖 | 3 | A3 | — | — |
+| 58 | 结构转型 | 3 | A1 B2 | structural transformation | Spatial Dynamics |
+| 59 | 资源错配 | 3 | B1 C1 D1 | — | — |
+| 60 | 马歇尔外部性 | 3 | A3 | Marshallian externalities | Quantitative Regional Economics |
+| 61 | 齐普夫定律 | 3 | B3 | Zipf's law | Quantitative Urban Economics |
+| 62 | 中心—外围 | 2 | A1 C1 | core-periphery model | Quantitative Regional Economics |
+| 63 | 产品差异化 | 2 | A1 B1 | — | — |
+| 64 | 住房供给弹性 | 2 | D2 | housing supply elasticity | Housing Supply and Housing Affordability |
+| 65 | 信息不对称 | 2 | B1 C1 | — | — |
+| 66 | 创造性破坏 | 2 | A1 B1 | — | — |
+| 67 | 劳动池共享 | 2 | A2 | labor pooling | Quantitative Regional Economics |
+| 68 | 单中心模型 | 2 | A1 D1 | monocentric city model | Quantitative Urban Economics |
+| 69 | 发展陷阱 | 2 | B2 | — | — |
+| 70 | 城市空间结构 | 2 | A1 D1 | urban spatial structure | Quantitative Urban Economics |
+| 71 | 多重均衡 | 2 | A1 C1 | — | — |
+| 72 | 工资刚性 | 2 | C2 | — | — |
+| 73 | 庇古税 | 2 | A2 | Pigouvian taxation | Spatial Environmental Economics |
+| 74 | 无谓损失 | 2 | C2 | — | — |
+| 75 | 最优税收 | 2 | C2 | optimal taxation | Optimal Spatial Policies |
+| 76 | 科斯定理 | 2 | A1 B1 | — | — |
+| 77 | 空间异质性 | 2 | A2 | — | — |
+| 78 | 选择效应 | 2 | B2 | — | — |
+| 79 | 交易成本 | 1 | B1 | — | — |
+| 80 | 产业区位 | 1 | C1 | — | — |
+| 81 | 价格上限 | 1 | D1 | — | — |
+| 82 | 信贷约束 | 1 | C1 | — | — |
+| 83 | 公共资本 | 1 | D1 | public capital | Transport Infrastructure and Policy Evaluation |
+| 84 | 农业区位论 | 1 | C1 | — | — |
+| 85 | 冰山成本 | 1 | A1 | iceberg trade costs | Quantitative Regional Economics |
+| 86 | 区域科学 | 1 | A1 | — | — |
+| 87 | 土地供给弹性 | 1 | D1 | land supply elasticity | Housing Supply and Housing Affordability |
+| 88 | 地价梯度 | 1 | D1 | land price gradient | Quantitative Urban Economics |
+| 89 | 增长极 | 1 | C1 | — | — |
+| 90 | 外部性内部化 | 1 | B1 | — | — |
+| 91 | 威廉姆森曲线 | 1 | B1 | — | — |
+| 92 | 学科互补 | 1 | A1 | — | — |
+| 93 | 市场分割 | 1 | D1 | — | — |
+| 94 | 成本加成定价 | 1 | A1 | — | — |
+| 95 | 拥堵外部性 | 1 | A1 | congestion externality | Transport Infrastructure and Policy Evaluation |
+| 96 | 拥挤成本 | 1 | A1 | — | — |
+| 97 | 支付意愿 | 1 | D1 | — | — |
+| 98 | 新经济地理学 | 1 | C1 | new economic geography | Quantitative Regional Economics |
+| 99 | 替代弹性 | 1 | D1 | — | — |
+| 100 | 机会成本 | 1 | B1 | — | — |
+| 101 | 激励扭曲 | 1 | C1 | — | — |
+| 102 | 激励相容 | 1 | B1 | — | — |
+| 103 | 生产外部性 | 1 | A1 | — | — |
+| 104 | 知识网络 | 1 | B1 | — | — |
+| 105 | 空间竞争 | 1 | B1 | — | — |
+| 106 | 系统失灵 | 1 | A1 | — | — |
+| 107 | 网络失灵 | 1 | A1 | — | — |
+| 108 | 网络效应 | 1 | B1 | — | — |
+| 109 | 自然垄断 | 1 | D1 | — | — |
+| 110 | 范围不经济 | 1 | B1 | — | — |
+| 111 | 资本成本 | 1 | C1 | — | — |
+| 112 | 软信息 | 1 | B1 | — | — |
+| 113 | 边界效应 | 1 | D1 | — | — |
+| 114 | 迁移成本 | 1 | C1 | migration costs | Spatial Economics for Low- and Middle-Income Countries |
+| 115 | 运输成本 | 1 | A1 | transport costs | Transport Infrastructure and Policy Evaluation |
+| 116 | 进入壁垒 | 1 | A1 | — | — |
+| 117 | 邻里外部性 | 1 | A1 | — | — |
+| 118 | 金融摩擦 | 1 | C1 | — | — |
+| 119 | 金融深化 | 1 | D1 | — | — |
 
 ## 二、文献清单（按编目号）
 
@@ -160,6 +169,35 @@
 | A-033 | 2019 | 政策评估计量经济学的空间视角 | 潜在结果、空间依赖、空间异质性 |
 | A-034 | 2010 | 比较案例研究的合成控制法：加州控烟计划效应评估 | 反事实、潜在结果、处理效应 |
 | A-035 | 2007 | RSUE 中的空间计量经济学：回顾与展望 | 空间依赖、空间异质性、空间溢出 |
+| A-036 | 2025 | 新技术的扩散 | 技术扩散、知识溢出、空间溢出 |
+| A-037 | 2004 | 集群与知识：本地蜂鸣、全球管道与知识创造过程 | 知识溢出、社会网络、集聚经济 |
+| A-038 | 2025 | 绿色转型的分化路径：技术多样化的区域差距 | 技术扩散、关联性、路径依赖 |
+| A-039 | 1990 | 吸收能力：学习与创新的新视角 | 吸收能力、知识溢出、人力资本 |
+| A-040 | 2025 | 全球价值链中的功能升级与降级：基于关联性/复杂度框架的欧盟地区证据 | 功能升级、关联性、复杂度 |
+| A-041 | 2025 | 互补性区域间联系对欧盟地区全球价值链功能升级与降级的作用 | 关联性、功能升级、知识溢出 |
+| A-042 | 1990 | 内生技术变迁 | 内生增长、规模报酬递增、知识溢出 |
+| A-043 | 1992 | 创造性破坏的增长模型 | 创造性破坏、内生增长、知识溢出 |
+| A-044 | 1996 | 研发溢出与创新和生产的地理 | 知识溢出、集聚经济、外部性 |
+| A-045 | 1993 | 专利引用所证实的知识溢出地理本地化 | 知识溢出、集聚经济、外部性 |
+| A-046 | 2005 | 邻近性与创新：一项批判性评估 | 知识溢出、集聚经济、社会网络 |
+| A-047 | 2010 | 产业集聚的成因：来自共同集聚模式的证据 | 集聚经济、马歇尔外部性、空间集中 |
+| A-048 | 1986 | 从技术创新中获益：一体化、协作、许可与公共政策的影响 | 价值链治理、制度变迁、知识溢出 |
+| A-049 | 2011 | 地区如何随时间多样化？产业关联性与地区新增长路径的发展 | 关联性、路径依赖、集聚经济 |
+| A-050 | 2017 | 关联性作为区域多样化驱动：一项研究议程 | 关联性、路径依赖、区域收敛 |
+| A-051 | 2019 | 文献综述作为一种研究方法：概览与指南 | 研究方法 |
+| A-052 | 2021 | PRISMA 2020 声明：系统综述报告更新指南 | 研究方法 |
+| A-053 | 2021 | 如何开展文献计量分析：概览与指南 | 研究方法 |
+| A-054 | 2010 | 技术扩散的探索 | 技术扩散、规模报酬递增、结构转型 |
+| A-055 | 2004 | 国际技术扩散 | 技术扩散、知识溢出、贸易成本 |
+| A-056 | 2024 | 超越“蜂鸣”：知识互动、创新与街区特征 | 知识溢出、集聚经济、社会资本 |
+| A-057 | 2015 | 技术关联性与知识空间：美国城市进入与退出专利类别 | 关联性、路径依赖、技术扩散 |
+| A-058 | 2017 | 区域分支与关键使能技术：来自欧洲专利数据的证据 | 关联性、技术扩散、路径依赖 |
+| A-059 | 2024 | 如何实现新的技术专业化：相关技术能力与互补性技术联系的作用 | 关联性、技术扩散、空间溢出 |
+| A-060 | 2005 | 全球价值链的治理 | 价值链治理、制度变迁、比较优势 |
+| A-061 | 2024 | 全球价值链区域研究的演化视角 | 价值链治理、功能升级、路径依赖 |
+| A-062 | 2002 | 嵌入全球价值链如何影响产业集群升级？ | 价值链治理、功能升级、制度变迁 |
+| A-063 | 2021 | 互补性区域间联系与智能专业化：欧洲地区实证研究 | 关联性、空间溢出、集聚经济 |
+| A-064 | 2025 | 关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用 | 关联性、知识溢出、空间溢出 |
 | B-001 | 2021 | 推进区域经济发展分析中的人类能动性：三个挪威案例 | 区域创新系统、制度变迁、路径依赖 |
 | B-002 | 2020 | 追赶与区域差异：资源分配方法 | 区域收敛、内生增长、比较优势 |
 | B-003 | 2020 | 对抗重力：欧盟制度变迁与区域差异 | 比较优势、累积因果、威廉姆森曲线 |
@@ -177,6 +215,38 @@
 | B-015 | 2021 | 结合人工判断与机器学习的城市区域识别：印度应用 | 城市体系、集聚经济、城市规模分布 |
 | B-016 | 2023 | 中国结构转型中的创业：网络扩张与悬垂 | 范围不经济、网络效应、结构转型 |
 | B-017 | 2021 | 创业制图项目：测度与描绘创业生态系统 | 创业发现、企业异质性、选择效应 |
+| B-018 | 2025 | 创新地理分布不均的隐性代价 | 知识溢出、区域收敛、空间溢出 |
+| B-019 | 2024 | 国际知识连接与全球城市创新集中度的上升 | 知识溢出、集聚经济、城市体系 |
+| B-020 | 2026 | 距离之死？远程协作与科学突破 | 知识溢出、空间溢出、网络外部性 |
+| B-021 | 2023 | 远程协作产生的突破性想法更少 | 知识溢出、网络外部性、社会网络 |
+| B-022 | 2024 | 全球城市的国际知识连接何时吸引研发投资？组织管道中集中所有权的作用 | 知识溢出、企业区位选择、空间集中 |
+| B-023 | 2024 | 技术发明与地方劳动力市场：来自法德英的证据 | 知识溢出、就业乘数、人力资本 |
+| B-024 | 2025 | 欧盟地区的就业失衡：技术依赖还是高科技贸易中心性？ | 技能偏向型技术变迁、空间错配、比较优势 |
+| B-025 | 2024 | 微笑与离开：欧洲通过全球价值链实现的地区表现 | 价值链治理、功能升级、空间集中 |
+| B-026 | 2024 | 聚集于大型科技公司：并购市场如何集中数字部门 | 企业异质性、空间集中、选择效应 |
+| B-027 | 2024 | 贸易与自动化对地方劳动力市场的不均等影响 | 技能偏向型技术变迁、空间错配、迁移决策 |
+| B-028 | 2013 | 实际工资不平等 | 空间均衡、收入分布、享乐价格理论 |
+| B-029 | 2025 | 欧洲区域发展陷阱的演化视角 | 发展陷阱、路径依赖、区域收敛 |
+| B-030 | 2018 | 如果技术已无处不在，为何收入仍分化？ | 技术扩散、区域收敛、累积因果 |
+| B-031 | 2022 | 虚拟沟通抑制创意的产生 | 知识溢出、网络外部性、社会网络 |
+| B-032 | 2022 | 远程工作对信息工作者协作的影响 | 社会网络、网络外部性、空间溢出 |
+| B-033 | 2024 | 混合居家办公在不损害绩效的同时提高留任 | 网络外部性、知识溢出、城市舒适性 |
+| B-034 | 2009 | 技能工人的流动与共同发明网络：本地化知识流动的剖析 | 知识溢出、社会网络、人力资本 |
+| B-035 | 2024 | 区域创新网络与高增长创业 | 知识网络、创业发现、企业异质性 |
+| B-036 | 2018 | 协作网络在支撑欧洲落后地区创新绩效中的作用 | 社会网络、知识溢出、吸收能力 |
+| B-037 | 2020 | 机器人与就业：来自美国劳动力市场的证据 | 技能偏向型技术变迁、空间错配、就业乘数 |
+| B-038 | 2024 | 新前沿：新工作的起源与内容（1940—2018） | 技能偏向型技术变迁、结构转型、就业乘数 |
+| B-039 | 2025 | 自动化企业中的工人会怎样？ | 技能偏向型技术变迁、空间错配、人力资本 |
+| B-040 | 2010 | 谁从全球价值链的创新中获益？对 iPod 与笔记本电脑的研究 | 价值链治理、空间集中、收入分布 |
+| B-041 | 2019 | 创新与顶端收入不平等 | 收入分布、内生增长、创造性破坏 |
+| B-042 | 2024 | 人工智能、企业成长与产品创新 | 技能偏向型技术变迁、企业异质性、知识溢出 |
+| B-043 | 2022 | 任务、自动化与美国工资不平等的上升 | 技能偏向型技术变迁、收入分布、空间错配 |
+| B-044 | 2025 | 工作中的生成式人工智能 | 技能偏向型技术变迁、人力资本、知识溢出 |
+| B-045 | 2025 | 人工智能与就业：来自美国通勤区的证据 | 技能偏向型技术变迁、空间错配、就业乘数 |
+| B-046 | 2019 | 欧洲的区域不平等：证据、理论与政策含义 | 区域收敛、累积因果、空间均衡 |
+| B-047 | 2022 | 欧洲的区域发展陷阱 | 发展陷阱、区域收敛、路径依赖 |
+| B-048 | 2022 | 地区的技术复杂度与经济增长 | 复杂度、区域收敛、关联性 |
+| B-049 | 2024 | 加速创新生态系统：区域创新引擎的机遇与挑战 | 区域创新系统、创业发现、空间溢出 |
 | C-001 | 2020 | 最优空间政策、地理与排序 | 空间均衡、集聚经济、最优税收 |
 | C-002 | 2020 | 地方导向政策与欧洲城市间的空间差异 | 集聚经济、空间均衡、工资刚性 |
 | C-003 | 2020 | 利用地方导向就业政策帮助困境社区 | 集聚经济、就业乘数、资本化 |
@@ -211,6 +281,17 @@
 | C-032 | 2017 | 测度欧洲跨境地区的边界效应 | 贸易成本、比较优势、集聚经济 |
 | C-033 | 2020 | 集权与区域发展：中国撤县设市行政层级改革的证据 | 资源错配、财政联邦主义、制度变迁 |
 | C-034 | 2018 | 人口阈值附近的策略性公共政策 | 财政联邦主义、公共选择、委托代理 |
+| C-035 | 2019 | 欧盟智能专业化政策：关联性、知识复杂度与区域多样化 | 关联性、复杂度、区域收敛 |
+| C-036 | 2026 | 区域间协作与地方导向创新政策的国际化 | 区域创新系统、制度变迁、空间溢出 |
+| C-037 | 2025 | 公共研发资助是否加剧区域差距？欧洲公共与企业研发支出地理格局的变迁 | 区域收敛、空间溢出、财政外部性 |
+| C-038 | 2005 | 一刀切？走向差异化的区域创新政策路径 | 区域创新系统、制度变迁、次优理论 |
+| C-039 | 2025 | 创新政策对欧洲区域经济的影响 | 区域收敛、空间均衡、空间溢出 |
+| C-040 | 2019 | 促进创新的政策工具箱 | 次优理论、财政外部性、外部性 |
+| C-041 | 2017 | 创新融资：来自研发资助的证据 | 挤出效应、反事实、处理效应 |
+| C-042 | 2026 | 欧洲地区向绿色市场的转型：相关能力与公共采购政策的作用 | 关联性、技术扩散、财政外部性 |
+| C-043 | 2014 | 地方经济发展、集聚经济与大推动：田纳西河流域管理局的百年证据 | 集聚经济、空间溢出、反事实 |
+| C-044 | 2020 | 最优空间政策、地理与分类 | 空间均衡、最优税收、迁移决策 |
+| C-045 | 2025 | 战争的知识红利？国防研发、生产率与国际溢出 | 知识溢出、空间溢出、财政外部性 |
 | D-001 | 2024 | 美国存在基础设施成本问题吗？州际公路系统证据 | 规模报酬递增、自然垄断、公共资本 |
 | D-002 | 2024 | JUE 洞察：基础设施与金融：印度黄金四边形公路网证据 | 金融深化、贸易成本、市场可达性 |
 | D-003 | 2024 | 大规模铁路撤资计划的空间影响：比钦斧 | 路径依赖、集聚经济、市场可达性 |
@@ -229,6 +310,8 @@
 ## 三、说明
 
 - 每篇文献默认 3 个词，覆盖理论框架、核心机制、福利或政策含义三个层次。
-- A-002「区域科学、学科互补」是唯一只有 2 个词的条目，`b70612e` 人工改写后未补齐第 3 个，在知识网络中比其余文献少两条共现边。
+- A-002「区域科学、学科互补」只有 2 个词，`b70612e` 人工改写后未补齐第 3 个。
+- A-051 / A-052 / A-053 是文献综述与方法论文献（Snyder、PRISMA、Donthu），没有经济学理论可提炼，暂标单一「研究方法」，作为方法条目区别于理论条目。
 - 关键词取自导读而非原文，导读若把理论基础写偏，关键词会跟着偏。
 - 共现边只表示同一篇文献同时使用两个词，不代表原文论证了两者的联系。
+
