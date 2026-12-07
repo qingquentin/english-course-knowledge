@@ -3179,7 +3179,7 @@
     ],
     "archive": "2020",
     "path": "2020年文献/OPTIMAL SPATIAL POLICIES, GEOGRAPHY AND SORTING.pdf",
-    "note": "",
+    "note": "2026届《前沿文献导学》第16次选读复用",
     "copies": 1,
     "cat": "C-001",
     "url": "https://xueshu.baidu.com/s?wd=Optimal+Spatial+Policies%2C+Geography%2C+and+Sorting+Pablo+Fajgelbaum",
@@ -3403,7 +3403,7 @@
     ],
     "archive": "2022",
     "path": "2022年/2022年秋季学期专业英语研读文献/Kline_Moretti_2014_-LOCAL ECONOMIC DEVELOPMENT, AGGLOMERATION-The Quarterly Journal of Economics.pdf",
-    "note": "",
+    "note": "2026届《前沿文献导学》第16次选读复用",
     "copies": 1,
     "cat": "C-009",
     "url": "https://xueshu.baidu.com/s?wd=Local+Economic+Development%2C+Agglomeration+Economies%2C+and+the+Big+Push%3A+100+Years+of+Evidence+from+the+Tennessee+Valley+Authority+Patrick+Kline",
@@ -4336,62 +4336,6 @@
       "绿色市场",
       "公共采购",
       "相关能力"
-    ]
-  },
-  {
-    "n": 170,
-    "m": "C",
-    "sub": "区域政策与地方导向政策",
-    "title": "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority",
-    "cn": "地方经济发展、集聚经济与大推动：田纳西河流域管理局的百年证据",
-    "authors": "P. Kline, E. Moretti",
-    "year": 2014,
-    "venue": "The Quarterly Journal of Economics",
-    "type": "期刊论文",
-    "keywords": [
-      "集聚经济",
-      "空间溢出",
-      "反事实"
-    ],
-    "archive": "2026",
-    "path": "2026年文献/第15-16次文献/【第16次·选读】[E46] Kline & Moretti (2014) Local Economic Development and the Big Push TVA（NBER WP19293）.pdf",
-    "note": "第16次选读（长期地方政策评价，本地为 NBER 工作论文版）",
-    "copies": 1,
-    "cat": "C-043",
-    "url": "https://doi.org/10.1093/qje/qjt034",
-    "linkKind": "doi",
-    "rawKeywords": [
-      "地方经济发展",
-      "大推动",
-      "集聚经济"
-    ]
-  },
-  {
-    "n": 171,
-    "m": "C",
-    "sub": "区域政策与地方导向政策",
-    "title": "Optimal Spatial Policies, Geography, and Sorting",
-    "cn": "最优空间政策、地理与分类",
-    "authors": "P. D. Fajgelbaum, C. Gaubert",
-    "year": 2020,
-    "venue": "The Quarterly Journal of Economics",
-    "type": "期刊论文",
-    "keywords": [
-      "空间均衡",
-      "最优税收",
-      "迁移决策"
-    ],
-    "archive": "2026",
-    "path": "2026年文献/第15-16次文献/【第16次·选读】[E47] Fajgelbaum & Gaubert (2020) Optimal Spatial Policies, Geography and Sorting（NBER WP24632）.pdf",
-    "note": "第16次选读（空间均衡与人员选择，本地为 NBER 工作论文版）",
-    "copies": 1,
-    "cat": "C-044",
-    "url": "https://doi.org/10.1093/qje/qjaa001",
-    "linkKind": "doi",
-    "rawKeywords": [
-      "空间政策",
-      "人员分类",
-      "空间均衡"
     ]
   },
   {

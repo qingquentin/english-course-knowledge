@@ -1,8 +1,8 @@
 # 理论关键词清单
 
-> 数据源：`data/theory_keywords.json`（172 篇文献各 1–3 个词）、`data/handbook_terms.json`（45 词）。
+> 数据源：`data/theory_keywords.json`（170 篇文献各 1–3 个词）、`data/handbook_terms.json`（45 词）。
 > 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经人工审定；本清单由 `scripts/gen_theory_keywords_doc.py` 重算。
-> 统计：172 篇文献、119 个不同概念、509 次出现；其中 45 个对齐 Handbook of Regional and Urban Economics vol.6，74 个为论文自身扩展概念。
+> 统计：170 篇文献、121 个不同概念、503 次出现；其中 45 个对齐 Handbook of Regional and Urban Economics vol.6，76 个为论文自身扩展概念。
 
 ## 一、概念清单（按使用文献数降序）
 
@@ -10,11 +10,11 @@
 
 | # | 概念 | 频次 | 模块分布 | Handbook 英文 | 章节 |
 |---|---|---|---|---|---|
-| 1 | 集聚经济 | 48 | A25 B6 C15 D2 | agglomeration economies | Quantitative Regional Economics |
+| 1 | 集聚经济 | 47 | A25 B6 C14 D2 | agglomeration economies | Quantitative Regional Economics |
 | 2 | 知识溢出 | 40 | A25 B12 C3 | knowledge spillovers | Quantitative Regional Economics |
-| 3 | 空间溢出 | 18 | A5 B4 C9 | spatial spillovers | Quantitative Regional Economics |
-| 4 | 路径依赖 | 18 | A10 B4 C3 D1 | — | — |
-| 5 | 空间均衡 | 17 | A1 B3 C10 D3 | spatial equilibrium | Spatial Economics for Low- and Middle-Income Countries |
+| 3 | 路径依赖 | 18 | A10 B4 C3 D1 | — | — |
+| 4 | 空间溢出 | 17 | A5 B4 C8 | spatial spillovers | Quantitative Regional Economics |
+| 5 | 空间均衡 | 16 | A1 B3 C9 D3 | spatial equilibrium | Spatial Economics for Low- and Middle-Income Countries |
 | 6 | 关联性 | 13 | A10 B1 C2 | — | — |
 | 7 | 制度变迁 | 13 | A5 B2 C6 | — | — |
 | 8 | 区域收敛 | 13 | A2 B7 C4 | — | — |
@@ -39,96 +39,98 @@
 | 27 | 财政外部性 | 5 | C5 | fiscal externality | Optimal Spatial Policies |
 | 28 | 贸易成本 | 5 | A1 C2 D2 | trade costs | Quantitative Regional Economics |
 | 29 | 资本化 | 5 | A1 C3 D1 | capitalization | Housing Supply and Housing Affordability |
-| 30 | 迁移决策 | 5 | A2 B1 C2 | migration decisions | Spatial Dynamics |
-| 31 | 享乐价格理论 | 4 | B1 C1 D2 | hedonic pricing | Housing Supply and Housing Affordability |
-| 32 | 企业异质性 | 4 | B4 | — | — |
-| 33 | 创业发现 | 4 | A1 B3 | — | — |
-| 34 | 区域创新系统 | 4 | B2 C2 | — | — |
-| 35 | 市场可达性 | 4 | B1 D3 | market access | Quantitative Regional Economics |
-| 36 | 挤出效应 | 4 | A1 C3 | — | — |
+| 30 | 享乐价格理论 | 4 | B1 C1 D2 | hedonic pricing | Housing Supply and Housing Affordability |
+| 31 | 企业异质性 | 4 | B4 | — | — |
+| 32 | 创业发现 | 4 | A1 B3 | — | — |
+| 33 | 区域创新系统 | 4 | B2 C2 | — | — |
+| 34 | 市场可达性 | 4 | B1 D3 | market access | Quantitative Regional Economics |
+| 35 | 挤出效应 | 4 | A1 C3 | — | — |
+| 36 | 次优理论 | 4 | A1 C3 | — | — |
 | 37 | 社会资本 | 4 | A4 | — | — |
 | 38 | 竞租理论 | 4 | D4 | bid-rent theory | Quantitative Urban Economics |
 | 39 | 累积因果 | 4 | B3 C1 | — | — |
 | 40 | 财政联邦主义 | 4 | C4 | — | — |
-| 41 | 通勤成本 | 4 | A3 C1 | commuting costs | Spatial Economics for Low- and Middle-Income Countries |
-| 42 | 产权 | 3 | B1 D2 | — | — |
-| 43 | 公共品 | 3 | A1 C2 | public goods | Optimal Spatial Policies |
-| 44 | 公共选择 | 3 | A1 C2 | — | — |
-| 45 | 劳动供给弹性 | 3 | A1 C2 | labor supply elasticity | Local Labor Markets |
-| 46 | 反事实 | 3 | A1 C2 | counterfactual analysis | Quantitative Regional Economics |
+| 41 | 迁移决策 | 4 | A2 B1 C1 | migration decisions | Spatial Dynamics |
+| 42 | 通勤成本 | 4 | A3 C1 | commuting costs | Spatial Economics for Low- and Middle-Income Countries |
+| 43 | 产权 | 3 | B1 D2 | — | — |
+| 44 | 公共品 | 3 | A1 C2 | public goods | Optimal Spatial Policies |
+| 45 | 公共选择 | 3 | A1 C2 | — | — |
+| 46 | 劳动供给弹性 | 3 | A1 C2 | labor supply elasticity | Local Labor Markets |
 | 47 | 吸收能力 | 3 | A2 B1 | — | — |
 | 48 | 垄断竞争 | 3 | A1 B1 C1 | monopolistic competition | Quantitative Regional Economics |
 | 49 | 城市舒适性 | 3 | A1 B2 | amenities | Spatial Economics for Low- and Middle-Income Countries |
 | 50 | 城市规模分布 | 3 | B3 | city size distribution | Quantitative Urban Economics |
-| 51 | 处理效应 | 3 | A2 C1 | — | — |
-| 52 | 复杂度 | 3 | A1 B1 C1 | — | — |
-| 53 | 委托代理 | 3 | B1 C2 | — | — |
-| 54 | 次优理论 | 3 | A1 C2 | — | — |
-| 55 | 潜在结果 | 3 | A3 | — | — |
-| 56 | 研究方法 | 3 | A3 | — | — |
-| 57 | 空间依赖 | 3 | A3 | — | — |
-| 58 | 结构转型 | 3 | A1 B2 | structural transformation | Spatial Dynamics |
-| 59 | 资源错配 | 3 | B1 C1 D1 | — | — |
-| 60 | 马歇尔外部性 | 3 | A3 | Marshallian externalities | Quantitative Regional Economics |
-| 61 | 齐普夫定律 | 3 | B3 | Zipf's law | Quantitative Urban Economics |
-| 62 | 中心—外围 | 2 | A1 C1 | core-periphery model | Quantitative Regional Economics |
-| 63 | 产品差异化 | 2 | A1 B1 | — | — |
-| 64 | 住房供给弹性 | 2 | D2 | housing supply elasticity | Housing Supply and Housing Affordability |
-| 65 | 信息不对称 | 2 | B1 C1 | — | — |
-| 66 | 创造性破坏 | 2 | A1 B1 | — | — |
-| 67 | 劳动池共享 | 2 | A2 | labor pooling | Quantitative Regional Economics |
-| 68 | 单中心模型 | 2 | A1 D1 | monocentric city model | Quantitative Urban Economics |
-| 69 | 发展陷阱 | 2 | B2 | — | — |
-| 70 | 城市空间结构 | 2 | A1 D1 | urban spatial structure | Quantitative Urban Economics |
-| 71 | 多重均衡 | 2 | A1 C1 | — | — |
-| 72 | 工资刚性 | 2 | C2 | — | — |
-| 73 | 庇古税 | 2 | A2 | Pigouvian taxation | Spatial Environmental Economics |
-| 74 | 无谓损失 | 2 | C2 | — | — |
-| 75 | 最优税收 | 2 | C2 | optimal taxation | Optimal Spatial Policies |
-| 76 | 科斯定理 | 2 | A1 B1 | — | — |
-| 77 | 空间异质性 | 2 | A2 | — | — |
-| 78 | 选择效应 | 2 | B2 | — | — |
-| 79 | 交易成本 | 1 | B1 | — | — |
-| 80 | 产业区位 | 1 | C1 | — | — |
-| 81 | 价格上限 | 1 | D1 | — | — |
-| 82 | 信贷约束 | 1 | C1 | — | — |
-| 83 | 公共资本 | 1 | D1 | public capital | Transport Infrastructure and Policy Evaluation |
-| 84 | 农业区位论 | 1 | C1 | — | — |
-| 85 | 冰山成本 | 1 | A1 | iceberg trade costs | Quantitative Regional Economics |
-| 86 | 区域科学 | 1 | A1 | — | — |
-| 87 | 土地供给弹性 | 1 | D1 | land supply elasticity | Housing Supply and Housing Affordability |
-| 88 | 地价梯度 | 1 | D1 | land price gradient | Quantitative Urban Economics |
-| 89 | 增长极 | 1 | C1 | — | — |
-| 90 | 外部性内部化 | 1 | B1 | — | — |
-| 91 | 威廉姆森曲线 | 1 | B1 | — | — |
-| 92 | 学科互补 | 1 | A1 | — | — |
-| 93 | 市场分割 | 1 | D1 | — | — |
-| 94 | 成本加成定价 | 1 | A1 | — | — |
-| 95 | 拥堵外部性 | 1 | A1 | congestion externality | Transport Infrastructure and Policy Evaluation |
-| 96 | 拥挤成本 | 1 | A1 | — | — |
-| 97 | 支付意愿 | 1 | D1 | — | — |
+| 51 | 复杂度 | 3 | A1 B1 C1 | — | — |
+| 52 | 委托代理 | 3 | B1 C2 | — | — |
+| 53 | 潜在结果 | 3 | A3 | — | — |
+| 54 | 空间依赖 | 3 | A3 | — | — |
+| 55 | 结构转型 | 3 | A1 B2 | structural transformation | Spatial Dynamics |
+| 56 | 资源错配 | 3 | B1 C1 D1 | — | — |
+| 57 | 马歇尔外部性 | 3 | A3 | Marshallian externalities | Quantitative Regional Economics |
+| 58 | 齐普夫定律 | 3 | B3 | Zipf's law | Quantitative Urban Economics |
+| 59 | 中心—外围 | 2 | A1 C1 | core-periphery model | Quantitative Regional Economics |
+| 60 | 产品差异化 | 2 | A1 B1 | — | — |
+| 61 | 住房供给弹性 | 2 | D2 | housing supply elasticity | Housing Supply and Housing Affordability |
+| 62 | 信息不对称 | 2 | B1 C1 | — | — |
+| 63 | 信贷约束 | 2 | C2 | — | — |
+| 64 | 创造性破坏 | 2 | A1 B1 | — | — |
+| 65 | 劳动池共享 | 2 | A2 | labor pooling | Quantitative Regional Economics |
+| 66 | 单中心模型 | 2 | A1 D1 | monocentric city model | Quantitative Urban Economics |
+| 67 | 发展陷阱 | 2 | B2 | — | — |
+| 68 | 城市空间结构 | 2 | A1 D1 | urban spatial structure | Quantitative Urban Economics |
+| 69 | 处理效应 | 2 | A2 | — | — |
+| 70 | 多重均衡 | 2 | A1 C1 | — | — |
+| 71 | 工资刚性 | 2 | C2 | — | — |
+| 72 | 庇古税 | 2 | A2 | Pigouvian taxation | Spatial Environmental Economics |
+| 73 | 无谓损失 | 2 | C2 | — | — |
+| 74 | 科斯定理 | 2 | A1 B1 | — | — |
+| 75 | 空间异质性 | 2 | A2 | — | — |
+| 76 | 选择效应 | 2 | B2 | — | — |
+| 77 | 交易成本 | 1 | B1 | — | — |
+| 78 | 产业区位 | 1 | C1 | — | — |
+| 79 | 价格上限 | 1 | D1 | — | — |
+| 80 | 公共资本 | 1 | D1 | public capital | Transport Infrastructure and Policy Evaluation |
+| 81 | 农业区位论 | 1 | C1 | — | — |
+| 82 | 冰山成本 | 1 | A1 | iceberg trade costs | Quantitative Regional Economics |
+| 83 | 区域科学 | 1 | A1 | — | — |
+| 84 | 反事实 | 1 | A1 | counterfactual analysis | Quantitative Regional Economics |
+| 85 | 土地供给弹性 | 1 | D1 | land supply elasticity | Housing Supply and Housing Affordability |
+| 86 | 地价梯度 | 1 | D1 | land price gradient | Quantitative Urban Economics |
+| 87 | 增长极 | 1 | C1 | — | — |
+| 88 | 外部性内部化 | 1 | B1 | — | — |
+| 89 | 威廉姆森曲线 | 1 | B1 | — | — |
+| 90 | 学科互补 | 1 | A1 | — | — |
+| 91 | 市场分割 | 1 | D1 | — | — |
+| 92 | 成本加成定价 | 1 | A1 | — | — |
+| 93 | 报告规范 | 1 | A1 | — | — |
+| 94 | 拥堵外部性 | 1 | A1 | congestion externality | Transport Infrastructure and Policy Evaluation |
+| 95 | 拥挤成本 | 1 | A1 | — | — |
+| 96 | 支付意愿 | 1 | D1 | — | — |
+| 97 | 文献计量 | 1 | A1 | — | — |
 | 98 | 新经济地理学 | 1 | C1 | new economic geography | Quantitative Regional Economics |
 | 99 | 替代弹性 | 1 | D1 | — | — |
-| 100 | 机会成本 | 1 | B1 | — | — |
-| 101 | 激励扭曲 | 1 | C1 | — | — |
-| 102 | 激励相容 | 1 | B1 | — | — |
-| 103 | 生产外部性 | 1 | A1 | — | — |
-| 104 | 知识网络 | 1 | B1 | — | — |
-| 105 | 空间竞争 | 1 | B1 | — | — |
-| 106 | 系统失灵 | 1 | A1 | — | — |
-| 107 | 网络失灵 | 1 | A1 | — | — |
-| 108 | 网络效应 | 1 | B1 | — | — |
-| 109 | 自然垄断 | 1 | D1 | — | — |
-| 110 | 范围不经济 | 1 | B1 | — | — |
-| 111 | 资本成本 | 1 | C1 | — | — |
-| 112 | 软信息 | 1 | B1 | — | — |
-| 113 | 边界效应 | 1 | D1 | — | — |
-| 114 | 迁移成本 | 1 | C1 | migration costs | Spatial Economics for Low- and Middle-Income Countries |
-| 115 | 运输成本 | 1 | A1 | transport costs | Transport Infrastructure and Policy Evaluation |
-| 116 | 进入壁垒 | 1 | A1 | — | — |
-| 117 | 邻里外部性 | 1 | A1 | — | — |
-| 118 | 金融摩擦 | 1 | C1 | — | — |
-| 119 | 金融深化 | 1 | D1 | — | — |
+| 100 | 最优税收 | 1 | C1 | optimal taxation | Optimal Spatial Policies |
+| 101 | 机会成本 | 1 | B1 | — | — |
+| 102 | 激励扭曲 | 1 | C1 | — | — |
+| 103 | 激励相容 | 1 | B1 | — | — |
+| 104 | 生产外部性 | 1 | A1 | — | — |
+| 105 | 知识网络 | 1 | B1 | — | — |
+| 106 | 空间竞争 | 1 | B1 | — | — |
+| 107 | 系统失灵 | 1 | A1 | — | — |
+| 108 | 系统综述 | 1 | A1 | — | — |
+| 109 | 网络失灵 | 1 | A1 | — | — |
+| 110 | 网络效应 | 1 | B1 | — | — |
+| 111 | 自然垄断 | 1 | D1 | — | — |
+| 112 | 范围不经济 | 1 | B1 | — | — |
+| 113 | 资本成本 | 1 | C1 | — | — |
+| 114 | 软信息 | 1 | B1 | — | — |
+| 115 | 边界效应 | 1 | D1 | — | — |
+| 116 | 迁移成本 | 1 | C1 | migration costs | Spatial Economics for Low- and Middle-Income Countries |
+| 117 | 运输成本 | 1 | A1 | transport costs | Transport Infrastructure and Policy Evaluation |
+| 118 | 进入壁垒 | 1 | A1 | — | — |
+| 119 | 邻里外部性 | 1 | A1 | — | — |
+| 120 | 金融摩擦 | 1 | C1 | — | — |
+| 121 | 金融深化 | 1 | D1 | — | — |
 
 ## 二、文献清单（按编目号）
 
@@ -184,9 +186,9 @@
 | A-048 | 1986 | 从技术创新中获益：一体化、协作、许可与公共政策的影响 | 价值链治理、制度变迁、知识溢出 |
 | A-049 | 2011 | 地区如何随时间多样化？产业关联性与地区新增长路径的发展 | 关联性、路径依赖、集聚经济 |
 | A-050 | 2017 | 关联性作为区域多样化驱动：一项研究议程 | 关联性、路径依赖、区域收敛 |
-| A-051 | 2019 | 文献综述作为一种研究方法：概览与指南 | 研究方法 |
-| A-052 | 2021 | PRISMA 2020 声明：系统综述报告更新指南 | 研究方法 |
-| A-053 | 2021 | 如何开展文献计量分析：概览与指南 | 研究方法 |
+| A-051 | 2019 | 文献综述作为一种研究方法：概览与指南 | 系统综述 |
+| A-052 | 2021 | PRISMA 2020 声明：系统综述报告更新指南 | 报告规范 |
+| A-053 | 2021 | 如何开展文献计量分析：概览与指南 | 文献计量 |
 | A-054 | 2010 | 技术扩散的探索 | 技术扩散、规模报酬递增、结构转型 |
 | A-055 | 2004 | 国际技术扩散 | 技术扩散、知识溢出、贸易成本 |
 | A-056 | 2024 | 超越“蜂鸣”：知识互动、创新与街区特征 | 知识溢出、集聚经济、社会资本 |
@@ -287,10 +289,8 @@
 | C-038 | 2005 | 一刀切？走向差异化的区域创新政策路径 | 区域创新系统、制度变迁、次优理论 |
 | C-039 | 2025 | 创新政策对欧洲区域经济的影响 | 区域收敛、空间均衡、空间溢出 |
 | C-040 | 2019 | 促进创新的政策工具箱 | 次优理论、财政外部性、外部性 |
-| C-041 | 2017 | 创新融资：来自研发资助的证据 | 挤出效应、反事实、处理效应 |
+| C-041 | 2017 | 创新融资：来自研发资助的证据 | 挤出效应、信贷约束、次优理论 |
 | C-042 | 2026 | 欧洲地区向绿色市场的转型：相关能力与公共采购政策的作用 | 关联性、技术扩散、财政外部性 |
-| C-043 | 2014 | 地方经济发展、集聚经济与大推动：田纳西河流域管理局的百年证据 | 集聚经济、空间溢出、反事实 |
-| C-044 | 2020 | 最优空间政策、地理与分类 | 空间均衡、最优税收、迁移决策 |
 | C-045 | 2025 | 战争的知识红利？国防研发、生产率与国际溢出 | 知识溢出、空间溢出、财政外部性 |
 | D-001 | 2024 | 美国存在基础设施成本问题吗？州际公路系统证据 | 规模报酬递增、自然垄断、公共资本 |
 | D-002 | 2024 | JUE 洞察：基础设施与金融：印度黄金四边形公路网证据 | 金融深化、贸易成本、市场可达性 |
