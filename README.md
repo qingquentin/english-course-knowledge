@@ -50,6 +50,7 @@
 │   ├── gen_theory_keywords.py    受控词表 + 原文依据锚定的理论关键词生成脚本
 │   ├── gen_theory_keywords_doc.py 生成 docs/theory-keywords.md 清单
 │   ├── download_missing_pdfs.py  补下载开放获取 PDF（带首页标题强校验防错配）
+│   ├── ingest.py             一键入库与全量验收（校验 PDF、提全文、检导读/词表、重建与测试）
 │   └── build.py              合并数据并渲染 index.html
 └── template/
     ├── _source.html          线上页面原件（备份，勿改）
@@ -57,6 +58,15 @@
 ```
 
 全部脚本只用 Python 标准库，无需安装依赖。
+
+## 新增文献 / 案例一键入库与验收
+
+新增 PDF（放入 `papers_pdf/{编目号}.pdf` 并登记 `data/papers.json`）或新增案例后，直接运行一条命令完成全文提取、PDF 防错配校验、导读与词表同步、原文贴合度体检、离线页重建和 17 项回归测试：
+
+```bash
+backend\.venv\Scripts\python.exe scripts\ingest.py          # 全流程入库 + 重建 + 验收
+backend\.venv\Scripts\python.exe scripts\ingest.py --check  # 仅做体检，不修改任何文件
+```
 
 ## 重建页面
 
