@@ -7,11 +7,11 @@ __pycache__/
 2020-2025年专业文献及政策案例作业/
 # 学生导读原始文件：含学号，不入库；卡片摘要见 data/daodu.json
 wenxindaodu/
-# 《区域与城市经济学手册》Vol.1-6 原始资料，不入库（不影响 papers_pdf/）
+# 本地参考资料（Vol.1–6 手册、中财 VI 原始包等），不入库（不影响 papers_pdf/）
+references/
 /*.pdf
 Handbook of Regional and Urban Economics*/
 《区域与城市经济学手册*
-# 中央财经大学 VI 原始素材包不入库（仅保留提取后的轻量 PNG 资产）
 cufeshijuexingxiangshibiexitong/
 .venv/
 venv/
