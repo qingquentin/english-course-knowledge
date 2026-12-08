@@ -3,7 +3,7 @@
     "id": "A",
     "name": "科技城市理论与方法",
     "en": "SCI-TECH CITY · THEORY & METHODS",
-    "color": "#2F5597",
+    "color": "#17406A",
     "desc": "城市与区域经济理论、集聚、创新与知识溢出、空间计量与因果推断、城市治理与城市政策。",
     "count": 35,
     "subs": [
@@ -17,7 +17,7 @@
     "id": "B",
     "name": "数智化与区域经济发展",
     "en": "DIGITAL INTELLIGENCE & REGIONAL DEVELOPMENT",
-    "color": "#1F7A7A",
+    "color": "#0086D1",
     "desc": "区域增长与区域差距、数字经济与数字地理、空间数据与城市测度、创业、知识网络与区域创新。",
     "count": 17,
     "subs": [
@@ -31,7 +31,7 @@
     "id": "C",
     "name": "区域财政合作",
     "en": "INTERREGIONAL FISCAL COOPERATION",
-    "color": "#B8551B",
+    "color": "#BF9B30",
     "desc": "区域政策与地方导向政策、地方公共财政与税收竞争、开发区、经济特区与产业园区、区域一体化与边界效应。",
     "count": 34,
     "subs": [
@@ -45,7 +45,7 @@
     "id": "D",
     "name": "城市投融资理论与政策",
     "en": "URBAN INVESTMENT & FINANCE",
-    "color": "#4F7A34",
+    "color": "#A61C24",
     "desc": "基础设施投融资、交通基础设施与可达性、住房市场与住房政策、土地价值与城市更新。",
     "count": 14,
     "subs": [

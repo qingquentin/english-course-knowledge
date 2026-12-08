@@ -4,9 +4,14 @@ const API = '/api';
 const S = {
   modules: [],
   stats: null,
+  taxonomy: { domains: [], methods: [] },
+  methodsMap: {},
   tab: 'papers',
   mod: '',
   q: '',
+  domain: '',
+  method: '',
+  era: '',
   subs: {},          // module -> 选中的子类
   askBusy: false,
   lastQuestion: '',
@@ -30,7 +35,7 @@ async function api(path, opts) {
 const modOf = id => S.modules.find(m => m.id === id) || { name: id, color: '#8A8171' };
 const kindLabel = k => (k === 'paper' ? '文献' : '案例');
 
-const L = { items: [], q: '', field: '', year: '', sort: 'cat' };
+const L = { items: [], q: '', field: '', method: '', year: '', sort: 'cat' };
 const LS = {
   status: cat => localStorage.getItem('lit:status:' + cat) || 'unread',
   setStatus: (cat, s) => localStorage.setItem('lit:status:' + cat, s),
@@ -57,11 +62,18 @@ const extLink = it => !it.url ? '无链接'
 
 async function init() {
   try {
-    const [mods, stats] = await Promise.all([api('/modules'), api('/stats')]);
+    const [mods, stats, taxMeta] = await Promise.all([
+      api('/modules'),
+      api('/stats'),
+      api('/taxonomy-meta').catch(() => ({ domains: [], methods: [] })),
+    ]);
     S.modules = mods;
     S.stats = stats;
+    S.taxonomy = taxMeta || { domains: [], methods: [] };
+    S.methodsMap = Object.fromEntries((S.taxonomy.methods || []).map(m => [m.id, m.zh]));
     renderRail();
     renderFacts();
+    renderFacets();
   } catch (e) {
     $('#list').innerHTML = `<div class="answer-err">后端未启动或数据未导入：${esc(e.message)}</div>`;
     return;
@@ -69,6 +81,38 @@ async function init() {
   bindTop();
   bindGlobal();
   route();
+}
+
+function renderFacets() {
+  const domSel = $('#f-domain');
+  const metSel = $('#f-method');
+  if (domSel && S.taxonomy.domains) {
+    domSel.innerHTML = '<option value="">全部理论主题</option>' +
+      S.taxonomy.domains.map(d => `<option value="${esc(d.id)}">${esc(d.zh)}</option>`).join('');
+  }
+  if (metSel && S.taxonomy.methods) {
+    metSel.innerHTML = '<option value="">全部研究与实证方法</option>' +
+      S.taxonomy.methods.map(m => `<option value="${esc(m.id)}">${esc(m.zh)}</option>`).join('');
+  }
+  const eraSel = $('#f-era');
+  const resetBtn = $('#f-reset');
+  const syncFacetUI = () => {
+    domSel && domSel.classList.toggle('is-on', !!S.domain);
+    metSel && metSel.classList.toggle('is-on', !!S.method);
+    eraSel && eraSel.classList.toggle('is-on', !!S.era);
+    if (resetBtn) resetBtn.hidden = !(S.domain || S.method || S.era);
+  };
+  domSel && domSel.addEventListener('change', () => { S.domain = domSel.value; syncFacetUI(); renderHome(); });
+  metSel && metSel.addEventListener('change', () => { S.method = metSel.value; syncFacetUI(); renderHome(); });
+  eraSel && eraSel.addEventListener('change', () => { S.era = eraSel.value; syncFacetUI(); renderHome(); });
+  resetBtn && resetBtn.addEventListener('click', () => {
+    S.domain = ''; S.method = ''; S.era = '';
+    if (domSel) domSel.value = '';
+    if (metSel) metSel.value = '';
+    if (eraSel) eraSel.value = '';
+    syncFacetUI();
+    renderHome();
+  });
 }
 
 function renderRail() {
@@ -85,14 +129,11 @@ function renderRail() {
 
   $('#n-papers').textContent = S.stats ? S.stats.papers : '';
   $('#n-cases').textContent = S.stats ? S.stats.cases : '';
-  $('#rail-foot').innerHTML = S.stats
-    ? `${S.stats.papers} 篇文献 · ${S.stats.cases} 个案例<br>问答模型 ${esc(S.stats.model)}${S.stats.aiConfigured ? '' : '<br>未配置 API Key'}`
-    : '';
   $('#foot-model').textContent = S.stats ? `Q&A · ${S.stats.model}` : '';
 }
 
 function renderFacts() {
-  if (!S.stats) return;
+  if (!S.stats || !$('#facts')) return;
   $('#facts').innerHTML = `
     <div><dt>PAPERS</dt><dd>${S.stats.papers}</dd></div>
     <div><dt>CASES</dt><dd>${S.stats.cases}</dd></div>
@@ -159,9 +200,11 @@ function route() {
     $('#view-literature').hidden = true;
     $('#view-lit-detail').hidden = true;
     $('#view-network').hidden = true;
+    $('#home-link').classList.add('is-active');
     $('#ask-link').classList.remove('is-active');
     $('#lit-link').classList.remove('is-active');
     $('#net-link').classList.remove('is-active');
+    document.body.classList.remove('is-wide');
   };
 
   if (parts[0] === 'ask') {
@@ -228,11 +271,29 @@ async function renderHome() {
     root.innerHTML = `<div class="answer-err">载入失败：${esc(e.message)}</div>`;
     return;
   }
+  const facetBar = $('#facet-bar');
+  if (facetBar) facetBar.hidden = isCases;
+
   if (S.mod && S.subs[S.mod]) {
     items = items.filter(x => x.sub === S.subs[S.mod]);
   }
+  if (!isCases) {
+    if (S.domain) items = items.filter(x => (x.domains || []).includes(S.domain));
+    if (S.method) items = items.filter(x => (x.methods || []).includes(S.method));
+    if (S.era) {
+      items = items.filter(x => {
+        const y = parseInt(x.year, 10) || 0;
+        if (S.era === '2024-') return y >= 2024;
+        if (S.era === '2020-2023') return y >= 2020 && y <= 2023;
+        if (S.era === '2010-2019') return y >= 2010 && y <= 2019;
+        if (S.era === '-2009') return y > 0 && y <= 2009;
+        return true;
+      });
+    }
+  }
 
-  document.body.classList.toggle('is-filtered', !!(S.q || S.mod));
+  const hasFacet = !isCases && !!(S.domain || S.method || S.era);
+  document.body.classList.toggle('is-filtered', !!(S.q || S.mod || hasFacet));
   const unit = isCases ? '个案例' : '篇文献';
   $('#result-count').textContent = S.q
     ? `「${S.q}」命中 ${items.length} ${unit}`
@@ -290,6 +351,7 @@ function moduleHTML(m, items, isCases) {
 function paperHTML(p, m) {
   const meta = [p.authors, p.venue, p.year, p.sub].filter(Boolean);
   const kw = (p.keywords || []).join(' · ');
+  const mLabels = (p.methods || []).map(id => S.methodsMap[id] || id);
   return `
     <article class="paper" data-kind="paper" data-id="${esc(p.id)}" style="--mc:${m.color}">
       <div class="paper-no">${esc(p.id)}</div>
@@ -298,10 +360,11 @@ function paperHTML(p, m) {
         ${p.cn ? `<p class="paper-cn">${esc(p.cn)}</p>` : ''}
         <p class="paper-meta">${meta.map(esc).join('<span class="dot">·</span>')}</p>
         ${kw ? `<p class="paper-kw">${esc(kw)}</p>` : ''}
+        ${mLabels.length ? `<div class="paper-methods">${mLabels.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
       </div>
       <div class="paper-tail">
         <span class="paper-type">${esc(p.type || '')}</span>
-        ${p.url && p.linkKind !== 'search' ? `<a class="paper-link" href="${esc(p.url)}" target="_blank" rel="noopener">原文 ↗</a>` : ''}
+        <a class="paper-link is-guide" href="#/lit/${encodeURIComponent(p.id)}">导读 ↗</a>
         ${p.hasPdf ? `<a class="paper-link" href="/api/papers/${encodeURIComponent(p.id)}/pdf" target="_blank" rel="noopener">PDF ↗</a>` : ''}
       </div>
     </article>`;
@@ -349,9 +412,11 @@ async function showDetail(kind, id) {
   $('#view-literature').hidden = true;
   $('#view-lit-detail').hidden = true;
   $('#view-network').hidden = true;
+  $('#home-link').classList.add('is-active');
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.remove('is-active');
   $('#net-link').classList.remove('is-active');
+  document.body.classList.remove('is-wide');
   const view = $('#view-detail');
   view.hidden = false;
   view.innerHTML = '<div class="loading">LOADING</div>';
@@ -438,6 +503,7 @@ async function showDetail(kind, id) {
               </a>`).join('') : '<p class="rec-sub">暂无相近条目</p>'}
           </div>
         </aside>
+      ${g ? litProvNote(g) : ''}
       </div>
     </div>`;
 }
@@ -537,9 +603,11 @@ async function showLiterature() {
   $('#view-ask').hidden = true;
   $('#view-lit-detail').hidden = true;
   $('#view-network').hidden = true;
+  $('#home-link').classList.remove('is-active');
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.add('is-active');
   $('#net-link').classList.remove('is-active');
+  document.body.classList.remove('is-wide');
   const view = $('#view-literature');
   view.hidden = false;
   $('#crumb').innerHTML = `<a href="#/">全部材料</a><span class="slash">/</span><b>文献导读</b>`;
@@ -572,6 +640,7 @@ function litHTML() {
           <input id="lit-q" type="search" placeholder="搜索标题、作者、关键词、主题…" aria-label="搜索文献">
         </div>
         <select id="lit-field" aria-label="课程主题"></select>
+        <select id="lit-method" aria-label="研究与实证方法"></select>
         <select id="lit-year" aria-label="年份"></select>
         <select id="lit-sort" aria-label="排序">
           <option value="cat">默认排序</option>
@@ -593,6 +662,7 @@ function bindLit() {
   let t;
   q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { L.q = q.value.trim(); renderLitCards(); }, 180); });
   $('#lit-field').addEventListener('change', e => { L.field = e.target.value; renderLitCards(); });
+  $('#lit-method').addEventListener('change', e => { L.method = e.target.value; renderLitCards(); });
   $('#lit-year').addEventListener('change', e => { L.year = e.target.value; renderLitCards(); });
   $('#lit-sort').addEventListener('change', e => { L.sort = e.target.value; renderLitCards(); });
 }
@@ -610,12 +680,15 @@ async function loadLit() {
 function populateLitFilters() {
   const subs = new Set();
   (S.modules || []).forEach(m => (m.subs || []).forEach(s => subs.add(s)));
-  $('#lit-field').innerHTML = `<option value="">全部主题</option>` +
+  $('#lit-field').innerHTML = `<option value="">全部课程主题</option>` +
     [...subs].sort().map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
+  $('#lit-method').innerHTML = `<option value="">全部研究与实证方法</option>` +
+    (S.taxonomy.methods || []).map(m => `<option value="${esc(m.id)}">${esc(m.zh)}</option>`).join('');
   const years = [...new Set(L.items.map(i => i.year).filter(Boolean))].sort((a, b) => b - a);
   $('#lit-year').innerHTML = `<option value="">全部年份</option>` +
     years.map(y => `<option value="${y}">${y}</option>`).join('');
   $('#lit-field').value = L.field;
+  $('#lit-method').value = L.method;
   $('#lit-year').value = L.year;
   $('#lit-sort').value = L.sort;
 }
@@ -625,6 +698,7 @@ function renderLitCards() {
   const empty = $('#lit-empty');
   let items = L.items.filter(it => {
     if (L.field && it.sub !== L.field) return false;
+    if (L.method && !(it.methods || []).includes(L.method)) return false;
     if (L.year && String(it.year) !== L.year) return false;
     if (L.q) {
       const q = L.q.toLowerCase();
@@ -703,9 +777,11 @@ async function showLitDetail(cat) {
   $('#view-ask').hidden = true;
   $('#view-literature').hidden = true;
   $('#view-network').hidden = true;
+  $('#home-link').classList.remove('is-active');
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.add('is-active');
   $('#net-link').classList.remove('is-active');
+  document.body.classList.remove('is-wide');
   const view = $('#view-lit-detail');
   view.hidden = false;
   view.innerHTML = '<div class="loading">LOADING</div>';
@@ -730,14 +806,14 @@ async function showLitDetail(cat) {
   $('#crumb').innerHTML = `<a href="#/literature">文献导读</a><span class="slash">/</span><b>${esc(cat)}</b>`;
 
   view.innerHTML = `
-    <div class="lit-detail" style="--mc:${m.color}">
+    <div class="lit-detail" id="lit-detail-root" style="--mc:${m.color}">
+      <div class="lit-detail-main">
       <a class="back" href="#/literature">← 返回导读</a>
 
       <div class="detail-kicker">
         <span class="tag solid">${m.id} · ${esc(m.name)}</span>
         <span class="tag">${esc(item.sub || '')}</span>
         <span class="tag">${esc(item.type || '')}</span>
-        ${g && g.generation && g.generation.completeness === 'partial' ? '<span class="tag tag-warn">资料不全</span>' : ''}
       </div>
       <h1>${esc(item.title)}</h1>
       ${item.cn ? `<p class="cn-title">${esc(item.cn)}</p>` : ''}
@@ -749,7 +825,7 @@ async function showLitDetail(cat) {
         <div><dt>届别</dt><dd>${esc(item.archive || '')} 届</dd></div>
         <div><dt>类型</dt><dd>${esc(item.type || '')}</dd></div>
         ${item.url ? `<div><dt>原文</dt><dd>${extLink(item)}</dd></div>` : ''}
-        ${item.hasPdf ? `<div><dt>PDF</dt><dd><a href="/api/papers/${encodeURIComponent(item.id)}/pdf" target="_blank" rel="noopener">阅读原文 ↗</a></dd></div>` : ''}
+        ${item.hasPdf ? `<div><dt>PDF</dt><dd><a href="/api/papers/${encodeURIComponent(item.id)}/pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></dd></div>` : ''}
       </dl>
       ${(item.keywords || []).length ? `<div class="kw-row">${item.keywords.map(k => `<span class="kw">${esc(k)}</span>`).join('')}</div>` : ''}
 
@@ -762,9 +838,10 @@ async function showLitDetail(cat) {
           </div>
         </div>
         <button class="lit-bookmark ${bookmarked ? 'is-on' : ''}" id="lit-detail-bookmark">${bookmarked ? '★ 已收藏' : '☆ 收藏'}</button>
+        ${item.hasPdf ? `<button class="lit-split-btn" id="lit-split-toggle" data-pdf="/api/papers/${encodeURIComponent(item.id)}/pdf">分栏对照阅读 PDF</button>` : ''}
       </div>
 
-      ${g ? litProvNote(g) + litTabsHTML(g) : `<div class="note-box">这篇文献的导读尚未生成。可读上方 PDF 原文，也可先收藏、标记阅读状态、写笔记。</div>`}
+      ${g ? litTabsHTML(g) : `<div class="note-box">这篇文献的导读尚未生成。可读上方 PDF 原文，也可先收藏、标记阅读状态、写笔记。</div>`}
 
       <div class="lit-notes">
         <p class="lit-tool-label">阅读笔记（保存在本机浏览器）</p>
@@ -782,6 +859,9 @@ async function showLitDetail(cat) {
             </a>`).join('') : '<p class="rec-sub">暂无相近条目</p>'}
         </div>
       </aside>
+      ${g ? litProvNote(g) : ''}
+      </div>
+      <div class="lit-pdf-pane" id="lit-pdf-pane" hidden></div>
     </div>`;
 
   bindLitDetail(cat);
@@ -810,6 +890,30 @@ function bindLitDetail(cat) {
     bm.textContent = on ? '★ 已收藏' : '☆ 收藏';
   });
 
+  const sp = $('#lit-split-toggle');
+  if (sp) {
+    const setSplit = on => {
+      const root = $('#lit-detail-root');
+      const pane = $('#lit-pdf-pane');
+      root.classList.toggle('is-split', on);
+      document.body.classList.toggle('is-wide', on);
+      sp.classList.toggle('is-on', on);
+      sp.textContent = on ? '收起 PDF 分栏' : '分栏对照阅读 PDF';
+      if (on) {
+        if (!pane.innerHTML) {
+          const url = sp.dataset.pdf;
+          pane.innerHTML = `<div class="lit-pdf-pane-bar"><span>PDF 原文对照</span><a href="${esc(url)}" target="_blank" rel="noopener">新窗口打开 ↗</a></div><iframe src="${esc(url)}" title="PDF 原文"></iframe>`;
+        }
+        pane.hidden = false;
+      } else {
+        pane.hidden = true;
+      }
+    };
+    sp.addEventListener('click', () => setSplit(!$('#lit-detail-root').classList.contains('is-split')));
+    // 宽屏（>=1280px）默认展开左导读 + 右 PDF 沉浸对照
+    if (window.innerWidth >= 1280) setSplit(true);
+  }
+
   const note = $('#lit-note');
   if (note) {
     let t;
@@ -830,9 +934,11 @@ async function showNetwork() {
   $('#view-ask').hidden = true;
   $('#view-literature').hidden = true;
   $('#view-lit-detail').hidden = true;
+  $('#home-link').classList.remove('is-active');
   $('#ask-link').classList.remove('is-active');
   $('#lit-link').classList.remove('is-active');
   $('#net-link').classList.add('is-active');
+  document.body.classList.add('is-wide');
   const view = $('#view-network');
   view.hidden = false;
   $('#crumb').innerHTML = `<a href="#/">全部材料</a><span class="slash">/</span><b>知识网络</b>`;
@@ -878,6 +984,7 @@ function netHTML() {
         </div>
         <label class="net-check" id="net-all-wrap"><input type="checkbox" id="net-all"> 显示全部理论词</label>
         <label class="net-check" id="net-weak-wrap" hidden><input type="checkbox" id="net-weak"> 显示弱关联（共享 1 个理论）</label>
+        <button type="button" class="net-drawer-btn" id="net-drawer-toggle">收起详情栏</button>
         <div class="net-legend" id="net-legend"></div>
       </div>
 
@@ -901,6 +1008,15 @@ function setNetMode(mode) {
 }
 
 function bindNetControls() {
+  const drawerBtn = $('#net-drawer-toggle');
+  if (drawerBtn) {
+    drawerBtn.addEventListener('click', () => {
+      const body = $('.net-body');
+      const full = body.classList.toggle('is-canvas-full');
+      drawerBtn.classList.toggle('is-on', full);
+      drawerBtn.textContent = full ? '展开详情栏' : '收起详情栏';
+    });
+  }
   $$('#net-mode button').forEach(btn => btn.addEventListener('click', () => {
     if (NET.mode === btn.dataset.mode) return;
     setNetMode(btn.dataset.mode);
@@ -1319,7 +1435,17 @@ function netPanelHome() {
     <p class="net-hint">点击任意节点，可以看到使用该理论的具体文献。</p>`;
 }
 
+function netEnsureDrawerOpen() {
+  const body = $('.net-body');
+  const btn = $('#net-drawer-toggle');
+  if (body && body.classList.contains('is-canvas-full')) {
+    body.classList.remove('is-canvas-full');
+    if (btn) { btn.classList.remove('is-on'); btn.textContent = '收起详情栏'; }
+  }
+}
+
 function netShowNode(id) {
+  netEnsureDrawerOpen();
   const n = NET.data.nodes.find(x => x.id === id);
   if (!n) return;
   const meta = NET.data.paperMeta || {};
@@ -1345,8 +1471,8 @@ function netShowNode(id) {
     <h2>${esc(n.term)}</h2>
     ${n.en ? `<p class="net-en">${esc(n.en)}</p>` : ''}
     ${n.handbook ? `<p class="net-src">${esc(n.source || 'HANDBOOK')} · ${esc(n.handbook)}</p>` : ''}
-    ${n.definition ? `<p class="net-hint" style="color:var(--ink)">${esc(n.definition)}</p>` : ''}
-    <p class="net-hint">${n.count} 篇文献${cases.length ? ` · ${cases.length} 个政策案例` : ''} · 主要来自 ${esc(modOf(n.module).name)}${isBridge ? ' · 跨模块桥梁概念' : ''}</p>
+    ${n.definition ? `<p class="net-def">${esc(n.definition)}</p>` : ''}
+    <p class="net-hint">${n.count} 篇文献${cases.length ? ` · ${cases.length} 个政策案例` : ''} · 主要来自 ${esc(modOf(n.module).name)}${isBridge ? '<span class="net-bridge">跨模块桥梁</span>' : ''}</p>
     <div class="net-dist">${mods.map(([m, c]) =>
       `<span><i style="background:${modOf(m).color}"></i>${esc(modOf(m).name)} ${c}</span>`).join('')}</div>
     ${(hasParent || children.length) ? `<h3>理论层级</h3><p class="net-chips">
@@ -1360,7 +1486,7 @@ function netShowNode(id) {
       `<li><a href="#/lit/${encodeURIComponent(p.cat)}">${esc(p.title || p.cat)}</a>
         <span>${esc([p.year, p.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>
     ${cases.length ? `<h3>对应的中国政策案例（${cases.length}）</h3>
-    <ul class="net-papers">${cases.map(c =>
+    <ul class="net-cases">${cases.map(c =>
       `<li><a href="#/case/${encodeURIComponent(c.id)}">${esc(c.id)} ${esc(c.title)}</a>
         <span>${esc([modOf(c.m).name, c.sub].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>` : ''}`;
 
@@ -1393,6 +1519,7 @@ function netPanelPaperHome() {
 }
 
 function netShowPaper(id) {
+  netEnsureDrawerOpen();
   const p = NET.data.papers.find(x => x.id === id);
   if (!p) return;
   const byId = new Map(NET.data.papers.map(x => [x.id, x]));
@@ -1415,13 +1542,13 @@ function netShowPaper(id) {
     <p class="net-paper-title">${esc(p.title)}</p>
     ${p.cn ? `<p class="net-paper-cn">${esc(p.cn)}</p>` : ''}
     <p class="net-hint">${esc([p.year, p.sub, modOf(p.m).name].filter(Boolean).join(' · '))}</p>
-    ${methodLabels.length ? `<h3>研究与实证方法</h3><p class="net-hint">${esc(methodLabels.join(' · '))}</p>` : ''}
+    ${methodLabels.length ? `<h3>研究与实证方法</h3><div class="net-methods">${methodLabels.map(m => `<span>${esc(m)}</span>`).join('')}</div>` : ''}
     <h3>理论关键词与原文依据</h3>
     <p class="net-chips">${(p.theories || []).map(t =>
       `<button data-term="${esc(t)}">${esc(t)}</button>`).join('')}</p>
     ${(p.theories || []).length ? `<ul class="net-papers">${p.theories.map(t => {
       const ev = evMap[t];
-      return ev && ev.evidence ? `<li><b>${esc(t)}</b> <span>[${ev.basis === 'explicit' ? '原文直提' : '机制对应'}] ${esc(ev.evidence)}</span></li>` : '';
+      return ev && ev.evidence ? `<li><b>${esc(t)}</b> <span><i class="net-ev-tag ${ev.basis === 'explicit' ? 'is-explicit' : 'is-implicit'}">${ev.basis === 'explicit' ? '原文直提' : '机制对应'}</i>${esc(ev.evidence)}</span></li>` : '';
     }).join('')}</ul>` : ''}
     <h3>相关文献（${rel.length}，按 IDF 精准度排序）</h3>
     <ul class="net-papers">${rel.slice(0, 20).map(r => {
@@ -1505,9 +1632,11 @@ function showAsk() {
   $('#view-literature').hidden = true;
   $('#view-lit-detail').hidden = true;
   $('#view-network').hidden = true;
+  $('#home-link').classList.remove('is-active');
   $('#ask-link').classList.add('is-active');
   $('#lit-link').classList.remove('is-active');
   $('#net-link').classList.remove('is-active');
+  document.body.classList.remove('is-wide');
   const view = $('#view-ask');
   view.hidden = false;
   $('#ask-link').classList.add('is-active');

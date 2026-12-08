@@ -171,12 +171,29 @@ def modules():
     return db.list_modules()
 
 
+@app.get("/api/taxonomy-meta")
+def taxonomy_meta():
+    """受控本体元数据：7 个手册学科域与 9 类实证/研究方法，供前端多维筛选。"""
+    return {
+        "domains": TAXONOMY.get("domains") or [],
+        "methods": [{"id": m["id"], "zh": m["zh"], "en": m.get("en", "")}
+                    for m in (TAXONOMY.get("methods") or [])],
+    }
+
+
 @app.get("/api/papers")
 def papers(m: str | None = None, sub: str | None = None,
            q: str | None = Query(None, max_length=100)):
     items = db.list_papers(m=m, sub=sub, q=q)
     for it in items:
-        it["hasPdf"] = it["id"] in _pdf_index
+        cat = it["id"]
+        it["hasPdf"] = cat in _pdf_index
+        it["methods"] = PAPER_METHODS.get(cat, [])
+        it["domains"] = sorted({
+            (TAXONOMY_TERMS.get(t) or {}).get("domain")
+            for t in (THEORY_KEYWORDS.get(cat) or [])
+            if (TAXONOMY_TERMS.get(t) or {}).get("domain")
+        })
     return items
 
 
@@ -272,6 +289,7 @@ def literature():
             "hasGuide": bool(g), "overview": guides.guide_overview(g),
             "fields": guides.guide_fields(g),
             "theoryKeywords": THEORY_KEYWORDS.get(p["id"], []),
+            "methods": PAPER_METHODS.get(p["id"], []),
             "reviewStatus": ((g.get("review") or {}).get("status") if g else None),
             "completeness": ((g.get("generation") or {}).get("completeness") if g else None),
         })

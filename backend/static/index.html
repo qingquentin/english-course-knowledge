@@ -4,80 +4,69 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>区域与城市经济学知识库</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%239B3A2A'/%3E%3Cpath d='M18 42 L32 20 L46 38 M18 42 L46 38' stroke='%23F8F2E5' stroke-width='3' fill='none'/%3E%3Ccircle cx='32' cy='20' r='5' fill='%23F8F2E5'/%3E%3Ccircle cx='18' cy='42' r='4.5' fill='%23F8F2E5'/%3E%3Ccircle cx='46' cy='38' r='4.5' fill='%23F8F2E5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/cufe-emblem-blue.png?v=2">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<aside class="rail">
-  <a class="brand" href="#/">
-    <span>
-      <strong>区域与城市经济学知识库</strong>
-      <small>REGIONAL &amp; URBAN ECONOMICS</small>
-    </span>
-  </a>
+<header class="topnav">
+  <div class="topnav-inner">
+    <a class="brand" href="#/">
+      <img class="brand-emblem" src="assets/cufe-emblem-white.png?v=2" alt="中央财经大学校徽">
+      <span>
+        <strong>区域与城市经济学知识库</strong>
+        <small>REGIONAL &amp; URBAN ECONOMICS</small>
+      </span>
+    </a>
 
-  <div class="rail-rule"></div>
-  <p class="rail-label">导读</p>
-  <a class="rail-ask" href="#/literature" id="lit-link">
-    <span class="ask-mark">读</span>
-    <span>
-      <strong>文献导读</strong>
-      <small>发现 · 精读 · 笔记</small>
-    </span>
-    <em>GUIDE</em>
-  </a>
-  <a class="rail-ask" href="#/network" id="net-link">
-    <span class="ask-mark">网</span>
-    <span>
-      <strong>知识网络</strong>
-      <small>概念与文献关联</small>
-    </span>
-    <em>MAP</em>
-  </a>
+    <nav class="topnav-links" aria-label="主导航">
+      <a href="#/literature" id="lit-link">文献导读</a>
+      <a href="#/network" id="net-link">知识网络</a>
+      <a href="#/ask" id="ask-link">库内问答</a>
+      <a href="#/" id="home-link" class="is-active">文献与案例</a>
+    </nav>
 
-  <div class="rail-rule"></div>
-  <p class="rail-label">智能</p>
-  <a class="rail-ask" href="#/ask" id="ask-link">
-    <span class="ask-mark">问</span>
-    <span>
-      <strong>库内问答</strong>
-      <small>检索正文，给出处</small>
-    </span>
-    <em>AI</em>
-  </a>
-
-  <div class="rail-rule"></div>
-  <p class="rail-label">浏览</p>
-  <nav class="rail-nav" id="nav-modules"></nav>
-
-  <div class="rail-foot" id="rail-foot">正在载入…</div>
-</aside>
-
-<main class="main">
-  <header class="topbar">
-    <div class="crumb" id="crumb"></div>
     <form class="search" id="search-form" autocomplete="off">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true">
         <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>
       </svg>
-      <input id="q" type="search" placeholder="搜索标题、作者、关键词、导读…" aria-label="搜索">
+      <input id="q" type="search" placeholder="搜索标题、作者、理论词、导读…" aria-label="搜索">
       <button type="button" class="clear" id="clear" hidden aria-label="清空">×</button>
     </form>
-  </header>
+  </div>
+</header>
+
+<main class="main">
+  <div class="subbar">
+    <div class="crumb" id="crumb"></div>
+  </div>
 
   <section id="view-home">
     <div class="masthead">
-      <div>
-        <p class="eyebrow">REGIONAL AND URBAN ECONOMICS KNOWLEDGE HUB</p>
-        <h1>区域与城市<br>经济学知识库<span class="dot">.</span></h1>
+      <div class="masthead-main">
+        <p class="eyebrow">CUFE · REGIONAL AND URBAN ECONOMICS KNOWLEDGE HUB</p>
+        <h1>区域与城市经济学知识库<span class="dot">.</span></h1>
         <p class="lede">面向区域与城市经济学学科建设和学术研究，系统整合国内外经典文献、前沿学术成果、政策研究资料与典型实践案例，构建集知识积累、文献研读、案例教学、学术研究和智能知识服务于一体的专业知识基础设施。</p>
       </div>
-      <div class="issue">
-        <p class="issue-kicker">INDEX</p>
-        <dl id="facts"></dl>
-        <div class="stamp"><span>文</span><span>献</span><span>案</span><span>例</span></div>
-      </div>
+    </div>
+
+    <nav class="module-bar" id="nav-modules" aria-label="按模块筛选"></nav>
+
+    <div class="facet-bar" id="facet-bar" aria-label="多维学术筛选">
+      <select id="f-domain" aria-label="按理论主题筛选">
+        <option value="">全部理论主题</option>
+      </select>
+      <select id="f-method" aria-label="按研究与实证方法筛选">
+        <option value="">全部研究与实证方法</option>
+      </select>
+      <select id="f-era" aria-label="按发表年代筛选">
+        <option value="">全部年代</option>
+        <option value="2024-">2024–2026 前沿</option>
+        <option value="2020-2023">2020–2023</option>
+        <option value="2010-2019">2010–2019</option>
+        <option value="-2009">2010 年前经典</option>
+      </select>
+      <button type="button" class="facet-reset" id="f-reset" hidden>清空筛选</button>
     </div>
 
     <div class="index-bar">
@@ -91,7 +80,7 @@
     <div id="list"></div>
     <div class="empty" id="empty">
       <strong>没有匹配的条目</strong>
-      <span>换个关键词，或点左侧模块切换范围。</span>
+      <span>换个关键词，或点击上方模块切换范围。</span>
     </div>
   </section>
 
@@ -102,7 +91,7 @@
   <section id="view-network" hidden></section>
 
   <footer class="footer">
-    <span>2019—2026 · 04 MODULES · 170 PAPERS · 44 CASES</span>
+    <span>中央财经大学 · 区域与城市经济学知识库 · 2019—2026 · 04 MODULES · 170 PAPERS · 44 CASES</span>
     <span id="foot-model"></span>
   </footer>
 </main>

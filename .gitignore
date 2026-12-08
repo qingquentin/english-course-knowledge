@@ -11,6 +11,8 @@ wenxindaodu/
 /*.pdf
 Handbook of Regional and Urban Economics*/
 《区域与城市经济学手册*
+# 中央财经大学 VI 原始素材包不入库（仅保留提取后的轻量 PNG 资产）
+cufeshijuexingxiangshibiexitong/
 .venv/
 venv/
 ~$*
