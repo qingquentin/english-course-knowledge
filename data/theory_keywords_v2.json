@@ -1073,12 +1073,17 @@
       {
         "term": "关联性",
         "basis": "explicit",
-        "evidence": "题录以技术关联性与知识空间框架分析美国城市进入与退出专利类别"
+        "evidence": "原文以 USPTO 专利引用构建 438 类技术间的 knowledge relatedness，解释城市技术进入与退出。"
       },
       {
         "term": "路径依赖",
         "basis": "implicit",
-        "evidence": "城市技术演化受既有知识空间结构与历史路径依赖约束"
+        "evidence": "原文发现城市技术多元化高度受限于既有本地知识基，低关联技术更易被放弃退出。"
+      },
+      {
+        "term": "知识网络",
+        "basis": "explicit",
+        "evidence": "原文构建 1975–2005 年美国专利引用知识网络（knowledge network / knowledge space）。"
       }
     ],
     "methods": [

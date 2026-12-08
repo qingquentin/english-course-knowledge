@@ -2,7 +2,7 @@
 
 > 数据源：`data/theory_keywords.json`（170 篇文献各 1–3 个词）、`data/handbook_terms.json`（78 词）。
 > 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经人工审定；本清单由 `scripts/gen_theory_keywords_doc.py` 重算。
-> 统计：170 篇文献、99 个不同概念、424 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
+> 统计：170 篇文献、99 个不同概念、425 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
 
 ## 一、概念清单（按使用文献数降序）
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|
 | 1 | 知识溢出 | 30 | A16 B12 C2 | knowledge spillovers | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics |
 | 2 | 集聚经济 | 24 | A9 B1 C12 D2 | agglomeration economies | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 3 | 知识网络 | 15 | A7 B8 | — | — |
+| 3 | 知识网络 | 16 | A8 B8 | — | — |
 | 4 | 路径依赖 | 15 | A8 B2 C4 D1 | — | — |
 | 5 | 空间溢出 | 13 | A7 C6 | spatial spillovers | Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics |
 | 6 | 关联性 | 12 | A9 C3 | — | — |
@@ -170,7 +170,7 @@
 | A-054 | 2010 | 技术扩散的探索 | 技术扩散、产品差异化、人力资本 |
 | A-055 | 2004 | 国际技术扩散 | 技术扩散、内生增长、知识溢出 |
 | A-056 | 2024 | 超越“蜂鸣”：知识互动、创新与街区特征 | 知识溢出、邻里外部性、城市舒适性 |
-| A-057 | 2015 | 技术关联性与知识空间：美国城市进入与退出专利类别 | 关联性、路径依赖 |
+| A-057 | 2015 | 技术关联性与知识空间：美国城市进入与退出专利类别 | 关联性、路径依赖、知识网络 |
 | A-058 | 2017 | 区域分支与关键使能技术：来自欧洲专利数据的证据 | 关联性、空间溢出、技术扩散 |
 | A-059 | 2024 | 如何实现新的技术专业化：相关技术能力与互补性技术联系的作用 | 关联性、知识网络 |
 | A-060 | 2005 | 全球价值链的治理 | 价值链治理、交易成本 |

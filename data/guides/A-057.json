@@ -1,0 +1,103 @@
+{
+  "cat": "A-057",
+  "classification": {
+    "fields": [
+      "演化经济地理",
+      "技术关联性",
+      "知识空间"
+    ],
+    "keywords": [
+      "关联性",
+      "路径依赖",
+      "知识网络"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "区域竞争优势高度依赖技术知识积累与多样化，但城市如何进入新专利技术领域、又为何退出旧技术领域，此前缺乏基于专利引用构建的动态知识空间检验。",
+      "research_question": "如何利用专利引用构建美国技术知识空间（knowledge space）的关联性网络？城市既有知识基与新技术的关联度如何影响其技术进入（diversification）与退出（abandonment）？",
+      "hypotheses": [
+        "与城市既有技术组合关联度越高的专利类别，越容易在该城市进入并形成比较优势",
+        "与城市既有技术组合关联度越低的专利类别，越容易随时间被城市放弃退出"
+      ],
+      "main_findings": [
+        "基于 1975–2005 年 USPTO 438 个主要专利类别的引用数据，构建了美国动态技术知识网络",
+        "城市技术演化呈现显著路径依赖：技术关联性（relatedness density）显著提高城市进入新专利类别的概率",
+        "相反，与本地知识基孤立、关联度低的技术领域在城市中退出的概率显著更高"
+      ],
+      "contributions": [
+        "首创以专利引用概率构建技术类别间的知识关联度（knowledge relatedness）与知识空间网络",
+        "将产品空间与演化经济地理的相关多元化框架系统拓展至美国都市区（CBSA）专利技术进入与退出分析"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "演化经济地理学（EEG）的相关多元化与路径依赖理论，结合知识溢出、吸收能力（Cohen & Levinthal 1990）与知识重组视角。",
+      "key_assumptions": [
+        "专利间引用频率反映不同技术类别之间的知识邻近度与重组可行性",
+        "隐性知识具有空间黏性，新技术的本地化培育依赖既有互补能力"
+      ],
+      "mechanisms": [
+        "知识重组与相关进入：本地既有技术知识库为关联度高的新技术提供现成认知基础与互补投入，降低研发试错成本",
+        "技术锁定与低关联退出：与本地核心技术缺乏联系的孤立专利类别难以获得本地知识溢出支撑，更容易衰退退出",
+        "知识网络演化：1975–2005 年间美国专利引用网络密度与结构变化重塑了各城市可达的技术边界"
+      ],
+      "variable_relationships": "城市在某技术上的既有知识关联密度（relatedness density）↑ → 该技术进入概率↑、退出概率↓。",
+      "flow": [
+        "USPTO 专利与引用数据",
+        "构建 438 类技术知识网络",
+        "测算城市-技术关联密度",
+        "驱动美国都市区技术进入与退出（路径依赖）"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "USPTO 专利及专利引用数据库，匹配美国都市统计区（CBSA），涵盖 438 个主要专利类别。",
+      "sample_period": "1975–2005",
+      "variables": [
+        "技术知识关联度（引用概率）",
+        "城市-技术关联密度",
+        "技术进入与退出（显性技术优势 RTA 跃迁）",
+        "城市规模与专利存量"
+      ],
+      "econometric_models": "基于城市-技术类别面板构建技术进入与退出回归模型（线性概率/Logit 及固定效应），并以网络分析刻画知识空间拓扑结构。",
+      "identification_strategy": "利用跨时期、跨都市区与跨 438 个专利类别的面板变异，控制城市与技术固定效应识别知识关联密度对进入与退出的条件效应。",
+      "endogeneity_treatments": "采用滞后一期知识网络与城市技术组合构造关联密度，并控制城市、技术与时期固定效应。",
+      "robustness_checks": "分时期（1975–2005 多阶段）与不同关联度阈值、城市规模分组检验结果稳健性。",
+      "key_tables_figures": [
+        "美国 438 类专利知识空间网络图",
+        "知识关联密度对城市技术进入与退出影响的回归表"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "奠定了演化经济地理学中「知识空间（Knowledge Space）」实证测度与城市技术分支演化的经典范式。",
+      "methodological_strengths": "用专利引用直接刻画知识关联性，比仅用产业共现更能捕捉底层技术知识联系。",
+      "limitations": [
+        "仅覆盖专利化的可编码技术知识，未涵盖非专利创新与服务业知识"
+      ],
+      "identification_problems": "技术进入与本地既有知识积累可能同受未观测的高校/企业研发冲击驱动。",
+      "alternative_explanations": "大型跨国企业研发中心选址可能同时带入整套关联技术。",
+      "unresolved_questions": [
+        "城市如何突破路径依赖实现非相关多元化（unrelated diversification）与突破性创新。"
+      ],
+      "follow_up_topics": [
+        "技术关联度与复杂度（complexity）联合框架",
+        "跨区域知识联结对突破本地路径依赖的作用"
+      ]
+    },
+    "key_concepts": [
+      "技术关联性 (technological relatedness)",
+      "知识空间 (knowledge space)",
+      "路径依赖 (path dependence)",
+      "技术多元化 (technological diversification)"
+    ],
+    "reading_recommendations": [
+      "Boschma (2017) Relatedness as Driver of Regional Diversification",
+      "Balland et al. (2019) Smart Specialization Policy in the European Union"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "last_updated": "2026-12-08",
+    "note": "依据 Utrecht PEEG 1218 工作论文全文编写"
+  }
+}

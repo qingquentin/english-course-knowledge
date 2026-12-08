@@ -111,8 +111,9 @@
   },
   "A-057": {
     "doi": "10.1080/00343404.2013.854878",
-    "status": "fail",
-    "tried": 0
+    "status": "ok",
+    "source": "http://econ.geo.uu.nl/peeg/peeg1218.pdf",
+    "bytes": 1138475
   },
   "A-058": {
     "doi": "10.1080/00130095.2017.1326810",
