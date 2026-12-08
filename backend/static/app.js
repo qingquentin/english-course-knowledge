@@ -1280,8 +1280,8 @@ function renderPaperNet() {
 function renderModuleOverview() {
   const svg = document.getElementById('net-overview-svg');
   if (!svg) return;
-  const W = 1000, H = 300;
-  const pos = { A: [300, 80], B: [700, 80], C: [300, 220], D: [700, 220] };
+  const W = 1000, H = 380;
+  const pos = { A: [280, 108], B: [720, 108], C: [280, 272], D: [720, 272] };
   const counts = {};
   NET.data.papers.forEach(p => { counts[p.m] = (counts[p.m] || 0) + 1; });
   const termCount = new Map(NET.data.nodes.map(n => [n.id, n.count]));
@@ -1329,14 +1329,14 @@ function renderModuleOverview() {
   const nodeHtml = (S.modules || []).map(m => {
     const [x, y] = pos[m.id] || [500, 150];
     const c = counts[m.id] || 0;
-    const r = 26 + Math.sqrt(c) * 5;
+    const r = 24 + Math.sqrt(c) * 4.2;
     const top = m.id === 'A' || m.id === 'B';
     return `<g class="net-ov-node ${NET.module === m.id ? 'is-on' : ''}" data-mod="${m.id}"
         transform="translate(${x},${y})">
       <circle r="${r.toFixed(1)}" fill="${m.color}" fill-opacity=".9"></circle>
       <text class="net-ov-letter" y="-1">${m.id}</text>
       <text class="net-ov-count" y="15">${c} 篇</text>
-      <text class="net-ov-name" y="${top ? -r - 10 : r + 20}">${esc(m.name)}</text></g>`;
+      <text class="net-ov-name" y="${top ? -r - 12 : r + 22}">${esc(m.name)}</text></g>`;
   }).join('');
 
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);

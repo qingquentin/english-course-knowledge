@@ -535,7 +535,7 @@ body.is-filtered .index-bar{padding-top:34px}
 .net-overview-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line)}
 .net-overview-label{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--red)}
 .net-overview-hint{font-size:11.5px;color:var(--muted)}
-#net-overview-svg{display:block;width:100%;height:300px}
+#net-overview-svg{display:block;width:100%;height:360px}
 .net-ov-edge line{stroke:#8A8171;stroke-opacity:.22}
 .net-ov-edge text{font-family:var(--mono);font-size:9.5px;fill:var(--muted)}
 .net-ov-node{cursor:pointer}
@@ -647,7 +647,7 @@ body.is-filtered .index-bar{padding-top:34px}
   .lit-filter select,.lit-filter input[type=text]{flex:1 1 40%}
   .lit-tools{flex-direction:column;align-items:flex-start}
   #net-svg{height:460px}
-  #net-overview-svg{height:240px}
+  #net-overview-svg{height:280px}
   .net-legend{margin-left:0}
   .net-modules{grid-template-columns:1fr}
 }
