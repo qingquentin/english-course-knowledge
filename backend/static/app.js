@@ -503,7 +503,6 @@ async function showDetail(kind, id) {
               </a>`).join('') : '<p class="rec-sub">暂无相近条目</p>'}
           </div>
         </aside>
-      ${g ? litProvNote(g) : ''}
       </div>
     </div>`;
 }
