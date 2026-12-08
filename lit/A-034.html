@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California&#x27;s Tobacco Control Program · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-034 · A 模块 · 空间计量与因果推断</p>
+  <h1>Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California&#x27;s Tobacco Control Program</h1>
+  <p class="cn-title">比较案例研究的合成控制法：加州控烟计划效应评估</p>
+  <p class="meta"><b>Alberto Abadie, Alexis Diamond, Jens Hainmueller</b> · 2010 · Journal of the American Statistical Association · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、政策评估、计量方法</p>
+  <div class="kwbar"></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-034</span><a href="../papers_pdf/A-034.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-034.pdf#view=FitH" title="Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California&#x27;s Tobacco Control Program PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>社会科学中许多政策干预和事件发生在总体层面（国家、地区、城市等），且只影响少数总体单位；传统回归方法在这些情境下不适用，因此需要适用于比较案例研究的因果推断方法。</p></div><div class="field"><h3>研究问题</h3><p>如何用合成控制法在比较案例研究中估计总体层面政策干预的效应，并以加州第99号提案（Proposition 99）为例估计其控烟效果？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失理论章节，未列出正式假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>Proposition 99实施后，加州烟草消费相对一个可比合成控制地区显著下降。</li><li>估计到2000年，加州年人均香烟销量比没有Proposition 99情形下约低26包。</li><li>使用本文提出的新推断方法，估计结果具有统计显著性。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>在Abadie and Gardeazabal (2003)思想基础上，系统研究合成控制法在比较案例研究中的应用。</li><li>提出新的推断方法以检验估计的显著性。</li><li>指出合成控制法在传统回归方法不适用的总体层面政策评估中具有很大潜在适用性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于统计匹配文献与因子模型的反事实估计框架：用控制地区加权平均构造合成控制，以近似处理地区在无干预情形下的结果。</p></div><div class="field"><h3>关键假设</h3><ul><li>无干扰假设：未处理单位的结果不受处理单位干预的影响。</li><li>干预前处理效应为零：对t∈{1,...,T0}及所有i，有YI_it=YN_it；若存在预期效应，可重新定义T0为结果可能开始反应的第一个时期。</li><li>结果由因子模型决定：YN_it=δt+θtZi+λtμi+εit。</li><li>权重非负且和为1：wj≥0，w2+···+wJ+1=1。</li><li>存在权重使合成控制近似匹配处理单位干预前的结局变量与协变量（式(2)）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>通过选择权重使合成控制在处理前时期复制处理地区的结果变量与协变量，从而在干预后以合成控制的结局作为处理地区反事实结果的估计。</li><li>因子模型中未观测混杂因子的效应随时间变化，时间差分不能消除μj；但若合成控制同时近似匹配Z1与μ1，则可得到YN_1t的近似无偏估计。</li><li>在带时变系数的自回归模型下，若权重满足式(6)，即使只有一个预处理期数据，合成控制估计也是无偏的。</li></ul></div><div class="field"><h3>变量关系</h3><p>观测结果Yit=YN_it+αitDit；处理效应αit=YI_it−YN_it；干预后α1t=Y1t−YN_1t，其中Y1t可观测，YN_1t需用合成控制估计。</p></div><div class="field"><h3>机制链条</h3><ul><li>因子模型设定结果变量 → 选择非负且和为1的权重 → 匹配处理地区干预前结局与协变量 → 构造合成控制 → 以处理地区与合成控制的干预后差异估计处理效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>1970–2000年美国州级年度面板数据（香烟销售等）；具体数据来源原文未说明。</p></div><div class="field"><h3>样本期</h3><p>1970–2000年；Proposition 99于1988年11月通过、1989年1月生效，因此有19年干预前数据。</p></div><div class="field"><h3>变量</h3><ul><li>结果变量：人均香烟销量（per-capita cigarette sales），原文未给出更详细的变量定义。</li><li>处理变量：加州是否受Proposition 99影响（Dit指示变量）。</li><li>协变量：原文提到Zi为不受干预影响的观测协变量，但正文节选未列出具体协变量清单。</li><li>合成控制权重：W=(w2,...,wJ+1)′，wj≥0且和为1。</li></ul></div><div class="field"><h3>计量模型</h3><p>合成控制法：用控制地区加权平均构造合成控制，权重通过使合成控制最好地复制加州在Proposition 99通过前的香烟消费预测变量值来选择；估计量为α̂1t=Y1t−Σw*_jYjt（t∈{T0+1,...,T}）。理论框架为因子模型YN_it=δt+θtZi+λtμi+εit，并讨论了带时变系数的自回归模型。</p></div><div class="field"><h3>识别策略</h3><p>利用加州与合成控制地区在干预前的近似匹配构造反事实；干预后两者结果之差即为处理效应估计。推断使用本文提出的新推断方法（正文节选未展开具体做法）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（正文缺失相关章节；仅讨论了无干扰假设及在实证中的语境）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节）。</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明（正文节选未包含图表清单）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将合成控制法系统化为比较案例研究的反事实估计工具，并在因子模型框架下给出估计量的近似无偏性论证，拓展了传统双重差分（固定效应）模型——后者要求未观测混杂因子效应不随时间变化，而合成控制法允许其随时间变化。</p></div><div class="field"><h3>方法优点</h3><p>不依赖单一控制单位，而是用控制单位加权组合构造反事实，透明地展示拟合优度；对总体层面、少数单位受处理的比较案例研究适用性强；权重非负且和为1使合成控制可解释为凸组合。</p></div><div class="field"><h3>局限</h3><ul><li>正文为节选（partial），缺失摘要、理论、数据、方法、结果、稳健性与结论章节，本导读只能依据已给出文本填写，部分字段无法确认。</li><li>合成控制要求处理单位特征落在控制单位凸包内；若拟合很差，作者明确不推荐使用合成控制。</li><li>插值偏误可能较大，尤其当线性模型在整个地区集合上不成立时。</li><li>无干扰假设在州级政策评估中可能受跨州溢出效应影响（如烟草广告、走私等），原文仅在讨论中提及该假设而未在节选中展开检验。</li></ul></div><div class="field"><h3>识别问题</h3><p>识别依赖干预前匹配质量与无干扰假设；若存在预期效应或同期其他冲击，T0的设定与反事实构造可能受影响。正文节选未说明具体的推断方法与敏感性分析，无法评估识别稳健性。</p></div><div class="field"><h3>替代解释</h3><p>加州烟草消费下降可能同时受全国性趋势、其他州政策溢出、烟草行业价格与促销反应、1991年Assembly Bill 99资金转移及1992年媒体 campaign 中断等影响；原文在背景部分提及这些事件，但节选未展示如何将其与处理效应分离。</p></div><div class="field"><h3>未决问题</h3><ul><li>合成控制法推断方法的具体统计性质与有限样本表现如何？</li><li>当处理单位落在控制单位凸包之外时，估计结果应如何解释？</li><li>如何处理控制单位之间的溢出效应与共同冲击？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>合成控制法在其他总体层面政策评估中的应用（如最低工资、移民冲击等）。</li><li>合成控制法的推断方法与安慰剂检验设计。</li><li>存在溢出效应或预期效应时合成控制法的扩展。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">合成控制法（synthetic control method）</span><span class="tag">比较案例研究（comparative case study）</span><span class="tag">处理效应（treatment effect）</span><span class="tag">反事实（counterfactual）</span><span class="tag">供体池（donor pool）</span><span class="tag">因子模型（factor model）</span><span class="tag">双重差分/固定效应模型</span><span class="tag">Proposition 99</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Abadie and Gardeazabal (2003)：合成控制法思想的来源。</li><li>Card (1990)：Mariel Boatlift比较案例研究。</li><li>Card and Krueger (1994)：新泽西与宾夕法尼亚最低工资比较案例研究。</li><li>Fichtenberg and Glantz (2000)：用最小二乘回归估计Proposition 99效应的相关研究。</li><li>Rosenbaum (2007)：无干扰假设的详细讨论。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proximate (Co-)Working: Knowledge Spillovers and Social Interactions · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-009 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Proximate (Co-)Working: Knowledge Spillovers and Social Interactions</h1>
+  <p class="cn-title">邻近（联合）办公：知识溢出与社会互动</p>
+  <p class="meta"><b>Maria P. Roche, Alexander Oettl, Christian Catalini</b> · 2024 · Management Science · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、创新经济学、组织经济学</p>
+  <div class="kwbar"><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">社会网络<small>social networks · Vol.5 Neighborhood and Network Effects</small></span><span class="kwchip">吸收能力<small>absorptive capacity · 创新经济学与演化经济地理 (Cohen &amp; Levinthal)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-009</span><a href="../papers_pdf/A-009.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-009.pdf#view=FitH" title="Proximate (Co-)Working: Knowledge Spillovers and Social Interactions PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>知识扩散具有高度本地化特征，理论上认为知识（尤其是隐性知识）通过面对面互动传播；但办公室作为默认工作组织形式正受到质疑，在高度数字化和全球化的劳动力背景下如何组织工作空间成为企业关注的核心问题。现有研究对物理邻近性在数字化工作环境中如何影响知识交换仍探讨不足，尤其是对初创企业这一情境。</p></div><div class="field"><h3>研究问题</h3><p>在联合办公空间中，物理邻近性是否以及如何影响初创企业之间的知识溢出（以同伴技术采纳为代理）？物理邻近性与非地理相似性（性别构成、产品市场、知识空间）如何交互？社会互动是否是邻近性影响知识溢出的机制？</p></div><div class="field"><h3>研究假说</h3><ul><li>物理邻近性（距离更近）增加初创企业从同伴企业采纳技术的概率和数量。</li><li>物理邻近性与非地理相似性（性别、产品市场、知识空间）在促进知识溢出上互为替代：物理邻近对 dissimilar 的初创企业 dyad 益处更大。</li><li>物理邻近性通过促进社会互动（如共同参加午餐活动）这一机制影响技术采纳。</li><li>同伴影响会延伸到企业绩效。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>距离翻倍使同伴技术采纳数量减少约3.5%、采纳概率减少约1.7%，均在1%水平显著。</li><li>位于20米以内（距离分布第一四分位数）的初创企业 dyad 采纳同伴技术的概率高约2.5个百分点，采纳数量（对数）高约0.048。</li><li>20米以外的同层初创企业 dyad 表现得如同位于不同楼层，即邻近效应在极短距离内最强。</li><li>两个均为女性主导的初创企业 dyad 克服了距离折扣；物理邻近与产品市场相似性互为替代（交互项为负，抵消约60%的邻近效应）。</li><li>社会互动（共同参加午餐活动）与邻近性和技术采纳相关，支持社会互动作为机制。</li><li>同伴影响延伸到企业绩效。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>在微观地理层面（房间级别）识别物理邻近性对知识工作者的知识溢出效应。</li><li>将物理邻近性与多种非地理相似性维度结合，揭示替代关系。</li><li>利用外生办公室分配和细粒度技术采纳数据，缓解内生地理聚集问题。</li><li>为后疫情时代办公室与远程工作的组织设计提供实证依据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>知识扩散本地化理论（Jacobs 1969; Gaspar and Glaeser 1998）、面对面互动传播隐性知识、Festinger et al. (1950) 的邻近性与友谊形成研究、启动成本（initiation costs）摩擦理论（Sandvik et al. 2020; Catalini et al. 2020）、吸收能力理论（Cohen and Levinthal 1990; Todorova and Durisin 2007）、社会互动与信任（Granovetter 1973; Rogers 2010）。</p></div><div class="field"><h3>关键假设</h3><ul><li>办公室分配是外生的（基于等待名单，技术初创企业优先于服务提供商、本地优先于非本地），与 dyad 特征不相关。</li><li>同伴技术采纳可作为知识溢出的代理变量。</li><li>同一楼层内的步行距离能反映实际互动机会。</li><li>控制 start-up × room 固定效应后，距离系数仅来自 dyad 层面的距离变异。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>物理邻近降低启动成本（initiation costs），增加社会互动发生的概率。</li><li>社会互动帮助理解他人背景、挑战、语言和技能，提升吸收能力，促进外部知识处理。</li><li>频繁互动建立情感亲近、亲密和信任，使来自可信来源的信息更易被接受。</li><li>面对面互动更高效地传递复杂、新颖的隐性知识，而这类知识难以通过网页搜索获得。</li></ul></div><div class="field"><h3>变量关系</h3><p>物理距离（越近）→ 社会互动概率上升 → 信任与吸收能力提升 → 同伴技术采纳概率与数量上升；非地理相似性（性别、产品市场、知识空间）与物理邻近性互为替代，即相似性高时邻近性的边际作用下降。</p></div><div class="field"><h3>机制链条</h3><ul><li>物理邻近性（≤20m）→ 降低启动成本/增加偶遇 → 社会互动（共同午餐等）→ 信任与吸收能力 → 同伴技术采纳 → 企业绩效</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>美国五大科技联合办公空间之一（2016年）的行政数据；BuiltWith.com 网络技术使用数据（覆盖超过25,000种网络技术，按周追踪）；AngelList 行业分类；对初创企业的广泛网络搜索；美国人口普查姓名性别列表。</p></div><div class="field"><h3>样本期</h3><p>2014年8月至2017年1月，共30个月。</p></div><div class="field"><h3>变量</h3><ul><li>因变量 ln(AdoptCountij+1)：startupi 从 startupj 采纳的新技术数量（对数）。</li><li>因变量 1(AdoptTechij)：startupi 是否从 startupj 采纳至少一种新技术。</li><li>核心自变量 ln(distanceij)：同层两房间之间最短步行距离（米）的自然对数，用 space syntax 软件计算。</li><li>核心自变量 Close：距离在20米以内（距离分布第25百分位）取1。</li><li>Common Area：两房间最短路径是否直接经过公共区域（厨房、电梯前区域、二楼开放休息区）。</li><li>Preperiod Technology Overlap：两家企业同时入驻前 startupi 已从 startupj 采纳的技术比例。</li><li>Same Industry、Both B2B Companies、Both B2C Companies、Both Majority Female、|tenurei-tenurej|、Both Successful、Nongeographically distant。</li></ul></div><div class="field"><h3>计量模型</h3><p>OLS 与线性概率模型：Yij = γ ln(distanceij) + Xij + θi + φj + η（式1）；Yij = β Closeij + Xij + θi + φj + η（式2），其中 θi、φj 为 Roomi×Startupi 和 Roomj×Startupj 固定效应；并将 Close 与相似性变量交互。</p></div><div class="field"><h3>识别策略</h3><p>利用联合办公空间基于等待名单的外生办公室分配；Table 1 显示 dyad 特征不预测物理距离，验证外生分配假设；使用 start-up×room 固定效应吸收时间不变的企业特征，使 γ 仅来自 dyad 层面距离变异；聚焦 startupi 采纳 startupj 已使用的投入要素以处理情境污染。</p></div><div class="field"><h3>内生性处理</h3><p>通过外生办公室分配处理内生地理聚集；通过 start-up×room 固定效应处理个体异质性；通过聚焦同伴已使用技术处理情境效应；采用 dyad 稳健标准误（按楼层-邻域聚类，15个聚类）处理 dyad 数据相关性和邻近结果相关。</p></div><div class="field"><h3>稳健性检验</h3><p>排除控制变量的模型（附录表A5、A6）；不同聚类变量（附录表A7）；排除“搬迁者”后结果类似；按楼层、Roomi/Roomj、Firmi/Firmj、Firmi×Room/Firmj×Room 等不同层级聚类；Huber–White 异方差稳健标准误；计算房间 remoteness 度量并与 Close 交互（交互项不显著）；构建企业层面“退出”虚拟变量检验房间条件担忧；随机化检验（均值相关接近零，5%结果在5%水平显著）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：dyad 特征不预测地理邻近性（OLS）</li><li>Table 2：企业与 dyad 层面描述统计</li><li>Table 3：物理邻近性正向影响同伴技术采纳（基准回归）</li><li>Figure 1：联合办公空间楼层平面图</li><li>Figure 2：距离四分位数对技术采纳影响的图形结果</li><li>Table 5：物理邻近性与相似性的交互</li><li>Table 6：社会互动（共同午餐）结果</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将邻近性文献从区域/城市尺度推进到房间级微观地理尺度，并把物理邻近性与多种非地理相似性（性别、产品市场、知识空间）整合进同一分析框架，提出替代关系而非单纯互补关系的视角；同时把社会互动（共同午餐）作为可观测机制引入知识溢出研究。</p></div><div class="field"><h3>方法优点</h3><p>外生办公室分配提供了较强的识别基础；房间级步行距离（space syntax）比欧氏距离更贴近实际互动；BuiltWith 周度技术采纳数据提供了细粒度、时间精确的结果变量；start-up×room 固定效应与 dyad 稳健标准误处理了主要相关性问题；随机化检验与多种聚类稳健性增强了可信度。</p></div><div class="field"><h3>局限</h3><ul><li>原文标注缺失 theory 章节，理论模型框架无法从现有文本确认，导读对理论机制的归纳基于背景与讨论部分的引述。</li><li>单一联合办公空间、单一国家、特定行业（数字技术、金融科技、软件开发、营销科技）样本，外部效度有限。</li><li>技术采纳作为知识溢出的代理可能遗漏其他形式的知识流动（如管理经验、商业模式）。</li><li>社会互动仅以共同午餐作为代理，无法完整刻画互动强度与内容。</li><li>原文未说明绩效结果的具体变量定义与完整回归结果（正文节选不完整）。</li></ul></div><div class="field"><h3>识别问题</h3><p>外生分配假设依赖等待名单机制，但作者承认存在初创企业为等待“更好”房间而留在等待名单上的潜在威胁（作者称未在数据中检测到）；企业可能因房间条件差而退出；同一楼层内的房间位置仍可能与未观测的 dyad 特征相关；技术采纳可能存在共同冲击（如行业趋势）而非同伴影响。</p></div><div class="field"><h3>替代解释</h3><p>邻近企业可能因相似的未观测需求而采纳相同技术（共同冲击）；企业可能因观察到同伴的网站表现而非互动而模仿；联合办公空间的筛选机制可能使邻近企业本身更相似；午餐共同出席可能反映既有友谊而非邻近性导致。</p></div><div class="field"><h3>未决问题</h3><ul><li>社会互动的具体内容与质量如何影响知识溢出？</li><li>邻近效应是否随时间衰减或累积？</li><li>在远程/混合办公情境下，微观邻近性的作用如何变化？</li><li>技术采纳之外，邻近性是否影响创新产出与生存率？</li><li>性别少数群体克服距离折扣的具体机制是什么？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>混合办公与远程办公下微观地理邻近性的作用</li><li>联合办公空间中社会网络形成与知识溢出的动态过程</li><li>不同知识类型（隐性 vs 显性）对邻近性敏感度的差异</li><li>邻近性对初创企业长期绩效与生存的影响</li><li>政策或空间设计干预（如公共区域布局）的因果效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">物理邻近性</span><span class="tag">知识溢出</span><span class="tag">社会互动</span><span class="tag">启动成本（initiation costs）</span><span class="tag">吸收能力</span><span class="tag">技术栈（tech stack）</span><span class="tag">非地理相似性</span><span class="tag">dyad 分析</span><span class="tag">外生办公室分配</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Festinger, Schachter, and Back (1950) 关于邻近性与友谊形成的研究</li><li>Catalini et al. (2020) 关于启动成本与协作摩擦的研究</li><li>Atkin et al. (2022) 关于面对面互动与知识转移的研究</li><li>Roche (2023) 关于邻近性与知识溢出的研究</li><li>Manski (1993) 关于同伴效应识别的经典讨论</li><li>Kabo et al. (2014, 2015) 关于 space syntax 测量办公空间距离的方法</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

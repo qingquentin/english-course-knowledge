@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Revival in America · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-026 · A 模块 · 城市与区域经济理论</p>
+  <h1>Urban Revival in America</h1>
+  <p class="cn-title">美国的城市复兴</p>
+  <p class="meta"><b>Victor Couture, Jessie Handbury</b> · 2020 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、消费与城市发展</p>
+  <div class="kwbar"><span class="kwchip">城市舒适性<small>amenities · Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs</small></span><span class="kwchip">空间均衡<small>spatial equilibrium · Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">量化空间结构模型 · Quantitative Spatial / Structural Estimation</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-026</span><a href="../papers_pdf/A-026.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-026.pdf#view=FitH" title="Urban Revival in America PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>自2000年以来，美国大城市市中心附近大学毕业生比例显著上升，这一城市复兴现象引发广泛关注，但驱动因素尚不明确。作者试图记录并解释这一现象。</p></div><div class="field"><h3>研究问题</h3><p>为什么自2000年以来年轻大学毕业生向城市中心聚集？非贸易服务设施（如餐厅和夜生活）在多大程度上解释了这一趋势？</p></div><div class="field"><h3>研究假说</h3><ul><li>年轻大学毕业生向城市中心迁移主要是由于他们对非贸易服务设施（如餐厅、夜生活）的偏好上升，而非其他常见解释（如工作机会、房价、公共设施等）。</li><li>这种偏好上升与年轻大学毕业生中高收入增长和家庭形成延迟等长期趋势相关。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>城市复兴由年轻大学毕业生驱动，且在大城市更为明显。</li><li>在居住选择模型中，年轻大学毕业生对非贸易服务设施（如餐厅和夜生活）的偏好上升，比其它常见假设更能解释他们向城市中心的迁移。</li><li>非贸易服务设施的持续城市密度解释了2000-2010年间年轻大学毕业生城市化超过40%的份额，是模型中最重要的因素。</li><li>年轻和大学教育群体在餐厅和夜生活上的支出和出行份额高于其他年龄-教育群体，且自2000年以来增长最多。</li><li>这些消费和城市化变化与年轻大学毕业生中高收入增长和家庭形成延迟的长期趋势相关。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>记录了2000年以来美国城市复兴的典型事实，并指出其由年轻大学毕业生驱动。</li><li>构建了一个离散选择居住模型，量化了不同因素对年轻大学毕业生城市化的贡献，发现非贸易服务设施偏好变化是最重要的解释因素。</li><li>提供了与模型估计一致的补充证据，包括消费支出和出行数据，支持非贸易服务设施的作用。</li><li>将城市复兴与高收入增长和家庭形成延迟等长期趋势联系起来。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>离散选择模型（嵌套Logit），基于Cobb-Douglas效用函数，个体在预算约束下选择居住地并分配支出于住房、消费设施和自由贸易品。</p></div><div class="field"><h3>关键假设</h3><ul><li>个体在CBSA内的 census tract 中选择居住地，并选择住房、消费设施和自由贸易品的支出分配以最大化Cobb-Douglas效用。</li><li>效用取决于住房数量、消费设施数量、自由贸易品数量以及个体对地点的偏好。</li><li>居住选择由地点特征（包括价格）的变化或相关人口群体对这些特征的偏好变化驱动。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>年轻大学毕业生对非贸易服务设施（如餐厅和夜生活）的偏好上升，导致他们更倾向于居住在初始非贸易服务密度高的城市中心。</li><li>高收入增长和家庭形成延迟增加了年轻大学毕业生对非贸易服务的消费，进而强化了他们对城市中心居住的偏好。</li><li>非贸易服务设施的城市密度持续存在，使得偏好上升转化为向城市中心的迁移。</li></ul></div><div class="field"><h3>变量关系</h3><p>居住份额的变化取决于地点特征（工作密度、房价、消费设施密度等）的初始水平和变化，以及群体对这些特征的偏好系数（水平和变化）。</p></div><div class="field"><h3>机制链条</h3><ul><li>高收入增长和家庭形成延迟 → 年轻大学毕业生对非贸易服务（餐厅、夜生活）的消费增加 → 对非贸易服务设施的偏好上升 → 更倾向于居住在城市中心（非贸易服务密度高） → 城市复兴</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>人口数据来自1980-2000年十年一次的人口普查和2008-2012年ACS；工作数据来自LODES 2002和2011；房价数据来自Zillow.com；犯罪数据来自UCR；学校数据来自SchoolDigger.com；消费设施数据来自NETS 2012；支出数据来自CEX 1996-2000和2012-2016；出行数据来自NHTS；通勤数据来自LODES。</p></div><div class="field"><h3>样本期</h3><p>主要分析期间为2000-2010年，部分数据延伸至1980-2014年。</p></div><div class="field"><h3>变量</h3><ul><li>居住份额：各年龄-教育群体在census tract的居住份额。</li><li>工作密度：高工资和低工资工作密度（逆距离加权平均）。</li><li>房价指数：Zillow两卧室房屋价格指数和每平方英尺价格指数。</li><li>公共设施：学校质量（排名）和暴力犯罪率。</li><li>消费设施密度、多样性和质量：餐厅和食品店的密度、多样性指数，餐厅质量指数。</li><li>人口密度和同群体邻近度：控制变量。</li><li>交通可达性：控制变量。</li></ul></div><div class="field"><h3>计量模型</h3><p>嵌套Logit居住选择模型，估计方程包含初始水平和变化的变量，以及群体偏好系数。基准方程为：∆ln s̃_jc = β_d X,2010 ∆ln X̃_jc + ∆β_d X ln X̃_jc,2000 + ... + 误差项。</p></div><div class="field"><h3>识别策略</h3><p>使用工具变量（IV）解决内生性：工作密度用基于20个行业就业的工具变量；房价用自然 amenities（海洋、山脉）作为工具变量；消费设施密度用基于企业全国扩张策略的供给侧工具变量；人口密度和同群体邻近度用1970年历史数据作为工具变量。</p></div><div class="field"><h3>内生性处理</h3><p>通过IV策略处理工作密度、房价、消费设施密度、人口密度和同群体邻近度的内生性。还进行了 dropping one industry 的稳健性检验。</p></div><div class="field"><h3>稳健性检验</h3><p>多种稳健性检验：替代模型规格（多项Logit与CBSA固定效应）、添加额外控制变量（夜生活密度、服装店密度、设施多样性和质量、学校质量、犯罪率、交通、住房年龄等）、使用1992年设施密度替代2000年、使用不同房价指数、 dropping one CBSA at a time 等。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1: 按年龄和教育群体的城市份额变化（1990-2014）。</li><li>Figure 2: 按年龄和教育群体的城市份额百分比变化（1990-2014）。</li><li>Figure 3: 工作密度、房价、公共设施随距市中心距离的初始水平和变化。</li><li>Figure 4: 餐厅和食品店密度、多样性、质量随距市中心距离的初始水平和变化。</li><li>Figure 5: 模型拟合按年龄和教育群体。</li><li>Figure 8: 通勤模式变化。</li><li>Figure 9: 按年龄和教育群体的非贸易服务支出和出行份额。</li><li>Table 2: 嵌套Logit居住选择回归结果（所有大学教育年龄组）。</li><li>Table 5: 非贸易服务城市化贡献份额 across specifications。</li><li>Table 6: 替代规格的稳健性检验。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>构建了一个结构化的居住选择模型，将城市复兴分解为不同因素的贡献，并强调非贸易服务设施偏好变化的重要性，为城市经济学文献提供了新的理论框架和量化证据。</p></div><div class="field"><h3>方法优点</h3><p>使用丰富的微观地理数据和多源数据（人口普查、ACS、LODES、Zillow、NETS、CEX、NHTS等），结合工具变量策略处理内生性，并进行广泛的稳健性检验，增强了因果推断的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>模型依赖于Cobb-Douglas效用函数和嵌套Logit结构，可能无法完全捕捉复杂的偏好异质性。</li><li>工具变量策略虽然巧妙，但排除性限制可能无法完全满足，例如自然 amenities 可能通过其他渠道影响居住选择。</li><li>消费设施质量指数仅基于餐厅连锁和智能手机访问数据，可能无法全面代表所有非贸易服务。</li><li>分析主要关注2000-2010年，未涵盖更近期的趋势。</li><li>原文未说明样本量等具体细节，导读基于节选文本，可能遗漏部分信息。</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量的排除性限制可能受到质疑：例如，自然 amenities 可能直接影响居住偏好而非仅通过房价；工作密度工具变量可能与其他未观测 amenities 相关；消费设施供给侧工具变量可能与企业对当地需求的预期相关。</p></div><div class="field"><h3>替代解释</h3><p>其他可能解释城市复兴的因素包括：工作机会向市中心集中、公共设施改善（如学校、治安）、交通便利性、住房偏好变化等。作者通过模型控制了这些因素，但未完全排除其交互作用。</p></div><div class="field"><h3>未决问题</h3><ul><li>非贸易服务设施偏好上升的根本原因是什么？高收入增长和家庭形成延迟只是相关，因果机制需进一步研究。</li><li>城市复兴的福利含义是什么？对不同群体的影响如何？</li><li>非贸易服务设施的质量和多样性变化如何反馈到居住选择中？</li><li>模型是否适用于中小城市或不同国家？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>进一步研究收入不平等和家庭结构变化对城市空间结构的影响。</li><li>探讨消费设施（如餐厅、夜生活）的质量和多样性对城市复兴的因果效应。</li><li>分析城市复兴对住房 affordability 和社区变迁的影响。</li><li>将模型扩展到动态框架，考虑长期均衡。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">城市复兴</span><span class="tag">非贸易服务设施</span><span class="tag">消费设施</span><span class="tag">居住选择模型</span><span class="tag">嵌套Logit</span><span class="tag">工具变量</span><span class="tag">高收入增长</span><span class="tag">家庭形成延迟</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Couture et al. (2018) 关于高收入增长和城市便利设施的结构性研究。</li><li>Lee and Lin (2018) 关于自然 amenities 和房价的研究。</li><li>Gyourko et al. (2013) 关于地理约束和房价的研究。</li><li>Holian and Kahn (2012) 关于城市中心定义的研究。</li><li>Ciccone and Hall (1996) 关于历史工具变量的研究。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

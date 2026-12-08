@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unseen costs: the inequities of the geography of innovation · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-018 · B 模块 · 区域增长与区域差距</p>
+  <h1>Unseen costs: the inequities of the geography of innovation</h1>
+  <p class="cn-title">创新地理分布不均的隐性代价</p>
+  <p class="meta"><b>R. Boschma, R. D. Fitjar, E. Giuliani, S. Iammarino</b> · 2025 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新地理学、演化经济地理学</p>
+  <div class="kwbar"><span class="kwchip">创造性破坏<small>creative destruction · 熊彼特增长与创新地理 (Schumpeter / Aghion &amp; Howitt)</small></span><span class="kwchip">中心—外围<small>core-periphery model · Vol.1 Ch.16; Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-018</span><a href="../papers_pdf/B-018.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-018.pdf#view=FitH" title="Unseen costs: the inequities of the geography of innovation PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>尽管创新被广泛视为区域经济增长与发展的主要驱动力，区域研究与经济地理文献几乎只关注创新的正面效应；作者指出创新的负面效应（dark sides）在区域研究中受到很少关注，且这些负面效应具有明确的地理足迹，与创新过程的投入和产出两方面相关。</p></div><div class="field"><h3>研究问题</h3><p>创新的负面效应（dark sides）在地理上如何分布？创新活动的地理不均衡结果如何驱动空间不平等，以及创新所需物质投入（关键原材料）在地理上的集中如何使创新的成本在空间上分布不均？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为特刊社论，未提出可检验的研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>创新活动具有地理不均衡的结果，驱动空间不平等：专利等创新多集中在核心城市区域，创新可能强化而非削弱中心—外围结构。</li><li>创新与区域内不平等相关：美国最具创新性的城市往往也是最不平等的城市，硅谷的创新成功伴随区域内不平等急剧上升以及区域间不平等（Big Tech的网络与平台垄断抽取其他地区资源）。</li><li>对欧洲区域的研究发现创新与工资不平等之间存在正相关关系，大城市劳动力市场极化，中间岗位被掏空。</li><li>区域相关多样化在高收入与低收入区域均发生，但高收入区域倾向于进入更复杂活动，低收入区域倾向于进入较不复杂活动，可能扩大区域间收入差距。</li><li>颠覆性技术高度集中在地理空间，其出现伴随空间收入不平等上升，技术领导地位随工业革命发生转移。</li><li>创新政策（包括竞争力导向与使命导向政策）可能将资源集中到核心区域，通过马太效应强化而非削弱市场造成的不平等。</li><li>绿色与数字技术转型使关键原材料（CRMs）处于全球资源竞争中心；主流增长理论假设资源可替代且同质、在空间上均匀可得，无法考虑关键性，也忽视了绿色转型收益与成本的高度情境性。</li><li>创新成本集中于世界部分外围区域（南方与北方），关键自然资源开采常低于可接受的西方人权与环境标准。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将关于创新负面效应的旧讨论重新引入区域研究，并强调其空间维度。</li><li>提出创新负面效应具有与投入和产出相关的地理足迹这一分析框架。</li><li>通过特刊汇集从地理视角探讨创新收益与成本区域分布的研究。</li><li>指出需要重新审视依赖CRM供应区域的可持续转型政策。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>熊彼特式创造性破坏（创新正负两面不可分割）；演化经济地理学的能力累积与相关多样化理论；马太效应；中心—外围结构；关于技术变迁、自然资源与经济增长的既有增长理论（作者指出其技术乐观假设的局限）。</p></div><div class="field"><h3>关键假设</h3><ul><li>创新同时具有正面与负面效应，二者不可分割（创造性破坏）。</li><li>区域能力具有累积性、自我强化性且不易跨空间扩散，尤其对复杂技术而言。</li><li>专利与城市规模之间存在超线性关系。</li><li>区域倾向于按相关性原则向与既有活动相关的新活动多样化。</li><li>主流增长理论假设资本与资源之间、不同投入之间可替代，且自然资源投入同质并在空间上均匀可得（作者对此提出批评）。</li><li>关键原材料对某些技术功能不可或缺，且难以找到合适替代品。</li><li>创新的收益与成本具有高度情境性（situated nature）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>创新在核心城市区域累积，形成自我强化、不易扩散的能力积累，强化中心—外围结构。</li><li>大城市中高工资劳动者受益于技术进步并增加对本地服务的需求，带动低工资就业增长，同时新技术掏空劳动力市场中间段，导致劳动力市场极化与工资不平等上升。</li><li>Big Tech基于网络与平台的垄断抽取其他区域资源，造成区域间不平等。</li><li>高收入区域向更复杂活动多样化、低收入区域向较不复杂活动多样化，复杂活动工资更高、GDP收益更大，从而扩大区域差距。</li><li>创新政策中的马太效应：拥有领先研究型大学的城市和区域获得更多政府基础经费，进而更有能力在竞争性经费中获胜，资源向核心区域集中。</li><li>绿色技术依赖关键原材料，其开采集中于部分区域，使创新的物质成本在地理上分布不均。</li><li>技术乐观视角忽视技术变迁对自然环境的内生性，资源供给条件可能反过来抑制创新并延缓绿色转型。</li></ul></div><div class="field"><h3>变量关系</h3><p>创新（专利、复杂技术、多样化能力）在空间上集中于核心区域，与区域内工资不平等和区域间收入不平等呈正相关；创新政策资源通过马太效应向核心区域集中；绿色技术对CRM的依赖使成本集中于资源开采区域。</p></div><div class="field"><h3>机制链条</h3><ul><li>创新活动集中于核心城市区域 → 能力累积与自我强化 → 中心—外围结构强化 → 区域间不平等扩大</li><li>技术进步 → 高工资劳动者受益、本地服务需求上升 + 中间岗位被掏空 → 劳动力市场极化 → 区域内工资不平等上升</li><li>创新政策 + 马太效应 → 资源向已有领先大学的核心区域集中 → 区域差距进一步扩大</li><li>绿色技术需求 → 关键原材料依赖 → 开采集中于部分外围区域 → 创新成本在地理上分布不均</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论论文；本文为特刊社论，综述并引用特刊内外的实证研究）</p></div><div class="field"><h3>样本期</h3><p>不适用（理论论文）</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论论文）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将创新负面效应与地理维度结合，提出从投入（关键原材料的空间集中）与产出（创新收益与成本的空间分布）两条线索理解创新地理不均的隐性代价，并把马太效应、中心—外围结构与相关多样化等既有理论整合进一个批判性议程。</p></div><div class="field"><h3>方法优点</h3><p>作为社论，本文以概念框架和文献综合的方式提出研究议程，覆盖面广，将区域内不平等、区域间不平等与关键原材料地理三条线索并置，并明确指出主流增长理论的技术乐观与无地理假设的局限。</p></div><div class="field"><h3>局限</h3><ul><li>本文为特刊社论，未提出可检验假说，也未提供系统性的实证检验。</li><li>所引证据多为对特刊内论文和其他文献的转述，缺乏统一的数据与识别框架。</li><li>导读所依据的正文为节选（缺失 intro、theory、data、methods、robustness 等章节），部分论证细节与文献引用无法从现有文本确认。</li><li>对关键原材料部分的分析以规范性判断（如人权与环境标准）为主，未给出系统的测度方案。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明（本文为社论，不涉及因果识别）；所引实证研究的识别策略无法从现有文本确认。</p></div><div class="field"><h3>替代解释</h3><p>创新与区域不平等的正相关可能由城市规模、产业结构或住房供给弹性等混杂因素驱动，而非创新本身。；创新活动向核心区域集中可能反映既有的经济集聚与人力资本分布，而非创新过程的自我强化机制。；政策资源向核心区域集中也可能源于效率考量或政治经济因素，而非单纯的马太效应。；关键原材料成本的区域集中也可能由地质禀赋与全球贸易格局决定，而非创新活动的内在属性。</p></div><div class="field"><h3>未决问题</h3><ul><li>清洁创新与肮脏（污染）创新之间的替代在地理上如何展开，肮脏创新的路径依赖会使清洁替代需要多久？</li><li>在当今多极世界中，专业化于肮脏技术（发明与生产）的区域是否不同于专业化于清洁替代技术的区域？</li><li>污染与创新之间的关系如何，空气污染是否通过熟练人力外流而降低区域创新？</li><li>如何从政策上拓宽创新政策的目标，以避免创新的负面地理效应？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>清洁创新与肮脏创新的替代地理</li><li>污染与区域创新之间的关系</li><li>关键原材料供应链的区域足迹与可持续转型政策</li><li>创新政策马太效应的空间后果</li><li>颠覆性技术与空间不平等的动态关系</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">dark side of innovation</span><span class="tag">creative destruction</span><span class="tag">critical raw materials (CRMs)</span><span class="tag">centre-periphery structure</span><span class="tag">related diversification</span><span class="tag">Matthew effect</span><span class="tag">intra-regional inequality</span><span class="tag">inter-regional inequality</span><span class="tag">labour market polarization</span><span class="tag">material infrastructure of technological change</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Schumpeter (1942) 关于创造性破坏的论述</li><li>Autor (2015)；Acemoglu and Restrepo (2019) 关于自动化与AI的劳动替代效应</li><li>Lee (2011)；Lee and Rodríguez-Pose (2013) 关于欧洲区域创新与工资不平等</li><li>Balland et al. (2020) 关于复杂技术与城市规模的关系</li><li>Pinheiro et al. (2022) 关于区域相关多样化与收入差异（本特刊）</li><li>Kemeny et al. (2022) 关于颠覆性技术的空间集中与收入不平等（本特刊）</li><li>Graedel et al. (2015) 关于关键原材料不可替代性的论述</li><li>Aghion et al. (2016)；Acemoglu et al. (2012) 关于肮脏创新的路径依赖</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

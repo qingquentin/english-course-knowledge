@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advancing the Treatment of Human Agency in the Analysis of Regional Economic Development: Illustrated with Three Norwegian Cases · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-001 · B 模块 · 区域增长与区域差距</p>
+  <h1>Advancing the Treatment of Human Agency in the Analysis of Regional Economic Development: Illustrated with Three Norwegian Cases</h1>
+  <p class="cn-title">推进区域经济发展分析中的人类能动性：三个挪威案例</p>
+  <p class="meta"><b>Markus Grillitsch, Bjørn Asheim, Arne Isaksen, Hjalti Nielsen</b> · 2021 · Growth and Change · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、创新研究</p>
+  <div class="kwbar"><span class="kwchip">区域创新系统<small>regional innovation system · Innovation Geography (Cooke / Asheim / Tödtling)</small></span><span class="kwchip">制度变迁<small>institutional change · 制度经济学与演化经济地理</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-001</span><a href="../papers_pdf/B-001.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-001.pdf#view=FitH" title="Advancing the Treatment of Human Agency in the Analysis of Regional Economic Development: Illustrated with Three Norwegian Cases PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>人类能动性已成为经济地理学的核心议题，用以补充传统结构性方法对区域发展的解释；但既有研究对人类能动性的理论化较为浅薄，部分研究关注个体行动，部分关注组织或系统的能动性，却很少明确处理个体、组织与系统能动性之间的联结（原文：shallow theorizing of human agency... with limited explicit treatment how agency of individuals, organizations, and systems link together）。</p></div><div class="field"><h3>研究问题</h3><p>论文提出两个理论推导的研究问题：(a) 特定的变革能动性—行动者组合与外部变化以何种方式、在多大程度上解释区域经济发展和观察到的RIS变化；(b) 区域结构性前提条件与外部变化以何种方式、在多大程度上解释所观察到的变革能动性—行动者组合的激活。</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（论文为理论框架加比较案例研究，未以正式假说形式列出可检验命题）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>证据清楚支持人类能动性在过去15–20年实质性塑造了三个区域经济体观察到的变化。</li><li>变革能动性—行动者组合因区域而异：Arendal以系统层面行动者的地方领导力和制度企业家精神为重点；Ulsteinvik以企业层面行动者的创新企业家精神和地方领导力为强特征；Mo i Rana则出现企业层面与系统层面行动者的三种变革能动性类型。</li><li>Arendal由此发展出更具网络化和整合性的RIS，改善了本地与全国对Arendal的认知，并带来更多主要面向ICT和绿色能源新领域的创新企业家精神。</li><li>Ulsteinvik的创新企业家精神行动激发了海事产业增长，并在石油危机后大力推动多元化；企业行动者推动了区域支持结构的发展，系统层面行动者参与度逐渐提高。</li><li>Mo i Rana的制度企业家精神和地方领导力最初由少数企业层面行动者推动，随后主要由系统层面行动者承担，最终建成强有力的RIS，促进了跨国公司在流程工业中的投资。</li><li>区域发展呈现区域与超区域力量的结合：全球需求变化、国家（尤其政策制定者）或国际（尤其跨国公司）行动者的行动，与本地情境条件和区域利益相关者的能动性相互作用，塑造区域轨迹。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出人类能动性的分层本体论，将组织和系统行使的能动性（自上而下因果）与单个或一组个体意图改变组织或系统的变革能动性（自下而上因果）整合起来。</li><li>提出用于研究RIS中变革能动性的分析框架，通过三个变革能动性类型（创新企业家精神、制度企业家精神、地方领导力）与两类行动者（企业层面行动者、系统层面行动者）的交互，识别六种变革能动性—行动者组合。</li><li>运用比较案例研究设计，对挪威三个劳动力市场区域约20年的产业发展进行实证考察，检验框架的相关性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>人类能动性的分层本体论（stratified ontology of human agency），整合自上而下因果（组织与系统的能动性）与自下而上因果（个体意图改变组织或系统的变革能动性）；区域创新系统（RIS）分析；批判实在论术语（如actual、causal powers）。</p></div><div class="field"><h3>关键假设</h3><ul><li>人类能动性可分层理解：个体、组织与系统层面的能动性相互联结，组织与系统可对个体施加自上而下因果，个体可通过变革能动性施加自下而上因果。</li><li>变革能动性可区分为创新企业家精神、制度企业家精神与地方领导力三种类型，并可由企业层面行动者与系统层面行动者两类主体行使。</li><li>区域结构性前提条件影响但不决定变革能动性的激活。</li><li>外部变化（如商品价格、政策、投资决策、产业动态、技术变化）与区域情境条件及区域利益相关者能动性相互作用，共同塑造区域轨迹。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>变革能动性—行动者组合与外部变化共同作用，解释区域经济发展和RIS变化（研究问题a）。</li><li>区域结构性前提条件与外部变化解释变革能动性—行动者组合的激活（研究问题b），但区域前提条件只是影响而非决定激活。</li><li>自上而下因果：组织和系统的能动性塑造个体行动情境；自下而上因果：个体或个体集合的变革能动性意图改变组织或系统。</li><li>区域政策在变革能动性的涌现中发挥作用（原文：why and how regional policy plays a role in the emergence of change agency）。</li></ul></div><div class="field"><h3>变量关系</h3><p>区域结构性前提条件与外部变化 → 变革能动性—行动者组合的激活；变革能动性—行动者组合与外部变化 → 区域经济发展与RIS变化；区域与超区域力量（全球需求变化、国家政策制定者、跨国公司行动）与本地情境条件及区域利益相关者能动性交互 → 区域轨迹。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域结构性前提条件 + 外部变化 → 变革能动性—行动者组合的激活</li><li>变革能动性—行动者组合 + 外部变化 → 区域经济发展与RIS变化</li><li>组织/系统能动性 →（自上而下因果）→ 个体行动情境</li><li>个体/个体集合的变革能动性 →（自下而上因果）→ 组织或系统的改变</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>比较案例研究设计，覆盖挪威三个劳动力市场区域；数据包括：2000–2016年挪威劳动力市场区域的区域增长回归数据（用于识别结构性前提条件无法解释的增长路径）、二手数据构建的区域概况、文献与文件分析（报告、区域规划文件、区域战略、报纸文章、网站）、访谈（Arendal 14次、Ulsteinvik 20次、Mo i Rana 18次）。</p></div><div class="field"><h3>样本期</h3><p>区域增长回归数据为2000–2016年；案例观察期聚焦2000年以后约20年（原文：about 20 years of industrial development；last 15–20 years）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：就业增长（employment growth）。</li><li>解释变量：相关多样性（related variety）、专业化、多样性、竞争、区域石油依赖度、制造业份额、高技术制造业份额、知识密集型服务业份额、公共就业份额、工资中位数、人力资本、人口密度、区域就业。</li><li>残差：区域增长回归中结构性前提条件未解释的就业增长部分，逐年标准化为均值0、标准差1；仅选取残差连续至少三年持续大于或小于一个标准差的区域（极端案例）。</li><li>案例区域特征：Arendal为中等规模、多样化区域及前东阿格德尔郡行政中心；Ulsteinvik为半边缘、创业型区域，西海岸海事产业传统；Mo i Rana为挪威北部较边缘区域，以加工工业为主，历史上有一家占主导的公有企业。</li></ul></div><div class="field"><h3>计量模型</h3><p>区域增长回归（regional growth regressions），用于识别结构性前提条件无法解释增长路径的极端区域；随后采用比较案例研究进行深入解释。</p></div><div class="field"><h3>识别策略</h3><p>案例选择遵循极端案例原则与案例间变异原则，以获取理论洞见；两步选择：第一步用区域增长回归残差识别增长路径无法由结构性前提条件解释的区域；第二步用二手数据构建极端案例的区域概况，并据此选择三个区域前提条件各异的劳动力市场区域。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 3：分析框架</li><li>Figure 4：区域与超区域力量结合塑造区域轨迹（正文提及）</li><li>Annex 1：人口与就业增长及区域增长回归残差图，标示意外高增长或低增长时期</li><li>Annex 2：访谈详情</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将个体、组织与系统层面的能动性整合进分层本体论，并以三个变革能动性类型与两类行动者的交互构建六种变革能动性—行动者组合的分析框架，在概念上回应了既有研究对人类能动性理论化较浅、层面联结不清的问题。</p></div><div class="field"><h3>方法优点</h3><p>采用极端案例选择策略，先用区域增长回归残差筛选结构性前提条件无法解释的区域，再进行深度案例研究，使案例选择具有可操作的标准；三角互证（文件分析、二手数据、访谈）与多研究者参与访谈增强了资料可靠性；三个区域在前提条件上存在变异，有利于理论构建。</p></div><div class="field"><h3>局限</h3><ul><li>案例仅来自挪威，且挪威为福利国家发达、人口受教育程度高、政府与公共行政能力强、并有专门区域发展政策支持（如区域集群计划）的有利情境，结论向其他制度情境的外推受限。</li><li>仅三个案例，属于理论构建型比较案例研究，无法提供统计意义上的因果识别。</li><li>Arendal的访谈因Covid-19通过视频会议进行，作者以其中一位作者的本地经验作为补偿，但缺少实地田野工作。</li><li>导读所依据的正文缺失intro、theory、data、results、robustness等章节，理论细节、完整数据说明与结果呈现无法从现有文本确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>研究问题涉及变革能动性—行动者组合与区域发展之间的因果解释，但比较案例设计难以排除其他未观测因素；区域增长回归仅用于案例筛选而非因果估计；外部变化（商品价格、政策、跨国公司投资决策）与区域能动性同时作用，二者贡献难以分离。</p></div><div class="field"><h3>替代解释</h3><p>三个区域的增长差异可能由结构性前提条件（如产业多样化程度、海事产业传统、主导公有企业历史）或超区域力量（全球需求、国家政策、跨国公司投资决策）单独解释，而非变革能动性；作者虽强调区域前提条件影响但不决定能动性的激活，但案例证据难以完全排除结构性解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>哪些情境条件促进或阻碍变革能动性的激活（原文明确指出未来研究需要调查）。</li><li>如何追踪经济活动中的变化（原文：to trace change in economic activities）。</li><li>六种变革能动性—行动者组合在不同制度情境（非挪威、非发达福利国家）下是否同样适用。</li><li>区域政策在变革能动性涌现中的具体作用机制如何。</li><li>变革能动性的预期与非预期后果如何系统评估。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>变革能动性激活的情境条件研究</li><li>跨国家、跨制度情境的比较案例研究</li><li>区域政策与变革能动性涌现的关系</li><li>对经济活动变化的追踪方法研究</li><li>变革能动性—行动者组合与区域创新系统演化的长期动态研究</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">人类能动性（human agency）</span><span class="tag">变革能动性（change agency）</span><span class="tag">变革能动性—行动者组合（change agency-actor constellations）</span><span class="tag">分层本体论（stratified ontology）</span><span class="tag">自上而下因果与自下而上因果</span><span class="tag">区域创新系统（RIS）</span><span class="tag">创新企业家精神（innovative entrepreneurship）</span><span class="tag">制度企业家精神（institutional entrepreneurship）</span><span class="tag">地方领导力（place-based leadership）</span><span class="tag">企业层面行动者与系统层面行动者</span><span class="tag">结构性前提条件</span><span class="tag">外部变化</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Grillitsch, Martynovich, et al. (2021)：区域增长回归与极端案例识别的细节（原文引用）</li><li>Grillitsch, Rekers, et al. (2021)：数据收集与理论分析框架的细节（原文引用）</li><li>Eisenhardt &amp; Graebner (2007)：案例选择与理论构建方法（原文引用）</li><li>原文参考文献中关于经济地理学人类能动性、区域创新系统与制度企业家精神的文献（具体条目无法从现有文本确认）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

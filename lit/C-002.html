@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place-Based Policies and Spatial Disparities across European Cities · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-002 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Place-Based Policies and Spatial Disparities across European Cities</h1>
+  <p class="cn-title">地方导向政策与欧洲城市间的空间差异</p>
+  <p class="meta"><b>Maximilian von Ehrlich, Henry G. Overman</b> · 2020 · Journal of Economic Perspectives · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、经济地理学</p>
+  <div class="kwbar"><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">资本化<small>capitalization · Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability</small></span><span class="kwchip">空间均衡<small>spatial equilibrium · Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-002</span><a href="../papers_pdf/C-002.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-002.pdf#view=FitH" title="Place-Based Policies and Spatial Disparities across European Cities PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>欧盟地区间收入与就业不足的空间差异深刻且持久，近期一些维度上差异停止缩小并开始扩大，同时政治辩论关注持续差异可能引发不满并助长民粹主义。</p></div><div class="field"><h3>研究问题</h3><p>欧洲城市（都市区）间的收入与就业不足差异如何演变？哪些经济力量驱动了这些差异？地方导向政策在缩小这些差异方面的效果和权衡是什么？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为综述性论文，未明确列出研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>EU-15都市区人均GDP差异在1980年代收敛，1990年代和2000年代初稳定，自2000年代中期以来发散；就业不足差异也呈发散趋势。</li><li>城市规模与劳动生产率正相关（2015年弹性约0.077），与房地产价格正相关（2011年弹性约0.930）；控制受教育程度后集聚弹性降至0.069。</li><li>高等教育人口向大城市集中，2000-2015年EU-15都市区高等教育人口份额增加约10个百分点，且初始人口规模越大的都市区高等教育份额增长越快。</li><li>劳动力市场制度（如集中工资谈判）有助于解释就业不足差异比收入差异更显著。</li><li>EU凝聚力政策转移支付似乎促进了受援地区增长并缩小收入差异，但效果因地区人力资本和地方政府质量而异，且存在递减回报；经济力量似乎压倒了政策影响。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>使用基于NUTS3的都市区定义（而非NUTS2）分析欧洲空间差异，强调功能城市区作为分析单元的重要性。</li><li>系统梳理城市经济学中解释空间差异的机制（集聚经济、分类排序、房地产成本、劳动力市场制度、流动性），并将其与地方导向政策的评估联系起来。</li><li>区分不同类型地方导向政策（凝聚力政策、交通基础设施、企业补贴、企业区等）的机制及空间不平等与总体效率之间的权衡。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>城市经济学标准框架：企业与工人在不同城市的生产率优势与选址成本之间进行权衡；集聚经济、分类排序、房地产成本、劳动力市场制度和劳动力流动性共同塑造空间差异。</p></div><div class="field"><h3>关键假设</h3><ul><li>城市规模是生产率优势和拥堵/土地成本的重要来源。</li><li>高技能工人分类排序到更大、更具生产率的城市，且这种排序与城市规模相互强化。</li><li>房地产成本随城市规模上升，影响实际工资不平等和生产率提升的资本化。</li><li>劳动力市场制度（如集中工资谈判）影响工资对地区生产率差异的调整。</li><li>地方导向政策的分配效应取决于个体流动性和住房供给弹性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>集聚经济：更大城市提高工人生产率，产生城市工资溢价。</li><li>分类排序：高技能工人更多居住在大城市，且大城市大学工资溢价更高，两者相互强化。</li><li>房地产成本：城市规模推高房地产价格，影响实际工资差异和生产率收益的资本化。</li><li>结构性转变：从制造业向知识密集型服务业转变，增加对高技能工人的需求并促进其向大城市集中。</li><li>劳动力市场制度：集中工资谈判将生产率空间差异转化为更小的名义工资差异和更大的就业不足差异。</li><li>流动性：欧洲劳动力流动性较低，且区域转移可能减缓通过流动性进行的调整。</li></ul></div><div class="field"><h3>变量关系</h3><p>城市规模↑ → 劳动生产率↑（集聚弹性约0.077）且房地产价格↑（弹性约0.930）；高等教育份额↑ → 劳动生产率↑（系数0.015）；初始人口规模↑ → 高等教育份额增长↑（10%初始人口增加对应13.6%高等教育份额上升）；GDP per worker↑ → 就业不足↓（在集中工资谈判国家弹性绝对值更大，-0.57 vs -0.21）。</p></div><div class="field"><h3>机制链条</h3><ul><li>城市规模扩大 → 集聚经济增强 → 劳动生产率提高 → GDP per capita上升</li><li>城市规模扩大 → 房地产成本上升 → 实际工资差异与住房资本化</li><li>结构性转变（全球化、技术变革）→ 知识密集型服务业扩张 → 高技能工人需求增加 → 高技能工人向大城市集中 → 空间差异扩大</li><li>集中工资谈判 → 工资对地区生产率差异调整受限 → 就业不足差异扩大</li><li>EU凝聚力政策转移 → 受援地区增长（受人力资本和地方政府质量调节）→ 收入差异缩小（但效果有限且递减）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Eurostat、BEA数据、OECD/Eurostat都市区定义、EU SILC数据、Boelmann and Schaffner (2019)、Hilber and Mense (2020)、Boeri et al. (2019)等；在线附录提供数据来源和描述性统计。</p></div><div class="field"><h3>样本期</h3><p>主要分析1980-2015年（部分数据至2015年，房地产数据为2011年，就业不足数据2000-2015年）。</p></div><div class="field"><h3>变量</h3><ul><li>人均GDP（GDP per capita）</li><li>就业不足率（worklessness，工作年龄人口中不工作的比例）</li><li>城市规模（就业人数或人口）</li><li>GDP per worker</li><li>房地产价格指数</li><li>高等教育人口份额（tertiary education share）</li><li>专利作为技能密集型就业的代理变量</li></ul></div><div class="field"><h3>计量模型</h3><p>描述性统计与简单回归：变异系数分解、beta收敛回归、log GDP per worker对log城市规模的回归（集聚弹性）、log房地产指数对log城市规模的回归、就业不足率对GDP per worker的回归（含国家固定效应）、log高等教育份额增长对log初始人口的回归。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（本文为综述性论文，主要依赖描述性相关和文献梳理，未采用严格的因果识别策略）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（未进行正式的内生性处理；在集聚弹性估计中通过控制高等教育份额来部分处理分类排序问题）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（部分结果提及对使用2015年数据和排除意大利的稳健性，但未系统展示稳健性检验）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：EU-15、EU-28和美国都市区人均GDP的变异系数（1980-2015）</li><li>Figure 2：EU都市区就业不足的变异系数（2000-2015）</li><li>Figure 3：集聚弹性与城市成本弹性（EU都市区）</li><li>Table 1：EU-15都市区集聚弹性（1980-2015），含控制高等教育份额的列</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将城市经济学中关于集聚经济、分类排序、房地产成本和劳动力市场制度的理论框架系统应用于欧洲都市区空间差异的分析，并连接地方导向政策的评估，强调不同政策通过不同机制产生空间不平等与总体效率之间的权衡。</p></div><div class="field"><h3>方法优点</h3><p>使用基于NUTS3的都市区定义而非NUTS2，更接近功能城市区，提高了空间单元的经济学合理性；结合多国数据提供跨国比较；系统梳理政策证据并区分不同政策机制。</p></div><div class="field"><h3>局限</h3><ul><li>本文为综述性论文，缺乏严格的因果识别，主要依赖描述性相关和文献梳理。</li><li>正文不完整（缺失摘要、引言、理论、数据、方法、结果、稳健性和结论等章节），导读仅基于节选文本，无法确认完整的方法细节和结论。</li><li>部分数据存在测量误差，如高等教育份额的计算方式（NUTS3分配NUTS2份额，部分插补）。</li><li>房地产弹性估计使用混合不同国家的数据，可能低估国家层面的弹性。</li><li>缺乏EU层面的土地利用约束导致空间错配的总体GDP成本估计。</li></ul></div><div class="field"><h3>识别问题</h3><p>集聚弹性、房地产弹性等估计可能受遗漏变量（如城市便利设施、未观测能力）和反向因果影响；分类排序的控制仅通过高等教育份额，可能不充分；政策效果评估依赖文献而非本文的因果识别。</p></div><div class="field"><h3>替代解释</h3><p>空间差异扩大可能由其他因素驱动，如贸易冲击、技术变革、政策选择等，本文虽提及但未系统排除；地方导向政策的效果可能受未观测的地区特征影响。</p></div><div class="field"><h3>未决问题</h3><ul><li>地方导向政策在多大程度上能抵消经济力量导致的差异扩大？</li><li>土地利用约束导致的总体GDP成本在EU有多大？</li><li>流动性增加与高技能集中之间的净效应如何？</li><li>不同地方导向政策（交通、企业补贴、企业区）的相对有效性和权衡如何精确比较？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用准实验方法评估EU凝聚力政策的因果效应。</li><li>量化土地利用约束在EU的空间错配成本。</li><li>研究劳动力市场制度与地方导向政策的交互作用。</li><li>分析知识密集型服务业集聚对空间差异的动态影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方导向政策（place-based policies）</span><span class="tag">空间差异（spatial disparities）</span><span class="tag">都市区（metro regions）</span><span class="tag">集聚经济（agglomeration economies）</span><span class="tag">城市工资溢价（urban wage premium）</span><span class="tag">分类排序（sorting）</span><span class="tag">就业不足（worklessness）</span><span class="tag">EU凝聚力政策（EU cohesion policy）</span><span class="tag">变异系数（coefficient of variation）</span><span class="tag">beta收敛（beta-convergence）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Neumark and Simpson (2015) 关于地方导向政策的文献综述</li><li>Austin, Glaeser, and Summers (2018) 关于美国地方导向政策的讨论</li><li>Kline and Moretti (2014) 关于地方导向政策的分配与效率权衡</li><li>Moretti (2013) 关于美国大城市大学工资溢价的研究</li><li>Ganong and Shoag (2017) 关于美国收入收敛停滞与住房成本的研究</li><li>Hsieh and Moretti (2019) 关于土地利用约束的空间错配成本</li><li>Boeri et al. (2019) 关于意大利和德国集中工资谈判与空间差异的比较</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

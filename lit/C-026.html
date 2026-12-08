@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China&#x27;s Economic Zone Program · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-026 · C 模块 · 开发区、经济特区与产业园区</p>
+  <h1>Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China&#x27;s Economic Zone Program</h1>
+  <p class="cn-title">地方导向政策、创造与集聚经济：中国经济区计划的证据</p>
+  <p class="meta"><b>Yi Lu, Jin Wang, Lianming Zhu</b> · 2019 · American Economic Journal: Economic Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、发展经济学</p>
+  <div class="kwbar"><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span><span class="tag">断点回归 / 边界设计 · Regression Discontinuity / Spatial Boundary Design</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-026</span><a href="../papers_pdf/C-026.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-026.pdf#view=FitH" title="Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China&#x27;s Economic Zone Program PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>地方导向政策在美欧研究较多，但针对发展中国家的证据很少，尤其是缺少追踪政策对企业和工人这类微观主体影响的纵向研究。发展中国家制度与市场不完善，发达国家的政策假设未必适用。</p></div><div class="field"><h3>研究问题</h3><p>中国经济特区的政策效果归谁、谁受益谁受损？其收益是否显著超过成本？哪些因素决定政策的有效性？</p></div><div class="field"><h3>研究假说</h3><ul><li>特区建设通过集聚经济促进区内企业投资、就业、产出、生产率与工资</li><li>净进入企业比在位企业对特区效应的贡献更大</li><li>资本密集行业比特区政策中受益更多</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>特区设立对区内资本投资、就业、产出、生产率（TFP）和工资有正向效应，并增加了区内企业数量</li><li>净进入对上述效应的贡献大于在位企业</li><li>特区项目三年净收益估计约 156.2 亿美元</li><li>资本密集行业比劳动密集行业受益更多</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次为发展中国家特区政策提供企业层面的微观证据</li><li>结合福利分析评估地方政策的净收益</li><li>区分净进入与在位企业的贡献</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>集聚经济是支持特区政策的核心理由：通过建立集群、增加就业、吸引技术先进设施来培育集聚效应。同时，企业可能从其他地区迁移到目标地区，套利政策优惠而不改善本地福利，因此需识别净进入的作用。</p></div><div class="field"><h3>关键假设</h3><ul><li>特区政策通过集聚经济而非单纯补贴起作用</li><li>企业进入是效应传导的重要渠道</li><li>选址受政策与集聚收益共同驱动</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>政策优惠降低区内企业的进入与运营成本</li><li>集聚经济提高区内企业生产率</li><li>净进入放大效应：新企业进入带来的增量大于在位企业的调整</li><li>潜在的空间套利：企业从其他地区迁入，可能部分抵消总体收益</li></ul></div><div class="field"><h3>变量关系</h3><p>特区设立 → 政策优惠与集聚经济 → 企业净进入增加 → 投资、就业、产出、生产率、工资上升</p></div><div class="field"><h3>机制链条</h3><ul><li>特区设立 → 政策优惠</li><li>政策优惠 + 集聚 → 企业净进入</li><li>企业净进入 → 投资、就业、产出上升</li><li>集聚 → 生产率与工资上升</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>丰富的企业层面数据（中国工业企业数据）与行政数据；用 ASIF 数据检验平行趋势</p></div><div class="field"><h3>样本期</h3><p>重点为 2005—2008 年设立的特区浪潮；2006 年有 663 个省级特区（沿海 323、中部 267、西部 73）</p></div><div class="field"><h3>变量</h3><ul><li>结果：企业投资、就业、产出、全要素生产率、工资、企业数量</li><li>处理：是否位于特区边界内</li><li>控制：丰富的企业与地区控制变量</li></ul></div><div class="field"><h3>计量模型</h3><p>村、县两级双重差分（DD）；结合边界断点与 DD 的 BD-DD 设计；TFP 用 Olley-Pakes、Levinsohn-Petrin、Ackerberg-Caves-Frazer 方法估计</p></div><div class="field"><h3>识别策略</h3><p>以村（小于特区的最细地理单元）和县为单位的双重差分，比较特区内与特区外同期变化；用边界断点设计利用特区边界处处理的不连续性</p></div><div class="field"><h3>内生性处理</h3><p>通过平行趋势检验与边界断点设计缓解控制组选择偏差；检验对相邻未处理地区的溢出</p></div><div class="field"><h3>稳健性检验</h3><p>用 ASIF 数据检验平行事前趋势；用 Neumark-Kolko 与 Briant 等的边界断点方法作为替代；考察溢出导致的潜在偏误</p></div><div class="field"><h3>关键图表</h3><ul><li>村级与县级双重差分的主结果表</li><li>边界断点（BD-DD）估计结果</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>把地方政策评估从美欧扩展到发展中国家的微观主体层面，并区分进入与在位渠道</p></div><div class="field"><h3>方法优点</h3><p>利用极细地理单元与边界断点设计缓解溢出与选择问题；企业 TFP 估计方法严谨</p></div><div class="field"><h3>局限</h3><ul><li>样本覆盖 2005—2008 年的特区浪潮，对更早批次的外推有限</li><li>福利计算依赖若干假设</li><li>对工人个体的直接福利影响刻画有限</li></ul></div><div class="field"><h3>识别问题</h3><p>控制组选择与潜在溢出仍是主要难点；村级 DD 的识别依赖特区边界外地区不受政策影响</p></div><div class="field"><h3>替代解释</h3><p>特区效应可能部分来自企业从相邻地区的空间转移，而非净创造</p></div><div class="field"><h3>未决问题</h3><ul><li>集聚收益的具体来源与可持续性</li><li>政策对不同技能工人福利的分配效应</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>把微观福利分析推广到其他发展中国家的地方政策</li><li>结合工人层面数据考察政策的分配后果</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">经济特区</span><span class="tag">地方导向政策</span><span class="tag">双重差分</span><span class="tag">边界断点</span><span class="tag">净进入</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Kline &amp; Moretti (2014) Local Economic Development, Agglomeration Economies, and the Big Push</li><li>Neumark &amp; Simpson (2014) Place-Based Policies</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 </footer>
+</main>
+</body>
+</html>

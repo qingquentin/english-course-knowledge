@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divergent paths for green transition: regional disparities in technology diversification · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-038 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Divergent paths for green transition: regional disparities in technology diversification</h1>
+  <p class="cn-title">绿色转型的分化路径：技术多样化的区域差距</p>
+  <p class="meta"><b>N. Grashof, S. Basilico</b> · 2025 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新地理学、可持续转型研究</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-038</span><a href="../papers_pdf/A-038.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-038.pdf#view=FitH" title="Divergent paths for green transition: regional disparities in technology diversification PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>绿色转型在区域层面面临资源与能力不均的挑战，棕色区域（专业化于污染产业）的转型路径尤其值得关注。现有文献多关注知识基础（相关性）而忽视区域经济强度（如GDP水平）的交互作用，且对棕色区域内部异质性（专业化程度）探讨不足。本文旨在系统考察经济强度与知识基础性质两个维度下区域绿色技术多样化的差异，为公正转型政策提供依据。</p></div><div class="field"><h3>研究问题</h3><p>不同经济强度（结构性强/弱）和知识基础性质（绿色/棕色/彩色）的区域在向绿色技术多样化时是否存在系统性差异？技术相关性与棕色专业化程度如何交互影响绿色多样化概率？</p></div><div class="field"><h3>研究假说</h3><ul><li>H1：专业化于相关技术的区域更可能向绿色技术多样化。</li><li>H2a：棕色区域（即现有专业化于‘脏’技术的区域）更不可能向绿色技术多样化。</li><li>H2b：棕色专业化程度越强，绿色技术相关性对多样化概率的正向影响越弱。</li><li>H3a：‘彩色’区域（同时专业化于棕色和绿色技术）更可能向绿色技术多样化。</li><li>H3b（原文未完整给出，但根据上下文推断涉及绿色相关性对彩色区域多样化的调节作用，原文在结果部分拒绝了H3b，但假设表述不完整，无法从现有文本确认完整内容）。</li><li>H4a：结构性强（高收入）区域与结构性弱（低收入）区域在绿色技术多样化上存在差异（原文假设表述不完整，仅能从结果部分推断）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>绿色技术相关密度（Reldensgreen）正向促进区域向绿色技术多样化，支持H1。</li><li>棕色专业化（Brownspec）与绿色多样化概率显著负相关，支持H2a。</li><li>绿色相关密度与棕色专业化的交互项为负但不显著（p=0.106），仅在棕色专业化程度较低时，绿色相关密度才显著提升多样化概率，部分支持H2b。</li><li>彩色专业化（Colourfulspec）正向促进绿色多样化，支持H3a；但绿色相关密度对彩色专业化的调节效应为负且显著，在彩色专业化程度最高时边际效应变为负，拒绝H3b。</li><li>结构性强区域与弱区域在新绿色专业化比例上差异较小（4.76% vs 3.41%），且新绿色技术的平均复杂度无显著差异。</li><li>控制变量中，高等教育人口份额（ShareTertiary）在多数模型中显著正向影响绿色多样化。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将区域经济强度（GDP水平）与知识基础性质（绿色/棕色/彩色专业化）同时纳入分析，弥补了现有文献多单独考察知识基础的不足。</li><li>细化了棕色区域内部异质性，考察棕色专业化程度对绿色相关性的调节作用，揭示了“过度专业化导致锁定”的机制。</li><li>为公正转型政策提供实证依据，强调区域转型路径的分化及政策干预的必要性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的区域多样化理论（相关多样性、路径依赖）、可持续转型研究中的多层次视角（MLP）以及重组创新方法。</p></div><div class="field"><h3>关键假设</h3><ul><li>新产业和技术在区域现有结构和技术相关的能力基础上出现（相关多样性假设）。</li><li>棕色区域受现有 socio-technical regime 制约，可能沿循‘棕色’路径进行利用式搜索，阻碍绿色转型。</li><li>彩色区域因知识基础高度多样化，重组非绿色与绿色技术的能力较强，可避免锁定。</li><li>区域经济强度（GDP水平）影响其技术相关能力的丰裕程度。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>技术相关性：区域已有绿色技术相关能力降低新绿色技术进入的认知距离，促进多样化。</li><li>棕色锁定：对脏技术的强专业化导致利用式搜索和制度阻力，抑制绿色多样化；过度专业化时，相关多样化路径失效，需转向不相关多样化。</li><li>重组创新：彩色区域通过重组非绿色与绿色知识域，更容易实现绿色多样化；但过度多样化后，额外相关能力的作用减弱。</li><li>经济强度：高收入区域通常拥有更多相关技术能力，但绿色专业化比例差异较小，复杂度无显著差异。</li></ul></div><div class="field"><h3>变量关系</h3><p>绿色多样化概率受绿色技术相关密度正向影响，受棕色专业化负向影响；棕色专业化程度削弱绿色相关密度的正向效应；彩色专业化正向影响多样化，但绿色相关密度的调节效应随彩色专业化程度上升而递减甚至转负；高等教育人口份额正向影响多样化。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域现有知识基础（绿色/棕色/彩色专业化） → 技术相关密度 → 重组难易程度 → 绿色技术多样化概率</li><li>棕色专业化程度 → 锁定效应 → 绿色相关密度边际效应递减</li><li>彩色专业化程度 → 重组能力 → 绿色多样化概率上升，但边际效应递减</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>OECD REGPAT 专利数据库；绿色技术分类采用 WIPO Green Inventory；棕色技术分类采用 EPO/OECD/IEA 方法；区域经济强度基于人均GDP（Pinheiro et al., 2022 分类）。</p></div><div class="field"><h3>样本期</h3><p>1996–2017年（描述统计中部分分析使用2000–2017年）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：区域是否在绿色技术领域形成新专业化（二元变量）。</li><li>核心自变量：绿色技术相关密度（Reldensgreen）、棕色技术专业化程度（Brownspec）、彩色专业化（Colourfulspec，同时专业化于棕色和绿色技术）、GDPstrongEU（结构性强区域虚拟变量，人均GDP≥EU平均75%）。</li><li>控制变量：高等教育人口份额（ShareTertiary）等区域和国家特征（原文未完整列出所有控制变量）。</li></ul></div><div class="field"><h3>计量模型</h3><p>条件固定效应逻辑回归（conditional fixed-effects logistic regression），包含区域和时间固定效应。</p></div><div class="field"><h3>识别策略</h3><p>利用面板固定效应控制不随时间变化的区域异质性和共同时间冲击，通过相关密度、专业化程度等变量识别多样化概率的差异。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（仅通过固定效应和稳健性检验间接处理）。</p></div><div class="field"><h3>稳健性检验</h3><p>空间依赖性检验（附录F表F6、F7），结果保持稳健；多重共线性检验（变量间相关性较低）。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：2017年欧洲区域棕色（a）和绿色（b）技术相关密度分布。</li><li>图2：棕色（a）和绿色（b）技术相关密度与GDP的关系。</li><li>图3：结构性强与弱区域新绿色专业化平均复杂度差异。</li><li>图4：不同棕色专业化水平下绿色相关密度的平均边际效应。</li><li>图5：不同彩色专业化水平下绿色相关密度的平均边际效应。</li><li>表2：结构性强/弱区域无新绿色专业化与新绿色专业化的相对频率。</li><li>表3：区域知识基础对绿色多样化的回归结果。</li><li>表4：经济强度对绿色多样化的回归结果。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将经济强度维度引入区域绿色多样化分析，并细化了棕色区域内部异质性（专业化程度），对演化经济地理学与可持续转型文献的交叉有所推进。但理论框架以整合现有理论为主，未提出全新理论命题。</p></div><div class="field"><h3>方法优点</h3><p>使用长面板（1996–2017）和固定效应逻辑回归，控制区域与时间异质性；采用多种分类标准（WIPO、EPO/OECD/IEA）识别绿色与棕色技术；进行了空间依赖性和多重共线性检验。</p></div><div class="field"><h3>局限</h3><ul><li>原文缺失理论章节的完整表述，部分假设（如H3b、H4a）在节选中不完整，无法确认其精确表述。</li><li>条件固定效应逻辑回归因全正或全负结果自动剔除多达1463个观测，可能产生样本选择偏差（原文脚注10提及）。</li><li>绿色技术多样化仅以专利数据衡量，可能低估非专利创新和服务业绿色转型。</li><li>经济强度仅以人均GDP阈值划分，可能忽略其他维度（如制度能力、基础设施）。</li><li>原文未详细说明内生性处理策略，相关密度与专业化变量可能受反向因果或遗漏变量影响。</li></ul></div><div class="field"><h3>识别问题</h3><p>相关密度和专业化程度可能与未观测的区域创新政策、产业政策相关，固定效应无法控制随时间变化的遗漏变量；绿色多样化与棕色专业化可能互为因果；样本选择偏差（剔除观测）可能影响估计一致性。</p></div><div class="field"><h3>替代解释</h3><p>区域绿色多样化差异可能源于国家层面的环境政策、能源价格、碳税等制度因素，而非仅区域知识基础和经济强度；专利活动本身受区域研发补贴和知识产权保护强度影响。</p></div><div class="field"><h3>未决问题</h3><ul><li>棕色区域在过度专业化后转向不相关多样化的具体路径和条件是什么？</li><li>彩色区域绿色相关密度边际效应转负的微观机制（是重组能力饱和还是其他？）</li><li>经济强度与知识基础的交互作用如何影响绿色多样化的质量（如复杂度、新颖性）？</li><li>政策干预（如公正转型基金）如何改变棕色区域的锁定状态？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>结合企业层面数据考察棕色区域内部企业进入绿色技术的异质性。</li><li>引入国家政策变量（如碳税、环境规制）分析制度环境对区域绿色多样化的调节作用。</li><li>追踪绿色新专业化的长期绩效（就业、增长、减排），评估转型的社会可持续性。</li><li>比较不同技术分类标准（WIPO vs. EPO）对结果稳健性的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">相关多样性（related variety）</span><span class="tag">技术相关密度（relatedness density）</span><span class="tag">棕色区域（brown regions）</span><span class="tag">彩色区域（colourful regions）</span><span class="tag">绿色技术多样化（green diversification）</span><span class="tag">重组创新（recombinant innovation）</span><span class="tag">多层次视角（MLP）</span><span class="tag">锁定（lock-in）</span><span class="tag">公正转型（Just Transition）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma (2017) 相关多样性综述</li><li>Santoalha &amp; Boschma (2021) 棕色区域绿色多样化研究</li><li>Grillitsch &amp; Hansen (2019) 区域类型框架</li><li>Barbieri et al. (2020a) 绿色技术复杂性与新颖性</li><li>Geels (2002) 多层次视角（MLP）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

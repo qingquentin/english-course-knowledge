@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Long-Run Effects of R&amp;D Place-Based Policies: Evidence from Russian Science Cities · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-014 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>The Long-Run Effects of R&amp;D Place-Based Policies: Evidence from Russian Science Cities</h1>
+  <p class="cn-title">R&amp;D 地方导向政策的长期效应：俄罗斯科学城证据</p>
+  <p class="meta"><b>Helena Schweiger, Alexander Stepanov, Paolo Zacchia</b> · 2022 · American Economic Journal: Economic Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市与区域经济学、创新经济学、经济史</p>
+  <div class="kwbar"><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-014</span><a href="../papers_pdf/A-014.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-014.pdf#view=FitH" title="The Long-Run Effects of R&amp;D Place-Based Policies: Evidence from Russian Science Cities PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>评估历史性的地方导向R&amp;D政策（苏联科学城的创建）的长期效应，即这些政策在数十年后是否仍然影响当地的经济与人口特征。</p></div><div class="field"><h3>研究问题</h3><p>苏联时期创建的科学城，在当今俄罗斯是否比当时相似但未被选为科学城的地区更具创新性、生产率和人力资本优势？这些优势是持久的长期效应还是暂时的过渡现象？</p></div><div class="field"><h3>研究假说</h3><ul><li>科学城在当今俄罗斯比匹配的对照城市具有更高的创新产出（专利申请）、更高的生产率、更高比例的高技能工人以及更高的工资。</li><li>这些优势是持久性力量与集聚力量相互作用的结果，而非仅仅是暂时现象。</li><li>即使排除当前获得官方Naukograd地位（即当前仍接受政府支持）的科学城，历史科学城仍表现出优势，表明存在独立于当前政府支持的长期效应。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>在2010年，科学城的人口比匹配对照城市多约27,000人（ATT约27.256千人），毕业生比例高约6.7个百分点，研究生比例高约0.3个百分点。</li><li>科学城的 fractional patents 在2000年前后均显著高于对照城市（ATT分别约为3.014和9.260）。</li><li>科学城的R&amp;D和ICT就业份额高约2.3个百分点，平均工资高约7.903（对数？原文未明确单位），SME劳动生产率高约0.492。</li><li>排除当前Naukograd后，历史科学城在大多数结果上仍保持显著优势，但专利和R&amp;D就业份额的效应有所减小（专利减少约20-28%，就业份额降低约1个百分点）。</li><li>年轻队列（出生年份&gt;1965）的毕业生份额优势约为老年队列的65%，表明优势并非完全由老一代人驱动，但存在一定衰减。</li><li>敏感性分析（Rosenbaum Γ*）显示，对于专利、R&amp;D就业份额、工资、毕业生份额等关键结果，Γ*值较高（约3或以上），表明结果对未观测混杂因素较为稳健。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了关于历史性地方导向R&amp;D政策长期效应的新证据，补充了地方导向政策评估文献。</li><li>利用独特的市级数据集和匹配方法，识别了科学城与相似对照城市之间的差异。</li><li>提出了一个概念框架，将持久性力量与集聚力量相结合来解释长期效应。</li><li>通过区分历史科学城与当前Naukograd，分离了当前政府支持与历史政策遗留效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（正文缺失理论框架章节，仅提及概念框架见Section V，但该部分未提供）。</p></div><div class="field"><h3>关键假设</h3><ul><li>科学城的选址并非基于经济效率标准，而是出于军事和战略考虑，且决策过程信息有限、缺乏专家建议，因此选址与未观测的经济增长因素无关（原文引用Harrison 2017等历史分析支持）。</li><li>匹配后的对照城市在科学城建立时与科学城相似，从而可以比较长期结果。</li><li>持久性力量（如劳动力路径依赖）和集聚力量共同作用，导致科学城的长期优势。</li><li>当前政府支持（如Naukograd地位）可能影响结果，但通过排除Naukograd可以分离历史效应。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>持久性力量：苏联时期对高技能劳动力的配置导致路径依赖，即使经过转型冲击，科学城仍保留较高的人力资本。</li><li>集聚力量：高技能工人的集中可能产生知识溢出、劳动力市场池等集聚经济，进一步吸引高技能工人和促进创新。</li><li>持久性与集聚力量的相互作用：初始的人力资本优势通过集聚机制自我强化，导致长期差异。</li></ul></div><div class="field"><h3>变量关系</h3><p>科学城身份（处理变量）影响当前人口规模、教育水平（毕业生/研究生份额）、创新产出（专利申请）、R&amp;D就业份额、工资和SME劳动生产率。这些效应可能通过持久性（老一代高技能工人留存）和集聚力量（吸引年轻高技能工人）传导。</p></div><div class="field"><h3>机制链条</h3><ul><li>苏联时期科学城创建 → 高技能劳动力集中</li><li>高技能劳动力集中 → 持久性力量（路径依赖）</li><li>持久性力量 + 集聚力量 → 当前更高的人力资本、创新和生产率</li><li>当前政府支持（Naukograd） → 部分专利和R&amp;D就业优势（但历史科学城仍显著）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>独特数据集，结合（i）科学城数据库和（ii）市级数据，汇总了俄罗斯城市历史和当前特征的各种信息来源。具体来源包括ROSSTAT、2010年人口普查、在线附录表B.1等。</p></div><div class="field"><h3>样本期</h3><p>样本为2010年人口普查及后续数据；历史科学城建立始于1930年代中期，多数在二战后（尤其1950年代）。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：是否为科学城（95个科学城，其中14个为当前Naukograd）。</li><li>结果变量：2010年人口（千人）、毕业生份额（2010）、研究生份额（2010）、2000年前 fractional patents、2000年后 fractional patents、R&amp;D和ICT就业份额、R&amp;D和ICT平均工资、批发零售平均工资、夜间灯光（2009-2011）、每千人SME数量、SME劳动生产率。</li><li>匹配变量：原文未完整说明，但提及使用马氏距离和虚拟变量（如相同观测值）进行匹配。</li><li>队列变量：出生年份≤1965和&gt;1965的毕业生份额；出生年份≤1955和&gt;1955的研究生份额。</li></ul></div><div class="field"><h3>计量模型</h3><p>使用匹配方法（1最近邻匹配）估计处理组的平均处理效应（ATT），并采用Abadie和Imbens（2011）的偏差调整。还进行了Rosenbaum（2002）敏感性分析。</p></div><div class="field"><h3>识别策略</h3><p>通过匹配方法，将科学城与在建立时相似但未被选为科学城的城市进行比较。匹配基于马氏距离和虚拟变量（如相同观测值）。识别假设是条件独立假设：在控制匹配变量后，处理分配与潜在结果无关。</p></div><div class="field"><h3>内生性处理</h3><p>通过匹配控制可观测特征；通过排除当前Naukograd来分离当前政府支持的影响；通过队列分析检验结果是否由老一代驱动；通过敏感性分析评估未观测混杂因素的稳健性。</p></div><div class="field"><h3>稳健性检验</h3><p>进行了多项稳健性检验：排除当前Naukograd（历史科学城分析）；按出生队列拆分毕业生和研究生份额；敏感性分析（Rosenbaum Γ*）；控制FDR而非FWER；考虑SUTVA违反（匹配样本中39对满足50公里最小距离）；使用绝对而非 fractional 专利措施（结果类似）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：市级匹配主分析（所有科学城）</li><li>Table 2：市级匹配主分析（历史科学城）</li><li>Table 3：市级匹配人口动态（按出生队列）</li><li>Figure 1：科学城位置与区域人口密度</li><li>Figure 2：平均标准化夜间灯光时间序列（1992-2010）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>原文未明确阐述理论贡献，但通过实证结果支持了持久性和集聚力量在解释地方导向政策长期效应中的作用，为相关理论提供了经验证据。</p></div><div class="field"><h3>方法优点</h3><p>使用独特的市级数据集和匹配方法，结合敏感性分析和多种稳健性检验（排除Naukograd、队列分析、SUTVA讨论），增强了因果推断的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>原文未说明（正文缺失理论模型细节、部分数据来源和匹配变量定义）。</li><li>匹配方法依赖于条件独立假设，且历史选址的非随机性可能引入未观测混杂因素，尽管作者引用历史分析论证其不太可能。</li><li>样本量有限（95个科学城，匹配后78对），可能影响统计功效。</li><li>部分结果（如批发零售工资和SME密度）的敏感性分析Γ*值较低（1-1.3），稳健性较弱。</li><li>无法完全排除当前政府支持以外的其他 contemporaneous 因素影响。</li></ul></div><div class="field"><h3>识别问题</h3><p>主要识别问题是科学城选址的非随机性。尽管作者通过历史分析论证选址基于军事战略而非经济因素，且匹配方法控制可观测特征，但仍可能存在未观测的时变因素（如地方领导能力、地理优势）影响结果。此外，SUTVA可能违反（科学城可能对邻近对照城市产生溢出效应），作者仅部分处理。</p></div><div class="field"><h3>替代解释</h3><p>科学城的优势可能源于当前政府支持（如Naukograd地位），但排除Naukograd后结果仍显著，部分缓解此担忧。；优势可能由老一代高技能工人驱动，而非持续的集聚力量，但年轻队列仍显示显著优势（尽管较小）。；结果可能反映长期过渡而非稳态，但队列分析表明优势并未完全消失。；未观测的地理或制度因素可能同时影响选址和长期结果。</p></div><div class="field"><h3>未决问题</h3><ul><li>持久性力量与集聚力量的相对贡献大小无法从现有数据中精确分解。</li><li>科学城优势是否最终会随着时间推移而消失（均值回归）？</li><li>其他类型的地方导向政策是否具有类似的长期效应？</li><li>科学城对周边地区的溢出效应（正或负）未充分探讨。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用更长时间序列数据检验科学城优势的演变趋势。</li><li>分解持久性和集聚力量的具体机制（如知识溢出、劳动力市场池）。</li><li>比较不同国家或时期的地方导向R&amp;D政策的长期效应。</li><li>研究科学城对邻近地区的溢出效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">科学城（Science Cities）</span><span class="tag">地方导向政策（Place-based policies）</span><span class="tag">研发（R&amp;D）</span><span class="tag">集聚力量（Agglomeration forces）</span><span class="tag">持久性（Persistence）</span><span class="tag">路径依赖（Path dependence）</span><span class="tag">平均处理效应（ATT）</span><span class="tag">匹配方法（Matching）</span><span class="tag">Naukograd</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Neumark and Simpson (2015) 关于地方导向政策实证研究的综述</li><li>Toews and Vézina (2020) 关于古拉格集中营遗留效应的研究</li><li>Gregory and Harrison (2005) 关于苏联计划经济决策的档案分析</li><li>Agirrechu (2009) 关于科学城地理分布和类型的描述</li><li>Harrison (2017) 关于秘密决策中安全-可用性权衡的讨论</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

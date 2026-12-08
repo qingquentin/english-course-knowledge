@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The History, Status, and Future of Regional Science: An American Perspective · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-002 · A 模块 · 城市与区域经济理论</p>
+  <h1>The History, Status, and Future of Regional Science: An American Perspective</h1>
+  <p class="cn-title">区域科学的历史、现状与未来：美国视角</p>
+  <p class="meta"><b>Andrew M. Isserman</b> · 1995 · International Regional Science Review · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、区域科学、学术史与学科发展</p>
+  <div class="kwbar"></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-002</span><a href="../papers_pdf/A-002.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-002.pdf#view=FitH" title="The History, Status, and Future of Regional Science: An American Perspective PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域科学已满40年，作者借&#x27;中年危机&#x27;之喻，主张对区域科学的梦想、现状与未来进行有意识的评估与反思，以重塑目标与方向。</p></div><div class="field"><h3>研究问题</h3><p>区域科学作为一门科学、一门学科和一个学术论坛，其历史根源、当前地位与未来方向如何？它在学术空间、知识空间和现实世界空间中处于什么位置？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为学科史与评述性论文，未提出可检验假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>区域科学从未成为一门科学或一门学科，且与&#x27;区域&#x27;的关系颇为特殊。</li><li>区域科学作为国际性、跨学科学术论坛取得了巨大成功，并对若干学科产生了重要贡献。</li><li>区域科学协会1954年12月29日成立于底特律，宗旨是促进思想交流、推动以区域为焦点的研究，并保持无政治、社会、金融或民族主义偏见。</li><li>Isard的智识梦想是&#x27;抽象空间理论化&#x27;，并认为区域划分是区域科学定义的必需条件。</li><li>区域科学在经济学、地理学、规划等学科中的地位各有不同，既有成就也有失败与错失的机会。</li><li>应用区域科学应以问题为导向，而非方法导向或理论导向，并应更贴近现实问题与从业者。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>从美国视角系统梳理区域科学40年的历史、现状与未来方向。</li><li>区分并评估区域科学在学术空间、知识空间与现实世界空间中的位置。</li><li>提出未来方向：强化智识核心、以真实区域问题界定研究、把&#x27;区域&#x27;放回区域科学、重视教学与人才培养。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以Isard早期关于&#x27;抽象空间理论化&#x27;与区域划分的论述为学科定义基础，并援引Fisher、Rodwin等早期梦想者的不同愿景；同时引用Vining、Harris、Mayer等关于学科与实践关系的论述。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域科学可通过抽象捕捉&#x27;区域的本质&#x27;，空间仅在其构成对移动的阻力时才被考虑。</li><li>区域划分（将均质或凝聚的单元界定为区域）是区域科学定义的必需条件。</li><li>各学科有&#x27;独特核心领域&#x27;，而区域科学能提供这些学科所缺失的空间维度。</li><li>区域科学协会应保持客观、科学、无政治与社会偏见。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>跨学科论坛机制：通过会议与论文交流促进不同学科间思想交叉 fertilisation。</li><li>抽象—验证机制：纯空间理论家为验证理论必须收集区域数据，从而转化为区域科学家。</li><li>学科互补机制：经济学、地理学、社会学、政治学、人类学在空间维度上的缺失由区域科学填补。</li><li>问题导向机制：贴近真实区域问题与从业者可避免研究被既有理论与方法所限定。</li></ul></div><div class="field"><h3>变量关系</h3><p>原文未说明（本文为学科史与评述性论文，不涉及变量间计量关系）。</p></div><div class="field"><h3>机制链条</h3><ul><li>早期梦想（跨学科论坛＋抽象空间理论） → 协会成立与论坛扩张 → 学科地位评估（经济学、地理学、规划等） → 成就与失败并存 → 未来方向（强化智识核心、问题导向、把区域放回区域科学）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明（本文为学科史与评述性论文，主要依据早期文献、协会会议记录与作者个人评估）</p></div><div class="field"><h3>样本期</h3><p>原文未说明（讨论时段大致覆盖1950年代至1990年代初，但未给出明确样本区间）</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论论文）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文并非构建正式理论模型，而是对区域科学学科身份与知识谱系进行历史性梳理与评估，其贡献在于厘清区域科学&#x27;科学—学科—论坛&#x27;三重身份的张力，并重申区域划分作为学科定义核心条件的论点。</p></div><div class="field"><h3>方法优点</h3><p>以协会会议记录、早期文献与作者亲身参与为依据，叙事与文献互证；明确区分学术空间、知识空间与现实世界空间三个评估维度，结构清晰；作者在文末主动进行自我评估，坦承视角局限。</p></div><div class="field"><h3>局限</h3><ul><li>本文为单作者的个人评估，作者自承存在美国中心主义、分析者—规划者偏见、概括宽泛且可能存在例外等缺陷。</li><li>正文为节选（partial），缺失摘要、理论、数据、结果、稳健性与结论等章节，导读只能依据已给出文本填写，部分字段无法确认。</li><li>缺乏系统性数据或可复现的评估指标，结论多依赖作者判断。</li><li>对&#x27;区域科学是否成功&#x27;的评判标准未作明确操作化界定。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（本文为学科史与评述性论文，不涉及因果识别）；但作为个人评估，其判断缺乏可检验的识别依据，结论易受作者立场影响。</p></div><div class="field"><h3>替代解释</h3><p>区域科学的&#x27;成功&#x27;也可能主要归因于Isard个人的组织与筹资能力及特定历史时期跨学科交流需求，而非学科内在的智识凝聚力；区域科学未成为独立学科也可能与院系建制、学位项目与教材缺乏等制度因素有关，而非仅因概念界定问题。</p></div><div class="field"><h3>未决问题</h3><ul><li>区域科学是否应拥有一个明确的智识核心，若有应由什么构成？</li><li>在缺乏院系、学位项目与教材的条件下，如何系统培养下一代区域科学家？</li><li>如何衡量区域科学对经济学、地理学、规划等学科的实际贡献？</li><li>如何在国际比较中检验本文的美国中心视角？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>区域科学学科史与学术建制（协会、期刊、学位项目）的比较研究</li><li>区域科学核心知识体系的界定与教材建设</li><li>应用区域科学中问题导向与方法导向的实证比较</li><li>区域科学在不同国家的地位与取向差异的国际比较</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域科学</span><span class="tag">抽象空间理论化</span><span class="tag">区域划分</span><span class="tag">跨学科论坛</span><span class="tag">学术空间/知识空间/现实世界空间</span><span class="tag">问题导向研究</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Isard (1956b) 关于抽象空间理论化的论述（原文引用）</li><li>Miernyk (1976) 南方区域科学协会主席演讲（原文引用）</li><li>Alonso, Bramhall, Isard, and Stevens (1958) The core and boundaries of regional science（原文引用）</li><li>Anselin (1991a) 区域科学中的定量方法（原文引用）</li><li>Isserman (1993) Lost in Space? On the History, Status, and Future of Regional Science（原文提及的早期版本）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

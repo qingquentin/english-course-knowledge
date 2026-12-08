@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Economics of Skyscrapers: A Synthesis · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-011 · D 模块 · 土地价值与城市更新</p>
+  <h1>The Economics of Skyscrapers: A Synthesis</h1>
+  <p class="cn-title">摩天大楼经济学：综合研究</p>
+  <p class="meta"><b>Gabriel M. Ahlfeldt, Jason Barr</b> · 2022 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、经济史</p>
+  <div class="kwbar"><span class="kwchip">单中心模型<small>monocentric city model · Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">通勤成本<small>commuting costs · Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span><span class="tag">量化空间结构模型 · Quantitative Spatial / Structural Estimation</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-011</span><a href="../papers_pdf/D-011.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-011.pdf#view=FitH" title="The Economics of Skyscrapers: A Synthesis PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>城市经济学长期主要研究城市空间的水平结构（Alonso, 1964; Mills, 1967; Muth, 1969），而标志性的天际线已成为城市的显著特征；作者希望将垂直维度（建筑高度）系统纳入城市一般均衡分析，并综合关于摩天大楼的经济学证据。</p></div><div class="field"><h3>研究问题</h3><p>如何在一个包含用途特定垂直成本与收益的开放城市一般均衡模型中，解释摩天大楼高度与城市水平、垂直结构的形成；高度决策在多大程度上由经济基本面驱动，而非由非经济动机（如争夺&#x27;最高建筑&#x27;）驱动；高度管制与集聚、交通创新如何影响垂直增长与福利。</p></div><div class="field"><h3>研究假说</h3><ul><li>在竞争性市场中，追求利润最大化的开发商使建筑高度对需求与供给条件作出理性反应，因此大多数摩天大楼的高度可由经济基本面解释（&#x27;过高&#x27;建筑是例外而非规则）。</li><li>商业与住宅具有不同的高度净成本，导致商业高度梯度和地租梯度更陡；商业与住宅的土地竞租在更靠近中心处相交，使CBD边界内移，并在CBD边缘产生高度与楼面租金梯度的不连续。</li><li>城市规模（集聚）与建筑高度正相关；交通成本下降（amenity decay参数变小）使高度梯度变平。</li><li>高度上限若低于利润最大化高度则具有约束力，会改变城市的垂直与水平结构，并通过土地租金影响福利。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>20世纪至21世纪最高建筑完工高度呈周期性波动，存在多个历史峰值（如1908—1913年纽约、1920年代摩天大楼竞赛、帝国大厦380米）。</li><li>在采用摩天大楼技术的城市中，城市第二高建筑高度与最高建筑高度高度相关，但存在迪拜（哈利法塔）等离群点；第二与第三高建筑高度相关性极高，说明除少数城市外经济基本面驱动了绝大多数最高建筑的高度。</li><li>帝国大厦案例显示，即使是最具标志性的摩天大楼，其投资回报率（超出无风险利率5.4%，调整1930—1940年代不利条件后超过8%）也表明开发商并非不计成本地追求高度。</li><li>模型预测商业楼面租金梯度比住宅更陡，商业与住宅土地竞租在更靠近中心处相交，CBD边界内移并在边缘产生高度与楼面租金梯度不连续。</li><li>对55个北美城市的汇总显示，建筑高度随距CBD距离陡峭下降，高度对距离的弹性约为-0.29，且在1900年与2015年建筑中几乎相同。</li><li>对人口超过一百万的城市，最高建筑高度的城市规模弹性估计为0.25；较小城市中该相关性不显著。</li><li>在开放城市模型中，福利应以不可流动要素（土地）来评估；高度限制会改变总土地租金（以未管制城市GDP标准化）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将用途特定的垂直成本与收益整合进开放城市一般均衡模型，其中工资、人口与土地利用内生决定，从而把垂直维度纳入经典城市土地利用框架。</li><li>提供关于建筑高度成本弹性与高度收益（垂直租金梯度）的新估计，并给出模型参数的基准取值。</li><li>得到新预测：商业与住宅土地竞租的交点比楼面租金梯度的交点更靠近中心，从而内生地解释高耸CBD相对于周边住宅区的突出，而无需外生分区或便利设施的空间不连续。</li><li>系统综合摩天大楼的经济学证据，并讨论高度管制、集聚与交通创新对垂直增长的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以经典单中心城市模型与量化空间模型为基础（Alonso, 1964; Mills, 1967; Muth, 1969; Brueckner, 1987; Duranton and Puga, 2015; Ahlfeldt et al., 2015），并整合用途特定的垂直成本与收益；同时联系关于&#x27;最高建筑&#x27;竞赛的博弈论文献（Helsley and Strange, 2008; Barr, 2010, 2013; Barr and Luo, 2020）。</p></div><div class="field"><h3>关键假设</h3><ul><li>开发商在竞争性市场中追求利润最大化（canonical urban models 假设）。</li><li>开放城市：工资、人口与土地利用内生决定，效用与利润锚定于外生的保留水平。</li><li>建筑高度受用途特定的建设成本（随高度上升，源于非土地投入的边际报酬递减）与高度收益（如信号效应、工作场所便利设施）影响。</li><li>通勤成本以随距工作地点距离指数衰减的效用移动项刻画（混合了量化空间模型与经典单中心模型）。</li><li>集聚弹性β&gt;0决定生产率随集聚如何变化；高度收益由高度弹性参数（如商业的生产率便利设施高度弹性）刻画。</li><li>模型以平滑的距市中心距离函数概括区位便利设施价值，除土地利用边界处的高度不连续外梯度平滑。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>高度净成本（建设成本随高度上升）与高度收益（垂直租金溢价、信号与便利设施效应）的相互作用决定利润最大化建筑高度。</li><li>商业与住宅用途特定的高度净成本差异导致商业高度与地租梯度更陡，并使两类土地竞租在更靠近中心处相交，CBD边界内移，在CBD边缘产生高度与楼面租金梯度不连续。</li><li>集聚（城市规模、人口、工资）提高对中心区空间的需求，推动城市向垂直方向扩张；交通创新降低通勤成本（amenity decay参数变小），使高度梯度变平，并通过一般均衡效应影响中心区高度。</li><li>高度上限若低于利润最大化高度则具有约束力，改变垂直与水平结构，并通过土地租金（不可流动要素）影响福利。</li></ul></div><div class="field"><h3>变量关系</h3><p>建筑高度与距CBD距离负相关（高度梯度）；楼面租金与建筑内楼层正相关（垂直高度梯度）；城市人口规模与最高建筑高度正相关（城市规模弹性约0.25）；交通成本（amenity decay参数）越小，高度梯度越平；高度上限越低，对垂直与水平结构的约束越强。</p></div><div class="field"><h3>机制链条</h3><ul><li>需求与供给条件（人口、工资、集聚、交通成本）→ 楼面空间需求与区位竞租 → 利润最大化建筑高度 → 垂直与水平城市结构（高度梯度、CBD边界、土地利用）</li><li>用途特定高度净成本差异 → 商业与住宅竞租交点内移 → CBD边界内移 → CBD边缘高度与楼面租金梯度不连续</li><li>交通创新 → amenity decay参数下降 → 高度梯度变平 → 一般均衡下人口与工资调整 → 中心区建筑高度变化</li><li>高度上限（低于利润最大化高度）→ 垂直与水平结构改变 → 总土地租金变化 → 福利效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>建筑高度与完工数据来自 https://www.emporis.com/ 与 https://www.skyscrapercenter.com/；人口数据来自 https://data.worldbank.org/；建设成本数据来自 Emporis（详见 Ahlfeldt and McMillen, 2018）；纽约与芝加哥建筑内单元租金/价格数据（用于估计垂直高度梯度）；55个北美城市数据来自 Ahlfeldt et al. (2020)；125个全球城市数据来自 Ahlfeldt et al. (2020) 识别的&#x27;全球&#x27;核心区位。</p></div><div class="field"><h3>样本期</h3><p>20世纪与21世纪（最高建筑完工高度图示）；成本与收益估计的具体样本区间原文未说明；1900年与2015年建筑高度梯度对比。</p></div><div class="field"><h3>变量</h3><ul><li>建筑高度（米），摩天大楼定义为至少150米高的建筑。</li><li>楼面空间租金/价格（对数），按建筑内楼层（对数）回归。</li><li>建设成本与楼面空间之比（对数），按十年固定效应、国家固定效应与楼层数固定效应回归。</li><li>距CBD距离（高度对距离的弹性）。</li><li>城市人口（对数）与最高建筑高度（对数）、摩天大楼数量（对数）。</li><li>模型参数：{α_U, β, ω_U, θ_U, τ_U, ā_U, c̃_U, S̄_U, Ū, r_a}，其中θ_U为用途特定建设成本对高度的弹性，ω_U为高度收益弹性，τ_C、τ_R为amenity decay参数。</li></ul></div><div class="field"><h3>计量模型</h3><p>理论论文：构建开放城市一般均衡模型，整合用途特定垂直成本与收益；在基准参数（Table 1）下求解模型得到城市梯度与反事实结果。辅助估计包括：建设成本对高度的弹性θ_U（对数建设成本/楼面空间对十年、国家、楼层数固定效应回归后做局部加权回归）；高度收益弹性ω_U（对数租金对对数楼层回归，控制单元特征、建筑固定效应与时间效应）；城市规模弹性（对数最高建筑高度对对数人口回归，残差化处理）。</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）；辅助估计利用建筑固定效应（在建筑内部比较楼层）识别垂直高度梯度，利用固定效应与局部加权回归刻画成本随高度的非线性变化。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文标注缺失 robustness 章节；作者提及提供多种过度识别检验以支持参数选择的合理性，但具体内容无法从现有文本确认）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1 最高建筑完工高度（20—21世纪）</li><li>Fig. 2 按年份的摩天大楼完工数量</li><li>Fig. 3 按国家的摩天大楼化</li><li>Fig. 4 城市最高建筑与第二高建筑高度的相关性</li><li>Fig. 6 高度成本（建设成本/楼面空间对楼层数的非线性关系）</li><li>Fig. 8 高度收益（纽约与芝加哥建筑内租金随楼层的垂直梯度）</li><li>Table 1 基准参数取值</li><li>Fig. 10 城市梯度（楼面租金、高度、土地竞租）</li><li>Fig. 11 55个北美城市的高度梯度</li><li>Table 2 125个全球城市的高度梯度</li><li>Fig. 15 高度成本变化（amenity decay参数变化下的模型解）</li><li>Fig. 16 摩天大楼与城市规模</li><li>Fig. 17 高度限制变化下的模型结果</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将垂直维度（建筑高度）系统整合进开放城市一般均衡框架，并给出商业与住宅土地竞租交点内移、CBD边缘梯度不连续的新预测，为理解高耸CBD提供了内生机制解释，而不依赖外生分区或便利设施不连续。</p></div><div class="field"><h3>方法优点</h3><p>理论模型与经验事实、参数估计相结合：先以程式化事实检验竞争性利润最大化模型的合理性，再用建筑固定效应估计垂直租金梯度与建设成本弹性，并在基准参数下做反事实模拟；开放城市框架使福利分析聚焦于不可流动要素（土地），逻辑一致。</p></div><div class="field"><h3>局限</h3><ul><li>正文标注缺失 robustness 章节，稳健性检验的具体内容无法从现有文本确认。</li><li>作者自述关于高度成本与收益的证据基础较小，参数估计{ω_U, θ_U}随样本与时期变化，基准参数取值存在不确定性。</li><li>模型以平滑的距离函数概括区位便利设施，是对垂直全球城市中短距离内便利设施剧烈变化的强抽象。</li><li>关于&#x27;过高&#x27;建筑的判断依赖第二高建筑与最高建筑的相关性等间接证据，难以客观衡量标志性建筑超出基本面高度的幅度。</li><li>导读所依据的文本为节选，部分章节（如参数估计细节、附录讨论）无法完整确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>辅助估计中，建筑内租金对楼层的回归虽以建筑固定效应控制建筑与区位特征，但仍可能存在楼层与单元质量等不可观测因素的内生性问题；城市规模与建筑高度的相关性可能受遗漏变量（如收入、制度、地理）影响，原文未说明因果识别策略。</p></div><div class="field"><h3>替代解释</h3><p>最高建筑高度可能由非经济动机驱动（如开发商争夺&#x27;最高建筑&#x27;的声望、自我满足），Helsley and Strange (2008) 的博弈论模型即以此解释&#x27;过高&#x27;建筑；此外，标志性建筑的高度也可能受规划制度、土地供给管制或信号效应（如Bercea et al., 2005讨论的教堂信号）影响。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何客观衡量标志性建筑高度超出经济基本面的幅度。</li><li>高度成本与收益弹性在不同国家、时期与建筑类型间的异质性及其估计。</li><li>高度管制在不同城市制度背景下的福利效应大小与分布。</li><li>垂直维度与城市集聚之间的因果方向（摩天大楼是集聚的原因还是结果）。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用更丰富的微观数据估计用途特定高度成本与收益弹性。</li><li>将外生分区、土地管制与高度限制纳入模型进行福利评估。</li><li>研究交通创新（地铁、高速公路）对垂直增长的因果影响。</li><li>探讨&#x27;过高&#x27;建筑竞赛的博弈论机制及其福利后果。</li><li>将垂直维度纳入量化空间模型，研究城市间与城市内的空间均衡。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">摩天大楼</span><span class="tag">建筑高度</span><span class="tag">垂直城市结构</span><span class="tag">高度梯度</span><span class="tag">楼面租金梯度</span><span class="tag">土地竞租</span><span class="tag">CBD边界</span><span class="tag">高度管制</span><span class="tag">集聚经济</span><span class="tag">开放城市模型</span><span class="tag">amenity decay</span><span class="tag">高度成本弹性</span><span class="tag">高度收益弹性</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Alonso (1964); Mills (1967); Muth (1969)：经典单中心城市模型</li><li>Brueckner (1987); Duranton and Puga (2015); Ahlfeldt et al. (2015)：城市空间结构与量化空间模型</li><li>Helsley and Strange (2008); Barr (2010, 2013); Barr and Luo (2020)：&#x27;最高建筑&#x27;竞赛的博弈论模型</li><li>Ahlfeldt and McMillen (2018)：建设成本数据与方法</li><li>Ahlfeldt et al. (2020)：全球城市核心区位与高度梯度数据</li><li>Liu et al. (2018); Danton and Himbert (2018)：建筑内垂直租金梯度估计</li><li>Barr et al. (2015)：GDP与建筑高度的格兰杰因果检验</li><li>Barr (2016)：纽约1920年代高度竞赛的历史研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

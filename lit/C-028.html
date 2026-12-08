@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economic Reforms and Industrial Policy in a Panel of Chinese Cities · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-028 · C 模块 · 开发区、经济特区与产业园区</p>
+  <h1>Economic Reforms and Industrial Policy in a Panel of Chinese Cities</h1>
+  <p class="cn-title">中国城市面板中的经济改革与产业政策</p>
+  <p class="meta"><b>Simon Alder, Lin Shao, Fabrizio Zilibotti</b> · 2016 · Journal of Economic Growth · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、中国经济、产业政策评估</p>
+  <div class="kwbar"><span class="kwchip">空间均衡<small>spatial equilibrium · Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">拥堵外部性<small>congestion externality · Vol.3 Ch.46 城市交通; Vol.6 Transport Infrastructure and Policy Evaluation</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-028</span><a href="../papers_pdf/C-028.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-028.pdf#view=FitH" title="Economic Reforms and Industrial Policy in a Panel of Chinese Cities PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>评估以经济特区（SEZ）为代表的区位导向型产业政策对地方经济发展的因果效应，并回应既有文献（如基于横截面增长回归的研究）可能高估政策效果的问题。</p></div><div class="field"><h3>研究问题</h3><p>设立国家级经济特区是否提高了所在城市的GDP与人均GDP水平？其效应通过何种渠道（要素积累、TFP、人口与人力资本）实现？是否存在对邻近城市的溢出效应？</p></div><div class="field"><h3>研究假说</h3><ul><li>设立国家级SEZ会提高所在城市的GDP与人均GDP水平（原文以空间均衡模型为动机提出待检验命题，而非正式假说表述）</li><li>在劳动力可流动但存在摩擦（如户籍制度）的条件下，SEZ会同时提高GDP与人均GDP</li><li>SEZ效应通过TFP提升与要素（资本、劳动）积累实现</li><li>SEZ对邻近城市可能存在正或负的溢出效应，方向需经验检验</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>设立国家级SEZ与城市GDP水平提高约20%相关（摘要），基准回归中控制城市固定效应与省份-时间固定效应后系数为0.156（列1），加入土地面积控制后为0.116（列2），加入人口控制后为0.0927（列3）</li><li>在内陆省份子样本中效应更大且显著（列4-6系数为0.213、0.175、0.130）</li><li>省级SEZ的效应小且不显著</li><li>SEZ与资本-劳动比显著上升相关（全样本13.1%、内陆33.9%），与TFP在全样本中显著正相关，在内陆样本中多为正但不显著</li><li>基于人口普查数据，SEZ城市人口增加9.7%（全样本）和11.1%（内陆），平均受教育年限分别提高0.18年和0.36年</li><li>未发现对邻近城市的显著负向溢出效应；距离SEZ越近（运输成本越低）与更高的GDP相关</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>利用1988-2010年中国地级市面板与SEZ设立在时间和空间上的交错变化，用双重差分法识别区位导向型政策的因果效应，控制城市固定效应与省份-时间固定效应</li><li>将估计结果与空间均衡模型（Greenstone et al. 2010；Redding 2012）联系以解释机制</li><li>对SEZ效应进行分解（GDP per capita、资本-劳动比、人口、人力资本、TFP），并检验溢出效应</li><li>与Wang (2013)等文献互补，聚焦GDP而非FDI与出口</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以空间均衡模型为分析框架（Greenstone et al. 2010；Redding 2012）：多区位、企业使用劳动资本土地生产、企业完全流动使利润均等化、工人因区位偏好仅部分流动使效用均等化、本地生产率溢出使TFP依赖本地劳动力池；SEZ被视为降低受处理区位企业成本的政策冲击。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业完全流动，均衡中利润均等化</li><li>工人因对区位的特殊偏好而仅部分流动，效用跨区位均等化但工资不均等</li><li>存在本地生产率溢出（集聚外部性）与来自外资或更有效率内资企业的技术转移</li><li>新企业流入受拥挤外部性限制，本地土地与劳动价格被推高，从而形成均衡调整机制</li><li>中国劳动力并非不可流动，但迁移受户籍制度等摩擦限制</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>SEZ降低受处理区位企业的成本，诱导企业迁入或在区内扩张</li><li>集聚外部性与技术转移提高TFP</li><li>企业流入推高本地土地与劳动价格，形成拥挤成本，抵消初始利润上升</li><li>动态调整直至企业利润与工人效用跨区位均等化，新空间均衡下SEZ的TFP、资本、劳动与GDP永久性更高</li><li>若劳动力完全流动，人均GDP最终跨区位均等化；若劳动力不可流动，人均GDP在受处理城市永久更高；户籍摩擦使中国处于中间情形</li></ul></div><div class="field"><h3>变量关系</h3><p>政策冲击（SEZ设立）→ 企业成本下降与迁入 → 集聚外部性与技术转移 → TFP上升、资本与劳动积累 → GDP上升；同时拥挤外部性推高要素价格，构成均衡力量；劳动力流动摩擦决定人均GDP是否收敛。</p></div><div class="field"><h3>机制链条</h3><ul><li>SEZ设立 → 企业成本下降</li><li>企业成本下降 → 企业迁入/扩张 + 集聚外部性与技术转移</li><li>企业迁入/扩张 + 集聚外部性与技术转移 → TFP上升与资本、劳动积累</li><li>TFP上升与要素积累 → GDP与人均GDP上升</li><li>要素流入 → 土地与劳动价格上升（拥挤外部性）→ 利润与效用重新均等化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>中国地级市面板数据（国家统计局，NBS）；气象卫星灯光强度数据作为GDP代理；人口普查数据；电力消费数据；城市统计年鉴数据。</p></div><div class="field"><h3>样本期</h3><p>1988-2010年（摘要与正文；实际GDP指数仅1996-2010年可得）。</p></div><div class="field"><h3>变量</h3><ul><li>被解释变量：名义GDP对数、名义人均GDP对数</li><li>核心解释变量：国家级SEZ虚拟变量（城市领土部分被授予国家级SEZ地位后次年起取1）、省级SEZ虚拟变量</li><li>控制变量：城市土地面积对数、人口对数（人均GDP回归中）</li><li>分解结果变量：资本-劳动比对数、人口对数、平均受教育年限、TFP对数</li><li>溢出效应变量：到最近SEZ的（对数）运输成本、市场可达性等距离度量</li><li>辅助结果变量：卫星灯光强度、电力消费</li></ul></div><div class="field"><h3>计量模型</h3><p>双重差分（DID）面板回归：yipt = φi + γpt + α·I_Reform_it + Xitβ + εit，其中φi为城市固定效应，γpt为省份-时间固定效应，标准误在城市层面聚类；并采用趋势断点、分布滞后、事件研究等更灵活设定；TFP通过Cobb-Douglas生产函数估计（含无约束、规模报酬不变、1995年前后分样本等设定）。</p></div><div class="field"><h3>识别策略</h3><p>利用SEZ设立在时间与空间上的交错变化，在控制城市固定效应（吸收不随时间变化的城市异质性）与省份-时间固定效应（吸收省份层面时变冲击，包括通胀差异）后，由省内城市-时间变异识别政策效应；并利用内陆省份子样本（选择基于行政标准而非不可观测的异质标准）缓解选择问题。</p></div><div class="field"><h3>内生性处理</h3><p>通过城市固定效应与省份-时间固定效应控制不随时间变化的城市特征与省份时变冲击；使用内陆子样本；控制初始特征与年份虚拟变量的交互项以允许依赖初始条件的差异化趋势；进行改革前趋势检验（Table 4）与安慰剂分析；讨论人口与人口密度可能内生，采用滞后变量与替代控制方式。</p></div><div class="field"><h3>稳健性检验</h3><p>替代设定（趋势断点、分布滞后、事件研究）；内陆子样本；控制土地面积与人口；控制年份虚拟变量与初始特征（人均GDP、人口、密度、大学数量）的交互；平衡面板（172个城市）；允许边界变化时城市固定效应结构性断点；以灯光强度与电力消费作为GDP代理；安慰剂分析；不同距离半径（20-900公里）的溢出效应检验。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1 描述性统计</li><li>Table 3 基准回归</li><li>Table 4 改革前趋势</li><li>Table 6 控制差异化趋势（年份固定效应与初始特征交互）</li><li>Table 7 改革效应分解（人均GDP、资本-劳动比、人口、人力资本、TFP）</li><li>Table 9 以灯光与电力代理GDP</li><li>Fig. 3 国家级SEZ效应随改革后年份的动态变化（全样本与内陆样本）</li><li>Fig. 4 SEZ对人均GDP、资本-劳动比、人力资本与TFP的事件研究</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文以空间均衡模型为解释框架而非提出正式理论模型，其理论贡献主要在于将区位导向型政策的估计结果嵌入集聚外部性、拥挤外部性与劳动力流动摩擦的均衡逻辑中，并用经验证据区分TFP渠道与要素积累渠道。</p></div><div class="field"><h3>方法优点</h3><p>利用交错设立的时间与空间变异做DID，同时控制城市固定效应与省份-时间固定效应，识别较为干净；内陆子样本以行政标准界定处理组，缓解选择偏误；多维度结果分解（TFP、资本、人口、人力资本）与多种稳健性检验（灯光、电力、事件研究、安慰剂）增强了结论可信度；对溢出效应的距离梯度检验设计合理。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的正文缺失intro与theory章节，研究动机与理论框架的完整表述无法从现有文本确认</li><li>SEZ设立并非随机，仍可能存在基于不可观测时变城市特征的选址，内陆子样本只能部分缓解</li><li>TFP估计采用总量数据与OLS，作者自述存在联立性与选择性偏误的潜在问题</li><li>电力消费数据在内陆改革城市子样本中与GDP相关性异常低，作者亦无法解释</li><li>灯光数据在城市核心区显著、在含外围的更大城市定义下不显著，作者自述无法解释该差异</li><li>样本期与数据可得性限制（实际GDP指数仅1996-2010年）</li></ul></div><div class="field"><h3>识别问题</h3><p>核心识别假设是条件于城市固定效应与省份-时间固定效应后，SEZ设立时点与城市不可观测时变冲击无关；由于设立时间集中在少数年份，时点识别的信息有限（作者亦提及此担忧并做安慰剂检验）；处理组城市可能本身具有更强的增长潜力，改革前趋势检验虽未显示显著差异，但检验功效受样本限制。</p></div><div class="field"><h3>替代解释</h3><p>SEZ城市GDP上升可能部分反映城市边界扩张带来的机械性增长（作者以土地面积控制与边界断点设定处理）；可能反映全国性或省级层面同期政策与宏观经济冲击（由省份-时间固定效应吸收）；可能反映选择性移民而非本地生产率提升（作者以普查数据区分人口与人力资本渠道）；溢出效应度量可能捕捉本地空间增长趋势而非政策外溢（作者在文中讨论了这一可能）。</p></div><div class="field"><h3>未决问题</h3><ul><li>SEZ效应在更长时间尺度上是否持续、是否最终出现人均GDP跨区位收敛，受样本期限制无法确认</li><li>灯光数据在城市核心区与含外围定义下的结果差异原因未解</li><li>内陆样本中电力数据与GDP相关性异常的原因未解</li><li>TFP在内陆样本中多不显著，生产率渠道在内陆是否成立尚不明确</li><li>SEZ选址的政治经济学决定因素及其对估计的影响未在现有文本中展开</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用更细地理单元（城市核心区、区县）与更高质量数据重新估计SEZ效应</li><li>区分不同类型开发区（ETDZ、HIDZ等）的异质性效应（正文Table 6相关讨论提及类型差异）</li><li>SEZ的福利效应与一般均衡溢出（包括对非处理地区的负向效应）</li><li>SEZ与户籍、土地政策交互对劳动力流动与人均GDP收敛的影响</li><li>将估计结果结构化为空间均衡模型参数以进行政策反事实模拟</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">经济特区（SEZ）</span><span class="tag">区位导向型产业政策（place-based policy）</span><span class="tag">双重差分法（DID）</span><span class="tag">城市固定效应与省份-时间固定效应</span><span class="tag">空间均衡</span><span class="tag">集聚外部性</span><span class="tag">拥挤外部性</span><span class="tag">全要素生产率（TFP）</span><span class="tag">溢出效应</span><span class="tag">户籍制度（hukou）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Greenstone, Hornbeck &amp; Moretti (2010) 关于区位导向型政策与集聚效应的空间均衡分析</li><li>Redding (2012) 空间均衡模型综述</li><li>Wang (2013) 中国城市面板中SEZ对FDI、出口与外资企业产出的影响</li><li>Neumark &amp; Simpson (2015) 区位导向型政策溢出效应综述</li><li>Alder (2015) 关于成本距离与Dijkstra算法的方法说明</li><li>Brandt, Van Biesebroeck &amp; Zhang (2012) 中国企业TFP估计与内生性偏误</li><li>Song, Storesletten &amp; Zilibotti (2011) 关于中国经济增长与要素流动的背景文献</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

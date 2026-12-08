@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relatedness as Driver of Regional Diversification: A Research Agenda · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-050 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Relatedness as Driver of Regional Diversification: A Research Agenda</h1>
+  <p class="cn-title">关联性作为区域多样化驱动：一项研究议程</p>
+  <p class="meta"><b>R. Boschma</b> · 2017 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：演化经济地理学、区域经济学、区域多样化研究</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span><span class="tag">纯理论建模 · Theoretical Modeling</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-050</span><a href="../papers_pdf/A-050.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-050.pdf#view=FitH" title="Relatedness as Driver of Regional Diversification: A Research Agenda PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域多样化文献主张区域倾向于在与其既有活动相关的新活动中实现多样化，但该文献在关联性的含义与测量、相关与非相关多样化的识别与相对重要性、本地能力与非本地联系的作用、关联性的地域特定性以及微观主体角色等方面存在诸多未决问题，本文旨在批判性评估这些议题并设定未来研究议程。</p></div><div class="field"><h3>研究问题</h3><p>区域多样化文献中的关联性概念及其相关未决议题应如何理解与推进？未来区域多样化研究应关注哪些关键方向？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为研究议程/批判性评估，未提出可检验假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>区域多样化文献系统表明，区域既有本地能力条件决定了哪些新活动更可能在区域中发展，相关多样化是常态。</li><li>关联性没有单一测量，不同测量（产品关联、技术关联、技能关联、投入产出关联）反映不同维度的能力。</li><li>关联性可能是不对称的，且关联性可能因区域而异，并非全球普适现象。</li><li>相关与非相关多样化并非简单二分，现实中新活动往往同时组合相关与非相关能力，应关注多样化的程度。</li><li>需要引入微观视角，考察个体、企业及制度行动者在区域多样化中的作用及其多尺度互动。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>对区域多样化文献进行批判性评估，识别出关联性含义与测量、相关与非相关多样化界定、地域特定性、微观主体等关键议题。</li><li>提出四项未来研究议程：拆解能力类别、纳入更多地理智慧（如制度等地域特定脉络）、通盘检视相关与非相关多样化的条件因素、建立多尺度微观视角。</li><li>提出将重组方法（recombinant approach）应用于区域多样化研究，使关联性本身动态化。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的分支过程（branching）与本地能力理论；能力被视为区域基础设施、自然资源、制度禀赋、知识与技能等的组合；关联性概念源于相似资源需求与知识溢出。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域既有本地能力条件决定哪些新活动可行。</li><li>相关活动需要相似能力，因而更容易在既有能力基础上发展。</li><li>非相关多样化需要全新能力，风险与成本较高。</li><li>关联性可通过活动共现频率间接反映能力相似性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>本地能力提供新组合的机会，同时限制区域向缺乏所需能力的新活动多样化。</li><li>相关多样化通过知识溢出、劳动力技能流动和投入产出联系等渠道实现。</li><li>非相关多样化需要全新能力，涉及更高风险与成本，但也会发生。</li><li>新活动可能同时组合本地相关能力与非相关能力，形成重组式多样化。</li></ul></div><div class="field"><h3>变量关系</h3><p>本地能力（关联性）越高，新活动进入区域的概率越高；关联性测量方式不同但总体结论稳健；关联性可能不对称且具有地域特定性；微观主体与制度因素调节多样化过程。</p></div><div class="field"><h3>机制链条</h3><ul><li>既有本地能力 → 相关活动共现/相似能力 → 新活动进入概率提高 → 区域相关多样化</li><li>既有本地能力不足 → 需要全新能力 → 非相关多样化（风险与成本高）</li><li>本地能力 + 非本地能力 + 制度脉络 + 微观主体 → 区域多样化路径</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论/议程论文）；文中引用的实证研究数据来源原文未系统说明</p></div><div class="field"><h3>样本期</h3><p>不适用（理论/议程论文）</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论/议程论文）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论/议程论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论/议程论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论/议程论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论/议程论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明（节选文本中未出现图表）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文系统梳理了区域多样化文献中关联性概念的多维含义，提出拆解能力类型、引入制度与地域脉络、超越相关/非相关二分、建立微观多尺度视角等议程，并引入重组方法使关联性动态化，对演化经济地理学的区域多样化理论具有推进意义。</p></div><div class="field"><h3>方法优点</h3><p>作为研究议程论文，本文对既有实证研究进行了跨产品、产业、技术、职业等多维度的系统比较，指出不同关联性测量的共性与差异，并明确提出未来研究可同时检验三种马歇尔外部性渠道，具有较强的方向指引价值。</p></div><div class="field"><h3>局限</h3><ul><li>本文为研究议程/批判性评估，未提供新的系统性实证证据。</li><li>节选文本缺失摘要、引言、理论、数据、方法、结果、稳健性与结论等章节的完整内容，导读仅基于现有节选，无法确认全文的完整论证与细节。</li><li>原文未说明各引用的实证研究的具体样本量、变量定义与回归结果，导读无法补充。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明（本文为理论/议程论文，不涉及自身识别策略）；但文中指出既有实证研究多将关联性视为全球普适现象，可能忽视地域特定性与不对称性，构成未来识别上的挑战。</p></div><div class="field"><h3>替代解释</h3><p>原文未说明（本文未系统讨论替代解释）；但文中提及非本地能力、制度脉络与微观主体可能影响区域多样化，提示关联性之外的其他解释因素。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何拆解并同时检验不同类型能力（知识溢出、劳动力技能、投入产出联系）对区域多样化的相对贡献？</li><li>关联性在多大程度上是地域特定的？不同区域中关联性的程度与性质如何比较？</li><li>相关与非相关多样化的条件因素分别是什么？如何超越简单二分？</li><li>哪些微观主体（个体、企业、制度行动者）在何种多尺度脉络下驱动何种类型的区域多样化？</li><li>关联性的不对称性如何影响区域多样化路径？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>同时检验三种马歇尔外部性渠道对区域多样化的影响。</li><li>开展国家与区域比较研究以确定关联性的地域特定性。</li><li>将重组方法应用于区域多样化研究，使关联性动态化。</li><li>构建涵盖个体、企业与制度行动者的多尺度微观分析框架。</li><li>研究制度等地域特定脉络对相关与非相关多样化的调节作用。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域多样化</span><span class="tag">相关多样化</span><span class="tag">非相关多样化</span><span class="tag">关联性</span><span class="tag">本地能力</span><span class="tag">分支过程</span><span class="tag">重组方法</span><span class="tag">制度创业精神</span><span class="tag">演化经济地理</span><span class="tag">马歇尔外部性</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Neffke, Henning &amp; Boschma (2011) 关于瑞典区域产业进入与产品关联性的研究</li><li>Hidalgo, Klinger, Barabasi &amp; Hausmann (2007) 关于产品空间与比较优势的研究</li><li>Boschma, Minondo &amp; Navarro (2013) 关于西班牙区域相关多样化的研究</li><li>Rigby (2015) 关于美国大都市区技术多样化的专利研究</li><li>Frenken &amp; Boschma (2007) 关于区域分支过程的 theoretical 讨论</li><li>Isaksen &amp; Trippl (2014) 关于新路径创造与路径更新的研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

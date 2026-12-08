@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Does public R&amp;D funding reinforce regional disparities? Exploring the changing geography of public and business R&amp;D expenditure in Europe · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-037 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Does public R&amp;D funding reinforce regional disparities? Exploring the changing geography of public and business R&amp;D expenditure in Europe</h1>
+  <p class="cn-title">公共研发资助是否加剧区域差距？欧洲公共与企业研发支出地理格局的变迁</p>
+  <p class="meta"><b>R. D. Fitjar</b> · 2025 · Research Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新经济学、科技政策</p>
+  <div class="kwbar"><span class="kwchip">区域收敛<small>regional convergence · Vol.4 Regional (Di)Convergence</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-037</span><a href="../papers_pdf/C-037.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-037.pdf#view=FitH" title="Does public R&amp;D funding reinforce regional disparities? Exploring the changing geography of public and business R&amp;D expenditure in Europe PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>创新倾向于集中在核心城市区域且日益如此，既有研究多归因于创新经济及其市场过程；但公共研发资助的地理分布及其对区域差距的影响在文献中关注有限（自Sternberg 1996以来），本文试图检验公共研发政策是否在实践上充当了&#x27;反区域政策&#x27;，加剧既有区域不平等。</p></div><div class="field"><h3>研究问题</h3><p>两个核心问题：第一，公共研发资助是否主要流向更发达的地区？第二，公共研发资助是否随时间在区域间收敛？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失intro与theory章节，未给出明确编号的研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>公共研发资助总体上倾向于流向更发达、资源更丰富的地区：与区域教育水平、企业研发资助强度呈强正相关，与GDP总体正相关（但在控制教育后方向反转）。</li><li>资本区（首都区）获得不成比例的公共研发资助，这主要可由其产业结构和较高人力资本解释，而人力资本很可能部分由公共机构在这些区域的集中所塑造。</li><li>制造业区域平均获得较少的公共研发资助，至少相对于这些区域的企业研发资助而言。</li><li>在增长率层面，只有人力资本与公共研发资助增长显著相关；控制其他特征后，富裕区域和资本区的资助增长反而下降，说明这些特征主要塑造历史分布格局而非动态变化。</li><li>公共研发支出存在一定的beta收敛，但企业研发支出的无条件收敛更强；公共研发支出没有sigma收敛的证据，而企业研发支出存在显著收敛。</li><li>公共研发资助对企业研发支出增长没有显著影响，交互项分析显示即使在落后地区该效应也不显著。</li><li>总体结论支持&#x27;研发政策在实践中往往充当反区域政策&#x27;的观点，公共研发资助倾向于加剧既有区域不平等。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将公共研发资助的地理分布重新置于区域不平等讨论的中心，更新并扩展了Sternberg（1996）以来关注不足的研究传统。</li><li>同时考察公共与企业两类研发支出的区域分布及其收敛动态，并区分水平（分布格局）与增长（动态变化）两个维度。</li><li>提供欧洲区域层面（NUTS2）公共与企业研发支出地理格局的系统描述与计量证据，揭示公共研发资助&#x27;反区域政策&#x27;的空间效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（正文缺失theory章节）。从文本可见的分析逻辑基于公共研发资金的分配逻辑：公共研发通常由研究机构基础性资助与研究理事会竞争性资助构成，基础资助相对稳定但日益包含绩效成分；同时公共研发政策目标从技术政策转向挑战/使命导向政策，最能帮助实现这些目标的研究团队往往位于特定区域。</p></div><div class="field"><h3>关键假设</h3><ul><li>公共研发资助主要由政府与高等教育部门的研发支出衡量，因为2018年政府研发资金的88.5%流向政府或高等教育部门，且政府研发资金的82%、高等教育研发资金的75%来自政府，资助部门与执行部门高度相关。</li><li>区域研发数据可按NUTS2层级获取，缺失国家（立陶宛、荷兰、塞尔维亚、瑞士）被排除。</li><li>公共研发资助的分布反映区域吸引资金的能力（GDP、人力资本、企业研发、资本区地位、制造业结构、人口密度等）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>区域人力资本水平高 → 研究团队与研究能力集中 → 吸引更多公共研发资助。</li><li>企业研发资助集中 → 与公共研发资助流向相同区域（公共与企业研发互补/同向集聚）。</li><li>公共机构（大学、研究机构）在资本区集中 → 资本区人力资本与制度容量高 → 资本区获得不成比例的公共研发资助。</li><li>制造业区域企业研发高但公共研发低 → 公共研发资助与制造业结构负相关。</li><li>落后区域初始研发水平低 → 增长率较高（beta收敛），但公共研发总体分散度不变（无sigma收敛）。</li></ul></div><div class="field"><h3>变量关系</h3><p>公共研发资助强度（占GDP比重）与GDP、企业研发强度、资本区虚拟变量、高等教育人口份额正相关，与制造业就业份额负相关，人口密度在控制其他特征后不显著；控制教育后GDP系数转为显著负值。增长率层面，初始公共研发水平负向显著（收敛），教育、人口密度正向显著，GDP与资本区负向显著。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域人力资本/企业研发/资本区地位 → 吸引公共研发资助 → 公共研发资助集中于已发达区域 → 加剧区域不平等</li><li>初始研发水平低 → 增长率较高 → beta收敛；但两端公共资助水平稳定 → 无sigma收敛</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Eurostat区域数据（研发支出按执行部门分为企业、政府、高等教育、私人非营利四类；以及人口、面积、GDP、制造业就业、教育等区域特征）；部分国家（挪威、爱尔兰）因NUTS边界变化，补充国家统计机构的NUTS3就业与教育数据以计算旧NUTS2区域的份额。</p></div><div class="field"><h3>样本期</h3><p>主要分析期为2009–2018年（增长率回归与收敛分析）；描述性分析使用2018年数据；部分国别分析覆盖2000–2021年（罗马尼亚、捷克、波兰、匈牙利等，波兰仅至2018年）。</p></div><div class="field"><h3>变量</h3><ul><li>公共研发资助：政府与高等教育部门研发支出之和占GDP比重（部分国家以总研发减去企业研发推算）</li><li>企业研发资助：企业部门研发支出（占GDP比重或人均，按购买力平价）</li><li>GDP：人均GDP相对于国家平均值的份额（对数）</li><li>资本区虚拟变量</li><li>制造业就业份额</li><li>人口密度（对数）</li><li>高等教育人口份额（相对于国家平均值的差）</li><li>国家固定效应</li></ul></div><div class="field"><h3>计量模型</h3><p>模型(1)：log(Public R&amp;D)it = α + β1log(GDP)it + β2log(Business R&amp;D)it + β3Capitali + β4Manufit + β5log(Density)it + β6Educationit + β7Countryi + εit，采用组间效应（between-effects）面板回归；模型(6)及表3为OLS回归，因变量为2009–2018年年均研发资助增长率，解释变量包括初始研发水平（对数）、企业研发、GDP、资本区、制造业就业、人口密度、教育，并加入公共研发与GDP的交互项；另使用方差（variance）方法检验22个国家内部收敛。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（主要为描述性与相关性分析，未提出因果识别策略）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>对缺失数据采用线性外推（如爱尔兰2018年），并估计不含插值年份的模型(2)及剔除相关国家的收敛回归模型(3)(4)(5)，结果与包含插值的估计非常相似；另以购买力平价的人均研发支出重新估计所有模型，结果与报告结果一致（GDP系数自然更偏正）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1：2018年各区域公共研发资助占GDP比重的分布</li><li>Fig. 2：2018年各区域企业研发资助占GDP比重的分布</li><li>Fig. 3：公共与企业研发资助的散点对比（西欧与中东欧分面板，含2:1对角线）</li><li>Table 1：模型(1)组间效应面板回归结果</li><li>Table 3：2009–2018年年均研发资助增长的OLS回归结果</li><li>Fig. 6：公共与企业研发资助的区域不平等（Theil&#x27;s L）随时间变化</li><li>Fig. 9：部分西欧国家国内研发支出不平等（mean log deviation）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将公共研发资助的空间分布重新纳入区域不平等分析框架，并以欧洲区域层面证据更新了Sternberg（1996）关于公共研发资助偏向领先区域、其空间效应超过定向区域政策的经典判断；同时区分水平分布与增长动态、公共与企业两类研发支出，并区分beta与sigma收敛，为&#x27;研发政策作为反区域政策&#x27;的命题提供了较系统的描述性证据。</p></div><div class="field"><h3>方法优点</h3><p>使用统一的Eurostat NUTS2区域数据，覆盖范围广、时间跨度较长；同时考察公共与企业研发支出并进行对比；区分水平回归与增长回归、beta收敛与sigma收敛，多维度刻画分布动态；对数据缺失与插值进行了稳健性检验，并报告了替代的人均购买力平价口径结果。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失intro、theory与robustness章节，研究假说、理论框架与部分稳健性细节无法从现有文本确认，导读存在局限。</li><li>分析以描述性和相关性回归为主，缺乏因果识别策略，难以排除遗漏变量与反向因果。</li><li>公共研发资助以政府与高等教育部门执行支出衡量，属于执行口径而非资助口径的代理，虽作者论证二者高度相关，但仍存在测量误差。</li><li>部分国家数据缺失或需插值，NUTS边界变化需补充国家数据，可能影响跨国可比性。</li><li>样本期主要为2009–2018年，难以捕捉更长期的结构变化。</li></ul></div><div class="field"><h3>识别问题</h3><p>模型(1)与表3的回归均为相关性分析，GDP、企业研发、人力资本与公共研发资助之间可能存在 simultaneity 与遗漏变量（如国家政策、政治因素、机构历史布局）；作者未使用工具变量、双重差分或断点等因果识别方法，因此&#x27;公共研发资助加剧区域差距&#x27;的结论应理解为描述性关联而非因果效应。</p></div><div class="field"><h3>替代解释</h3><p>公共研发资助与发达区域的正相关可能反映研究卓越性驱动的竞争性资助逻辑（资金追随既有研究能力），而非政策偏好；资本区优势可能源于历史性的公共机构布局而非当期政策选择；企业研发与公共研发同向集聚可能反映共同的区域禀赋（如人力资本、产业基础），而非公共资金吸引企业研发；sigma不收敛也可能由测量口径或国家层面政策差异驱动。</p></div><div class="field"><h3>未决问题</h3><ul><li>公共研发资助对企业研发的挤出或杠杆效应在区域层面为何不显著，其微观机制如何？</li><li>若采用资助部门口径而非执行部门口径，结论是否稳健？</li><li>公共研发资助的空间分布变化在多大程度上由竞争性资助与基础性资助的不同逻辑驱动？</li><li>政策能否通过调整资助分配机制在保持卓越性的同时促进区域收敛？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用资助部门口径或项目层面数据检验公共研发资助的区域分配逻辑</li><li>识别公共研发资助对企业研发的因果效应及其区域异质性</li><li>比较竞争性资助与基础性资助的空间分布效应</li><li>考察使命导向/挑战导向研发政策对区域差距的影响</li><li>将分析扩展到2008年之前及2021年之后，检验长期收敛趋势</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">公共研发资助</span><span class="tag">企业研发支出</span><span class="tag">区域差距</span><span class="tag">空间不平等</span><span class="tag">beta收敛</span><span class="tag">sigma收敛</span><span class="tag">资本区</span><span class="tag">人力资本</span><span class="tag">反区域政策</span><span class="tag">NUTS2区域</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Sternberg (1996) 关于美、英、德、日公共研发资助地理分布的研究（原文引用）</li><li>Forth and Jones (2020) 关于研发政策作为反区域政策的讨论（原文引用）</li><li>Martín等关于1990年代收敛趋势的研究（原文引用，具体信息无法从现有文本确认）</li><li>David et al. (2000) 与 Becker (2015) 关于公共研发资助对企业研发影响的文献（原文引用）</li><li>Lepori et al. (2007) 关于公共研发资助构成（基础资助与竞争性资助）的研究（原文引用）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

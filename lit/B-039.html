@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Happens to Workers at Firms that Automate? · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-039 · B 模块 · 数字经济与数字地理</p>
+  <h1>What Happens to Workers at Firms that Automate?</h1>
+  <p class="cn-title">自动化企业中的工人会怎样？</p>
+  <p class="meta"><b>J. Bessen, M. Goos, A. Salomons, W. van den Berge</b> · 2025 · The Review of Economics and Statistics · 期刊论文</p>
+  <p class="meta">研究领域：劳动经济学、区域经济学、技术变革与就业</p>
+  <div class="kwbar"><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-039</span><a href="../papers_pdf/B-039.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-039.pdf#view=FitH" title="What Happens to Workers at Firms that Automate? PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>技术进步（机器人、机器学习、人工智能等）日益能够全部或部分自动化工作任务，引发工人因所在企业采用自动化技术而被替代的担忧；已有文献主要研究企业采用机器人等制造技术的后果，但尚无实证研究直接考察当企业决定自动化时个体工人会经历什么，而理解这一调整过程对认识劳动力市场如何受自动化影响以及出于分配关切制定政策至关重要。</p></div><div class="field"><h3>研究问题</h3><p>当企业进行自动化投资时，其现有（在职）工人会经历怎样的结果——包括离职、工资收入、非就业天数、福利领取、提前退休等？这些影响与企业的计算机投资相比有何不同？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失理论章节，未明确列出可检验假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>企业自动化提高了在职工人（在企业任期至少三年）与雇主分离的概率。</li><li>受影响的工人平均经历五年累计工资收入损失，相当于一年收入的9%，这一损失由工作天数减少驱动。</li><li>平均而言未发现自动化对受影响工人造成工资疤痕（wage scarring）的证据。</li><li>非就业带来的工资收入损失仅被各种福利体系部分抵消，且工人更可能提前退休。</li><li>自动化的不利影响在较小企业以及年龄较大和中等教育程度的工人中更大。</li><li>与自动化不同，企业对计算机的投资未导致类似的位移效应。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>在企业层面测量自动化，覆盖所有私人非金融部门，使用荷兰企业年度调查中关于自动化成本的直接记账数据，补充了以往聚焦制造业机器采用（通过进口、调查或用电量衡量）的文献。</li><li>提出新的实证方法：利用企业自动化支出呈离散的块状投资（lumpy investment）特征，以自动化成本份额的尖峰定义自动化事件，并在双重差分事件研究设计中利用事件时点识别对企业在职工人的因果效应。</li><li>将企业调查与行政企业及工人数据链接，可追踪个体工人并测量其围绕自动化事件前后的丰富结果（年工资收入、日工资、企业分离、非就业天数、自雇、提前退休、失业救济、福利领取），据作者所知是首次估计企业层面自动化对这些结果的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（正文缺失理论章节；仅提及理论文献将自动化建模为将人类从某些任务中替代，如Acemoglu &amp; Restrepo, 2018，但生产率提升足够强时未必转化为工人层面的位移）。</p></div><div class="field"><h3>关键假设</h3><ul><li>识别因果效应需满足：无自动化事件时处理组与控制组遵循平行趋势。</li><li>需满足无预期（no-anticipation）假设，即未来处理不影响当期结果；作者指出该假设在企业层面比工人层面更难成立，故将企业层面结果解释为描述性。</li><li>仅利用自动化企业之间的事件时点差异（而非事件发生与否）进行识别，因为无自动化事件的企业与有自动化事件的企业处于不同的劳动需求轨迹。</li><li>仅考虑在职工人（在τ=-1时企业任期至少三年），以避免工人因预期未来自动化而选择性进入企业。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>企业自动化事件 → 在职工人与雇主分离概率上升 → 非就业天数增加 → 年工资收入下降（五年累计损失约为一年收入的9%）。</li><li>非就业导致的工资收入损失仅被失业、福利、伤残和退休等福利体系部分抵消，且工人更可能提前退休。</li><li>效应异质性：较小企业、年龄较大和中等教育程度工人的不利影响更大。</li><li>对比机制：企业计算机投资未产生类似的位移与收入损失，表明自动化（目前）是更强的劳动替代力量。</li></ul></div><div class="field"><h3>变量关系</h3><p>企业自动化事件（处理）与工人离职风险正相关、与年工资收入负相关（通过工作天数减少）、与非就业天数正相关、与提前退休概率正相关；与日工资（工资率）的关系未发现工资疤痕；企业规模、工人年龄与教育程度调节上述关系。</p></div><div class="field"><h3>机制链条</h3><ul><li>企业自动化事件 → 在职工人离职概率上升</li><li>离职概率上升 → 非就业天数增加</li><li>非就业天数增加 → 年工资收入下降（五年累计约9%年收入）</li><li>福利体系 → 部分抵消收入损失</li><li>自动化事件 → 提前退休概率上升</li><li>企业规模较小/工人年龄较大/中等教育 → 不利影响更大</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>荷兰统计局（Statistics Netherlands）数据：将年度企业调查“Production Statistics”（包含关于自动化成本的直接问题，覆盖所有雇员超过50人的非金融私人企业，并对较小非金融私人企业抽样）与行政企业及工人数据库（覆盖荷兰全部企业和工人）链接；工人数据进一步匹配失业、福利、伤残和退休福利的行政记录。</p></div><div class="field"><h3>样本期</h3><p>2000–2016年</p></div><div class="field"><h3>变量</h3><ul><li>自动化成本：企业损益表中第三方自动化服务支出的官方记账条目，以水平、人均和占总成本（不含自动化成本）百分比衡量，2015年欧元计价。</li><li>自动化事件：利用自动化成本份额的尖峰（块状投资）定义。</li><li>工人结果：年工资收入（所有工作的年度总毛收入）、日工资（因只观测工作天数而非小时数）、企业分离、非就业天数、自雇、提前退休、失业救济、福利领取。</li><li>工人特征：性别、年龄、国籍；教育程度仅对一小部分且经过选择的工人可观测（偏向年轻和高教育工人）；不观测职业。</li><li>企业特征：部门、企业规模（τ=-1时就业人数）。</li></ul></div><div class="field"><h3>计量模型</h3><p>企业层面：式(2) lnYjt = β×Aj + Dt + γ×Xj + εjt，比较有自动化事件与无自动化事件企业；以及堆叠双重差分事件研究式(3) lnYjt = α + Σβτ×Iτ + Σδτ×Iτ×treatj + ηj + θt + εjt（τ∈{-3,…,4}，τ=-1为参照，含队列×企业固定效应和日历年固定效应）。工人层面：式(4) Yijt = α + β×treati + Σγτ×Iτ + Σδτ×Iτ×treati + λXijt + εijt，基准设定以个体×队列固定效应替代β×treati，标准误在企业层面聚类（同一企业在t-1雇用的所有工人为一个聚类）。</p></div><div class="field"><h3>识别策略</h3><p>利用企业自动化支出呈离散块状投资的特征，以自动化成本份额尖峰定义自动化事件；采用堆叠双重差分事件研究设计，仅利用自动化企业之间首次自动化事件时点的差异（事件发生在c年 vs. c+5年或更晚的“干净控制组”），构建事件时间上的平衡面板以消除交错处理时点问题，不使用已处理单位作为控制单位；工人层面仅保留在职工人（任期至少三年）。</p></div><div class="field"><h3>内生性处理</h3><p>通过仅利用事件时点差异而非事件发生与否来缓解自动化企业与不自动化企业处于不同趋势的选择问题；通过限定在职工人避免工人因预期自动化而选择性进入企业；通过堆叠设计避免使用已处理单位作为控制；作者指出无预期假设在企业层面难以维持，故企业层面结果仅作描述性解释。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节；正文提及附录D.2使用平衡企业面板得到类似结果、附录D.3使用非自动化企业作为控制组发现就业预趋势发散、附录D.4比较自动化技术进口企业、附录E.1和E.2提供样本构建与工人汇总统计，但具体稳健性检验内容无法从现有文本完整确认）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：自动化成本汇总统计（水平、人均、成本份额，含零成本观测占比31%等）</li><li>表2：按部门和企业规模分类的自动化成本</li><li>表3：自动化企业与非自动化企业的就业、日工资和工资总额增长比较</li><li>图2：利用事件时点的自动化企业层面结果（按企业规模分组）</li><li>图5：自动化与计算机化对年工资收入的相对效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文主要贡献在实证与测量层面：提供覆盖所有私人非金融部门的企业层面自动化直接测度，并首次估计企业层面自动化对个体工人多项结果的因果影响，将企业层面自动化文献与工人层面调整过程文献连接起来。理论层面，正文缺失理论章节，无法从现有文本确认其理论模型构建。</p></div><div class="field"><h3>方法优点</h3><p>使用自动化成本的直接记账数据而非进口、调查或用电量等间接代理，覆盖多部门和多规模企业；利用块状投资定义事件并采用堆叠双重差分事件研究，仅利用事件时点差异，规避交错处理时点下双向固定效应的偏误，且不使用已处理单位作控制；链接行政数据可追踪个体工人多项结果；以计算机投资作为对比，增强对自动化特异性的论证。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失理论、方法和稳健性章节，导读中相关字段只能依据节选内容填写，部分细节（如稳健性检验的具体设定）无法从现有文本确认。</li><li>数据不观测工人职业，教育程度仅对一小部分且经过选择的工人可观测（偏向年轻和高教育工人），限制了对职业渠道和教育异质性的分析。</li><li>企业调查抽样设计导致较小企业代表性不足，作者通过企业规模异质性分析加以考虑。</li><li>自动化成本测度不知道企业具体使用的自动化技术，只捕捉第三方自动化服务支出。</li><li>无预期假设在企业层面难以维持，企业层面结果只能作描述性解释。</li><li>作者明确指出发现工人离职增加并不意味着自动化在自动化企业或整个经济中净毁灭就业。</li></ul></div><div class="field"><h3>识别问题</h3><p>因果识别依赖平行趋势与无预期假设；作者承认企业可能预期自身自动化决策并据此调整其他决策，从而威胁无预期假设；工人层面依赖在职工人样本以避免选择性进入，但若自动化事件与未观测的企业或工人冲击相关，仍可能存在遗漏变量问题；控制组为未来才自动化的企业，其可比性依赖事件时点差异的外生性。</p></div><div class="field"><h3>替代解释</h3><p>工人离职和收入损失可能反映企业面临的其他冲击（如产品需求变化、组织重组）而非自动化本身；作者以计算机投资作为对比，未发现类似损失，部分支持自动化的特异性，但无法完全排除其他同期企业变化。企业层面就业收缩可能源于自动化以外的规模调整。</p></div><div class="field"><h3>未决问题</h3><ul><li>自动化通过何种具体任务替代渠道影响工人离职与收入，原文未说明（缺乏职业数据）。</li><li>自动化对企业净就业和整体经济就业的效应如何，作者明确表示本文发现不能回答。</li><li>不同自动化技术（机器人、机器学习、AI等）的差异化影响，原文未说明。</li><li>长期（超过五年）的工人结果如何，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>结合职业数据识别自动化影响工人的任务渠道</li><li>区分不同自动化技术类型的异质性效应</li><li>评估政策（如再培训、社会保障）对缓解自动化调整成本的作用</li><li>将企业层面自动化测度推广到其他国家与部门进行比较研究</li><li>研究自动化对企业净就业与整体劳动力市场均衡的效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">企业层面自动化（firm-level automation）</span><span class="tag">自动化成本（automation costs）</span><span class="tag">块状投资（lumpy investment）</span><span class="tag">自动化事件（automation event）</span><span class="tag">双重差分事件研究（difference-in-differences event study）</span><span class="tag">堆叠双重差分（stacked difference-in-differences）</span><span class="tag">在职工人（incumbent workers）</span><span class="tag">企业分离（firm separation）</span><span class="tag">工资疤痕（wage scarring）</span><span class="tag">非就业天数（days in nonemployment）</span><span class="tag">计算机化（computerization）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Acemoglu &amp; Restrepo (2018)：自动化与任务替代的理论框架（原文引用）</li><li>Bonfiglioli et al. (2021)：考虑企业产品需求冲击后机器人进口与就业的关系（原文引用）</li><li>Humlum (2021)：企业自动化后生产工人工资总额下降、技术工人上升（原文引用）</li><li>Dauth et al. (2021)：地区机器人暴露与工人结果（原文引用）</li><li>Cortes (2016)：工人转出常规密集型职业后的工资增长（原文引用）</li><li>Edin et al. (2019)：职业长期衰退下工人的劳动力市场结果（原文引用）</li><li>Cengiz et al. (2019)、Baker et al. (2021)：堆叠双重差分与事件研究方法（原文引用）</li><li>Callaway &amp; Sant&#x27;Anna (2021)、Sun &amp; Abraham (2021)、de Chaisemartin &amp; D&#x27;Haultfoeuille (2020)、Goodman-Bacon (2021)：交错处理时点下事件研究设计的计量问题（原文引用）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

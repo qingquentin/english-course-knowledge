@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluating a Place-Based Innovation Policy: Evidence from the Innovative Regional Growth Cores Program in East Germany · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-019 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Evaluating a Place-Based Innovation Policy: Evidence from the Innovative Regional Growth Cores Program in East Germany</h1>
+  <p class="cn-title">评估地方导向型创新政策：东德创新区域增长极计划</p>
+  <p class="meta"><b>Oliver Falck, Johannes Koenen, Tobias Lohse</b> · 2019 · Regional Science and Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新经济学、政策评估</p>
+  <div class="kwbar"><span class="kwchip">挤出效应<small>crowding out · Vol.5 Place-Based Policies</small></span><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">区域创新系统<small>regional innovation system · Innovation Geography (Cooke / Asheim / Tödtling)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-019</span><a href="../papers_pdf/A-019.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-019.pdf#view=FitH" title="Evaluating a Place-Based Innovation Policy: Evidence from the Innovative Regional Growth Cores Program in East Germany PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>欧盟将超过三分之一的预算用于促进结构弱势地区发展的社会与经济凝聚政策，德国宪法也要求在全国提供相似的生活条件；但地方导向型政策是否有效，文献结论不一。IRGC是德国最大的地方导向型创新政策之一，且类似政策（如BMBF新设的“创新与结构转型”框架计划）正在推出，因此需要对其效果进行因果评估。</p></div><div class="field"><h3>研究问题</h3><p>IRGC是否直接促使受补贴企业增加创新投入与营业额？是否对同区域其他创新企业产生间接（溢出）效应？是否可测量地提升了区域繁荣指标？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未以正式假说形式列出；隐含检验：IRGC补贴是否带来额外的创新投入与营业额（而非挤出私人投资）；是否产生集群型间接效应；是否提升区域繁荣。原文未说明正式假说表述。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>直接受补贴企业在获得补贴后前四年总研发支出显著增加约17%至20%，该时段大致对应平均补贴持续期。</li><li>按资金来源分解，额外支出仅由公共来源资金（如IRGC）的显著增加驱动，私人融资研发支出无显著变化；由于项目要求私人共同出资，作者认为这进一步表明存在对私人投资的挤出。</li><li>对研发人员、总雇员和营业额，直接受补贴企业在考察窗口内无显著效应；研发人员效应在2-3年约为16%但处于显著性边缘，4-5年大幅下降。</li><li>没有稳健证据表明IRGC对同区域其他创新企业产生正向或负向间接效应。</li><li>对区域繁荣指标（GVA、就业）无可测量效应，点估计在经济重要性上也很小。</li><li>粗略测算：受补贴企业四年额外支出合计约240-280 TEUR，而IRGC对参与企业的补贴约377 TEUR，未显示存在显著乘数效应。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次使用Stifterverband（WiStat）保密调查数据评估创新政策。</li><li>对德国最大的地方导向型创新政策之一IRGC进行因果评估，同时考察直接、间接与区域三个层面的效应。</li><li>通过区分资金来源，直接检验公共补贴与私人创新投入之间的互补或替代关系。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以地方导向型政策与集群/创新政策评估文献为基础（如Neumark and Simpson [2015]、Kline and Moretti、Criscuolo et al. [2018]、What Works Centre for Local Economic Growth [2015]），并引用国家创新系统文献（Lundvall [1992]、Nelson and Rosenberg [1993]）。原文未构建正式理论模型。</p></div><div class="field"><h3>关键假设</h3><ul><li>双重差分的平行趋势假设（作者通过事件研究检验，并发现直接受补贴企业存在显著的预趋势差异，故加入线性趋势项）。</li><li>未受补贴的东德合格区域企业可作为有效控制组（以行业分布相似性作为支持证据）。</li><li>补贴期间（约前四年）为效应考察窗口，第6年后因样本流失效应噪声大而被省略。</li><li>选择过程不透明，无法使用IV方法；作者预期选择更可能导致高估效应。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>补贴直接降低企业研发的边际成本，从而在补贴期内增加研发支出。</li><li>若补贴替代了企业原本会进行的私人研发，则产生挤出（deadweight loss）。</li><li>通过促进同区域企业与机构合作形成集群，产生对区域内其他企业的溢出效应。</li><li>通过集群与创新效应最终传导至区域繁荣（GVA、就业）。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量（直接受补贴、间接受补贴、区域受补贴）→ 企业研发支出（按公共/私人来源分解）、研发人员、营业额、雇员 → 区域GVA与就业。</p></div><div class="field"><h3>机制链条</h3><ul><li>IRGC补贴 → 企业研发支出（公共资金部分）↑ → 私人研发支出无显著变化（可能被挤出）→ 研发人员/营业额/雇员无显著变化 → 区域内其他企业无显著溢出 → 区域GVA与就业无显著变化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Wissenschaftsstatistik of the Stifterverband（WiStat）为BMBF收集的德国私营部门研发保密调查数据（按Frascati手册设计），并与Bureau van Dijk（BvD）企业标识匹配；区域层面使用汇总区域数据（含GVA、就业）。</p></div><div class="field"><h3>样本期</h3><p>WiStat数据覆盖1995-2013年；IRGC于2001年设立，分析覆盖前13轮IRGC项目。</p></div><div class="field"><h3>变量</h3><ul><li>结果变量：总研发支出（TEUR，对数）、按资金来源分解的研发支出（私人/公共）、研发人员（每周工时WHpW，按科学家/技术人员分解）、营业额（TEUR）、总雇员数。</li><li>区域结果变量：GVA、就业。</li><li>处理变量：直接受补贴企业（231家）、间接受补贴企业（位于至少有一个IRGC项目区域内的3,069家）、控制组（2,099家）。</li><li>控制变量：企业固定效应、年份固定效应、线性趋势项、RLM（区域劳动力市场）固定效应与趋势项（间接与区域分析）。</li></ul></div><div class="field"><h3>计量模型</h3><p>企业与区域层面的双重差分（DiD），采用事件研究设计（不施加参数约束）检验预趋势，并以方程(4.2)估计动态处理效应，将“Years 0–1”“Years 2–3”“Years 4–5”的γ系数加权平均；第6年后效应因流失而省略。</p></div><div class="field"><h3>识别策略</h3><p>以位于东德合格但未获IRGC补贴区域的企业为控制组；先以事件研究检验平行趋势，发现直接受补贴企业在总研发支出、研发人员与营业额上存在显著预趋势差异，故加入基于处理前结果的线性趋势项（参照Ahlfeldt et al. [2018]）。因选择标准未公开，排除IV方法。</p></div><div class="field"><h3>内生性处理</h3><p>通过事件研究考察预趋势并加入线性趋势项以缓解选择问题；作者明确承认选择标准不透明、无法使用IV，并预期选择更可能导致高估效应。</p></div><div class="field"><h3>稳健性检验</h3><p>附录报告加入控制变量的设定，结果定性不变；作者称不使用插值的结果稳健（结果可向作者索取）；附录提供所有结果的事件研究图与非插值数据。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 3.1：按处理类型与状态的企业行业分布</li><li>Table 5.1：IRGC对核心结果（直接、间接、区域）的动态处理效应</li><li>Table 5.2：直接效应的更详细分解（按资金来源、人员类型、经济结果）</li><li>Figure 2.1：IRGC项目时间与企业/区域层面处理</li><li>Appendix Table A.1、A.2：结果变量与控制变量说明</li><li>Appendix Table A.3：样本限制对样本构成的影响</li><li>Appendix Figures A.2：事件研究图</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文主要是实证政策评估，理论贡献有限；其价值在于以资金来源分解直接检验补贴与私人研发的互补/替代关系，为地方导向型创新政策的挤出假说提供直接证据。</p></div><div class="field"><h3>方法优点</h3><p>使用独特、全面且时间跨度长的WiStat保密企业面板数据；同时评估直接、间接与区域三个层面；以事件研究显式检验平行趋势并处理预趋势差异；按资金来源分解结果变量，直接回应挤出问题。</p></div><div class="field"><h3>局限</h3><ul><li>选择标准不透明，无法使用IV等更强识别策略。</li><li>直接受补贴企业存在显著预趋势差异，线性趋势项假设可能不足以完全纠正。</li><li>研发人员等结果的标准误较大，统计不显著可能部分源于测量问题与精度不足。</li><li>第6年后效应因流失而噪声大被省略，无法评估长期效应。</li><li>区域层面分析统计功效不足（作者自述缺乏统计功效做区域层面类似检验）。</li><li>导读所依据文本缺失intro与robustness章节，部分细节（如完整模型设定、稳健性细节）无法从现有文本确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>核心识别依赖平行趋势假设，但事件研究显示直接受补贴企业在总研发支出、研发人员与营业额上存在显著预趋势差异；加入线性趋势项属于函数形式假设，若真实预趋势非线性则估计仍有偏。此外，处理选择可能基于不可观测因素（如官员“挑选赢家”），作者预期这会导致高估。</p></div><div class="field"><h3>替代解释</h3><p>研发支出增加可能部分反映补贴项目要求的私人共同出资的会计归类，而非真实额外创新；研发支出效应在补贴结束后消退，可能说明只是资金期间的暂时性支出转移；研发人员效应不显著可能源于测量误差而非真实无效应；区域无效应可能源于统计功效不足而非政策无效。</p></div><div class="field"><h3>未决问题</h3><ul><li>补贴结束后研发支出效应消退，是否存在长期创新产出（专利、新产品）效应？</li><li>挤出效应究竟有多大？在要求私人共同出资的背景下如何干净识别？</li><li>为何区域与间接效应均不显著：是政策设计问题还是统计功效问题？</li><li>选择机制（谁被选中）如何影响估计，能否获得选择标准数据？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用专利或新产品数据评估IRGC的长期创新产出效应。</li><li>比较不同地方导向型创新政策（如Bavaria集群政策、EU结构基金）的效应差异。</li><li>研究补贴设计（共同出资比例、持续时间）对挤出与乘数效应的影响。</li><li>在更强识别设计（如断点、评分规则）下重新评估IRGC。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方导向型政策（place-based policy）</span><span class="tag">创新补贴与挤出效应（crowding out）</span><span class="tag">区域增长极与集群政策</span><span class="tag">双重差分与事件研究</span><span class="tag">平行趋势假设</span><span class="tag">IRGC（创新区域增长极计划）</span><span class="tag">WiStat企业研发调查数据</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Criscuolo et al. [2018]：英国弱势地区投资补贴的因果分析</li><li>What Works Centre for Local Economic Growth [2015]：创新补贴评估的系统综述</li><li>Busso et al. [2013]；Kline and Moretti [2014a]：地方导向型政策的事后评估</li><li>Neumark and Simpson [2015]：地方导向型政策手册章节</li><li>Falck et al. [2010]：巴伐利亚大规模集群政策评估</li><li>Becker et al. [2010, 2012, 2013, 2018]：欧盟结构基金评估</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

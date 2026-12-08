@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catching-up and Regional Disparities: A Resource-Allocation Approach · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-002 · B 模块 · 区域增长与区域差距</p>
+  <h1>Catching-up and Regional Disparities: A Resource-Allocation Approach</h1>
+  <p class="cn-title">追赶与区域差异：资源分配方法</p>
+  <p class="meta"><b>Roberta Capello, Silvia Cerisola</b> · 2020 · European Planning Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、区域经济增长与收敛、欧盟凝聚政策研究</p>
+  <div class="kwbar"><span class="kwchip">区域收敛<small>regional convergence · Vol.4 Regional (Di)Convergence</small></span><span class="kwchip">累积因果<small>cumulative causation · Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型）</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-002</span><a href="../papers_pdf/B-002.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-002.pdf#view=FitH" title="Catching-up and Regional Disparities: A Resource-Allocation Approach PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>2008年经济与金融危机后，欧盟区域内财富收敛进程显著放缓，区域失衡重新成为政治与政策关注的焦点（原文提到民粹主义与民族主义政党兴起）。已有收敛文献（以Barro和Sala-i-Martin为代表）主要检验收敛/发散趋势是否存在，或聚焦单一要素（迁移、知识溢出、欧盟区域政策），但未定量确定不同资源在驱动收敛趋势及实际差异水平中的相对权重。作者据此提出填补这一空白。</p></div><div class="field"><h3>研究问题</h3><p>不同增长资产（人力资本、可达性、制度质量、突破性创新、市场创新）在欠发达地区（LDRs）追赶过程及区域差异下降中各自的相对权重如何？增长资产与区域生产专业化结构的匹配是否影响其减差效果？</p></div><div class="field"><h3>研究假说</h3><ul><li>增长资产（人力资本、可达性、制度质量、突破性创新、市场创新）的禀赋对区域经济增长具有正向影响（原文称依据文献预期为正）。</li><li>增长资产在欠发达地区（LDRs）的禀赋显著低于其他区域。</li><li>增长资产分布更均等化会降低区域差异（泰尔指数下降），但不同资源的作用不同。</li><li>当增长资产与区域生产专业化相匹配时，区域差异更易被克服（原文未以正式假说形式列出，但作为核心论点提出）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>LDRs在人力资本、可达性、制度质量、突破性创新与市场创新上的禀赋均系统性且显著低于其他欧盟区域（ANOVA在1%或5%水平显著）。</li><li>回归结果显示人力资本、可达性、突破性创新与市场创新对区域增长有正向且高度显著的影响；制度质量系数为正但在该设定下不显著；人均GDP系数为负，表明整体仍存在（较危机前更慢的）追赶/收敛。</li><li>第一组模拟中，将LDRs各项增长资产禀赋（逐一）提升至均值，人力资本与市场创新带来的2016年GDP增幅最大，可达性与突破性创新的作用相对较小；泰尔指数下降也以人力资本与市场创新最为明显。</li><li>泰尔指数分解显示，总体差异下降主要来自国家间（between-country）差异，因为LDRs中包含几乎整个中东欧国家；对国家内部（within-country）差异的影响较弱。</li><li>第二组考虑区域特异性的模拟（农业型LDRs）显示效应量级明显大于第一组，说明考虑区域特异性极为重要；农业型LDRs中，市场创新禀赋提升与人力资本使用效率提升带来的减差效果最大，突破性创新效率提升作用相对有限。</li><li>结论强调：区域失衡并非仅源于资源禀赋不足，农业型与工业型LDRs均存在被低效利用的资源，此时政策应改善治理与管理而非增加禀赋；资源与区域生产结构需求相匹配时减差效果更强，呼应智能专业化战略（Smart Specialization Strategy）的定制化政策主张。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次（据作者所知）定量计算增长资产空间分布更均等化对区域差异指数（泰尔指数）的具体影响，而此前这一影响只是从区域增长模型中弱/强区域资源差异化效应逻辑推导出的推论。</li><li>在收敛文献中引入“不同增长资产相对权重”的视角，并同时考虑区域部门专业化特异性。</li><li>将禀赋与使用效率两个维度区分开来，并在模拟中分别处理（提升禀赋 vs. 提升效率）。</li><li>为凝聚政策资金优先序提供政策导向的量化依据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>新古典增长与收敛理论（Barro和Sala-i-Martin的无条件/条件收敛）；内生增长与知识溢出（Lucas、Romer、Grossman和Helpman等）；集聚与累积因果（Myrdal、Krugman）；制度质量与区域绩效文献（Rodríguez-Pose等）；智能专业化战略的政策理论。</p></div><div class="field"><h3>关键假设</h3><ul><li>增长资产（人力资本、可达性、制度质量、突破性创新、市场创新）是区域经济表现与追赶的触发因素与促进因素。</li><li>增长资产的禀赋与高效利用倾向于集中在富裕地区，通过累积自我强化过程解释发散趋势。</li><li>禀赋与使用效率是两个相关但可分离的问题，本文在分析中同时考虑二者的交互。</li><li>模拟假设：将LDRs某项资产禀赋提升至均值（已高于均值者不变），或将其使用效率提升至更高效区域的水平，其他条件不变，用回归系数外推GDP。</li><li>第一组模拟假设所有区域具有相同发展模式（需要相同资源、以相同效率使用）；第二组模拟放松该假设，按部门专业化区分LDRs。</li><li>所选资源依据凝聚政策优先项、最新凝聚报告与学术文献选取，且是凝聚政策资金中占比最大的部分。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>增长资产禀赋不足 → 欠发达地区增长受限 → 追赶受阻 → 区域差异持续。</li><li>增长资产禀赋与高效利用集中于富裕地区 → 累积自我强化 → 发散趋势（Myrdal、Krugman）。</li><li>增长资产分布更均等化 → LDRs增长加快 → 总体GDP分布更均衡 → 泰尔指数下降。</li><li>资源与区域生产专业化结构匹配 → 资源使用更有效 → 减差效果更强（如农业型LDRs通过市场创新/品牌化而非R&amp;D）。</li><li>资源存在但使用低效 → 仅增加禀赋无效，需改善治理与管理效率。</li></ul></div><div class="field"><h3>变量关系</h3><p>因变量为区域GDP PPS年均增长率（2008–2012与2012–2016两期）；核心解释变量为人力资本、可达性、制度质量、突破性创新、市场创新；控制变量为人均GDP PPS（初始发展水平）、都市区虚拟变量（集聚经济）、农业就业份额与工业就业份额（部门结构），并加入国家固定效应（D）与时间固定效应（T）。原文预期核心变量系数为正；人均GDP系数为负被解释为追赶/收敛。模拟中通过改变LDRs的资产禀赋或效率，经回归系数外推2016年GDP，再计算泰尔指数并与真实基准比较。</p></div><div class="field"><h3>机制链条</h3><ul><li>增长资产禀赋/效率差异 → 区域增长率差异 → GDP PPS空间分布变化 → 泰尔指数（总/国家间/国家内）变化</li><li>资源与区域专业化匹配 → 资源有效利用 → 追赶加快 → 区域差异下降</li><li>资源低效利用 → 仅增禀赋效果有限 → 需改善治理与管理 → 差异下降</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Eurostat（人力资本、突破性创新专利、市场创新商标、GDP PPS）；ESPON TRACC项目（多模式可达性）；哥德堡大学质量政府研究所（制度质量指数）；European Commission（都市区虚拟变量）；Cambridge Econometrics（农业与工业就业份额）。</p></div><div class="field"><h3>样本期</h3><p>增长回归的两期为2008–2012（危机期）与2012–2016（后危机期）；描述性统计与ANOVA考察2008与2012年；模拟基准年为2016年。</p></div><div class="field"><h3>变量</h3><ul><li>gdp growth：GDP PPS年均增长率，两期2008–2012与2012–2016。</li><li>human capital：大学毕业生占劳动年龄人口/劳动力的比例（2008；2012，Eurostat）。</li><li>accessibility：ESPON多模式可达性每百万居民（2006；2012，2012年值经线性插值估计）。</li><li>institutions：哥德堡大学质量政府指数（2008–2012；2012–2016）。</li><li>radical inn：每千居民专利申请数（2008；2012，Eurostat）。</li><li>mkt inn：每千居民商标申请数（2008；2012，Eurostat）。</li><li>gdp pc：人均GDP PPS（2008；2012，Eurostat）。</li><li>metro：虚拟变量，区域包含一个或多个“都市区”取1，否则取0（2011，European Commission）。</li><li>sh agr：农业就业占总就业份额（2008；2012，Cambridge Econometrics）。</li><li>sh ind：工业就业占总就业份额（2008；2012，Cambridge Econometrics）。</li><li>D、T：国家固定效应与时间固定效应。</li><li>Theil index：基于GDP PPS人均值计算，可分解为国家间与国家内两部分。</li></ul></div><div class="field"><h3>计量模型</h3><p>式(1)：gdp growth_{i,t,t+4} = a + b1 human capital + b2 accessibility + b3 institutions + b4 radical inn + b5 mkt inn + b6 gdp pc + b7 metro + b8 sh agr + b9 sh ind + b10 D + b11 T + ε，分析单位为EU NUTS2区域。式(2a)(2b)(2c)：分别针对全部LDRs、农业型LDRs、工业型LDRs，加入LDRs虚拟变量与各增长资产的交互项（如LDRs of interest × market innovation），以检验资源在不同类型LDRs中的使用效率差异。模拟部分：基于回归系数外推2016年GDP PPS，计算模拟泰尔指数并与真实基准比较；泰尔指数按式(3)分解为国家间与国家内两部分。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（本文为增长回归加模拟外推，未提出因果识别策略；系数解释依赖文献预期与固定效应控制）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（仅提及国家虚拟变量可大幅降低空间相关的重要性，并报告了两期的空间自相关检验；未讨论工具变量或其他内生性处理）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文提及：以实际GDP增长率替代GDP PPS增长率作为因变量重跑回归，结果与正文不矛盾；报告了两期的空间自相关检验；第二组模拟通过考虑LDRs部门特异性来检验第一组“同质发展模式”假设是否影响结果。其余稳健性检验原文未说明。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：2008与2012年LDRs与其他EU区域的增长资产分布及ANOVA检验。</li><li>Table 2：增长资产指标描述（定义、计算、年份、来源）。</li><li>Table 3：控制变量描述。</li><li>Table 4：按生产专业化与地理位置分类的LDRs数量（2008与2012）。</li><li>Table 5：增长回归结果（式(1)、式(2a)、式(2b)、式(2c)），表底报告空间自相关检验。</li><li>Figure 1(a–d)：第一组模拟下LDRs 2016年GDP百分比增幅（人力资本、可达性、突破性创新、市场创新）。</li><li>Figure 2(a–c)：各资源对LDRs区域差异（总泰尔指数、国家间泰尔指数、国家内泰尔指数）的百分比削减（2016，标准化真实值=1）。</li><li>Figure 3：农业型LDRs模拟下泰尔指数（总/国家间/国家内）变化。</li><li>Figure 4：工业型LDRs模拟结果（原文该部分文本被截断，具体内容无法从现有文本确认）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将收敛文献从“是否存在收敛”推进到“哪些资源以多大权重驱动差异下降”，并把禀赋与使用效率、区域部门专业化纳入同一分析框架，在概念上衔接了智能专业化战略的政策逻辑。</p></div><div class="field"><h3>方法优点</h3><p>泰尔指数的可分解性使作者能区分国家间与国家内差异，揭示总体效应主要由国家间差异驱动；模拟设计能逐一分离各资源的相对贡献；第二组模拟通过交互项区分“有效使用”与“低效使用”，比单纯禀赋回归更有政策含义。</p></div><div class="field"><h3>局限</h3><ul><li>模拟为基于回归系数的外推，并非因果效应估计，结果依赖回归设定与线性外推假设。</li><li>第一组模拟假设所有区域发展模式相同，作者自己也承认需第二组模拟加以检验。</li><li>作者指出不同区域类别模拟结果的数量级受被修改区域数量影响，跨类别比较需谨慎。</li><li>制度质量在基准回归中不显著，但仍是模拟与政策讨论中的资源之一，其作用未被充分刻画。</li><li>原文正文不完整（缺失intro、theory、data、robustness章节，Figure 4相关文本被截断），部分细节（如完整回归系数、样本量、稳健性细节）无法从现有文本确认，本导读相应字段只能标注“原文未说明”。</li></ul></div><div class="field"><h3>识别问题</h3><p>增长回归中增长资产与GDP增长可能互为因果（如创新与收入同期决定），且存在遗漏变量（如未观测的区域能力、政策冲击）；国家固定效应只能控制国家层面因素，无法排除区域层面内生性；模拟将回归系数视为结构性参数进行反事实外推，若系数存在偏误则模拟结果随之偏误。原文未说明任何因果识别策略。</p></div><div class="field"><h3>替代解释</h3><p>泰尔指数下降主要来自国家间差异，可能更多反映中东欧国家整体收入水平变化（如国家层面宏观冲击、欧盟资金整体流入），而非单项增长资产禀赋提升的独立作用；农业型LDRs中市场创新的显著作用也可能反映这些区域服务业/旅游业等未观测结构变化，而非商标能力本身。</p></div><div class="field"><h3>未决问题</h3><ul><li>制度质量为何在回归中不显著，其在差异下降中是否真的无作用？</li><li>禀赋提升与效率提升两类政策干预的相对成本与可行性如何比较？</li><li>模拟结果对回归函数形式、均值目标设定（EU均值）与残差处理方式的敏感性如何？</li><li>国家内差异效应较弱是否意味着凝聚政策对国内区域失衡作用有限？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>作者提出将进一步研究部门结构（sectoral composition与效率）作为区域差异的另一重要决定因素。</li><li>将空间溢出与空间计量方法纳入增长与差异分析。</li><li>对资源使用效率的治理与管理机制做更细致的刻画。</li><li>将模拟框架扩展到其他差异指标（如基尼系数、变异系数）以检验结论稳健性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域差异（regional disparities）</span><span class="tag">增长资产（growth assets）</span><span class="tag">追赶（catching-up）</span><span class="tag">收敛（convergence，无条件/条件）</span><span class="tag">泰尔指数及其国家间/国家内分解</span><span class="tag">欠发达地区（LDRs，人均GDP PPS低于EU均值75%的NUTS2区域）</span><span class="tag">突破性创新与市场创新（专利与商标）</span><span class="tag">智能专业化战略（Smart Specialization Strategy）</span><span class="tag">凝聚政策（Cohesion Policy）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Barro, R. J., &amp; Sala-i-Martin, X. (1991, 1992, 1995)：收敛分析的基础文献（原文引用）。</li><li>Myrdal (1957)；Krugman (1991)：累积因果与集聚机制（原文引用）。</li><li>Farole, Goga, and Ionescu-Heroiu (2018)；Farole, Rodríguez-Pose, and Storper (2011, 2018)：增长资产与区域失衡（原文引用）。</li><li>Rodríguez-Pose and Ketterer (2020)；Ezcurra and Rios (2019)：制度质量与区域绩效（原文引用）。</li><li>Akita (2003)；Butkus et al. (2018)：泰尔指数分解方法（原文引用）。</li><li>Capello and Lenzi (2013, 2014)：创新模式与区域增长（原文引用）。</li><li>原文参考文献列表中的其他收敛实证研究（Lopez-Bazo et al. 1999；Dall’Erba and Le Gallo 2008等），具体条目因正文截断无法完整确认。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

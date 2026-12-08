@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Toolkit of Policies to Promote Innovation · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-040 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>A Toolkit of Policies to Promote Innovation</h1>
+  <p class="cn-title">促进创新的政策工具箱</p>
+  <p class="meta"><b>N. Bloom, J. Van Reenen, H. Williams</b> · 2019 · Journal of Economic Perspectives · 期刊论文</p>
+  <p class="meta">研究领域：创新经济学、科技政策、区域经济学</p>
+  <div class="kwbar"><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">挤出效应<small>crowding out · Vol.5 Place-Based Policies</small></span><span class="kwchip">人力资本<small>human capital · Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-040</span><a href="../papers_pdf/C-040.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-040.pdf#view=FitH" title="A Toolkit of Policies to Promote Innovation PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>美国自1970年代以来生产力增长放缓（除1996-2004年短暂回升外），其他发达国家也经历类似趋势，同时实际工资增长令人失望且工资不平等加剧。创新是发达国家实现长期生产力可持续增长的唯一途径，因此需要评估各种创新政策工具的有效性。</p></div><div class="field"><h3>研究问题</h3><p>对于拥有固定财政和政治资本预算的政策制定者，哪些政策最能有效刺激技术创新？具体而言，研发税收政策、政府研究资助、人力资本供给政策、知识产权政策和竞争政策各自的有效性如何？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为政策综述，未提出正式研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>研发税收抵免能够有效提高研发支出：研发资本对其税收调整后使用成本的绝对弹性为1或更大，即研发税收成本下降10%至少带来长期研发支出增加10%。</li><li>尽管存在一定的区位转移，但国家层面研发税收抵免对研发总量和生产力具有实质性总体效应。</li><li>专利盒政策主要诱导企业将知识产权 royalties 转移至不同税收管辖区，对研发或创新的实际区位或数量几乎没有影响，是一种有害的税收竞争形式。</li><li>政府研究资助的效果因项目而异：NIH资助对学术研究产出有正向但较小的效应（五年内约增加一篇发表，增幅7%）；SBIR早期资助大约使企业获得后续风险投资的可能性翻倍，并对企业收入和专利有正向影响；公共研发对私人研发存在挤入效应（公共资助增加10%带来私人研发增加3%）。</li><li>知识溢出是政府干预创新的核心市场失灵依据：社会研发回报率远高于私人回报率（例如美国社会回报率约60%，私人回报率约15%）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>系统梳理并评估了主要创新政策工具（研发税收抵免、政府研究资助、人力资本政策、知识产权政策、竞争政策）的有效性证据。</li><li>将证据综合为一份“政策工具箱”，从社会成本收益角度对政策进行排序，并按速度和分配效应评分。</li><li>为政策制定者提供了基于证据的创新政策优先级建议。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>知识溢出理论：创新具有正外部性，企业无法完全占有其研发收益，导致市场研发投入低于社会最优水平，为政府干预提供依据。同时承认产品市场溢出可能导致“商业窃取”式的过度投资（如“me too”药物），以及政府失败的可能性。</p></div><div class="field"><h3>关键假设</h3><ul><li>知识溢出是核心市场失灵，导致私人研发回报低于社会回报。</li><li>研发税收抵免通过降低研发的税收调整后使用成本来刺激研发支出。</li><li>政府研究资助可以更有针对性地支持基础研究，而税收政策难以区分知识溢出大的研发与商业窃取型研发。</li><li>专利盒政策下企业（尤其是跨国公司）在决定知识产权应税收入记账地点方面拥有较大自由。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>知识溢出机制：一个企业的创新知识溢出到其他企业，后者无需承担全部研发成本即可模仿或学习，导致私人回报低于社会回报。</li><li>税收激励机制：研发税收抵免降低研发的税收调整后使用成本，通过价格弹性刺激研发支出增加。</li><li>政府资助的挤入/挤出机制：公共研发资助可能挤出私人研发，也可能挤入（吸引额外）私人研发。</li><li>专利盒的税收竞争机制：专利盒通过降低专利相关收入的税率，诱导企业将知识产权 royalties 转移至低税辖区，而非影响实际研发区位。</li></ul></div><div class="field"><h3>变量关系</h3><p>研发税收成本与研发支出呈负相关（弹性绝对值≥1）；公共研发资助与私人研发支出可能呈挤入关系（正相关）；知识溢出程度与私人研发回报率呈负相关，与社会研发回报率呈正相关。</p></div><div class="field"><h3>机制链条</h3><ul><li>知识溢出 → 私人研发回报低于社会回报 → 市场研发投入不足 → 政府干预（税收抵免/资助） → 降低研发成本或直接增加研发资源 → 研发支出增加 → 创新产出增加 → 生产力增长</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>主要数据来自National Science Board (2018)；国际比较数据来自OECD Main Science and Technology Indicators (2017/1)和UNESCO Institute for Statistics；文中引用的实证研究使用多种数据来源，包括美国NIH行政数据、SBIR申请数据、企业层面数据、跨国面板数据、美国州际数据等。</p></div><div class="field"><h3>样本期</h3><p>背景事实部分主要覆盖1953-2015年；引用的实证研究样本区间各异，原文未统一说明。</p></div><div class="field"><h3>变量</h3><ul><li>研发支出（总量及占GDP比重）</li><li>研发资金来源（企业、联邦政府、其他非联邦）</li><li>研发税收抵免 generosity（税收调整后使用成本）</li><li>专利数量</li><li>生产力增长</li><li>研究产出（如发表数量）</li><li>风险投资获得概率</li><li>企业收入</li></ul></div><div class="field"><h3>计量模型</h3><p>本文为政策综述，未提出单一计量模型；引用的实证研究使用多种方法，包括跨国面板数据模型、美国州际数据模型、企业层面数据模型、回归断点设计（RDD）、准实验变异等。</p></div><div class="field"><h3>识别策略</h3><p>引用的研究使用多种识别策略：税收规则变化的外生变异、企业规模阈值附近的回归断点设计、NIH资助的准实验变异、军事研发支出的外生政治变化、SBIR申请边际获胜者与失败者的比较等。</p></div><div class="field"><h3>内生性处理</h3><p>引用的研究通过政策实验、准实验变异、回归断点设计等方法处理内生性；本文未统一说明。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未系统说明；引用的部分研究进行了 relocation 检验（如Akcigit et al. 2018明确检验区位转移并估计对非转移现有企业的影响）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：1953-2015年美国研发支出占GDP比重（按资金来源分）</li><li>Table 1：2015年国际研发支出比较（美国、其他九大经济体、OECD平均）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文并非理论创新论文，而是对创新政策证据的系统梳理和政策工具箱构建，其贡献在于将分散的实证证据整合为政策优先级框架。</p></div><div class="field"><h3>方法优点</h3><p>本文综合了宏观与微观证据，引用了多种识别策略的研究（包括RDD、准实验等），并对证据质量进行了评估和排序，增强了政策建议的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>本文为政策综述，未提出原创理论模型或新的实证估计。</li><li>正文仅为部分节选，缺失摘要、引言、理论、数据、方法、结果、稳健性和结论等章节，无法全面评估全文的完整论证和所有政策建议。</li><li>政策工具箱的排序和评分基于作者对现有证据的主观综合，原文未说明具体的评分方法和权重。</li><li>部分政策领域（如人力资本政策、知识产权政策、竞争政策）的详细讨论在节选中未完整呈现。</li></ul></div><div class="field"><h3>识别问题</h3><p>作为综述，本文不直接涉及识别问题；但引用的部分研究可能面临内生性问题（如研发税收抵免的区位选择、政府资助的项目选择偏差），本文对此有所讨论但未系统解决。</p></div><div class="field"><h3>替代解释</h3><p>研发支出增加可能部分源于企业将现有支出重新标签为研发（relabeling），而非真实的新增研发活动；研发税收抵免可能仅导致研发活动在不同地区间的转移而非总量增加。本文引用的证据表明这些替代解释不能完全解释观察到的效应，但无法完全排除。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何准确衡量不同政策工具的社会成本收益，尤其是在存在多种市场失灵和政府失败的情况下？</li><li>研发税收抵免的长期生产力效应有多大，与短期研发支出增加的关系如何？</li><li>政府研究资助的最佳规模和目标定位如何确定？</li><li>专利盒政策是否应被完全禁止，还是可以通过设计改革减少其有害税收竞争效应？</li><li>人力资本政策和竞争政策在创新促进中的相对重要性如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>对不同创新政策工具进行更严格的成本收益评估。</li><li>研究研发税收抵免对企业生产力、就业和工资的长期动态效应。</li><li>探索如何设计政府资助机制以更好地识别和选择高质量项目。</li><li>分析知识产权政策改革（如专利盒）对实际创新活动的影响。</li><li>研究竞争政策与创新之间的关系。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">知识溢出</span><span class="tag">研发税收抵免</span><span class="tag">专利盒</span><span class="tag">政府研究资助</span><span class="tag">社会回报率与私人回报率</span><span class="tag">商业窃取</span><span class="tag">挤入效应与挤出效应</span><span class="tag">回归断点设计</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Griliches (1958) 关于杂交玉米研究社会回报率的案例研究</li><li>Lucking, Bloom, and Van Reenen (2018) 关于企业层面知识溢出的估计</li><li>Jacob and Lefgren (2011) 关于NIH资助对学术研究产出影响的回归断点研究</li><li>Howell (2017) 关于SBIR资助对风险投资和专利影响的研究</li><li>Dechezleprêtre et al. (2016) 关于研发税收抵免的回归断点设计研究</li><li>Akcigit et al. (2018) 关于研发税收抵免对非转移企业影响的检验</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

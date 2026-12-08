@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Diffusion of New Technologies · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-036 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>The Diffusion of New Technologies</h1>
+  <p class="cn-title">新技术的扩散</p>
+  <p class="meta"><b>A. Kalyani, N. Bloom, M. Carvalho, T. Hassan, J. Lerner, A. Tahoun</b> · 2025 · The Quarterly Journal of Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、创新经济学、劳动经济学</p>
+  <div class="kwbar"><span class="kwchip">技术扩散<small>technology diffusion · 创新地理; 衔接 Vol.1 Ch.6 区域增长模型中的技术创新与扩散</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-036</span><a href="../papers_pdf/A-036.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-036.pdf#view=FitH" title="The Diffusion of New Technologies PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>经济学家长期关注新技术发展与经济增长的联系，但难以在单一框架内测量多项技术进步的发展与扩散，并系统识别影响就业和企业的创新。这阻碍了回答新技术是否加剧收入不平等和区域不平等的问题。</p></div><div class="field"><h3>研究问题</h3><p>如何系统识别过去二十年最具经济影响的新技术，追踪其在地理、职业和产业维度的扩散，并揭示其对区域和技能不平等的影响？</p></div><div class="field"><h3>研究假说</h3><ul><li>新技术的发展在地理上高度集中，尤其是最具经济影响的技术。</li><li>随着技术成熟，相关就业会逐渐在地理上扩散，但扩散速度缓慢。</li><li>新技术初始就业高度偏向高技能，但随时间技能要求下降（技能拓宽）。</li><li>低技能岗位比高技能岗位在地理上扩散更快，高技能岗位长期集中在先驱区位。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>最具经济影响的技术（在财报电话会议中被提及超过100次）有56.3%来自硅谷和东北走廊两个美国地区。</li><li>新技术相关就业的地理集中度（变异系数）在技术出现后第一个十年下降18.5%，但完全分散需要超过50年。</li><li>技术出现当年，57.1%的相关岗位要求大学学位，远高于2015年ACS中30.3%的劳动力比例；该比例每年下降0.23个百分点，30年后仍约50.2%。</li><li>低技能岗位比高技能岗位在地理上扩散更快，高技能岗位在技术出现后约四十年内仍集中在先驱区位。</li><li>先驱区位在技术相关岗位上的优势持续存在，尤其是研发、设计和生产（RDP）岗位。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>开发了一种灵活的文本分析方法，交叉专利、职位发布和财报电话会议文本，系统识别新技术并追踪其扩散。</li><li>构建了新技术短语列表（1,899个短语，对应1,286个维基百科页面），并识别了5,100万个提及新技术的职位发布。</li><li>记录了新技术扩散的四个典型事实，揭示了创新地理集中对区域经济机会不平等的长期影响。</li><li>为以文本为数据的经济学文献做出贡献，特别是利用职位发布文本。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于熊彼特创新理论（Schmookler, 1966; Jewkes et al., 1969）对技术创新的定义，区分技术与管理知识；并借鉴集聚经济与知识溢出文献（如Jaffe et al., 1993; Glaeser et al., 2015; Moretti, 2021）。</p></div><div class="field"><h3>关键假设</h3><ul><li>专利文本中的新短语能代表有影响力的技术创新。</li><li>职位发布中提及新技术短语的岗位与该技术相关。</li><li>财报电话会议中频繁提及的技术具有更大的经济影响。</li><li>技术出现年份可通过专利引用加速来识别。</li><li>先驱区位通过技术出现后十年内专利数量占多数的CBSA来定义。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>新技术发展在地理上高度集中，源于知识溢出和集聚经济。</li><li>技术成熟后，低技能使用类岗位首先向外扩散，而研发、设计和生产（RDP）岗位持续集中在先驱区位。</li><li>技术标准化使低教育水平工人更容易使用，导致技能要求随时间下降（技能拓宽）。</li><li>先驱区位长期享有高技能岗位优势，加剧区域经济机会不平等。</li></ul></div><div class="field"><h3>变量关系</h3><p>新技术出现 → 先驱区位集中发展 → 初始高技能岗位集中 → 技术标准化 → 低技能使用岗位扩散 → 高技能RDP岗位持续集中 → 先驱区位长期优势 → 区域不平等持续。</p></div><div class="field"><h3>机制链条</h3><ul><li>新技术出现 → 先驱区位专利集中</li><li>先驱区位初始高技能岗位集中</li><li>技术标准化 → 技能要求下降</li><li>低技能使用岗位地理扩散</li><li>高技能RDP岗位持续集中 → 先驱区位长期优势</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>美国专利商标局（USPTO）专利全文（1976-2014年申请，约300万件）；Burning Glass职位发布数据（2007年及2010-2019年，约2亿条，基线分析使用2010-2019年）；财报电话会议全文（2002-2019年）；维基百科页面；2015年美国社区调查（ACS）。</p></div><div class="field"><h3>样本期</h3><p>专利：1976-2014年申请；职位发布：2010-2019年（基线）；财报电话会议：2002-2019年。</p></div><div class="field"><h3>变量</h3><ul><li>新技术短语：通过专利文本中1970年前不存在的、在多项专利中出现的短语，并与维基百科技术页面交叉验证，识别1,899个短语（1,286个技术）。</li><li>技术出现年份：专利引用首次大幅加速的年份。</li><li>先驱区位：技术出现后十年内专利数量合计占至少50%的CBSA。</li><li>经济影响：财报电话会议中技术被提及的次数（超过100次为高影响）。</li><li>归一化份额：某CBSA中提及某技术的职位发布占所有该技术职位发布的份额，除以该CBSA总职位发布占全国份额。</li><li>技能要求：基于SOC代码和2015年ACS平均教育水平计算。</li><li>RDP岗位：通过迭代无监督学习算法识别与研发、设计和生产相关的职位发布。</li></ul></div><div class="field"><h3>计量模型</h3><p>面板回归模型：以变异系数或归一化份额为因变量，对技术出现后年数、技术固定效应、时间固定效应等进行回归；技能回归：技能要求对技术出现后年数、技术固定效应和时间固定效应回归。</p></div><div class="field"><h3>识别策略</h3><p>利用技术出现年份的横截面差异和同一技术随时间的变化，控制技术固定效应和时间固定效应，识别扩散和技能拓宽的动态。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（主要依赖固定效应和描述性分析，未采用工具变量等外生识别策略）。</p></div><div class="field"><h3>稳健性检验</h3><p>对数据构建各步骤进行广泛稳健性检验：改变有影响力专利的引用阈值、改变技术出现年份定义、改变先驱区位定义、改变职位发布权重和样本限制、增加交互固定效应等；结果稳健。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：按出现年份列出的顶级技术（维基百科标题、技术短语、职位发布数量）。</li><li>图4：先驱CBSA的分布地图（高影响技术）。</li><li>表5：先驱区位优势回归结果（RDP与使用岗位）。</li><li>表9：跨地点、企业、行业、职业的变异系数回归结果。</li><li>表10：稳健性检验主要估计结果。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将文本分析方法系统应用于技术扩散研究，构建了从专利到职位发布再到财报电话会议的多源数据框架，揭示了创新地理集中与区域不平等的长期联系，为区域经济学和创新经济学提供了新的测量工具和典型事实。</p></div><div class="field"><h3>方法优点</h3><p>创新性地交叉多种大文本语料库识别新技术；使用细粒度职位发布数据追踪就业扩散；通过多种稳健性检验验证数据构建的可靠性；覆盖近四十年专利和十年职位发布，样本量大。</p></div><div class="field"><h3>局限</h3><ul><li>职位发布数据仅覆盖在线招聘广告，可能不能完全代表整体就业市场。</li><li>技术短语识别依赖专利和维基百科，可能遗漏未专利化或未在维基百科中记录的技术。</li><li>财报电话会议提及次数作为经济影响的代理变量可能存在测量误差。</li><li>分析主要为描述性和固定效应回归，因果识别较弱。</li><li>样本期职位发布仅2010-2019年，无法观察更早的扩散动态。</li></ul></div><div class="field"><h3>识别问题</h3><p>研究主要依赖固定效应和横截面变异，未利用外生冲击或工具变量进行因果识别；技术出现年份和先驱区位的定义可能内生于技术本身的经济重要性；财报电话会议提及次数与经济影响之间可能存在反向因果。</p></div><div class="field"><h3>替代解释</h3><p>先驱区位的长期优势可能源于当地初始劳动力技能水平、产业集聚、大学和研究机构、或政策支持，而非技术发展本身；技能拓宽可能反映职业分类变化或在线招聘平台覆盖变化，而非技术标准化。</p></div><div class="field"><h3>未决问题</h3><ul><li>先驱区位优势的具体驱动因素（如知识溢出、劳动力池、政策）是什么？</li><li>技术扩散缓慢的摩擦来源是什么？</li><li>如何解释低技能岗位扩散快而高技能岗位持续集中？</li><li>这些模式在不同国家是否成立？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用外生政策冲击识别先驱区位优势的因果效应。</li><li>研究技术标准化过程的具体机制。</li><li>比较不同国家或地区的新技术扩散模式。</li><li>探讨远程工作对技术扩散地理格局的影响。</li><li>将文本方法应用于企业层面技术采纳研究。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">新技术短语（technology bigrams）</span><span class="tag">先驱区位（pioneer locations）</span><span class="tag">归一化份额（normalized share）</span><span class="tag">变异系数（coefficient of variation）</span><span class="tag">技能拓宽（skill broadening）</span><span class="tag">研发、设计和生产（RDP）岗位</span><span class="tag">经济影响（earnings call mentions）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Autor, D., et al. (2024) 关于专利与职业任务互补性的研究。</li><li>Kogan, L., et al. (2022) 关于专利与劳动力市场的研究。</li><li>Jaffe, A. B., et al. (1993) 关于知识溢出与地理集聚的研究。</li><li>Moretti, E. (2021) 关于创新地理与城市优势的研究。</li><li>Hassan, T. A., et al. (2019) 关于使用文本数据测量企业层面风险的研究。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

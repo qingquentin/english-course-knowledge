@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Model of Growth Through Creative Destruction · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-043 · A 模块 · 城市与区域经济理论</p>
+  <h1>A Model of Growth Through Creative Destruction</h1>
+  <p class="cn-title">创造性破坏的增长模型</p>
+  <p class="meta"><b>P. Aghion, P. Howitt</b> · 1992 · Econometrica · 期刊论文</p>
+  <p class="meta">研究领域：经济增长理论、创新经济学、宏观经济学</p>
+  <div class="kwbar"><span class="kwchip">创造性破坏<small>creative destruction · 熊彼特增长与创新地理 (Schumpeter / Aghion &amp; Howitt)</small></span><span class="kwchip">内生增长<small>endogenous growth · Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities</small></span><span class="kwchip">垄断竞争<small>monopolistic competition · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-043</span><a href="../papers_pdf/A-043.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-043.pdf#view=FitH" title="A Model of Growth Through Creative Destruction PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>现有内生增长模型不产生随机趋势，除非加入外生技术冲击；作者认为技术冲击不应被视为外生，而应完全由经济决策（研究）决定，因此需要构建一个基于熊彼特创造性破坏过程的内生增长模型。</p></div><div class="field"><h3>研究问题</h3><p>如何在一个一般均衡框架中，将创新、垄断租金和创造性破坏内生化，以解释长期经济增长及其波动性？</p></div><div class="field"><h3>研究假说</h3><ul><li>研究投入由预期垄断租金驱动，而垄断租金会被下一次创新摧毁。</li><li>经济增长率及其波动性由研究决策内生决定，取决于时间偏好、创新规模、到达率、劳动力规模和市场势力等参数。</li><li>由于技术溢出和“偷生意效应”两种扭曲，自由放任下的平均增长率可能高于或低于社会最优。</li><li>自由放任下创新规模过小，因为私人企业忽略了创新使旧技术过时带来的损失。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>模型存在唯一平衡增长均衡，其中劳动在研究部门和生产部门之间保持固定配置。</li><li>平衡增长路径上，对数GNP服从带漂移的随机游走，漂移率（平均增长率）和增量方差（增长率波动性）都是内生的。</li><li>研究量随利率上升而减少，随创新到达率、创新规模、劳动力总量和市场势力的增加而增加。</li><li>平均增长率和增长率波动性同向变化，受相同参数影响。</li><li>自由放任下的平均增长率可能高于或低于社会最优，取决于技术溢出和偷生意效应的相对大小。</li><li>自由放任下创新规模过小，因为企业忽略了使旧技术过时的成本。</li><li>在某些条件下，模型存在多重均衡，包括“无增长陷阱”。</li><li>当创新到达率随机变化时，一个状态下创新可能性的增加会通过创造性破坏抑制其他状态的研究，甚至使平均增长率降为零。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>构建了首个将熊彼特创造性破坏过程形式化的内生增长模型，将技术冲击内生化。</li><li>将经济增长的均值（平均增长率）和方差（增长率波动性）同时内生化。</li><li>揭示了垄断势力对增长的正面作用，强调了不完全竞争对增长过程的重要性。</li><li>识别了技术溢出和偷生意效应两种扭曲，并分析了它们对福利的影响。</li><li>证明了自由放任下创新规模过小，这是偷生意效应的又一表现。</li><li>展示了创造性破坏可能导致增长停滞（无增长陷阱）或随机到达率下增长被摧毁的可能性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>熊彼特创造性破坏理论；垄断竞争一般均衡；内生增长理论（Romer, Lucas等）；随机过程（泊松过程）。</p></div><div class="field"><h3>关键假设</h3><ul><li>存在连续统的中间产品部门和同质无限期存活个体，劳动供给无弹性。</li><li>消费品的生产使用土地和中间产品，中间产品由劳动线性生产。</li><li>研究使用劳动，创新到达服从泊松过程，到达率与当前研究劳动投入成正比。</li><li>每次创新使中间产品单位成本参数降低固定比例γ。</li><li>成功创新者获得一系列专利，但反垄断法禁止其跨部门持有，因此将专利出售给各行业垄断者。</li><li>专利购买者支付一次性总付价格，无版税或其他相机合约。</li><li>中间产品垄断者最大化当期利润流，因专利成本沉没且区间长度随机。</li><li>假设A.1：垄断者边际收益曲线向下倾斜。</li><li>假设A.3：研究成本函数U形，平均成本严格凸。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>研究投入增加→创新到达率提高→经济增长率上升。</li><li>预期垄断租金现值决定研究激励；租金持续时间受创造性破坏（下一次创新）威胁。</li><li>创新规模越大（γ越小），垄断租金越高，研究激励越强。</li><li>市场势力越强（α越小），垄断租金越高，研究激励越强。</li><li>技术溢出：创新知识被其他研究者无偿使用，导致研究的社会收益高于私人收益，研究不足。</li><li>偷生意效应：私人企业未内部化创新使旧技术过时造成的损失，导致研究过度。</li><li>学习-by-doing外部性：制造业学习-by-doing外部性导致制造业劳动过少，研究过多。</li><li>随机到达率下，一个状态的高创新概率通过创造性破坏降低其他状态的研究激励。</li></ul></div><div class="field"><h3>变量关系</h3><p>研究量n与利率r负相关，与到达率λ、创新规模（1-γ）、劳动力N、市场势力（1-α）正相关；平均增长率AGR = λn ln(1/γ)，波动性VGR = λn(ln(1/γ))^2；当前产出与增长率存在权衡。</p></div><div class="field"><h3>机制链条</h3><ul><li>研究劳动投入 → 创新到达率 → 创新概率</li><li>创新成功 → 新中间产品专利 → 垄断租金</li><li>垄断租金预期 → 研究激励 → 研究投入</li><li>下一次创新 → 旧专利过时 → 创造性破坏</li><li>研究投入 + 创新规模 → 平均增长率与波动性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论论文）</p></div><div class="field"><h3>样本期</h3><p>不适用（理论论文）</p></div><div class="field"><h3>变量</h3><ul><li>x：中间产品数量</li><li>n：研究劳动投入</li><li>N：总劳动力</li><li>λ：创新到达率参数</li><li>γ：创新使成本降低的因子（创新规模）</li><li>r：时间偏好率/利率</li><li>α：市场势力参数（α越小垄断势力越强）</li><li>c：中间产品单位成本参数</li><li>w：工资率</li><li>y：消费品产出</li><li>AGR：平均增长率</li><li>VGR：增长率波动性</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>图4：完美预见下2-周期的稳定性</li><li>图5：2-周期均衡示例</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>该模型是内生增长理论的开创性工作之一，首次将熊彼特创造性破坏过程形式化，将技术冲击内生化，并同时内生了增长率的均值和方差。它强调了垄断势力对增长的正面作用，并识别了技术溢出和偷生意效应两种扭曲，为后续大量文献奠定了基础。</p></div><div class="field"><h3>方法优点</h3><p>模型结构简洁透明，一般均衡框架完整，通过泊松过程刻画随机创新，推导出清晰的比较静态结果和福利含义。模型灵活可扩展，作者指出了多个扩展方向。</p></div><div class="field"><h3>局限</h3><ul><li>模型假设劳动供给无弹性，忽略了休闲选择。</li><li>模型未考虑资本积累（物质资本或人力资本）。</li><li>模型假设创新规模外生（直到第6节才内生化），且创新到达率仅取决于当前研究投入，无记忆。</li><li>模型未考虑技术扩散的滞后和跨部门溢出。</li><li>模型预测产出不会下降，与现实经济周期不符。</li><li>模型预测更大经济体增长更快，这与跨国经验不符。</li><li>模型未处理跨国技术流动。</li><li>模型假设专利保护完美，无模仿。</li><li>模型未考虑失业和搜索外部性。</li><li>本文为工作论文节选，缺失摘要、引言、数据、方法、结果和稳健性部分，因此无法确认完整的实证细节（但本文为理论论文，实证部分不适用）。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（理论论文）</p></div><div class="field"><h3>替代解释</h3><p>不适用（理论论文）</p></div><div class="field"><h3>未决问题</h3><ul><li>2-周期在现实预期假设下的可观测性及其产出波动幅度。</li><li>模型预测人口规模与增长率的关系与现实不符，需要修改。</li><li>如何引入资本积累（物质资本、人力资本或R&amp;D资本）以丰富模型。</li><li>如何引入更丰富的跨部门结构以研究扩散的正向动态和跨部门溢出的规范效应。</li><li>如何引入劳动力市场搜索外部性以产生失业和多重均衡。</li><li>如何改变中间产品需求结构以引入总需求外部性，从而研究技术变化与经济周期的相互作用。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>内生创新规模与增长</li><li>随机到达率下的创造性破坏与增长停滞</li><li>技术溢出与偷生意效应的福利分析</li><li>垄断势力与经济增长的实证研究</li><li>包含资本积累的熊彼特增长模型</li><li>技术扩散与跨部门溢出</li><li>创新与失业的相互作用</li><li>经济增长的波动性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">创造性破坏</span><span class="tag">内生增长</span><span class="tag">垄断租金</span><span class="tag">技术溢出</span><span class="tag">偷生意效应</span><span class="tag">平衡增长路径</span><span class="tag">随机游走</span><span class="tag">无增长陷阱</span><span class="tag">学习-by-doing</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Schumpeter (1942) Capitalism, Socialism and Democracy</li><li>Romer (1986) Increasing Returns and Long-Run Growth</li><li>Lucas (1988) On the Mechanics of Economic Development</li><li>Segerstrom, Anant and Dinopoulos (1990) A Schumpeterian Model of the Product Life Cycle</li><li>Grossman and Helpman (1991) Innovation and Growth in the Global Economy</li><li>Aghion and Howitt (1998) Endogenous Growth Theory</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

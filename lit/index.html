@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文献导读 · 区域与城市经济学知识库</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">READING GUIDES / 文献导读</p>
+    <h1>文献导读</h1>
+    <p>按模块浏览 169 篇文献的研究问题、理论机制、数据方法与评述。每篇附原文 PDF，可直接在页面内阅读。</p>
+    <div class="tools">
+      <div class="search"><input id="q" type="search" placeholder="搜索标题、作者、理论关键词…" aria-label="搜索导读"></div>
+      <span class="count" id="count">169 篇导读</span>
+    </div>
+    <div class="chips" id="chips">
+      <button class="chip is-active" data-mod="" type="button">全部</button>
+      <button class="chip" data-mod="A" type="button">科技城市理论与方法</button><button class="chip" data-mod="B" type="button">数智化与区域经济发展</button><button class="chip" data-mod="C" type="button">区域财政合作</button><button class="chip" data-mod="D" type="button">城市投融资理论与政策</button>
+    </div>
+  </section>
+  <section class="section" id="m-A">
+  <div class="mod-head" style="--mc:#17406A"><h2>科技城市理论与方法</h2><span>64 篇 · SCI-TECH CITY · THEORY &amp; METHODS</span></div>
+  <div class="list"><a class="item" href="A-001.html" data-mod="A" data-search="a-001 space: the final frontier 空间：最后的前沿 paul krugman 中心—外围、规模报酬递增、冰山成本 为什么经济学家长期忽视空间经济学？新经济地理学兴起的背景、关键建模技巧和主要研究方向是什么？" style="--mc:#17406A">
+  <div class="item-no">A-001</div>
+  <div>
+    <h3>Space: The Final Frontier</h3>
+    <p class="cn">空间：最后的前沿</p>
+    <p class="meta">Paul Krugman · 1998 · Journal of Economic Perspectives</p>
+    <p class="kw">中心—外围、规模报酬递增、冰山成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-002.html" data-mod="A" data-search="a-002 the history, status, and future of regional science: an american perspective 区域科学的历史、现状与未来：美国视角 andrew m. isserman  区域科学作为一门科学、一门学科和一个学术论坛，其历史根源、当前地位与未来方向如何？它在学术空间、知识空间和现实世界空间中处于什么位置？" style="--mc:#17406A">
+  <div class="item-no">A-002</div>
+  <div>
+    <h3>The History, Status, and Future of Regional Science: An American Perspective</h3>
+    <p class="cn">区域科学的历史、现状与未来：美国视角</p>
+    <p class="meta">Andrew M. Isserman · 1995 · International Regional Science Review</p>
+    <p class="kw"></p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-003.html" data-mod="A" data-search="a-003 agglomeration economies and the built environment: evidence from specialized buildings and anchor tenants 集聚经济与建成环境：专业化建筑与锚定租户的证据 crocker h. liu, stuart s. rosenthal, william c. strange 集聚经济、外部性 商业建筑是否在随机分配之外呈现行业专业化？锚定租户（anchor tenant）的存在是否使建筑内其他较小租户向锚定租户所在行业倾斜？这种锚定效应在离开目标建筑、到同一街区面（blockface）、再到街对面（acros…" style="--mc:#17406A">
+  <div class="item-no">A-003</div>
+  <div>
+    <h3>Agglomeration Economies and the Built Environment: Evidence from Specialized Buildings and Anchor Tenants</h3>
+    <p class="cn">集聚经济与建成环境：专业化建筑与锚定租户的证据</p>
+    <p class="meta">Crocker H. Liu, Stuart S. Rosenthal, William C. Strange · 2024 · Journal of Urban Economics</p>
+    <p class="kw">集聚经济、外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-004.html" data-mod="A" data-search="a-004 the competitive effects of entry: evidence from supercenter expansion 进入的竞争效应：大型超市扩张的证据 peter arcidiacono, paul b. ellickson, carl f. mela, john d. singleton 空间竞争、产品差异化、成本加成定价 超级中心进入是否以及如何影响邻近现有超市的收入与价格？若无价格反应，原因何在？" style="--mc:#17406A">
+  <div class="item-no">A-004</div>
+  <div>
+    <h3>The Competitive Effects of Entry: Evidence from Supercenter Expansion</h3>
+    <p class="cn">进入的竞争效应：大型超市扩张的证据</p>
+    <p class="meta">Peter Arcidiacono, Paul B. Ellickson, Carl F. Mela, John D. Singleton · 2020 · American Economic Journal: Applied Economics</p>
+    <p class="kw">空间竞争、产品差异化、成本加成定价</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-005.html" data-mod="A" data-search="a-005 shopping externalities and retail concentration: evidence from dutch shopping streets 购物外部性与零售集中：荷兰购物街的证据 hans r.a. koster, ilias pasidis, jos van ommeren 集聚经济、外部性、资本化 购物外部性（人流量和附近商店数量）如何影响商店的租金、空置率及租金收入？其福利含义和零售政策启示是什么？" style="--mc:#17406A">
+  <div class="item-no">A-005</div>
+  <div>
+    <h3>Shopping Externalities and Retail Concentration: Evidence from Dutch Shopping Streets</h3>
+    <p class="cn">购物外部性与零售集中：荷兰购物街的证据</p>
+    <p class="meta">Hans R.A. Koster, Ilias Pasidis, Jos van Ommeren · 2019 · Journal of Urban Economics</p>
+    <p class="kw">集聚经济、外部性、资本化</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-006.html" data-mod="A" data-search="a-006 heterogeneous agglomeration 异质性集聚 giulia faggio, olmo silva, william c. strange 马歇尔外部性、劳动池共享、知识溢出 不同产业对集聚的微观基础是否存在系统性差异？这种异质性模式与雅各布斯式非计划互动、弗农式适应性/孵化器城市、以及奇尼茨式小企业组织因素是否一致？" style="--mc:#17406A">
+  <div class="item-no">A-006</div>
+  <div>
+    <h3>Heterogeneous Agglomeration</h3>
+    <p class="cn">异质性集聚</p>
+    <p class="meta">Giulia Faggio, Olmo Silva, William C. Strange · 2017 · Review of Economics and Statistics</p>
+    <p class="kw">马歇尔外部性、劳动池共享、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-007.html" data-mod="A" data-search="a-007 shops and the city: evidence on local externalities and local government policy from big-box bankruptcies 商店与城市：大型零售商破产的地方外部性与地方政府政策 daniel shoag, stan veuger 科斯定理、挤出效应、空间溢出 大型零售商（big-box stores）是否产生显著的本地正外部性？地方政府是否根据其辖区内能捕获的外部性大小来制定零售补贴政策？公共补贴是否会挤出购物中心、商业改进区（bid）等私人部门内部化机制？" style="--mc:#17406A">
+  <div class="item-no">A-007</div>
+  <div>
+    <h3>Shops and the City: Evidence on Local Externalities and Local Government Policy from Big-Box Bankruptcies</h3>
+    <p class="cn">商店与城市：大型零售商破产的地方外部性与地方政府政策</p>
+    <p class="meta">Daniel Shoag, Stan Veuger · 2017 · Review of Economics and Statistics</p>
+    <p class="kw">科斯定理、挤出效应、空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-008.html" data-mod="A" data-search="a-008 urban colossus: why is new york america&#x27;s largest city? 城市巨无霸：为什么纽约是美国最大的城市？ edward l. glaeser 集聚经济、运输成本、路径依赖 为什么纽约能够成为并持续保持美国最大城市的地位？其长期成功的驱动因素是什么？" style="--mc:#17406A">
+  <div class="item-no">A-008</div>
+  <div>
+    <h3>Urban Colossus: Why Is New York America&#x27;s Largest City?</h3>
+    <p class="cn">城市巨无霸：为什么纽约是美国最大的城市？</p>
+    <p class="meta">Edward L. Glaeser · 2005 · FRBNY Economic Policy Review（NBER WP 11398）</p>
+    <p class="kw">集聚经济、运输成本、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-009.html" data-mod="A" data-search="a-009 proximate (co-)working: knowledge spillovers and social interactions 邻近（联合）办公：知识溢出与社会互动 maria p. roche, alexander oettl, christian catalini 知识溢出、社会网络、吸收能力 在联合办公空间中，物理邻近性是否以及如何影响初创企业之间的知识溢出（以同伴技术采纳为代理）？物理邻近性与非地理相似性（性别构成、产品市场、知识空间）如何交互？社会互动是否是邻近性影响知识溢出的机制？" style="--mc:#17406A">
+  <div class="item-no">A-009</div>
+  <div>
+    <h3>Proximate (Co-)Working: Knowledge Spillovers and Social Interactions</h3>
+    <p class="cn">邻近（联合）办公：知识溢出与社会互动</p>
+    <p class="meta">Maria P. Roche, Alexander Oettl, Christian Catalini · 2024 · Management Science</p>
+    <p class="kw">知识溢出、社会网络、吸收能力</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-010.html" data-mod="A" data-search="a-010 third places and neighborhood entrepreneurship: evidence from starbucks cafés 第三空间与社区创业：星巴克门店的证据 jinkyong choi, jorge guzman, mario l. small 社会资本、集聚经济 在社区（人口普查区）引入星巴克咖啡店这一“第三空间”后，是否会提高该社区的创业（新企业注册）数量？其机制是网络机制还是信号机制？" style="--mc:#17406A">
+  <div class="item-no">A-010</div>
+  <div>
+    <h3>Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés</h3>
+    <p class="cn">第三空间与社区创业：星巴克门店的证据</p>
+    <p class="meta">Jinkyong Choi, Jorge Guzman, Mario L. Small · 2024 · NBER Working Paper No. 32604</p>
+    <p class="kw">社会资本、集聚经济</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-011.html" data-mod="A" data-search="a-011 third places, the connective fibre of cities and high-tech entrepreneurship 第三空间、城市连接纽带与高科技创业 kevin credit, orsa kekezi, charlotta mellander, richard florida 知识溢出、社会资本、城市舒适性 第三空间（咖啡馆、酒吧和餐馆）的可达性是否以及如何影响城市中高科技新创企业的形成？" style="--mc:#17406A">
+  <div class="item-no">A-011</div>
+  <div>
+    <h3>Third Places, the Connective Fibre of Cities and High-Tech Entrepreneurship</h3>
+    <p class="cn">第三空间、城市连接纽带与高科技创业</p>
+    <p class="meta">Kevin Credit, Orsa Kekezi, Charlotta Mellander, Richard Florida · 2024 · Regional Studies</p>
+    <p class="kw">知识溢出、社会资本、城市舒适性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-012.html" data-mod="A" data-search="a-012 space–time analysis of entrepreneurial ecosystems 创业生态系统的时空分析 francesco perugini 空间溢出、区域收敛、区域创新系统 如何在更细粒度的分析层面（nuts-3省级）测量创业生态系统，并考察其时空动态、空间格局及空间单元选择的影响？" style="--mc:#17406A">
+  <div class="item-no">A-012</div>
+  <div>
+    <h3>Space–Time Analysis of Entrepreneurial Ecosystems</h3>
+    <p class="cn">创业生态系统的时空分析</p>
+    <p class="meta">Francesco Perugini · 2023 · Journal of Technology Transfer</p>
+    <p class="kw">空间溢出、区域收敛、区域创新系统</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-013.html" data-mod="A" data-search="a-013 the effect of science and technology parks on tenant firms: a literature review 科技园对入驻企业的影响：文献综述 alberto albahari, andrés barge-gil, salvador pérez-canto, paolo landoni 区域创新系统、知识溢出 科技园区位对入驻企业（tenant firms）的影响究竟如何？已有定量研究的结论是否对样本与方法敏感？是否存在按园区和企业特征划分的异质性效应？文献的趋势与空白何在？" style="--mc:#17406A">
+  <div class="item-no">A-013</div>
+  <div>
+    <h3>The Effect of Science and Technology Parks on Tenant Firms: A Literature Review</h3>
+    <p class="cn">科技园对入驻企业的影响：文献综述</p>
+    <p class="meta">Alberto Albahari, Andrés Barge-Gil, Salvador Pérez-Canto, Paolo Landoni · 2023 · Journal of Technology Transfer</p>
+    <p class="kw">区域创新系统、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-014.html" data-mod="A" data-search="a-014 the long-run effects of r&amp;d place-based policies: evidence from russian science cities r&amp;d 地方导向政策的长期效应：俄罗斯科学城证据 helena schweiger, alexander stepanov, paolo zacchia 路径依赖、集聚经济、人力资本 苏联时期创建的科学城，在当今俄罗斯是否比当时相似但未被选为科学城的地区更具创新性、生产率和人力资本优势？这些优势是持久的长期效应还是暂时的过渡现象？" style="--mc:#17406A">
+  <div class="item-no">A-014</div>
+  <div>
+    <h3>The Long-Run Effects of R&amp;D Place-Based Policies: Evidence from Russian Science Cities</h3>
+    <p class="cn">R&amp;D 地方导向政策的长期效应：俄罗斯科学城证据</p>
+    <p class="meta">Helena Schweiger, Alexander Stepanov, Paolo Zacchia · 2022 · American Economic Journal: Economic Policy</p>
+    <p class="kw">路径依赖、集聚经济、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-015.html" data-mod="A" data-search="a-015 the effect of high-tech clusters on the productivity of top inventors 高科技集群对顶尖发明家生产率的影响 enrico moretti 知识溢出、马歇尔外部性 发明家迁入同一领域发明家规模更大的城市（集群）后，其专利数量与质量是否显著提高？集群规模对发明家生产率是否存在因果性溢出效应？" style="--mc:#17406A">
+  <div class="item-no">A-015</div>
+  <div>
+    <h3>The Effect of High-Tech Clusters on the Productivity of Top Inventors</h3>
+    <p class="cn">高科技集群对顶尖发明家生产率的影响</p>
+    <p class="meta">Enrico Moretti · 2021 · American Economic Review</p>
+    <p class="kw">知识溢出、马歇尔外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-016.html" data-mod="A" data-search="a-016 tech clusters 科技集群 william r. kerr, frederic robert-nicoud 马歇尔外部性、知识溢出、劳动池共享 围绕三个部分回答的问题：如何界定科技集群（需要哪些属性）；科技集群与其他产业集群有何不同；科技集群能否被创造及其前提条件与动态。" style="--mc:#17406A">
+  <div class="item-no">A-016</div>
+  <div>
+    <h3>Tech Clusters</h3>
+    <p class="cn">科技集群</p>
+    <p class="meta">William R. Kerr, Frederic Robert-Nicoud · 2020 · Journal of Economic Perspectives</p>
+    <p class="kw">马歇尔外部性、知识溢出、劳动池共享</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-017.html" data-mod="A" data-search="a-017 bar talk: informal social interactions, alcohol prohibition, and invention 酒吧交谈：非正式社会互动、禁酒令与发明 michael andrews 社会网络、知识溢出 非正式社会互动（以酒吧为场所）的减少如何影响发明（专利产出）？社会网络在发明生产函数中扮演什么角色？" style="--mc:#17406A">
+  <div class="item-no">A-017</div>
+  <div>
+    <h3>Bar Talk: Informal Social Interactions, Alcohol Prohibition, and Invention</h3>
+    <p class="cn">酒吧交谈：非正式社会互动、禁酒令与发明</p>
+    <p class="meta">Michael Andrews · 2019 · Working Paper</p>
+    <p class="kw">社会网络、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-018.html" data-mod="A" data-search="a-018 does light touch cluster policy work? evaluating the tech city programme 轻触式集群政策有效吗？tech city 计划评估 max nathan 集聚经济、拥堵外部性 轻触式（light touch）、市场赋能型的集群政策是否有效？具体而言，tech city 计划是否相对于无政策的&#x27;有机&#x27;增长反事实，提升了集群规模、密度与绩效？" style="--mc:#17406A">
+  <div class="item-no">A-018</div>
+  <div>
+    <h3>Does Light Touch Cluster Policy Work? Evaluating the Tech City Programme</h3>
+    <p class="cn">轻触式集群政策有效吗？Tech City 计划评估</p>
+    <p class="meta">Max Nathan · 2019 · Research Policy</p>
+    <p class="kw">集聚经济、拥堵外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-019.html" data-mod="A" data-search="a-019 evaluating a place-based innovation policy: evidence from the innovative regional growth cores program in east germany 评估地方导向型创新政策：东德创新区域增长极计划 oliver falck, johannes koenen, tobias lohse 挤出效应、空间溢出、区域创新系统 irgc是否直接促使受补贴企业增加创新投入与营业额？是否对同区域其他创新企业产生间接（溢出）效应？是否可测量地提升了区域繁荣指标？" style="--mc:#17406A">
+  <div class="item-no">A-019</div>
+  <div>
+    <h3>Evaluating a Place-Based Innovation Policy: Evidence from the Innovative Regional Growth Cores Program in East Germany</h3>
+    <p class="cn">评估地方导向型创新政策：东德创新区域增长极计划</p>
+    <p class="meta">Oliver Falck, Johannes Koenen, Tobias Lohse · 2019 · Regional Science and Urban Economics</p>
+    <p class="kw">挤出效应、空间溢出、区域创新系统</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-020.html" data-mod="A" data-search="a-020 policy-mix evaluation: governance challenges from new place-based innovation policies 政策组合评估：新型地方导向创新政策的治理挑战 edurne magro, james r. wilson 创业发现、制度变迁、公共选择 新型地方导向创新政策（特别是智慧专业化战略）的政策组合具有哪些独特特征？这些特征如何塑造政策组合评估的治理挑战？应如何构建适应这些挑战的评估治理框架？" style="--mc:#17406A">
+  <div class="item-no">A-020</div>
+  <div>
+    <h3>Policy-Mix Evaluation: Governance Challenges from New Place-Based Innovation Policies</h3>
+    <p class="cn">政策组合评估：新型地方导向创新政策的治理挑战</p>
+    <p class="meta">Edurne Magro, James R. Wilson · 2019 · Research Policy</p>
+    <p class="kw">创业发现、制度变迁、公共选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-021.html" data-mod="A" data-search="a-021 the spatial mismatch between innovation and joblessness 创新与失业的空间错配 edward l. glaeser, naomi hausman 空间错配、技能偏向型技术变迁、庇古税 创新与失业在地理上为何持续错配？应否以及如何将创新相关政策（nih/nsf研究资助、研发税收抵免、土地利用管制、教育支持、创业政策）进行空间定向，以兼顾全国知识产出与困境地区就业？" style="--mc:#17406A">
+  <div class="item-no">A-021</div>
+  <div>
+    <h3>The Spatial Mismatch between Innovation and Joblessness</h3>
+    <p class="cn">创新与失业的空间错配</p>
+    <p class="meta">Edward L. Glaeser, Naomi Hausman · 2019 · NBER Working Paper No. 25913</p>
+    <p class="kw">空间错配、技能偏向型技术变迁、庇古税</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-022.html" data-mod="A" data-search="a-022 the visible hand of cluster policy makers: an analysis of aerospace valley (2006-2015) using a place-based network methodology 集群政策制定者的看得见的手：基于地方网络方法的 aerospace valley 分析 delio lucena-piquero, jérôme vicente 系统失灵、知识网络 公共研发合作激励如何塑造集群内的知识网络结构？项目筛选所塑造的网络结构属性与政策制定者目标之间的收敛程度如何？谁是观察期内结构与技术变迁的推动主体？" style="--mc:#17406A">
+  <div class="item-no">A-022</div>
+  <div>
+    <h3>The Visible Hand of Cluster Policy Makers: An Analysis of Aerospace Valley (2006-2015) Using a Place-Based Network Methodology</h3>
+    <p class="cn">集群政策制定者的看得见的手：基于地方网络方法的 Aerospace Valley 分析</p>
+    <p class="meta">Delio Lucena-Piquero, Jérôme Vicente · 2019 · Research Policy</p>
+    <p class="kw">系统失灵、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-023.html" data-mod="A" data-search="a-023 innovation policies and new regional growth paths: a place-based system failure framework 创新政策与区域新增长路径：地方导向的系统失灵框架 markus grillitsch, michaela trippl 系统失灵、路径依赖、制度变迁 如何构建一个地方导向的系统失灵框架，以设计适合不同区域特定情境的创新政策，从而启动和支持经济更新过程？" style="--mc:#17406A">
+  <div class="item-no">A-023</div>
+  <div>
+    <h3>Innovation Policies and New Regional Growth Paths: A Place-Based System Failure Framework</h3>
+    <p class="cn">创新政策与区域新增长路径：地方导向的系统失灵框架</p>
+    <p class="meta">Markus Grillitsch, Michaela Trippl · 2016 · Papers in Innovation Studies（工作论文）</p>
+    <p class="kw">系统失灵、路径依赖、制度变迁</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-024.html" data-mod="A" data-search="a-024 measuring urban economic density 测度城市经济密度 j. vernon henderson, dzhamilya nigmatulina, sebastian kriticos 集聚经济、迁移决策 如何最合理地测度城市经济密度？不同密度测度（人口、平均密度、个人人口密度ppd、rpa等）在解释家庭收入与工资差异时表现如何？城市密度对收入与工资的弹性有多大，城市内部局部密度与城市整体密度各自的作用如何？" style="--mc:#17406A">
+  <div class="item-no">A-024</div>
+  <div>
+    <h3>Measuring Urban Economic Density</h3>
+    <p class="cn">测度城市经济密度</p>
+    <p class="meta">J. Vernon Henderson, Dzhamilya Nigmatulina, Sebastian Kriticos · 2021 · Journal of Urban Economics</p>
+    <p class="kw">集聚经济、迁移决策</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-025.html" data-mod="A" data-search="a-025 loss in the time of cholera: long-run impact of a disease epidemic on the urban landscape 霍乱时期的损失：疾病流行对城市景观的长期影响 attila ambrus, erica field, robert gonzalez 邻里外部性、多重均衡、路径依赖 地理上集中的收入冲击（霍乱疫情导致部分居民死亡或致贫）如何影响城市内部贫困的长期空间分布？具体而言，霍乱疫情是否导致受灾区域住房价格下降，且这种差异是否长期持续？" style="--mc:#17406A">
+  <div class="item-no">A-025</div>
+  <div>
+    <h3>Loss in the Time of Cholera: Long-Run Impact of a Disease Epidemic on the Urban Landscape</h3>
+    <p class="cn">霍乱时期的损失：疾病流行对城市景观的长期影响</p>
+    <p class="meta">Attila Ambrus, Erica Field, Robert Gonzalez · 2020 · American Economic Review</p>
+    <p class="kw">邻里外部性、多重均衡、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-026.html" data-mod="A" data-search="a-026 urban revival in america 美国的城市复兴 victor couture, jessie handbury 城市舒适性、空间均衡、人力资本 为什么自2000年以来年轻大学毕业生向城市中心聚集？非贸易服务设施（如餐厅和夜生活）在多大程度上解释了这一趋势？" style="--mc:#17406A">
+  <div class="item-no">A-026</div>
+  <div>
+    <h3>Urban Revival in America</h3>
+    <p class="cn">美国的城市复兴</p>
+    <p class="meta">Victor Couture, Jessie Handbury · 2020 · Journal of Urban Economics</p>
+    <p class="kw">城市舒适性、空间均衡、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-027.html" data-mod="A" data-search="a-027 the economic effects of density: a synthesis 密度的经济效应：综合研究 gabriel m. ahlfeldt, elisabetta pietrostefani 集聚经济、通勤成本 密度的经济效应在各类结果维度上有多大？现有证据是否系统性地随研究属性（发表年份、引用、方法严谨性、地理背景等）而变化？密度的收益是否超过成本？" style="--mc:#17406A">
+  <div class="item-no">A-027</div>
+  <div>
+    <h3>The Economic Effects of Density: A Synthesis</h3>
+    <p class="cn">密度的经济效应：综合研究</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Elisabetta Pietrostefani · 2019 · Journal of Urban Economics</p>
+    <p class="kw">集聚经济、通勤成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-028.html" data-mod="A" data-search="a-028 the compact city in empirical research: a quantitative literature review 实证研究中的紧凑城市：定量文献综述 gabriel m. ahlfeldt, elisabetta pietrostefani 马歇尔外部性、单中心模型、通勤成本 实证研究中紧凑城市特征（经济密度、形态密度、混合土地利用）与各类经济、环境和社会结果之间的证据呈现何种模式？这些证据如何随研究属性（如背景、数据、方法）系统变化？" style="--mc:#17406A">
+  <div class="item-no">A-028</div>
+  <div>
+    <h3>The Compact City in Empirical Research: A Quantitative Literature Review</h3>
+    <p class="cn">实证研究中的紧凑城市：定量文献综述</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Elisabetta Pietrostefani · 2017 · SERC Discussion Paper 215</p>
+    <p class="kw">马歇尔外部性、单中心模型、通勤成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-029.html" data-mod="A" data-search="a-029 the economics of density: evidence from the berlin wall 密度经济学：柏林墙的证据 gabriel m. ahlfeldt, stephen j. redding, daniel m. sturm, nikolaus wolf 集聚经济、通勤成本、城市空间结构 如何构建一个可处理的城市内部结构定量模型，纳入集聚力与异质性区位特征，并利用柏林墙带来的外生变异结构估计模型参数，从而量化密度（经济活动空间集中）的经济效应？" style="--mc:#17406A">
+  <div class="item-no">A-029</div>
+  <div>
+    <h3>The Economics of Density: Evidence from the Berlin Wall</h3>
+    <p class="cn">密度经济学：柏林墙的证据</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Stephen J. Redding, Daniel M. Sturm, Nikolaus Wolf · 2015 · Econometrica</p>
+    <p class="kw">集聚经济、通勤成本、城市空间结构</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-030.html" data-mod="A" data-search="a-030 urban spatial structure, suburbanization and transportation in barcelona 巴塞罗那的城市空间结构、郊区化与交通 miquel-àngel garcia-lópez 单中心模型、通勤成本 高速公路与铁路交通改善如何影响1991—2006年巴塞罗那大都市区人口空间结构的变化？这种影响在cbd、次中心和外围非中心郊区之间是否存在差异？" style="--mc:#17406A">
+  <div class="item-no">A-030</div>
+  <div>
+    <h3>Urban Spatial Structure, Suburbanization and Transportation in Barcelona</h3>
+    <p class="cn">巴塞罗那的城市空间结构、郊区化与交通</p>
+    <p class="meta">Miquel-Àngel Garcia-López · 2012 · Journal of Urban Economics</p>
+    <p class="kw">单中心模型、通勤成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-031.html" data-mod="A" data-search="a-031 when are urban growth boundaries not second-best policies to congestion tolls? 城市增长边界何时不再是拥堵收费的次优政策？ alex anas, hyok-joo rhee 次优理论、拥堵外部性、庇古税 当城市存在 cbd 与郊区商业区（sbd）双中心、且允许城市与郊区之间交叉通勤时，城市增长边界是否仍然是拥堵收费的次优政策？" style="--mc:#17406A">
+  <div class="item-no">A-031</div>
+  <div>
+    <h3>When Are Urban Growth Boundaries Not Second-Best Policies to Congestion Tolls?</h3>
+    <p class="cn">城市增长边界何时不再是拥堵收费的次优政策？</p>
+    <p class="meta">Alex Anas, Hyok-Joo Rhee · 2007 · Journal of Urban Economics</p>
+    <p class="kw">次优理论、拥堵外部性、庇古税</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-032.html" data-mod="A" data-search="a-032 jue insight: difference-in-differences with geocoded microdata jue 洞察：地理编码微观数据中的双重差分 kyle butts 空间溢出 在存在空间溢出/处理效应随距离衰减的地理编码微观数据中，如何形式化环状双重差分识别策略，并在更弱的假设下非参数地识别和估计随距离变化的处理效应曲线？" style="--mc:#17406A">
+  <div class="item-no">A-032</div>
+  <div>
+    <h3>JUE Insight: Difference-in-Differences with Geocoded Microdata</h3>
+    <p class="cn">JUE 洞察：地理编码微观数据中的双重差分</p>
+    <p class="meta">Kyle Butts · 2023 · Journal of Urban Economics</p>
+    <p class="kw">空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-033.html" data-mod="A" data-search="a-033 a spatial perspective on the econometrics of program evaluation 政策评估计量经济学的空间视角 marynia kolak, luc anselin 空间溢出 空间效应（空间依赖与空间异质性）如何进入政策评估的计量框架并违反sutva？如何在双重差分、倾向得分匹配、回归断点等识别策略中纳入空间因素？以及如何构建一个空间显式的反事实框架并用最低饮酒年龄政策对机动车事故死亡率的影响…" style="--mc:#17406A">
+  <div class="item-no">A-033</div>
+  <div>
+    <h3>A Spatial Perspective on the Econometrics of Program Evaluation</h3>
+    <p class="cn">政策评估计量经济学的空间视角</p>
+    <p class="meta">Marynia Kolak, Luc Anselin · 2019 · International Regional Science Review</p>
+    <p class="kw">空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-034.html" data-mod="A" data-search="a-034 synthetic control methods for comparative case studies: estimating the effect of california&#x27;s tobacco control program 比较案例研究的合成控制法：加州控烟计划效应评估 alberto abadie, alexis diamond, jens hainmueller  如何用合成控制法在比较案例研究中估计总体层面政策干预的效应，并以加州第99号提案（proposition 99）为例估计其控烟效果？" style="--mc:#17406A">
+  <div class="item-no">A-034</div>
+  <div>
+    <h3>Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California&#x27;s Tobacco Control Program</h3>
+    <p class="cn">比较案例研究的合成控制法：加州控烟计划效应评估</p>
+    <p class="meta">Alberto Abadie, Alexis Diamond, Jens Hainmueller · 2010 · Journal of the American Statistical Association</p>
+    <p class="kw"></p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-035.html" data-mod="A" data-search="a-035 spatial econometrics in rsue: retrospect and prospect rsue 中的空间计量经济学：回顾与展望 luc anselin 空间溢出 空间计量经济学作为一个学科领域经历了哪些发展阶段？各阶段的关注焦点、学者学科构成和发表渠道有何变化？未来可能的发展方向是什么？" style="--mc:#17406A">
+  <div class="item-no">A-035</div>
+  <div>
+    <h3>Spatial Econometrics in RSUE: Retrospect and Prospect</h3>
+    <p class="cn">RSUE 中的空间计量经济学：回顾与展望</p>
+    <p class="meta">Luc Anselin · 2007 · Regional Science and Urban Economics</p>
+    <p class="kw">空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-036.html" data-mod="A" data-search="a-036 the diffusion of new technologies 新技术的扩散 a. kalyani, n. bloom, m. carvalho, t. hassan, j. lerner, a. tahoun 技术扩散、知识溢出、技能偏向型技术变迁 如何系统识别过去二十年最具经济影响的新技术，追踪其在地理、职业和产业维度的扩散，并揭示其对区域和技能不平等的影响？" style="--mc:#17406A">
+  <div class="item-no">A-036</div>
+  <div>
+    <h3>The Diffusion of New Technologies</h3>
+    <p class="cn">新技术的扩散</p>
+    <p class="meta">A. Kalyani, N. Bloom, M. Carvalho, T. Hassan, J. Lerner, A. Tahoun · 2025 · The Quarterly Journal of Economics</p>
+    <p class="kw">技术扩散、知识溢出、技能偏向型技术变迁</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-037.html" data-mod="A" data-search="a-037 clusters and knowledge: local buzz, global pipelines and the process of knowledge creation 集群与知识：本地蜂鸣、全球管道与知识创造过程 h. bathelt, a. malmberg, p. maskell 知识溢出、知识网络 经济活动的空间集聚与知识创造的空间性之间是什么关系？企业为何既需要本地蜂鸣又需要全球管道，二者如何共同塑造集群的知识创造与竞争优势？" style="--mc:#17406A">
+  <div class="item-no">A-037</div>
+  <div>
+    <h3>Clusters and knowledge: local buzz, global pipelines and the process of knowledge creation</h3>
+    <p class="cn">集群与知识：本地蜂鸣、全球管道与知识创造过程</p>
+    <p class="meta">H. Bathelt, A. Malmberg, P. Maskell · 2004 · Progress in Human Geography</p>
+    <p class="kw">知识溢出、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-038.html" data-mod="A" data-search="a-038 divergent paths for green transition: regional disparities in technology diversification 绿色转型的分化路径：技术多样化的区域差距 n. grashof, s. basilico 关联性、路径依赖 不同经济强度（结构性强/弱）和知识基础性质（绿色/棕色/彩色）的区域在向绿色技术多样化时是否存在系统性差异？技术相关性与棕色专业化程度如何交互影响绿色多样化概率？" style="--mc:#17406A">
+  <div class="item-no">A-038</div>
+  <div>
+    <h3>Divergent paths for green transition: regional disparities in technology diversification</h3>
+    <p class="cn">绿色转型的分化路径：技术多样化的区域差距</p>
+    <p class="meta">N. Grashof, S. Basilico · 2025 · Regional Studies</p>
+    <p class="kw">关联性、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-039.html" data-mod="A" data-search="a-039 absorptive capacity: a new perspective on learning and innovation 吸收能力：学习与创新的新视角 w. m. cohen, d. a. levinthal 吸收能力、知识溢出 企业识别外部新信息的价值、将其消化并应用于商业目的的能力（吸收能力）由什么决定？它如何在个体与组织层面形成，如何影响企业创新绩效与研发投资行为？" style="--mc:#17406A">
+  <div class="item-no">A-039</div>
+  <div>
+    <h3>Absorptive Capacity: A New Perspective on Learning and Innovation</h3>
+    <p class="cn">吸收能力：学习与创新的新视角</p>
+    <p class="meta">W. M. Cohen, D. A. Levinthal · 1990 · Administrative Science Quarterly</p>
+    <p class="kw">吸收能力、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-040.html" data-mod="A" data-search="a-040 functional upgrading and downgrading in global value chains: evidence from eu regions using a relatedness/complexity framework 全球价值链中的功能升级与降级：基于关联性/复杂度框架的欧盟地区证据 e. hernández-rodríguez, r. boschma, a. morrison, x. ye 功能升级、复杂度 区域能否以及如何在全球价值链中实现功能升级与功能降级？区域发展新功能或升级既有功能的能力是否取决于其与既有全球价值链功能的关联程度？区域是否更可能失去或降级那些与本地既有功能不相关的全球价值链功能？" style="--mc:#17406A">
+  <div class="item-no">A-040</div>
+  <div>
+    <h3>Functional upgrading and downgrading in global value chains: Evidence from EU regions using a relatedness/complexity framework</h3>
+    <p class="cn">全球价值链中的功能升级与降级：基于关联性/复杂度框架的欧盟地区证据</p>
+    <p class="meta">E. Hernández-Rodríguez, R. Boschma, A. Morrison, X. Ye · 2025 · Papers in Regional Science</p>
+    <p class="kw">功能升级、复杂度</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-041.html" data-mod="A" data-search="a-041 the role of complementary interregional linkages for functional upgrading and downgrading of global value chains in eu regions 互补性区域间联系对欧盟地区全球价值链功能升级与降级的作用 e. hernández-rodríguez, r. boschma, a. morrison, x. ye 功能升级、关联性、知识溢出 互补性区域间价值链联系是否以及如何影响欧盟地区在全球价值链中的功能升级与功能降级？本地能力与互补性非本地能力在其中各自扮演什么角色、二者是替代还是互补？" style="--mc:#17406A">
+  <div class="item-no">A-041</div>
+  <div>
+    <h3>The role of complementary interregional linkages for functional upgrading and downgrading of global value chains in EU regions</h3>
+    <p class="cn">互补性区域间联系对欧盟地区全球价值链功能升级与降级的作用</p>
+    <p class="meta">E. Hernández-Rodríguez, R. Boschma, A. Morrison, X. Ye · 2025 · Industry and Innovation</p>
+    <p class="kw">功能升级、关联性、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-042.html" data-mod="A" data-search="a-042 endogenous technological change 内生技术变迁 p. m. romer 内生增长、规模报酬递增、垄断竞争 技术变迁能否被内生化为人们响应市场激励的有意行动的结果？在知识具有非竞争性和（部分）排他性、新设计生产需要固定成本因而市场结构为垄断竞争的条件下，经济增长率由什么决定？市场规模、人力资本、贸易与研发如何影响增长率与福利？" style="--mc:#17406A">
+  <div class="item-no">A-042</div>
+  <div>
+    <h3>Endogenous Technological Change</h3>
+    <p class="cn">内生技术变迁</p>
+    <p class="meta">P. M. Romer · 1990 · Journal of Political Economy</p>
+    <p class="kw">内生增长、规模报酬递增、垄断竞争</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-043.html" data-mod="A" data-search="a-043 a model of growth through creative destruction 创造性破坏的增长模型 p. aghion, p. howitt 创造性破坏、内生增长、垄断竞争 如何在一个一般均衡框架中，将创新、垄断租金和创造性破坏内生化，以解释长期经济增长及其波动性？" style="--mc:#17406A">
+  <div class="item-no">A-043</div>
+  <div>
+    <h3>A Model of Growth Through Creative Destruction</h3>
+    <p class="cn">创造性破坏的增长模型</p>
+    <p class="meta">P. Aghion, P. Howitt · 1992 · Econometrica</p>
+    <p class="kw">创造性破坏、内生增长、垄断竞争</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-044.html" data-mod="A" data-search="a-044 r&amp;d spillovers and the geography of innovation and production 研发溢出与创新和生产的地理 d. b. audretsch, m. p. feldman 知识溢出、马歇尔外部性 创新活动是否在地理上集中？产业研发和大学研发对地方创新有何影响，知识溢出是否局限在本地（州/大都市区）而不跨越空间边界？" style="--mc:#17406A">
+  <div class="item-no">A-044</div>
+  <div>
+    <h3>R&amp;D Spillovers and the Geography of Innovation and Production</h3>
+    <p class="cn">研发溢出与创新和生产的地理</p>
+    <p class="meta">D. B. Audretsch, M. P. Feldman · 1996 · American Economic Review</p>
+    <p class="kw">知识溢出、马歇尔外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-045.html" data-mod="A" data-search="a-045 geographic localization of knowledge spillovers as evidenced by patent citations 专利引用所证实的知识溢出地理本地化 a. b. jaffe, m. trajtenberg, r. henderson 知识溢出、马歇尔外部性 专利引用所反映的知识溢出是否存在地理本地化？即引用专利与被引用（originating）专利在地理上（国家、州、smsa）相同的概率是否显著高于无地理关系时的基准概率？" style="--mc:#17406A">
+  <div class="item-no">A-045</div>
+  <div>
+    <h3>Geographic Localization of Knowledge Spillovers as Evidenced by Patent Citations</h3>
+    <p class="cn">专利引用所证实的知识溢出地理本地化</p>
+    <p class="meta">A. B. Jaffe, M. Trajtenberg, R. Henderson · 1993 · The Quarterly Journal of Economics</p>
+    <p class="kw">知识溢出、马歇尔外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-046.html" data-mod="A" data-search="a-046 proximity and innovation: a critical assessment 邻近性与创新：一项批判性评估 r. boschma 知识溢出、吸收能力、社会网络 在存在其他邻近性维度（认知、组织、社会、制度）的情况下，地理邻近性是否仍在互动学习和创新中发挥作用？各种邻近性之间如何关联（替代还是互补）？过多的邻近性是否也会对创新产生负面影响？" style="--mc:#17406A">
+  <div class="item-no">A-046</div>
+  <div>
+    <h3>Proximity and Innovation: A Critical Assessment</h3>
+    <p class="cn">邻近性与创新：一项批判性评估</p>
+    <p class="meta">R. Boschma · 2005 · Regional Studies</p>
+    <p class="kw">知识溢出、吸收能力、社会网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-047.html" data-mod="A" data-search="a-047 what causes industry agglomeration? evidence from coagglomeration patterns 产业集聚的成因：来自共同集聚模式的证据 g. ellison, e. l. glaeser, w. r. kerr 马歇尔外部性、劳动池共享、空间集中 制造业企业选址时，货物（投入产出关联）、人员（劳动力池）和思想（技术溢出）三种marshall集聚力量中，哪一种相对更重要？" style="--mc:#17406A">
+  <div class="item-no">A-047</div>
+  <div>
+    <h3>What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns</h3>
+    <p class="cn">产业集聚的成因：来自共同集聚模式的证据</p>
+    <p class="meta">G. Ellison, E. L. Glaeser, W. R. Kerr · 2010 · American Economic Review</p>
+    <p class="kw">马歇尔外部性、劳动池共享、空间集中</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-048.html" data-mod="A" data-search="a-048 profiting from technological innovation: implications for integration, collaboration, licensing and public policy 从技术创新中获益：一体化、协作、许可与公共政策的影响 d. j. teece 产权、交易成本 在何种条件下创新者能够获取创新带来的利润，何种条件下利润会流向模仿者、客户或互补资产所有者？一体化、协作、许可与公共政策如何影响创新收益的分配？" style="--mc:#17406A">
+  <div class="item-no">A-048</div>
+  <div>
+    <h3>Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy</h3>
+    <p class="cn">从技术创新中获益：一体化、协作、许可与公共政策的影响</p>
+    <p class="meta">D. J. Teece · 1986 · Research Policy</p>
+    <p class="kw">产权、交易成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-049.html" data-mod="A" data-search="a-049 how do regions diversify over time? industry relatedness and the development of new growth paths in regions 地区如何随时间多样化？产业关联性与地区新增长路径的发展 f. neffke, m. henning, r. boschma 关联性、路径依赖 产业关联性（technological relatedness）如何影响区域产业组合的结构变迁，具体而言：产业与区域既有产业组合的技术邻近程度如何影响该产业在区域中的存在（membership）、进入（entry）与退出…" style="--mc:#17406A">
+  <div class="item-no">A-049</div>
+  <div>
+    <h3>How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions</h3>
+    <p class="cn">地区如何随时间多样化？产业关联性与地区新增长路径的发展</p>
+    <p class="meta">F. Neffke, M. Henning, R. Boschma · 2011 · Economic Geography</p>
+    <p class="kw">关联性、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-050.html" data-mod="A" data-search="a-050 relatedness as driver of regional diversification: a research agenda 关联性作为区域多样化驱动：一项研究议程 r. boschma 关联性、路径依赖 区域多样化文献中的关联性概念及其相关未决议题应如何理解与推进？未来区域多样化研究应关注哪些关键方向？" style="--mc:#17406A">
+  <div class="item-no">A-050</div>
+  <div>
+    <h3>Relatedness as Driver of Regional Diversification: A Research Agenda</h3>
+    <p class="cn">关联性作为区域多样化驱动：一项研究议程</p>
+    <p class="meta">R. Boschma · 2017 · Regional Studies</p>
+    <p class="kw">关联性、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-051.html" data-mod="A" data-search="a-051 literature review as a research methodology: an overview and guidelines 文献综述作为一种研究方法：概览与指南 h. snyder 知识网络 如何将文献综述作为一种规范的研究方法来进行设计、实施、分析与撰写，以及如何评估其质量？" style="--mc:#17406A">
+  <div class="item-no">A-051</div>
+  <div>
+    <h3>Literature review as a research methodology: An overview and guidelines</h3>
+    <p class="cn">文献综述作为一种研究方法：概览与指南</p>
+    <p class="meta">H. Snyder · 2019 · Journal of Business Research</p>
+    <p class="kw">知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-052.html" data-mod="A" data-search="a-052 the prisma 2020 statement: an updated guideline for reporting systematic reviews prisma 2020 声明：系统综述报告更新指南 m. j. page, et al. 信息不对称 如何更新 prisma 2009 声明，形成适用于系统综述报告的新版指南（prisma 2020），以促进系统综述报告的透明、完整与准确。" style="--mc:#17406A">
+  <div class="item-no">A-052</div>
+  <div>
+    <h3>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews</h3>
+    <p class="cn">PRISMA 2020 声明：系统综述报告更新指南</p>
+    <p class="meta">M. J. Page, et al. · 2021 · BMJ</p>
+    <p class="kw">信息不对称</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-053.html" data-mod="A" data-search="a-053 how to conduct a bibliometric analysis: an overview and guidelines 如何开展文献计量分析：概览与指南 n. donthu, s. kumar, d. mukherjee, n. pandey, w. m. lim 知识网络 如何开展文献计量分析？具体包括：文献计量分析的方法论内涵是什么、有哪些核心技术与 enrich 工具、应遵循怎样的操作流程与指南。" style="--mc:#17406A">
+  <div class="item-no">A-053</div>
+  <div>
+    <h3>How to conduct a bibliometric analysis: An overview and guidelines</h3>
+    <p class="cn">如何开展文献计量分析：概览与指南</p>
+    <p class="meta">N. Donthu, S. Kumar, D. Mukherjee, N. Pandey, W. M. Lim · 2021 · Journal of Business Research</p>
+    <p class="kw">知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-054.html" data-mod="A" data-search="a-054 an exploration of technology diffusion 技术扩散的探索 d. comin, b. hobijn 技术扩散、产品差异化、人力资本 新技术在跨国扩散中的采用滞后有多长？资本品代际质量提升（embodiment）与品种扩张（variety）两类机制各自对生产率增长贡献多大？" style="--mc:#17406A">
+  <div class="item-no">A-054</div>
+  <div>
+    <h3>An Exploration of Technology Diffusion</h3>
+    <p class="cn">技术扩散的探索</p>
+    <p class="meta">D. Comin, B. Hobijn · 2010 · American Economic Review</p>
+    <p class="kw">技术扩散、产品差异化、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-055.html" data-mod="A" data-search="a-055 international technology diffusion 国际技术扩散 w. keller 技术扩散、内生增长、知识溢出 国际技术扩散有多重要？贸易与外商直接投资（fdi）等具体渠道各起多大作用？技术知识的空间分布呈现怎样的地理衰减规律？" style="--mc:#17406A">
+  <div class="item-no">A-055</div>
+  <div>
+    <h3>International Technology Diffusion</h3>
+    <p class="cn">国际技术扩散</p>
+    <p class="meta">W. Keller · 2004 · Journal of Economic Literature</p>
+    <p class="kw">技术扩散、内生增长、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-056.html" data-mod="A" data-search="a-056 beyond “buzz”: knowledge interactions, innovation, and neighborhood characteristics 超越“蜂鸣”：知识互动、创新与街区特征 n. matsiuk, d. doloreux, r. shearmur 知识溢出、邻里外部性、城市舒适性 蒙特利尔不同类型街区的企业如何评价本地与全球知识交换的重要性？知识交换的重要性是否与企业创新（增量创新与激进创新）相关？创新是否与街区类型相关？" style="--mc:#17406A">
+  <div class="item-no">A-056</div>
+  <div>
+    <h3>Beyond “buzz”: knowledge interactions, innovation, and neighborhood characteristics</h3>
+    <p class="cn">超越“蜂鸣”：知识互动、创新与街区特征</p>
+    <p class="meta">N. Matsiuk, D. Doloreux, R. Shearmur · 2024 · Journal of Economic Geography</p>
+    <p class="kw">知识溢出、邻里外部性、城市舒适性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-057.html" data-mod="A" data-search="a-057 technological relatedness and knowledge space: entry and exit of us cities from patent classes 技术关联性与知识空间：美国城市进入与退出专利类别 d. l. rigby 关联性、路径依赖、知识网络 如何利用专利引用构建美国技术知识空间（knowledge space）的关联性网络？城市既有知识基与新技术的关联度如何影响其技术进入（diversification）与退出（abandonment）？" style="--mc:#17406A">
+  <div class="item-no">A-057</div>
+  <div>
+    <h3>Technological Relatedness and Knowledge Space: Entry and Exit of US Cities from Patent Classes</h3>
+    <p class="cn">技术关联性与知识空间：美国城市进入与退出专利类别</p>
+    <p class="meta">D. L. Rigby · 2015 · Regional Studies</p>
+    <p class="kw">关联性、路径依赖、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-058.html" data-mod="A" data-search="a-058 regional branching and key enabling technologies: evidence from european patent data 区域分支与关键使能技术：来自欧洲专利数据的证据 s. montresor, f. quatraro 关联性、空间溢出、技术扩散 kets在区域分支中扮演什么角色？kets知识能否减弱技术关联性对区域分支的约束效应，使区域有更大空间进行技术多样化？落后区域能否通过来自邻近kets领先区域的溢出效应获益？" style="--mc:#17406A">
+  <div class="item-no">A-058</div>
+  <div>
+    <h3>Regional Branching and Key Enabling Technologies: Evidence from European Patent Data</h3>
+    <p class="cn">区域分支与关键使能技术：来自欧洲专利数据的证据</p>
+    <p class="meta">S. Montresor, F. Quatraro · 2017 · Economic Geography</p>
+    <p class="kw">关联性、空间溢出、技术扩散</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-059.html" data-mod="A" data-search="a-059 how to reach new technological specialisation: the role of related technological capabilities and complementary technological linkages 如何实现新的技术专业化：相关技术能力与互补性技术联系的作用 m. xu, c. tao 关联性、知识网络 相关技术能力与互补性技术联系如何影响新技术专业化？二者是否存在联合影响，且这种联合影响是否具有时间与空间异质性？" style="--mc:#17406A">
+  <div class="item-no">A-059</div>
+  <div>
+    <h3>How to reach new technological specialisation: The role of related technological capabilities and complementary technological linkages</h3>
+    <p class="cn">如何实现新的技术专业化：相关技术能力与互补性技术联系的作用</p>
+    <p class="meta">M. Xu, C. Tao · 2024 · Technological Forecasting and Social Change</p>
+    <p class="kw">关联性、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-060.html" data-mod="A" data-search="a-060 the governance of global value chains 全球价值链的治理 g. gereffi, j. humphrey, t. sturgeon 价值链治理、交易成本 哪些因素决定了全球价值链的治理模式？这些模式如何变化？" style="--mc:#17406A">
+  <div class="item-no">A-060</div>
+  <div>
+    <h3>The governance of global value chains</h3>
+    <p class="cn">全球价值链的治理</p>
+    <p class="meta">G. Gereffi, J. Humphrey, T. Sturgeon · 2005 · Review of International Political Economy</p>
+    <p class="kw">价值链治理、交易成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-061.html" data-mod="A" data-search="a-061 an evolutionary approach to regional studies on global value chains 全球价值链区域研究的演化视角 r. boschma 功能升级、复杂度 如何基于演化经济地理学中的相关性与经济复杂性文献，构建一个面向区域尺度gvc研究的理论-分析框架，以理解区域发展新gvc、升级现有gvc的能力，以及区域为何会经历现有gvc的丧失或降级。" style="--mc:#17406A">
+  <div class="item-no">A-061</div>
+  <div>
+    <h3>An evolutionary approach to regional studies on global value chains</h3>
+    <p class="cn">全球价值链区域研究的演化视角</p>
+    <p class="meta">R. Boschma · 2024 · Regional Studies</p>
+    <p class="kw">功能升级、复杂度</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-062.html" data-mod="A" data-search="a-062 how does insertion in global value chains affect upgrading in industrial clusters? 嵌入全球价值链如何影响产业集群升级？ j. humphrey, h. schmitz 功能升级、交易成本 嵌入全球价值链如何影响本地升级战略？具体而言，不同类型的升级与不同类型的链治理如何相互作用，影响产业集群内企业的升级机会。" style="--mc:#17406A">
+  <div class="item-no">A-062</div>
+  <div>
+    <h3>How does insertion in global value chains affect upgrading in industrial clusters?</h3>
+    <p class="cn">嵌入全球价值链如何影响产业集群升级？</p>
+    <p class="meta">J. Humphrey, H. Schmitz · 2002 · Regional Studies</p>
+    <p class="kw">功能升级、交易成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-063.html" data-mod="A" data-search="a-063 complementary interregional linkages and smart specialisation: an empirical study on european regions 互补性区域间联系与智能专业化：欧洲地区实证研究 p.-a. balland, r. boschma 关联性、创业发现、知识网络 区域间联系（尤其是提供互补能力的联系）是否以及如何影响欧洲地区进入新技术（技术多样化）的概率？这种联系能否补偿区域内部能力的不足？" style="--mc:#17406A">
+  <div class="item-no">A-063</div>
+  <div>
+    <h3>Complementary interregional linkages and Smart Specialisation: an empirical study on European regions</h3>
+    <p class="cn">互补性区域间联系与智能专业化：欧洲地区实证研究</p>
+    <p class="meta">P.-A. Balland, R. Boschma · 2021 · Regional Studies</p>
+    <p class="kw">关联性、创业发现、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="A-064.html" data-mod="A" data-search="a-064 the impact of relatedness and unrelatedness on breakthrough innovation in china: examining the role of complementary interregional linkages 关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用 h. chen, p. chen, s. hu, x. cao, g. zeng 关联性、知识溢出 技术关联性（relatedness）与技术非关联性（unrelatedness）如何影响中国城市突破性创新的进入与增长？互补性区域间联系（complementary interregional linkages）在其中发…" style="--mc:#17406A">
+  <div class="item-no">A-064</div>
+  <div>
+    <h3>The impact of relatedness and unrelatedness on breakthrough innovation in China: Examining the role of complementary interregional linkages</h3>
+    <p class="cn">关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用</p>
+    <p class="meta">H. Chen, P. Chen, S. Hu, X. Cao, G. Zeng · 2025 · Applied Geography</p>
+    <p class="kw">关联性、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a></div>
+</section><section class="section" id="m-B">
+  <div class="mod-head" style="--mc:#0086D1"><h2>数智化与区域经济发展</h2><span>48 篇 · DIGITAL INTELLIGENCE &amp; REGIONAL DEVELOPMENT</span></div>
+  <div class="list"><a class="item" href="B-001.html" data-mod="B" data-search="b-001 advancing the treatment of human agency in the analysis of regional economic development: illustrated with three norwegian cases 推进区域经济发展分析中的人类能动性：三个挪威案例 markus grillitsch, bjørn asheim, arne isaksen, hjalti nielsen 区域创新系统、制度变迁、路径依赖 论文提出两个理论推导的研究问题：(a) 特定的变革能动性—行动者组合与外部变化以何种方式、在多大程度上解释区域经济发展和观察到的ris变化；(b) 区域结构性前提条件与外部变化以何种方式、在多大程度上解释所观察到的变革能…" style="--mc:#0086D1">
+  <div class="item-no">B-001</div>
+  <div>
+    <h3>Advancing the Treatment of Human Agency in the Analysis of Regional Economic Development: Illustrated with Three Norwegian Cases</h3>
+    <p class="cn">推进区域经济发展分析中的人类能动性：三个挪威案例</p>
+    <p class="meta">Markus Grillitsch, Bjørn Asheim, Arne Isaksen, Hjalti Nielsen · 2021 · Growth and Change</p>
+    <p class="kw">区域创新系统、制度变迁、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-002.html" data-mod="B" data-search="b-002 catching-up and regional disparities: a resource-allocation approach 追赶与区域差异：资源分配方法 roberta capello, silvia cerisola 区域收敛、累积因果、人力资本 不同增长资产（人力资本、可达性、制度质量、突破性创新、市场创新）在欠发达地区（ldrs）追赶过程及区域差异下降中各自的相对权重如何？增长资产与区域生产专业化结构的匹配是否影响其减差效果？" style="--mc:#0086D1">
+  <div class="item-no">B-002</div>
+  <div>
+    <h3>Catching-up and Regional Disparities: A Resource-Allocation Approach</h3>
+    <p class="cn">追赶与区域差异：资源分配方法</p>
+    <p class="meta">Roberta Capello, Silvia Cerisola · 2020 · European Planning Studies</p>
+    <p class="kw">区域收敛、累积因果、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-003.html" data-mod="B" data-search="b-003 fighting gravity: institutional changes and regional disparities in the eu 对抗重力：欧盟制度变迁与区域差异 roberto camagni, roberta capello, silvia cerisola, ugo fratesi 制度变迁、累积因果、威廉姆森曲线 欧盟各阶段制度变迁（共同市场、单一市场、共同货币、欧盟扩大）对国际（国家间）和国内（国家内区域间）差异的预期效应是什么？这些预期是否得到实证证据的支持？" style="--mc:#0086D1">
+  <div class="item-no">B-003</div>
+  <div>
+    <h3>Fighting Gravity: Institutional Changes and Regional Disparities in the EU</h3>
+    <p class="cn">对抗重力：欧盟制度变迁与区域差异</p>
+    <p class="meta">Roberto Camagni, Roberta Capello, Silvia Cerisola, Ugo Fratesi · 2020 · Economic Geography</p>
+    <p class="kw">制度变迁、累积因果、威廉姆森曲线</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-004.html" data-mod="B" data-search="b-004 the colonial origins of comparative development: an empirical investigation 比较发展的殖民起源：一项实证研究 daron acemoglu, simon johnson, james a. robinson 制度变迁、产权、路径依赖 制度差异是不是各国人均收入巨大差异的根本原因？" style="--mc:#0086D1">
+  <div class="item-no">B-004</div>
+  <div>
+    <h3>The Colonial Origins of Comparative Development: An Empirical Investigation</h3>
+    <p class="cn">比较发展的殖民起源：一项实证研究</p>
+    <p class="meta">Daron Acemoglu, Simon Johnson, James A. Robinson · 2001 · American Economic Review</p>
+    <p class="kw">制度变迁、产权、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-005.html" data-mod="B" data-search="b-005 does digital space shape physical space? unraveling spatial characteristics of third places distinguished by online platform using explainable ai 数字空间塑造物理空间吗？用可解释 ai 揭示线上平台第三空间的空间特征 chulwoong park, youngchul kim 城市空间结构、网络外部性、社会资本 数字空间是否塑造物理空间？具体而言：(1) 数字技术使用程度是否导致第三空间（third places）空间属性出现可辨识差异？(2) 基于数字技术使用程度划分的第三空间之间存在哪些空间差异？(3) 这些空间特征的关键决…" style="--mc:#0086D1">
+  <div class="item-no">B-005</div>
+  <div>
+    <h3>Does Digital Space Shape Physical Space? Unraveling Spatial Characteristics of Third Places Distinguished by Online Platform Using Explainable AI</h3>
+    <p class="cn">数字空间塑造物理空间吗？用可解释 AI 揭示线上平台第三空间的空间特征</p>
+    <p class="meta">Chulwoong Park, Youngchul Kim · 2025 · Cities</p>
+    <p class="kw">城市空间结构、网络外部性、社会资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-006.html" data-mod="B" data-search="b-006 delivery in the city: differentiated products competition among new york restaurants 城市配送：纽约餐厅之间的差异化产品竞争 nathan schiff, jacob cosman, tianran dai 空间竞争、垄断竞争 当附近（地理空间或产品空间）有新餐厅进入时，现有餐厅是否会调整其菜单价格与产品（菜单项目数、价格分布）？竞争是局部的（空间模型）还是全局的（垄断竞争模型）？" style="--mc:#0086D1">
+  <div class="item-no">B-006</div>
+  <div>
+    <h3>Delivery in the City: Differentiated Products Competition among New York Restaurants</h3>
+    <p class="cn">城市配送：纽约餐厅之间的差异化产品竞争</p>
+    <p class="meta">Nathan Schiff, Jacob Cosman, Tianran Dai · 2023 · Journal of Urban Economics</p>
+    <p class="kw">空间竞争、垄断竞争</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-007.html" data-mod="B" data-search="b-007 is hard and soft information substitutable? evidence from lockdown 硬信息与软信息可替代吗？来自封锁的证据 jennie bai, massimo massa 软信息、金融摩擦 封锁是否影响了收集软信息的能力？软信息是否依赖于人的物理接触，虚拟会议是否足以产生软信息？软信息能否被硬信息快速替代，还是二者需要不同的技术而难以轻易转换？" style="--mc:#0086D1">
+  <div class="item-no">B-007</div>
+  <div>
+    <h3>Is Hard and Soft Information Substitutable? Evidence from Lockdown</h3>
+    <p class="cn">硬信息与软信息可替代吗？来自封锁的证据</p>
+    <p class="meta">Jennie Bai, Massimo Massa · 2021 · Working Paper</p>
+    <p class="kw">软信息、金融摩擦</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-008.html" data-mod="B" data-search="b-008 inferring ghost cities on the globe in newly developed urban areas based on urban vitality with multi-source data 基于多源数据与城市活力推断全球新城区中的鬼城 yecheng zhang, tangqi tu, ying long 城市空间结构、空间集中 如何基于城市活力理论构建一个可量化、全球可比的框架来识别全球新城区中的鬼城？鬼城在全球的分布特征如何？" style="--mc:#0086D1">
+  <div class="item-no">B-008</div>
+  <div>
+    <h3>Inferring Ghost Cities on the Globe in Newly Developed Urban Areas Based on Urban Vitality with Multi-Source Data</h3>
+    <p class="cn">基于多源数据与城市活力推断全球新城区中的鬼城</p>
+    <p class="meta">Yecheng Zhang, Tangqi Tu, Ying Long · 2025 · Habitat International</p>
+    <p class="kw">城市空间结构、空间集中</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-009.html" data-mod="B" data-search="b-009 incentives, penalties, and rural air pollution: evidence from satellite data 激励、惩罚与农村空气污染：卫星数据证据 yongwei nian 外部性、机会成本 经济激励（生物质发电厂收购秸秆提高焚烧的机会成本）与命令控制（机场周边15公里禁烧区）两类政策工具，分别能否有效减少农业焚烧？其作用机制是什么？" style="--mc:#0086D1">
+  <div class="item-no">B-009</div>
+  <div>
+    <h3>Incentives, Penalties, and Rural Air Pollution: Evidence from Satellite Data</h3>
+    <p class="cn">激励、惩罚与农村空气污染：卫星数据证据</p>
+    <p class="meta">Yongwei Nian · 2023 · Journal of Development Economics</p>
+    <p class="kw">外部性、机会成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-010.html" data-mod="B" data-search="b-010 mitigating agricultural fires with carrot or stick? evidence from china 用胡萝卜还是大棒减少农业焚烧？来自中国的证据 jing cao, rong ma 科斯定理、交易成本 生物质发电厂的进入是否以及多大程度上减少其周边农业焚烧？其作用机制是否为向农民提供的秸秆收购经济激励？与秸秆禁烧令相比效果如何？" style="--mc:#0086D1">
+  <div class="item-no">B-010</div>
+  <div>
+    <h3>Mitigating Agricultural Fires with Carrot or Stick? Evidence from China</h3>
+    <p class="cn">用胡萝卜还是大棒减少农业焚烧？来自中国的证据</p>
+    <p class="meta">Jing Cao, Rong Ma · 2023 · Journal of Development Economics</p>
+    <p class="kw">科斯定理、交易成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-011.html" data-mod="B" data-search="b-011 cities, lights, and skills in developing economies 发展中国家的城市、灯光与技能 jonathan i. dingel, antonio miscio, donald r. davis 人力资本、齐普夫定律、单中心模型 如何在缺乏通勤数据的发展中经济体（巴西、中国、印度）构造可比的大都市区，并刻画技能在城市之间与城市内部的空间分布，检验发展中经济体的城市体系是否与发达经济体一样呈现技能偏向性集聚？" style="--mc:#0086D1">
+  <div class="item-no">B-011</div>
+  <div>
+    <h3>Cities, Lights, and Skills in Developing Economies</h3>
+    <p class="cn">发展中国家的城市、灯光与技能</p>
+    <p class="meta">Jonathan I. Dingel, Antonio Miscio, Donald R. Davis · 2021 · Journal of Urban Economics</p>
+    <p class="kw">人力资本、齐普夫定律、单中心模型</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-012.html" data-mod="B" data-search="b-012 detecting urban markets with satellite imagery: an application to india 用卫星影像识别城市市场：印度应用 kathryn baragwanath, ran goldblatt, gordon hanson, amit k. khandelwal 城市空间结构、市场可达性 如何利用夜间灯光影像与白天高分辨率土地覆盖影像识别城市市场（market）的空间范围？两类影像识别的市场在数量、形态、多中心结构上有何差异？这些市场定义能否用于市场可达性等经济分析？" style="--mc:#0086D1">
+  <div class="item-no">B-012</div>
+  <div>
+    <h3>Detecting Urban Markets with Satellite Imagery: An Application to India</h3>
+    <p class="cn">用卫星影像识别城市市场：印度应用</p>
+    <p class="meta">Kathryn Baragwanath, Ran Goldblatt, Gordon Hanson, Amit K. Khandelwal · 2021 · Journal of Urban Economics</p>
+    <p class="kw">城市空间结构、市场可达性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-013.html" data-mod="B" data-search="b-013 measuring the size and growth of cities using nighttime light 用夜间灯光测度城市规模与增长 rafael ch, diego a. martin, juan f. vargas 齐普夫定律、城市规模分布 能否利用夜间灯光卫星数据，经过系统校正后构建全球可比的城市范围（metropolitan area）测度，并用其重新检验城市规模分布（zipf定律）与城市增长（gibrat定律）等基本 stylized facts？" style="--mc:#0086D1">
+  <div class="item-no">B-013</div>
+  <div>
+    <h3>Measuring the Size and Growth of Cities Using Nighttime Light</h3>
+    <p class="cn">用夜间灯光测度城市规模与增长</p>
+    <p class="meta">Rafael Ch, Diego A. Martin, Juan F. Vargas · 2021 · Journal of Urban Economics</p>
+    <p class="kw">齐普夫定律、城市规模分布</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-014.html" data-mod="B" data-search="b-014 building(s and) cities: delineating urban areas with a machine learning algorithm 建筑与城市：用机器学习算法划定城市区域 daniel arribas-bel, miquel-àngel garcia-lópez, elisabet viladecans-marsal 城市规模分布、城市空间结构 如何利用高精度建筑地理位置数据，通过机器学习算法自下而上地划定城市区域？划定结果与现有方法（audes和市镇）相比有何差异？城市规模分布和交通与城市规模的关系是否依赖于城市定义？" style="--mc:#0086D1">
+  <div class="item-no">B-014</div>
+  <div>
+    <h3>Building(s and) Cities: Delineating Urban Areas with a Machine Learning Algorithm</h3>
+    <p class="cn">建筑与城市：用机器学习算法划定城市区域</p>
+    <p class="meta">Daniel Arribas-Bel, Miquel-Àngel Garcia-López, Elisabet Viladecans-Marsal · 2021 · Journal of Urban Economics</p>
+    <p class="kw">城市规模分布、城市空间结构</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-015.html" data-mod="B" data-search="b-015 identifying urban areas by combining human judgment and machine learning: an application to india 结合人工判断与机器学习的城市区域识别：印度应用 virgilio galdo, yue li, martin rama 城市空间结构 如何结合人工判断与机器学习来识别城市区域？按此方法，印度的实际城市化程度是否显著高于官方统计？不同行政类型和地区之间存在哪些差异？" style="--mc:#0086D1">
+  <div class="item-no">B-015</div>
+  <div>
+    <h3>Identifying Urban Areas by Combining Human Judgment and Machine Learning: An Application to India</h3>
+    <p class="cn">结合人工判断与机器学习的城市区域识别：印度应用</p>
+    <p class="meta">Virgilio Galdo, Yue Li, Martin Rama · 2021 · Journal of Urban Economics</p>
+    <p class="kw">城市空间结构</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-016.html" data-mod="B" data-search="b-016 entrepreneurship in china&#x27;s structural transitions: network expansion and overhang 中国结构转型中的创业：网络扩张与悬垂 ruochen dai, dilip mookherjee, kaivan munshi, xiaobo zhang 社会网络、范围不经济、结构转型 出生县网络如何影响创业（国内生产）和出口倾向？网络扩张与网络悬垂如何解释中国结构转型中的创业和出口模式？" style="--mc:#0086D1">
+  <div class="item-no">B-016</div>
+  <div>
+    <h3>Entrepreneurship in China&#x27;s Structural Transitions: Network Expansion and Overhang</h3>
+    <p class="cn">中国结构转型中的创业：网络扩张与悬垂</p>
+    <p class="meta">Ruochen Dai, Dilip Mookherjee, Kaivan Munshi, Xiaobo Zhang · 2023 · NBER Working Paper No. 31477</p>
+    <p class="kw">社会网络、范围不经济、结构转型</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-017.html" data-mod="B" data-search="b-017 the startup cartography project: measuring and mapping entrepreneurial ecosystems 创业制图项目：测度与描绘创业生态系统 rj andrews, catherine fazio, jorge guzman, yupeng liu, scott stern 创业发现、选择效应 如何构建一套一致、透明、可获取的创业生态系统测度体系，使其能够在不同地区之间、不同时间之间以及不同地理粒度上进行比较，同时兼顾创业的数量与质量？" style="--mc:#0086D1">
+  <div class="item-no">B-017</div>
+  <div>
+    <h3>The Startup Cartography Project: Measuring and Mapping Entrepreneurial Ecosystems</h3>
+    <p class="cn">创业制图项目：测度与描绘创业生态系统</p>
+    <p class="meta">RJ Andrews, Catherine Fazio, Jorge Guzman, Yupeng Liu, Scott Stern · 2021 · Research Policy</p>
+    <p class="kw">创业发现、选择效应</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-018.html" data-mod="B" data-search="b-018 unseen costs: the inequities of the geography of innovation 创新地理分布不均的隐性代价 r. boschma, r. d. fitjar, e. giuliani, s. iammarino 创造性破坏、中心—外围、技能偏向型技术变迁 创新的负面效应（dark sides）在地理上如何分布？创新活动的地理不均衡结果如何驱动空间不平等，以及创新所需物质投入（关键原材料）在地理上的集中如何使创新的成本在空间上分布不均？" style="--mc:#0086D1">
+  <div class="item-no">B-018</div>
+  <div>
+    <h3>Unseen costs: the inequities of the geography of innovation</h3>
+    <p class="cn">创新地理分布不均的隐性代价</p>
+    <p class="meta">R. Boschma, R. D. Fitjar, E. Giuliani, S. Iammarino · 2025 · Regional Studies</p>
+    <p class="kw">创造性破坏、中心—外围、技能偏向型技术变迁</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-019.html" data-mod="B" data-search="b-019 international knowledge connectivity and the increasing concentration of innovation in major global cities 国际知识连接与全球城市创新集中度的上升 j. cantwell, s. zaman 知识网络、知识溢出、空间集中 国际知识连接（以专利引用为指示器）是否以及如何影响全球城市本地发明者社区的创新绩效，并进而导致创新活动在全球城市中的集中度上升和区域间不平等加剧？" style="--mc:#0086D1">
+  <div class="item-no">B-019</div>
+  <div>
+    <h3>International knowledge connectivity and the increasing concentration of innovation in major global cities</h3>
+    <p class="cn">国际知识连接与全球城市创新集中度的上升</p>
+    <p class="meta">J. Cantwell, S. Zaman · 2024 · Journal of Economic Geography</p>
+    <p class="kw">知识网络、知识溢出、空间集中</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-021.html" data-mod="B" data-search="b-021 remote collaboration fuses fewer breakthrough ideas 远程协作产生的突破性想法更少 y. lin, c. b. frey, l. wu 知识网络、知识溢出、社会网络 远程协作团队（成员分布在两个及以上城市）相比同地协作团队（所有成员在同一城市），是否更不可能产生突破性发现？若如此，其背后的团队角色分工机制是什么？" style="--mc:#0086D1">
+  <div class="item-no">B-021</div>
+  <div>
+    <h3>Remote collaboration fuses fewer breakthrough ideas</h3>
+    <p class="cn">远程协作产生的突破性想法更少</p>
+    <p class="meta">Y. Lin, C. B. Frey, L. Wu · 2023 · Nature</p>
+    <p class="kw">知识网络、知识溢出、社会网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-022.html" data-mod="B" data-search="b-022 when does international knowledge connectivity of global cities attract r&amp;d investments? the role of concentrated ownership through organizational pipelines 全球城市的国际知识连接何时吸引研发投资？组织管道中集中所有权的作用 r. belderbos, g. h. lee, r. mudambi, h. s. du, d. somers 企业区位选择、知识溢出、知识网络 全球城市的国际知识连接（深度与广度）何时吸引跨国公司的研发投资？集中所有权如何调节这种吸引力？" style="--mc:#0086D1">
+  <div class="item-no">B-022</div>
+  <div>
+    <h3>When does international knowledge connectivity of global cities attract R&amp;D investments? The role of concentrated ownership through organizational pipelines</h3>
+    <p class="cn">全球城市的国际知识连接何时吸引研发投资？组织管道中集中所有权的作用</p>
+    <p class="meta">R. Belderbos, G. H. Lee, R. Mudambi, H. S. Du, D. Somers · 2024 · Research Policy</p>
+    <p class="kw">企业区位选择、知识溢出、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-023.html" data-mod="B" data-search="b-023 technological invention and local labour markets: evidence from france, germany and the uk 技术发明与地方劳动力市场：来自法德英的证据 c. ioramashvili 就业乘数、人力资本、知识溢出 技术发明（以专利衡量）是否以及在多大程度上影响地方劳动力市场中毕业生、非毕业生和中等技能（高级职业资格）劳动者的就业？因果关系方向如何？" style="--mc:#0086D1">
+  <div class="item-no">B-023</div>
+  <div>
+    <h3>Technological invention and local labour markets: Evidence from France, Germany and the UK</h3>
+    <p class="cn">技术发明与地方劳动力市场：来自法德英的证据</p>
+    <p class="meta">C. Ioramashvili · 2024 · Research Policy</p>
+    <p class="kw">就业乘数、人力资本、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-024.html" data-mod="B" data-search="b-024 employment imbalances in eu regions: technological dependence or high-tech trade centrality? 欧盟地区的就业失衡：技术依赖还是高科技贸易中心性？ a. l. wirkierman, t. ciarli, m. savona 中心—外围、累积因果、知识网络 欧盟地区的高科技就业与总就业增长（区域对欧盟整体就业增长的贡献）究竟是由区域的技术依赖（相对本地创新能力的&#x27;进口&#x27;专利比率）决定，还是由区域在高科技投入品区际贸易网络中的买方/卖方中心性决定？" style="--mc:#0086D1">
+  <div class="item-no">B-024</div>
+  <div>
+    <h3>Employment imbalances in EU regions: technological dependence or high-tech trade centrality?</h3>
+    <p class="cn">欧盟地区的就业失衡：技术依赖还是高科技贸易中心性？</p>
+    <p class="meta">A. L. Wirkierman, T. Ciarli, M. Savona · 2025 · Regional Studies</p>
+    <p class="kw">中心—外围、累积因果、知识网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-025.html" data-mod="B" data-search="b-025 smile-and-go. regional performance through global value chains in europe 微笑与离开：欧洲通过全球价值链实现的地区表现 r. capello, r. dellisanti 价值链治理、比较优势 区域是否从更高程度的gvcs参与中获益？是否存在动态微笑曲线（即区域在gvcs中的定位与增长之间的u形关系）？" style="--mc:#0086D1">
+  <div class="item-no">B-025</div>
+  <div>
+    <h3>Smile-and-go. Regional performance through global value chains in Europe</h3>
+    <p class="cn">微笑与离开：欧洲通过全球价值链实现的地区表现</p>
+    <p class="meta">R. Capello, R. Dellisanti · 2024 · Papers in Regional Science</p>
+    <p class="kw">价值链治理、比较优势</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-026.html" data-mod="B" data-search="b-026 gathering round big tech: how the market for acquisitions concentrates the digital sector 聚集于大型科技公司：并购市场如何集中数字部门 c. ioramashvili, m. feldman, f. guy, s. iammarino 马歇尔外部性、网络外部性、企业区位选择 科技中心的集聚经济是否被本地化的初创企业市场（并购与ipo）所放大？这是否影响科技中心以外地区培育数字初创企业作为地方经济发展工具的能力？" style="--mc:#0086D1">
+  <div class="item-no">B-026</div>
+  <div>
+    <h3>Gathering round Big Tech: How the market for acquisitions concentrates the digital sector</h3>
+    <p class="cn">聚集于大型科技公司：并购市场如何集中数字部门</p>
+    <p class="meta">C. Ioramashvili, M. Feldman, F. Guy, S. Iammarino · 2024 · Cambridge Journal of Regions, Economy and Society</p>
+    <p class="kw">马歇尔外部性、网络外部性、企业区位选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-027.html" data-mod="B" data-search="b-027 the unequal effects of trade and automation across local labor markets 贸易与自动化对地方劳动力市场的不均等影响 s. galle, l. lorentzen 技能偏向型技术变迁、比较优势、收入分布 贸易（中国冲击）和自动化冲击如何共同影响美国通勤区的收入、就业和制造业份额？各自的贡献和分布效应如何？" style="--mc:#0086D1">
+  <div class="item-no">B-027</div>
+  <div>
+    <h3>The unequal effects of trade and automation across local labor markets</h3>
+    <p class="cn">贸易与自动化对地方劳动力市场的不均等影响</p>
+    <p class="meta">S. Galle, L. Lorentzen · 2024 · Journal of International Economics</p>
+    <p class="kw">技能偏向型技术变迁、比较优势、收入分布</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-028.html" data-mod="B" data-search="b-028 real wage inequality 实际工资不平等 e. moretti 空间均衡、收入分布、住房供给弹性 在考虑城市间生活成本差异后，1980-2000年美国大学毕业生与高中毕业生的实际工资差距及其增长与名义工资差距有何不同？这种差异对福利不平等的含义取决于什么？" style="--mc:#0086D1">
+  <div class="item-no">B-028</div>
+  <div>
+    <h3>Real Wage Inequality</h3>
+    <p class="cn">实际工资不平等</p>
+    <p class="meta">E. Moretti · 2013 · American Economic Journal: Applied Economics</p>
+    <p class="kw">空间均衡、收入分布、住房供给弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-029.html" data-mod="B" data-search="b-029 an evolutionary approach to regional development traps in europe 欧洲区域发展陷阱的演化视角 p.-a. balland, r. boschma 发展陷阱、复杂度 如何从演化视角（相关性与复杂度）概念化并识别欧洲区域发展陷阱的类型？不同类型陷阱在空间上如何分布？陷入陷阱与区域就业、工资增长等经济表现之间是否存在关系？" style="--mc:#0086D1">
+  <div class="item-no">B-029</div>
+  <div>
+    <h3>An evolutionary approach to regional development traps in Europe</h3>
+    <p class="cn">欧洲区域发展陷阱的演化视角</p>
+    <p class="meta">P.-A. Balland, R. Boschma · 2025 · Regional Studies</p>
+    <p class="kw">发展陷阱、复杂度</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-030.html" data-mod="B" data-search="b-030 if technology has arrived everywhere, why has income diverged? 如果技术已无处不在，为何收入仍分化？ d. comin, m. mestieri 技术扩散、区域收敛 既然新技术在跨国采用滞后上已明显收敛，为什么全球跨国收入差距在过去两百年反而发散？" style="--mc:#0086D1">
+  <div class="item-no">B-030</div>
+  <div>
+    <h3>If Technology Has Arrived Everywhere, Why Has Income Diverged?</h3>
+    <p class="cn">如果技术已无处不在，为何收入仍分化？</p>
+    <p class="meta">D. Comin, M. Mestieri · 2018 · American Economic Journal: Macroeconomics</p>
+    <p class="kw">技术扩散、区域收敛</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-031.html" data-mod="B" data-search="b-031 virtual communication curbs creative idea generation 虚拟沟通抑制创意的产生 m. s. brucks, j. levav 知识溢出、社会网络 虚拟（视频会议）沟通相对于面对面沟通如何影响协作式创意产生与创意选择？其机制是什么？" style="--mc:#0086D1">
+  <div class="item-no">B-031</div>
+  <div>
+    <h3>Virtual communication curbs creative idea generation</h3>
+    <p class="cn">虚拟沟通抑制创意的产生</p>
+    <p class="meta">M. S. Brucks, J. Levav · 2022 · Nature</p>
+    <p class="kw">知识溢出、社会网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-032.html" data-mod="B" data-search="b-032 the effects of remote work on collaboration among information workers 远程工作对信息工作者协作的影响 l. yang, d. holtz, s. jaffe, et al. 社会网络 能否将wfh对信息工作者协作活动的影响与其他因素（尤其是covid-19的其他效应）隔离开来，估计wfh的因果效应？" style="--mc:#0086D1">
+  <div class="item-no">B-032</div>
+  <div>
+    <h3>The effects of remote work on collaboration among information workers</h3>
+    <p class="cn">远程工作对信息工作者协作的影响</p>
+    <p class="meta">L. Yang, D. Holtz, S. Jaffe, et al. · 2022 · Nature Human Behaviour</p>
+    <p class="kw">社会网络</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-033.html" data-mod="B" data-search="b-033 hybrid working from home improves retention without damaging performance 混合居家办公在不损害绩效的同时提高留任 n. bloom, r. han, j. liang 通勤成本 混合居家办公（每周两天居家、三天到岗）对大学毕业的创意团队员工的留任、绩效、晋升以及管理者认知有何因果影响？" style="--mc:#0086D1">
+  <div class="item-no">B-033</div>
+  <div>
+    <h3>Hybrid working from home improves retention without damaging performance</h3>
+    <p class="cn">混合居家办公在不损害绩效的同时提高留任</p>
+    <p class="meta">N. Bloom, R. Han, J. Liang · 2024 · Nature</p>
+    <p class="kw">通勤成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-034.html" data-mod="B" data-search="b-034 mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows 技能工人的流动与共同发明网络：本地化知识流动的剖析 s. breschi, f. lissoni 知识溢出、知识网络、迁移决策 移动发明人和共同发明网络在多大程度上解释了专利引用所观察到的地理本地化？本地化知识流动究竟通过何种渠道（发明人跨组织流动、共同发明社会链、非正式社会关系）实现？" style="--mc:#0086D1">
+  <div class="item-no">B-034</div>
+  <div>
+    <h3>Mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows</h3>
+    <p class="cn">技能工人的流动与共同发明网络：本地化知识流动的剖析</p>
+    <p class="meta">S. Breschi, F. Lissoni · 2009 · Journal of Economic Geography</p>
+    <p class="kw">知识溢出、知识网络、迁移决策</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-035.html" data-mod="B" data-search="b-035 regional innovation networks &amp; high-growth entrepreneurship 区域创新网络与高增长创业 m. e. araki, d. l. bennett, g. a. wagner 知识网络、知识溢出、吸收能力 区域创新网络的强度是否促进区域高增长创业？这一关系是否依赖于区域的创业资本水平（即是否存在条件性/异质性效应）？" style="--mc:#0086D1">
+  <div class="item-no">B-035</div>
+  <div>
+    <h3>Regional innovation networks &amp; high-growth entrepreneurship</h3>
+    <p class="cn">区域创新网络与高增长创业</p>
+    <p class="meta">M. E. Araki, D. L. Bennett, G. A. Wagner · 2024 · Research Policy</p>
+    <p class="kw">知识网络、知识溢出、吸收能力</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-036.html" data-mod="B" data-search="b-036 the role of collaborative networks in supporting the innovation performances of lagging-behind european regions 协作网络在支撑欧洲落后地区创新绩效中的作用 i. de noni, l. orsi, f. belussi 知识网络、知识溢出 落后地区本地创新组织（oelrs）激活协作发明人网络的能力，尤其是网络的规模（密度）与跨区域开放性（外部发明人、核心区发明人参与率），如何影响区域创新绩效？" style="--mc:#0086D1">
+  <div class="item-no">B-036</div>
+  <div>
+    <h3>The role of collaborative networks in supporting the innovation performances of lagging-behind European regions</h3>
+    <p class="cn">协作网络在支撑欧洲落后地区创新绩效中的作用</p>
+    <p class="meta">I. De Noni, L. Orsi, F. Belussi · 2018 · Research Policy</p>
+    <p class="kw">知识网络、知识溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-037.html" data-mod="B" data-search="b-037 robots and jobs: evidence from us labor markets 机器人与就业：来自美国劳动力市场的证据 d. acemoglu, p. restrepo 技能偏向型技术变迁、劳动供给弹性、贸易成本 工业机器人（robots）对美国通勤区（commuting zones）的就业与工资有何影响？这些地方效应如何加总为总体（aggregate）效应？" style="--mc:#0086D1">
+  <div class="item-no">B-037</div>
+  <div>
+    <h3>Robots and Jobs: Evidence from US Labor Markets</h3>
+    <p class="cn">机器人与就业：来自美国劳动力市场的证据</p>
+    <p class="meta">D. Acemoglu, P. Restrepo · 2020 · Journal of Political Economy</p>
+    <p class="kw">技能偏向型技术变迁、劳动供给弹性、贸易成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-038.html" data-mod="B" data-search="b-038 new frontiers: the origins and content of new work, 1940–2018 新前沿：新工作的起源与内容（1940—2018） d. autor, c. chin, a. salomons, b. seegmiller 技能偏向型技术变迁、结构转型 围绕新出现的工作类别（new work）在抵消任务替代型自动化对劳动需求侵蚀中的作用，回答三个核心问题：新工作的实质内容是什么；它从何而来；它对劳动需求有何影响。" style="--mc:#0086D1">
+  <div class="item-no">B-038</div>
+  <div>
+    <h3>New Frontiers: The Origins and Content of New Work, 1940–2018</h3>
+    <p class="cn">新前沿：新工作的起源与内容（1940—2018）</p>
+    <p class="meta">D. Autor, C. Chin, A. Salomons, B. Seegmiller · 2024 · The Quarterly Journal of Economics</p>
+    <p class="kw">技能偏向型技术变迁、结构转型</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-039.html" data-mod="B" data-search="b-039 what happens to workers at firms that automate? 自动化企业中的工人会怎样？ j. bessen, m. goos, a. salomons, w. van den berge 技能偏向型技术变迁、人力资本 当企业进行自动化投资时，其现有（在职）工人会经历怎样的结果——包括离职、工资收入、非就业天数、福利领取、提前退休等？这些影响与企业的计算机投资相比有何不同？" style="--mc:#0086D1">
+  <div class="item-no">B-039</div>
+  <div>
+    <h3>What Happens to Workers at Firms that Automate?</h3>
+    <p class="cn">自动化企业中的工人会怎样？</p>
+    <p class="meta">J. Bessen, M. Goos, A. Salomons, W. van den Berge · 2025 · The Review of Economics and Statistics</p>
+    <p class="kw">技能偏向型技术变迁、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-040.html" data-mod="B" data-search="b-040 who profits from innovation in global value chains?: a study of the ipod and notebook pcs 谁从全球价值链的创新中获益？对 ipod 与笔记本电脑的研究 j. dedrick, k. l. kraemer, g. linden 价值链治理、成本加成定价 在全球价值链中，谁从创新中获取最多财务价值，以及为什么？" style="--mc:#0086D1">
+  <div class="item-no">B-040</div>
+  <div>
+    <h3>Who profits from innovation in global value chains?: a study of the iPod and notebook PCs</h3>
+    <p class="cn">谁从全球价值链的创新中获益？对 iPod 与笔记本电脑的研究</p>
+    <p class="meta">J. Dedrick, K. L. Kraemer, G. Linden · 2010 · Industrial and Corporate Change</p>
+    <p class="kw">价值链治理、成本加成定价</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-041.html" data-mod="B" data-search="b-041 innovation and top income inequality 创新与顶端收入不平等 p. aghion, u. akcigit, a. bergeaud, r. blundell, d. hémous 创造性破坏、收入分布、进入壁垒 创新（以专利数量与质量衡量）是否以及在多大程度上导致美国各州顶端1%收入份额上升？其机制是什么？进入壁垒（如游说）如何调节这一关系？创新对顶端社会流动性的影响如何，且是否主要由进入者创新驱动？" style="--mc:#0086D1">
+  <div class="item-no">B-041</div>
+  <div>
+    <h3>Innovation and Top Income Inequality</h3>
+    <p class="cn">创新与顶端收入不平等</p>
+    <p class="meta">P. Aghion, U. Akcigit, A. Bergeaud, R. Blundell, D. Hémous · 2019 · The Review of Economic Studies</p>
+    <p class="kw">创造性破坏、收入分布、进入壁垒</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-042.html" data-mod="B" data-search="b-042 artificial intelligence, firm growth, and product innovation 人工智能、企业成长与产品创新 t. babina, a. fedyk, a. he, j. hodson 企业异质性、创造性破坏 企业如何投资于人工智能，以及ai投资对企业成长（销售、就业、市场估值）和产品创新有何经济影响？ai驱动的增长在企业间和行业层面如何分布？" style="--mc:#0086D1">
+  <div class="item-no">B-042</div>
+  <div>
+    <h3>Artificial intelligence, firm growth, and product innovation</h3>
+    <p class="cn">人工智能、企业成长与产品创新</p>
+    <p class="meta">T. Babina, A. Fedyk, A. He, J. Hodson · 2024 · Journal of Financial Economics</p>
+    <p class="kw">企业异质性、创造性破坏</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-043.html" data-mod="B" data-search="b-043 tasks, automation, and the rise in u.s. wage inequality 任务、自动化与美国工资不平等的上升 d. acemoglu, p. restrepo 技能偏向型技术变迁、收入分布、比较优势 自动化通过任务位移如何影响美国工资不平等？任务位移在多大程度上解释了1980-2016年工资结构的变化？" style="--mc:#0086D1">
+  <div class="item-no">B-043</div>
+  <div>
+    <h3>Tasks, Automation, and the Rise in U.S. Wage Inequality</h3>
+    <p class="cn">任务、自动化与美国工资不平等的上升</p>
+    <p class="meta">D. Acemoglu, P. Restrepo · 2022 · Econometrica</p>
+    <p class="kw">技能偏向型技术变迁、收入分布、比较优势</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-044.html" data-mod="B" data-search="b-044 generative ai at work 工作中的生成式人工智能 e. brynjolfsson, d. li, l. r. raymond 技能偏向型技术变迁、知识溢出、人力资本 在工作中引入生成式ai助手（提供实时建议）对客服代理的生产率、客户对待方式、员工留存以及技能分布产生何种因果影响？其作用机制是什么？" style="--mc:#0086D1">
+  <div class="item-no">B-044</div>
+  <div>
+    <h3>Generative AI at Work</h3>
+    <p class="cn">工作中的生成式人工智能</p>
+    <p class="meta">E. Brynjolfsson, D. Li, L. R. Raymond · 2025 · The Quarterly Journal of Economics</p>
+    <p class="kw">技能偏向型技术变迁、知识溢出、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-045.html" data-mod="B" data-search="b-045 artificial intelligence and jobs: evidence from us commuting zones 人工智能与就业：来自美国通勤区的证据 a. bonfiglioli, r. crinò, g. gancia, i. papadakis 技能偏向型技术变迁 ai采用（ai adoption）对美国各通勤区（commuting zones）的就业产生了怎样的因果影响？这一影响通过何种部门与技能渠道展开，并与机器人、ict等其他技术冲击有何不同？" style="--mc:#0086D1">
+  <div class="item-no">B-045</div>
+  <div>
+    <h3>Artificial intelligence and jobs: evidence from US commuting zones</h3>
+    <p class="cn">人工智能与就业：来自美国通勤区的证据</p>
+    <p class="meta">A. Bonfiglioli, R. Crinò, G. Gancia, I. Papadakis · 2025 · Economic Policy</p>
+    <p class="kw">技能偏向型技术变迁</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-046.html" data-mod="B" data-search="b-046 regional inequality in europe: evidence, theory and policy implications 欧洲的区域不平等：证据、理论与政策含义 s. iammarino, a. rodríguez-pose, m. storper 区域收敛、集聚经济、发展陷阱 为什么欧洲区域不平等持续存在并加剧？现有理论在解释区域分化方面有何不足？应如何设计政策以同时促进效率和公平？" style="--mc:#0086D1">
+  <div class="item-no">B-046</div>
+  <div>
+    <h3>Regional inequality in Europe: evidence, theory and policy implications</h3>
+    <p class="cn">欧洲的区域不平等：证据、理论与政策含义</p>
+    <p class="meta">S. Iammarino, A. Rodríguez-Pose, M. Storper · 2019 · Journal of Economic Geography</p>
+    <p class="kw">区域收敛、集聚经济、发展陷阱</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-047.html" data-mod="B" data-search="b-047 the regional development trap in europe 欧洲的区域发展陷阱 a. diemer, s. iammarino, a. rodríguez-pose, m. storper 发展陷阱、区域收敛 如何定义和测度欧洲区域发展陷阱？哪些欧洲区域处于或面临发展陷阱风险？这些陷阱区域有何特征？" style="--mc:#0086D1">
+  <div class="item-no">B-047</div>
+  <div>
+    <h3>The Regional Development Trap in Europe</h3>
+    <p class="cn">欧洲的区域发展陷阱</p>
+    <p class="meta">A. Diemer, S. Iammarino, A. Rodríguez-Pose, M. Storper · 2022 · Economic Geography</p>
+    <p class="kw">发展陷阱、区域收敛</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-048.html" data-mod="B" data-search="b-048 technological complexity and economic growth of regions 地区的技术复杂度与经济增长 l. mewes, t. broekel 复杂度、知识溢出、进入壁垒 区域是否从复杂技术活动中获益？换言之，复杂技术活动是否促进区域经济增长？" style="--mc:#0086D1">
+  <div class="item-no">B-048</div>
+  <div>
+    <h3>Technological complexity and economic growth of regions</h3>
+    <p class="cn">地区的技术复杂度与经济增长</p>
+    <p class="meta">L. Mewes, T. Broekel · 2022 · Research Policy</p>
+    <p class="kw">复杂度、知识溢出、进入壁垒</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="B-049.html" data-mod="B" data-search="b-049 accelerating innovation ecosystems: the promise and challenges of regional innovation engines 加速创新生态系统：区域创新引擎的机遇与挑战 j. guzman, f. murray, s. stern, h. williams 区域创新系统、知识溢出、内生增长 区域创新引擎（rie）如何通过基于地方的干预加速区域创新生态系统？其实施需要克服哪些关键挑战和必要条件？" style="--mc:#0086D1">
+  <div class="item-no">B-049</div>
+  <div>
+    <h3>Accelerating Innovation Ecosystems: The Promise and Challenges of Regional Innovation Engines</h3>
+    <p class="cn">加速创新生态系统：区域创新引擎的机遇与挑战</p>
+    <p class="meta">J. Guzman, F. Murray, S. Stern, H. Williams · 2024 · Entrepreneurship and Innovation Policy and the Economy</p>
+    <p class="kw">区域创新系统、知识溢出、内生增长</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a></div>
+</section><section class="section" id="m-C">
+  <div class="mod-head" style="--mc:#BF9B30"><h2>区域财政合作</h2><span>43 篇 · INTERREGIONAL FISCAL COOPERATION</span></div>
+  <div class="list"><a class="item" href="C-001.html" data-mod="C" data-search="c-001 optimal spatial policies, geography, and sorting 最优空间政策、地理与排序 pablo fajgelbaum, cecile gaubert 空间均衡、最优税收、空间溢出 在存在异质性工人排序与不对称空间溢出（amenity 与 productivity spillovers）的经济地理环境中，最优空间政策（跨区域转移支付）的形式是什么？美国当前的空间配置是否有效率？若无效，福利收益有多大…" style="--mc:#BF9B30">
+  <div class="item-no">C-001</div>
+  <div>
+    <h3>Optimal Spatial Policies, Geography, and Sorting</h3>
+    <p class="cn">最优空间政策、地理与排序</p>
+    <p class="meta">Pablo Fajgelbaum, Cecile Gaubert · 2020 · Quarterly Journal of Economics</p>
+    <p class="kw">空间均衡、最优税收、空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-002.html" data-mod="C" data-search="c-002 place-based policies and spatial disparities across european cities 地方导向政策与欧洲城市间的空间差异 maximilian von ehrlich, henry g. overman 集聚经济、资本化、空间均衡 欧洲城市（都市区）间的收入与就业不足差异如何演变？哪些经济力量驱动了这些差异？地方导向政策在缩小这些差异方面的效果和权衡是什么？" style="--mc:#BF9B30">
+  <div class="item-no">C-002</div>
+  <div>
+    <h3>Place-Based Policies and Spatial Disparities across European Cities</h3>
+    <p class="cn">地方导向政策与欧洲城市间的空间差异</p>
+    <p class="meta">Maximilian von Ehrlich, Henry G. Overman · 2020 · Journal of Economic Perspectives</p>
+    <p class="kw">集聚经济、资本化、空间均衡</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-003.html" data-mod="C" data-search="c-003 using place-based jobs policies to help distressed communities 利用地方导向就业政策帮助困境社区 timothy j. bartik 就业乘数、集聚经济、资本化 现行地方导向就业政策是否合理、应如何改革？改革可由州和地方政府实施，还是需要联邦干预？" style="--mc:#BF9B30">
+  <div class="item-no">C-003</div>
+  <div>
+    <h3>Using Place-Based Jobs Policies to Help Distressed Communities</h3>
+    <p class="cn">利用地方导向就业政策帮助困境社区</p>
+    <p class="meta">Timothy J. Bartik · 2020 · Journal of Economic Perspectives</p>
+    <p class="kw">就业乘数、集聚经济、资本化</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-004.html" data-mod="C" data-search="c-004 relocation of public sector workers: evaluating a place-based policy 公共部门劳动力迁移：地方导向政策评估 giulia faggio 就业乘数、挤出效应、空间溢出 公共部门工作岗位迁入某一地区后，对当地私营部门企业（总私营部门就业、制造业就业、服务业就业）产生何种影响？是否存在本地乘数效应，还是存在挤出/位移效应？效应在空间上如何衰减？" style="--mc:#BF9B30">
+  <div class="item-no">C-004</div>
+  <div>
+    <h3>Relocation of Public Sector Workers: Evaluating a Place-Based Policy</h3>
+    <p class="cn">公共部门劳动力迁移：地方导向政策评估</p>
+    <p class="meta">Giulia Faggio · 2019 · Journal of Urban Economics</p>
+    <p class="kw">就业乘数、挤出效应、空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-005.html" data-mod="C" data-search="c-005 some causal effects of an industrial policy 产业政策的一些因果效应 chiara criscuolo, ralf martin, henry g. overman, john van reenen 资本成本、金融摩擦、多重均衡 地区获得更高投资补贴资格是否会增加就业、降低失业？效应通过何种边际（集约边际还是外延边际）实现，在不同规模企业间是否存在异质性，是否存在一般均衡效应与&#x27;大推动&#x27;式的动态效应？" style="--mc:#BF9B30">
+  <div class="item-no">C-005</div>
+  <div>
+    <h3>Some Causal Effects of an Industrial Policy</h3>
+    <p class="cn">产业政策的一些因果效应</p>
+    <p class="meta">Chiara Criscuolo, Ralf Martin, Henry G. Overman, John Van Reenen · 2019 · American Economic Review</p>
+    <p class="kw">资本成本、金融摩擦、多重均衡</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-006.html" data-mod="C" data-search="c-006 regional development through place-based policies: evidence from a spatial discontinuity 通过地方导向政策实现区域发展：空间断点证据 ajay shenoy 企业区位选择、集聚经济、公共资本 印度uttarakhand邦获得的一揽子地方导向政策（新基础设施建设、改善现有基础设施接入、对工业区内企业的商业税收豁免）是否对区域经济产出产生了因果影响？" style="--mc:#BF9B30">
+  <div class="item-no">C-006</div>
+  <div>
+    <h3>Regional Development through Place-Based Policies: Evidence from a Spatial Discontinuity</h3>
+    <p class="cn">通过地方导向政策实现区域发展：空间断点证据</p>
+    <p class="meta">Ajay Shenoy · 2018 · Journal of Development Economics</p>
+    <p class="kw">企业区位选择、集聚经济、公共资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-007.html" data-mod="C" data-search="c-007 the persistent effects of place-based policy: evidence from the west-german zonenrandgebiet 地方导向政策的持久效应：西德边境地区证据 maximilian von ehrlich, tobias seidel 路径依赖、资本化、挤出效应 临时性的地方导向补贴是否会对经济活动的空间分布产生持久影响？若存在持久效应，其机制是什么（集聚外部性、资本形成还是其他）？政策的分配效应如何？" style="--mc:#BF9B30">
+  <div class="item-no">C-007</div>
+  <div>
+    <h3>The Persistent Effects of Place-Based Policy: Evidence from the West-German Zonenrandgebiet</h3>
+    <p class="cn">地方导向政策的持久效应：西德边境地区证据</p>
+    <p class="meta">Maximilian von Ehrlich, Tobias Seidel · 2018 · American Economic Journal: Economic Policy</p>
+    <p class="kw">路径依赖、资本化、挤出效应</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-008.html" data-mod="C" data-search="c-008 place-based policies 地方导向政策 david neumark, helen simpson 集聚经济、空间错配、网络外部性 地方导向政策的理论依据是什么？实证研究是否支持这些政策能有效促进目标地区经济发展？评估这些政策面临哪些方法上的挑战？" style="--mc:#BF9B30">
+  <div class="item-no">C-008</div>
+  <div>
+    <h3>Place-Based Policies</h3>
+    <p class="cn">地方导向政策</p>
+    <p class="meta">David Neumark, Helen Simpson · 2015 · Handbook of Regional and Urban Economics, Vol. 5, Ch. 18</p>
+    <p class="kw">集聚经济、空间错配、网络外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-009.html" data-mod="C" data-search="c-009 local economic development, agglomeration economies, and the big push: 100 years of evidence from the tennessee valley authority 地方经济发展、集聚经济与大推动：田纳西河流域管理局百年证据 patrick kline, enrico moretti 集聚经济、挤出效应、公共资本 田纳西流域管理局（tva）这一美国史上最雄心勃勃的区域发展计划，长期效果如何？地方收益是否被其他地区的损失所抵消？" style="--mc:#BF9B30">
+  <div class="item-no">C-009</div>
+  <div>
+    <h3>Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority</h3>
+    <p class="cn">地方经济发展、集聚经济与大推动：田纳西河流域管理局百年证据</p>
+    <p class="meta">Patrick Kline, Enrico Moretti · 2014 · Quarterly Journal of Economics</p>
+    <p class="kw">集聚经济、挤出效应、公共资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-010.html" data-mod="C" data-search="c-010 people, places, and public policy: some simple welfare economics of local economic development programs 人、地方与公共政策：地方经济发展计划的简单福利经济学 patrick kline, enrico moretti 空间均衡、税收归宿、住房供给弹性 谁从place-based干预中获益？全国层面的收益是否超过成本？何种干预最可能有效？" style="--mc:#BF9B30">
+  <div class="item-no">C-010</div>
+  <div>
+    <h3>People, Places, and Public Policy: Some Simple Welfare Economics of Local Economic Development Programs</h3>
+    <p class="cn">人、地方与公共政策：地方经济发展计划的简单福利经济学</p>
+    <p class="meta">Patrick Kline, Enrico Moretti · 2014 · Annual Review of Economics</p>
+    <p class="kw">空间均衡、税收归宿、住房供给弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-011.html" data-mod="C" data-search="c-011 continuity and change in regional planning and policy: scholarship in the style of william alonso 区域规划与政策的延续与变迁：william alonso 风格的研究 ann markusen 农业区位论、制度变迁、增长极 原文未说明（正文缺失摘要与引言，无法确认明确的研究问题表述）。从可见文本推断，本文关注的问题是：区域规划与政策领域经历了哪些延续与变迁，以及alonso风格的研究如何回应这些变化。" style="--mc:#BF9B30">
+  <div class="item-no">C-011</div>
+  <div>
+    <h3>Continuity and Change in Regional Planning and Policy: Scholarship in the Style of William Alonso</h3>
+    <p class="cn">区域规划与政策的延续与变迁：William Alonso 风格的研究</p>
+    <p class="meta">Ann Markusen · 2001 · International Regional Science Review</p>
+    <p class="kw">农业区位论、制度变迁、增长极</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-012.html" data-mod="C" data-search="c-012 regional science, regional policy, and the &#x27;new&#x27; regional economics: future possibilities in historical perspective 区域科学、区域政策与“新”区域经济学：历史视角下的未来可能 niles hansen 集聚经济、累积因果、内生增长 区域科学是否陷入危机？区域科学、区域政策与&#x27;新&#x27;区域经济学之间应形成何种关系，未来研究议程应如何拓展？" style="--mc:#BF9B30">
+  <div class="item-no">C-012</div>
+  <div>
+    <h3>Regional Science, Regional Policy, and the &#x27;New&#x27; Regional Economics: Future Possibilities in Historical Perspective</h3>
+    <p class="cn">区域科学、区域政策与“新”区域经济学：历史视角下的未来可能</p>
+    <p class="meta">Niles Hansen · 1995 · International Regional Science Review</p>
+    <p class="kw">集聚经济、累积因果、内生增长</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-013.html" data-mod="C" data-search="c-013 regional policies in developing countries 发展中国家的区域政策 harry w. richardson, peter m. townroe 累积因果、中心—外围、增长极 如何理解发展中国家区域不平等的形成机制，不同区域发展理论（累积因果、激进、新古典）各自给出何种政策处方，以及在发展中国家特定条件下应如何选择政策工具、机构安排与投资重点（制造业与农业、通信与人力资源等）。" style="--mc:#BF9B30">
+  <div class="item-no">C-013</div>
+  <div>
+    <h3>Regional Policies in Developing Countries</h3>
+    <p class="cn">发展中国家的区域政策</p>
+    <p class="meta">Harry W. Richardson, Peter M. Townroe · 1987 · Handbook of Regional and Urban Economics, Vol. II, Ch. 16</p>
+    <p class="kw">累积因果、中心—外围、增长极</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-014.html" data-mod="C" data-search="c-014 the targeting of place-based policies: the new markets tax credit versus opportunity zones 地方导向政策的瞄准：新市场税收抵免与机会区比较 kevin corinth, david coyne, naomi e. feldman, craig johnson 激励扭曲、财政联邦主义 nmtc 和 oz 投资在合格普查区内部如何瞄准？哪种政策更有效地将投资导向更 distressed 的地区？" style="--mc:#BF9B30">
+  <div class="item-no">C-014</div>
+  <div>
+    <h3>The Targeting of Place-Based Policies: The New Markets Tax Credit Versus Opportunity Zones</h3>
+    <p class="cn">地方导向政策的瞄准：新市场税收抵免与机会区比较</p>
+    <p class="meta">Kevin Corinth, David Coyne, Naomi E. Feldman, Craig Johnson · 2025 · NBER Working Paper No. 33414</p>
+    <p class="kw">激励扭曲、财政联邦主义</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-015.html" data-mod="C" data-search="c-015 are opportunity zones an effective place-based policy? 机会区是有效的地方导向政策吗？ kevin corinth, naomi feldman 集聚经济、多重均衡 机会区政策是否有效促进了经济困难地区的投资和居民福利？" style="--mc:#BF9B30">
+  <div class="item-no">C-015</div>
+  <div>
+    <h3>Are Opportunity Zones an Effective Place-Based Policy?</h3>
+    <p class="cn">机会区是有效的地方导向政策吗？</p>
+    <p class="meta">Kevin Corinth, Naomi Feldman · 2024 · Journal of Economic Perspectives</p>
+    <p class="kw">集聚经济、多重均衡</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-016.html" data-mod="C" data-search="c-016 place-based preferential tax policy and industrial development: evidence from india&#x27;s program on industrially backward districts 地方优惠税收政策与产业发展：印度工业落后地区计划证据 rana hasan, yi jiang, radine michelle rafols 企业区位选择、空间溢出 印度落后县区计划（对落后县区新工业企业提供所得税假期）是否促进了当地工业发展？其短期效应如何、是否通过企业进入而非现有企业扩张实现、是否影响企业正规化、是否产生空间溢出效应，以及计划结束后效应是否持续？" style="--mc:#BF9B30">
+  <div class="item-no">C-016</div>
+  <div>
+    <h3>Place-Based Preferential Tax Policy and Industrial Development: Evidence from India&#x27;s Program on Industrially Backward Districts</h3>
+    <p class="cn">地方优惠税收政策与产业发展：印度工业落后地区计划证据</p>
+    <p class="meta">Rana Hasan, Yi Jiang, Radine Michelle Rafols · 2021 · Journal of Development Economics</p>
+    <p class="kw">企业区位选择、空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-017.html" data-mod="C" data-search="c-017 do place-based tax incentives create jobs? 地方税收激励能创造就业吗？ hyejin ku, uta schönberg, ragnhild c. schreiner 税收归宿、工资刚性、劳动供给弹性 地方性工资税激励能否创造就业？具体而言：(i) 法定工资税上升后，区域总体就业与工资如何调整？(ii) 大企业（受税收上升影响）与小企业（因补贴计划豁免）的调整是否不同？" style="--mc:#BF9B30">
+  <div class="item-no">C-017</div>
+  <div>
+    <h3>Do Place-Based Tax Incentives Create Jobs?</h3>
+    <p class="cn">地方税收激励能创造就业吗？</p>
+    <p class="meta">Hyejin Ku, Uta Schönberg, Ragnhild C. Schreiner · 2020 · Journal of Public Economics</p>
+    <p class="kw">税收归宿、工资刚性、劳动供给弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-018.html" data-mod="C" data-search="c-018 local fiscal policies and their impact on the number and spatial distribution of new firms 地方财政政策对新企业数量与空间分布的影响 nadine riedel, martin simmler, christian wittrock 财政外部性、公共品、企业区位选择 地方营业税与地方公共品（pigs）资本存量如何影响一个辖区新企业创办的数量，以及这些政策是否通过空间外溢影响邻近辖区的新企业数量（即是否存在以邻为壑的外部性）。" style="--mc:#BF9B30">
+  <div class="item-no">C-018</div>
+  <div>
+    <h3>Local Fiscal Policies and Their Impact on the Number and Spatial Distribution of New Firms</h3>
+    <p class="cn">地方财政政策对新企业数量与空间分布的影响</p>
+    <p class="meta">Nadine Riedel, Martin Simmler, Christian Wittrock · 2020 · Regional Science and Urban Economics</p>
+    <p class="kw">财政外部性、公共品、企业区位选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-019.html" data-mod="C" data-search="c-019 location-based tax incentives: evidence from india 基于区位的税收激励：印度证据 ritam chaurey 空间均衡、集聚经济、企业区位选择 印度2003年起对himachal pradesh和uttarakhand两邦实施的中央税收豁免（消费税、企业所得税、资本投资补贴）是否促进了企业进入与现有企业增长、是否带来就业/产出/资本/工资等工业结果与家庭结果的改…" style="--mc:#BF9B30">
+  <div class="item-no">C-019</div>
+  <div>
+    <h3>Location-Based Tax Incentives: Evidence from India</h3>
+    <p class="cn">基于区位的税收激励：印度证据</p>
+    <p class="meta">Ritam Chaurey · 2017 · Journal of Public Economics</p>
+    <p class="kw">空间均衡、集聚经济、企业区位选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-020.html" data-mod="C" data-search="c-020 capitalizing on neighborhood enterprise zones: are detroit residents paying for the nez homestead exemption? 社区企业区的资本化：底特律居民是否为 nez 住房豁免买单？ timothy r. hodge, timothy m. komarek 资本化、享乐价格理论、税收归宿 底特律 nez homestead 豁免带来的潜在税收节省是否被资本化进社区企业区内的住宅销售价格？购房者是否为这些潜在收益买单，资本化程度相对于完全资本化率是高估还是低估？" style="--mc:#BF9B30">
+  <div class="item-no">C-020</div>
+  <div>
+    <h3>Capitalizing on Neighborhood Enterprise Zones: Are Detroit Residents Paying for the NEZ Homestead Exemption?</h3>
+    <p class="cn">社区企业区的资本化：底特律居民是否为 NEZ 住房豁免买单？</p>
+    <p class="meta">Timothy R. Hodge, Timothy M. Komarek · 2016 · Regional Science and Urban Economics</p>
+    <p class="kw">资本化、享乐价格理论、税收归宿</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-021.html" data-mod="C" data-search="c-021 can tax breaks beat geography? lessons from the french enterprise zone experience 税收优惠能战胜地理吗？法国企业区经验 anthony briant, miren lafourcade, benoît schmutz 劳动供给弹性、通勤成本、空间错配 城市地理（空间隔离程度）是否影响法国zfu企业区税收优惠政策的有效性？具体而言，空间整合型与空间隔离型街区在就业、企业进入与工资上的政策效果是否存在差异？" style="--mc:#BF9B30">
+  <div class="item-no">C-021</div>
+  <div>
+    <h3>Can Tax Breaks Beat Geography? Lessons from the French Enterprise Zone Experience</h3>
+    <p class="cn">税收优惠能战胜地理吗？法国企业区经验</p>
+    <p class="meta">Anthony Briant, Miren Lafourcade, Benoît Schmutz · 2015 · American Economic Journal: Economic Policy</p>
+    <p class="kw">劳动供给弹性、通勤成本、空间错配</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-022.html" data-mod="C" data-search="c-022 the effects of location-based tax policies on the distribution of household income: evidence from the federal empowerment zone program 区位税收政策对家庭收入分布的影响：联邦赋权区计划证据 c. lockwood reynolds, shawn m. rohlin 收入分布、迁移决策 联邦赋权区（ez）认定如何改变ez地区内部家庭收入及相关结果（贫困率、房租、房价）的分布，而不仅是平均水平？" style="--mc:#BF9B30">
+  <div class="item-no">C-022</div>
+  <div>
+    <h3>The Effects of Location-Based Tax Policies on the Distribution of Household Income: Evidence from the Federal Empowerment Zone Program</h3>
+    <p class="cn">区位税收政策对家庭收入分布的影响：联邦赋权区计划证据</p>
+    <p class="meta">C. Lockwood Reynolds, Shawn M. Rohlin · 2015 · Journal of Urban Economics</p>
+    <p class="kw">收入分布、迁移决策</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-023.html" data-mod="C" data-search="c-023 assessing the incidence and efficiency of a prominent place based policy 评估一项重要地方导向政策的归宿与效率 matias busso, jesse gregory, patrick kline 空间均衡、税收归宿、无谓损失 ez指定是否提高了区内就业与本地工人工资？是否带来人口或生活成本上升？该计划的归宿（受益者是谁）与效率成本（无谓损失、整笔拨款的成本有效性）如何？" style="--mc:#BF9B30">
+  <div class="item-no">C-023</div>
+  <div>
+    <h3>Assessing the Incidence and Efficiency of a Prominent Place Based Policy</h3>
+    <p class="cn">评估一项重要地方导向政策的归宿与效率</p>
+    <p class="meta">Matias Busso, Jesse Gregory, Patrick Kline · 2013 · American Economic Review</p>
+    <p class="kw">空间均衡、税收归宿、无谓损失</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-024.html" data-mod="C" data-search="c-024 place-based tax exemptions and displacement effects: an evaluation of the zones franches urbaines program 地方税收豁免与挤出效应：法国城市自由区计划评估 pauline givord, roland rathelot, patrick sillard 挤出效应、企业区位选择、空间溢出 第二轮zfu计划（2004年）是否提高了受处理区域的企业存量、企业进入率与就业？其效应在多大程度上来自企业迁移而非新创企业，并是否对邻近区域产生负向空间外部性？" style="--mc:#BF9B30">
+  <div class="item-no">C-024</div>
+  <div>
+    <h3>Place-Based Tax Exemptions and Displacement Effects: An Evaluation of the Zones Franches Urbaines Program</h3>
+    <p class="cn">地方税收豁免与挤出效应：法国城市自由区计划评估</p>
+    <p class="meta">Pauline Givord, Roland Rathelot, Patrick Sillard · 2013 · Regional Science and Urban Economics</p>
+    <p class="kw">挤出效应、企业区位选择、空间溢出</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-025.html" data-mod="C" data-search="c-025 when regional policies fail: an evaluation of indonesia&#x27;s integrated economic development zones 区域政策为何失败：印度尼西亚综合经济开发区评估 alexander d. rothenberg, yao wang, amalavoyal chari 垄断竞争、贸易成本、迁移成本 印尼kapet综合经济开发区的税收优惠是否降低了正规企业的税负，是否促进了企业进入、产出、就业、人口迁移与地区增长？若政策无效，通过定量空间模型可以识别出哪些政策设计（税种、目标地区、配套措施、转移支付）本可提升福利？" style="--mc:#BF9B30">
+  <div class="item-no">C-025</div>
+  <div>
+    <h3>When Regional Policies Fail: An Evaluation of Indonesia&#x27;s Integrated Economic Development Zones</h3>
+    <p class="cn">区域政策为何失败：印度尼西亚综合经济开发区评估</p>
+    <p class="meta">Alexander D. Rothenberg, Yao Wang, Amalavoyal Chari · 2025 · Journal of Development Economics</p>
+    <p class="kw">垄断竞争、贸易成本、迁移成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-026.html" data-mod="C" data-search="c-026 place-based policies, creation, and agglomeration economies: evidence from china&#x27;s economic zone program 地方导向政策、创造与集聚经济：中国经济区计划的证据 yi lu, jin wang, lianming zhu 集聚经济、企业区位选择 中国经济特区的政策效果归谁、谁受益谁受损？其收益是否显著超过成本？哪些因素决定政策的有效性？" style="--mc:#BF9B30">
+  <div class="item-no">C-026</div>
+  <div>
+    <h3>Place-Based Policies, Creation, and Agglomeration Economies: Evidence from China&#x27;s Economic Zone Program</h3>
+    <p class="cn">地方导向政策、创造与集聚经济：中国经济区计划的证据</p>
+    <p class="meta">Yi Lu, Jin Wang, Lianming Zhu · 2019 · American Economic Journal: Economic Policy</p>
+    <p class="kw">集聚经济、企业区位选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-027.html" data-mod="C" data-search="c-027 the impact of investments in special economic zones on regional development: the case of poland 经济特区投资对区域发展的影响：波兰案例 adam a. ambroziak, christopher a. hartwell 新经济地理学、集聚经济、企业区位选择 波兰经济特区的投资激励是否以及在多大程度上促进了区域发展（以企业固定资产投资、企业数量和失业率衡量）？" style="--mc:#BF9B30">
+  <div class="item-no">C-027</div>
+  <div>
+    <h3>The Impact of Investments in Special Economic Zones on Regional Development: The Case of Poland</h3>
+    <p class="cn">经济特区投资对区域发展的影响：波兰案例</p>
+    <p class="meta">Adam A. Ambroziak, Christopher A. Hartwell · 2017 · Regional Studies</p>
+    <p class="kw">新经济地理学、集聚经济、企业区位选择</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-028.html" data-mod="C" data-search="c-028 economic reforms and industrial policy in a panel of chinese cities 中国城市面板中的经济改革与产业政策 simon alder, lin shao, fabrizio zilibotti 空间均衡、集聚经济、拥堵外部性 设立国家级经济特区是否提高了所在城市的gdp与人均gdp水平？其效应通过何种渠道（要素积累、tfp、人口与人力资本）实现？是否存在对邻近城市的溢出效应？" style="--mc:#BF9B30">
+  <div class="item-no">C-028</div>
+  <div>
+    <h3>Economic Reforms and Industrial Policy in a Panel of Chinese Cities</h3>
+    <p class="cn">中国城市面板中的经济改革与产业政策</p>
+    <p class="meta">Simon Alder, Lin Shao, Fabrizio Zilibotti · 2016 · Journal of Economic Growth</p>
+    <p class="kw">空间均衡、集聚经济、拥堵外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-029.html" data-mod="C" data-search="c-029 it worked in china, so why not in africa? the political economy challenge of special economic zones 中国行得通，非洲为何不行？经济特区的政治经济学挑战 thomas farole, lotta moberg 公共选择、激励扭曲 为什么非洲国家难以成功复制东亚经济特区的成功？政治经济学因素如何导致非洲sez项目的失败？" style="--mc:#BF9B30">
+  <div class="item-no">C-029</div>
+  <div>
+    <h3>It Worked in China, So Why Not in Africa? The Political Economy Challenge of Special Economic Zones</h3>
+    <p class="cn">中国行得通，非洲为何不行？经济特区的政治经济学挑战</p>
+    <p class="meta">Thomas Farole, Lotta Moberg · 2014 · WIDER Working Paper 2014/152</p>
+    <p class="kw">公共选择、激励扭曲</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-030.html" data-mod="C" data-search="c-030 spatially selective liberalization and graduated sovereignty: politics of neo-liberalism and &#x27;special economic zones&#x27; in south korea 空间选择性自由化与分级主权：韩国新自由主义政治与经济特区 bae-gyoon park 路径依赖、制度变迁 韩国政府为何以及何种政治经济条件下决定采用建设经济特区（自由经济区）的空间策略？该策略如何通过新自由主义化的政治过程被塑造？" style="--mc:#BF9B30">
+  <div class="item-no">C-030</div>
+  <div>
+    <h3>Spatially Selective Liberalization and Graduated Sovereignty: Politics of Neo-Liberalism and &#x27;Special Economic Zones&#x27; in South Korea</h3>
+    <p class="cn">空间选择性自由化与分级主权：韩国新自由主义政治与经济特区</p>
+    <p class="meta">Bae-Gyoon Park · 2005 · Political Geography</p>
+    <p class="kw">路径依赖、制度变迁</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-031.html" data-mod="C" data-search="c-031 effects of eu regional policy: 1989-2013 欧盟区域政策的效果：1989-2013 sascha o. becker, peter h. egger, maximilian von ehrlich 区域收敛、公共资本、挤出效应 欧盟区域政策（目标1/凝聚目标）在1989-2013四个规划期内对受援区域的经济增长等结果有何影响？金融危机期间效果是否不同？获得与失去目标1地位的效果分别如何？" style="--mc:#BF9B30">
+  <div class="item-no">C-031</div>
+  <div>
+    <h3>Effects of EU Regional Policy: 1989-2013</h3>
+    <p class="cn">欧盟区域政策的效果：1989-2013</p>
+    <p class="meta">Sascha O. Becker, Peter H. Egger, Maximilian von Ehrlich · 2018 · Regional Science and Urban Economics</p>
+    <p class="kw">区域收敛、公共资本、挤出效应</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-032.html" data-mod="C" data-search="c-032 measuring border effects in european cross-border regions 测度欧洲跨境地区的边界效应 roberta capello, andrea caragliu, ugo fratesi 边界效应、比较优势 如何从供给侧视角测度边界对生产系统造成的效应，并区分边界造成的两类限制（利用本地资源的低效率与资源禀赋不足），进而在欧盟跨境合作计划区域中进行应用？" style="--mc:#BF9B30">
+  <div class="item-no">C-032</div>
+  <div>
+    <h3>Measuring Border Effects in European Cross-Border Regions</h3>
+    <p class="cn">测度欧洲跨境地区的边界效应</p>
+    <p class="meta">Roberta Capello, Andrea Caragliu, Ugo Fratesi · 2017 · Regional Studies</p>
+    <p class="kw">边界效应、比较优势</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-033.html" data-mod="C" data-search="c-033 centralization and regional development: evidence from a political hierarchy reform to create cities in china 集权与区域发展：中国撤县设市行政层级改革的证据 shiyu bo 资源错配、财政联邦主义、市场分割 1983年将地区改为地级市、把县置于地级市管辖之下的集权改革，是否以及通过何种机制促进了城市工业发展与区域发展？" style="--mc:#BF9B30">
+  <div class="item-no">C-033</div>
+  <div>
+    <h3>Centralization and Regional Development: Evidence from a Political Hierarchy Reform to Create Cities in China</h3>
+    <p class="cn">集权与区域发展：中国撤县设市行政层级改革的证据</p>
+    <p class="meta">Shiyu Bo · 2020 · Journal of Urban Economics</p>
+    <p class="kw">资源错配、财政联邦主义、市场分割</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-034.html" data-mod="C" data-search="c-034 strategic public policy around population thresholds 人口阈值附近的策略性公共政策 kristof de witte, benny geys, nanna lauritz schönhage 财政外部性、委托代理、住房供给弹性 地方政府是否、如何以及何时通过住房与财政政策策略性地影响人口规模，以跨越带来议员人数和市长/市议员薪酬增加的人口阈值？" style="--mc:#BF9B30">
+  <div class="item-no">C-034</div>
+  <div>
+    <h3>Strategic Public Policy around Population Thresholds</h3>
+    <p class="cn">人口阈值附近的策略性公共政策</p>
+    <p class="meta">Kristof De Witte, Benny Geys, Nanna Lauritz Schönhage · 2018 · Journal of Urban Economics</p>
+    <p class="kw">财政外部性、委托代理、住房供给弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-035.html" data-mod="C" data-search="c-035 smart specialization policy in the european union: relatedness, knowledge complexity and regional diversification 欧盟智能专业化政策：关联性、知识复杂度与区域多样化 p.-a. balland, r. boschma, j. crespo, d. l. rigby 关联性、创业发现 关联性密度与知识复杂度如何影响区域进入新技术领域（entry）与技术增长（growth），并如何据此构建智能专业化政策框架？" style="--mc:#BF9B30">
+  <div class="item-no">C-035</div>
+  <div>
+    <h3>Smart specialization policy in the European Union: relatedness, knowledge complexity and regional diversification</h3>
+    <p class="cn">欧盟智能专业化政策：关联性、知识复杂度与区域多样化</p>
+    <p class="meta">P.-A. Balland, R. Boschma, J. Crespo, D. L. Rigby · 2019 · Regional Studies</p>
+    <p class="kw">关联性、创业发现</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-036.html" data-mod="C" data-search="c-036 interregional collaboration and the internationalisation of place-based innovation policy 区域间协作与地方导向创新政策的国际化 r. boschma, s. iammarino, a. olechnicka 吸收能力、价值链治理、关联性 区域间联系如何支持区域创新和升级？区域吸收能力在利用外部知识中起什么作用？如何将区域间联系有效纳入地方导向的创新政策？" style="--mc:#BF9B30">
+  <div class="item-no">C-036</div>
+  <div>
+    <h3>Interregional collaboration and the internationalisation of place-based innovation policy</h3>
+    <p class="cn">区域间协作与地方导向创新政策的国际化</p>
+    <p class="meta">R. Boschma, S. Iammarino, A. Olechnicka · 2026 · Journal of International Business Policy</p>
+    <p class="kw">吸收能力、价值链治理、关联性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-037.html" data-mod="C" data-search="c-037 does public r&amp;d funding reinforce regional disparities? exploring the changing geography of public and business r&amp;d expenditure in europe 公共研发资助是否加剧区域差距？欧洲公共与企业研发支出地理格局的变迁 r. d. fitjar 区域收敛、人力资本、集聚经济 两个核心问题：第一，公共研发资助是否主要流向更发达的地区？第二，公共研发资助是否随时间在区域间收敛？" style="--mc:#BF9B30">
+  <div class="item-no">C-037</div>
+  <div>
+    <h3>Does public R&amp;D funding reinforce regional disparities? Exploring the changing geography of public and business R&amp;D expenditure in Europe</h3>
+    <p class="cn">公共研发资助是否加剧区域差距？欧洲公共与企业研发支出地理格局的变迁</p>
+    <p class="meta">R. D. Fitjar · 2025 · Research Policy</p>
+    <p class="kw">区域收敛、人力资本、集聚经济</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-038.html" data-mod="C" data-search="c-038 one size fits all? towards a differentiated regional innovation policy approach 一刀切？走向差异化的区域创新政策路径 f. tödtling, m. trippl 系统失灵、路径依赖 不同类型区域创新系统在创新前提条件、网络化和创新障碍方面有何差异？基于这些差异应发展何种差异化的区域创新政策路径？" style="--mc:#BF9B30">
+  <div class="item-no">C-038</div>
+  <div>
+    <h3>One size fits all? Towards a differentiated regional innovation policy approach</h3>
+    <p class="cn">一刀切？走向差异化的区域创新政策路径</p>
+    <p class="meta">F. Tödtling, M. Trippl · 2005 · Research Policy</p>
+    <p class="kw">系统失灵、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-039.html" data-mod="C" data-search="c-039 the impact of innovation policy on the regional economies of europe 创新政策对欧洲区域经济的影响 p. casas, t. christou, a. garcía-rodríguez, n. j. lazarou, p. lecca, p. monfort, s. salotti 内生增长、空间溢出、公共资本 h2020创新政策资金对欧盟各nuts2区域经济（gdp、就业、福利）的影响是什么？这种影响在短期和长期、以及不同区域之间如何异质？区域初始条件如何影响政策效果？" style="--mc:#BF9B30">
+  <div class="item-no">C-039</div>
+  <div>
+    <h3>The impact of innovation policy on the regional economies of Europe</h3>
+    <p class="cn">创新政策对欧洲区域经济的影响</p>
+    <p class="meta">P. Casas, T. Christou, A. García-Rodríguez, N. J. Lazarou, P. Lecca, P. Monfort, S. Salotti · 2025 · Cambridge Journal of Regions, Economy and Society</p>
+    <p class="kw">内生增长、空间溢出、公共资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-040.html" data-mod="C" data-search="c-040 a toolkit of policies to promote innovation 促进创新的政策工具箱 n. bloom, j. van reenen, h. williams 知识溢出、挤出效应、人力资本 对于拥有固定财政和政治资本预算的政策制定者，哪些政策最能有效刺激技术创新？具体而言，研发税收政策、政府研究资助、人力资本供给政策、知识产权政策和竞争政策各自的有效性如何？" style="--mc:#BF9B30">
+  <div class="item-no">C-040</div>
+  <div>
+    <h3>A Toolkit of Policies to Promote Innovation</h3>
+    <p class="cn">促进创新的政策工具箱</p>
+    <p class="meta">N. Bloom, J. Van Reenen, H. Williams · 2019 · Journal of Economic Perspectives</p>
+    <p class="kw">知识溢出、挤出效应、人力资本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-041.html" data-mod="C" data-search="c-041 financing innovation: evidence from r&amp;d grants 创新融资：来自研发资助的证据 s. t. howell 金融摩擦、信息不对称 早期研发资助（phase 1 sbir 拨款）是否对受资助企业的后续风险投资、专利、收入、存活与退出产生因果影响？若有效应，其机制是认证（信号）还是资金（缓解融资约束、支持原型开发）？" style="--mc:#BF9B30">
+  <div class="item-no">C-041</div>
+  <div>
+    <h3>Financing Innovation: Evidence from R&amp;D Grants</h3>
+    <p class="cn">创新融资：来自研发资助的证据</p>
+    <p class="meta">S. T. Howell · 2017 · American Economic Review</p>
+    <p class="kw">金融摩擦、信息不对称</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-042.html" data-mod="C" data-search="c-042 european regions transitioning to green markets: the role of related capabilities and public procurement policies 欧洲地区向绿色市场的转型：相关能力与公共采购政策的作用 c. castaldi, m. abbasiharofteh, s. petralia 关联性、路径依赖 区域如何发展绿色市场专业化？具体而言，先前相关市场能力和跨相关技术能力，以及绿色公共采购政策，是否与区域绿色市场专业化的出现相关？" style="--mc:#BF9B30">
+  <div class="item-no">C-042</div>
+  <div>
+    <h3>European regions transitioning to green markets: the role of related capabilities and public procurement policies</h3>
+    <p class="cn">欧洲地区向绿色市场的转型：相关能力与公共采购政策的作用</p>
+    <p class="meta">C. Castaldi, M. Abbasiharofteh, S. Petralia · 2026 · Research Policy</p>
+    <p class="kw">关联性、路径依赖</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="C-045.html" data-mod="C" data-search="c-045 the intellectual spoils of war? defense r&amp;d, productivity, and international spillovers 战争的知识红利？国防研发、生产率与国际溢出 e. moretti, c. steinwender, j. van reenen 知识溢出、空间溢出、挤出效应 政府资助的研发（特别是国防研发）是挤出还是挤入私人研发？是否存在国际溢出效应？研发投入对生产率增长的影响有多大？" style="--mc:#BF9B30">
+  <div class="item-no">C-045</div>
+  <div>
+    <h3>The Intellectual Spoils of War? Defense R&amp;D, Productivity, and International Spillovers</h3>
+    <p class="cn">战争的知识红利？国防研发、生产率与国际溢出</p>
+    <p class="meta">E. Moretti, C. Steinwender, J. Van Reenen · 2025 · The Review of Economics and Statistics</p>
+    <p class="kw">知识溢出、空间溢出、挤出效应</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a></div>
+</section><section class="section" id="m-D">
+  <div class="mod-head" style="--mc:#A61C24"><h2>城市投融资理论与政策</h2><span>14 篇 · URBAN INVESTMENT &amp; FINANCE</span></div>
+  <div class="list"><a class="item" href="D-001.html" data-mod="D" data-search="d-001 does the us have an infrastructure cost problem? evidence from the interstate highway system 美国存在基础设施成本问题吗？州际公路系统证据 neil mehrotra, matthew a. turner, juan pablo uribe 公共资本、资本成本、机会成本 美国州际公路系统是否存在基础设施成本问题？具体而言，新建车道英里的价格、路面质量（iri）的价格如何随时间变化，这些价格变化由什么因素解释，以及州际公路每车英里的用户成本是多少、如何演变？" style="--mc:#A61C24">
+  <div class="item-no">D-001</div>
+  <div>
+    <h3>Does the US Have an Infrastructure Cost Problem? Evidence from the Interstate Highway System</h3>
+    <p class="cn">美国存在基础设施成本问题吗？州际公路系统证据</p>
+    <p class="meta">Neil Mehrotra, Matthew A. Turner, Juan Pablo Uribe · 2024 · Journal of Urban Economics</p>
+    <p class="kw">公共资本、资本成本、机会成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-002.html" data-mod="D" data-search="d-002 jue insight: infrastructure and finance: evidence from india&#x27;s gq highway network jue 洞察：基础设施与金融：印度黄金四边形公路网证据 abhiman das, ejaz ghani, arti grover, william kerr, ramana nanda 市场可达性、金融摩擦 印度黄金四边形（gq）公路网升级如何影响经济活动的融资（银行贷款），以及这种影响如何随行业特征和地区初始金融发展水平而变化。" style="--mc:#A61C24">
+  <div class="item-no">D-002</div>
+  <div>
+    <h3>JUE Insight: Infrastructure and Finance: Evidence from India&#x27;s GQ Highway Network</h3>
+    <p class="cn">JUE 洞察：基础设施与金融：印度黄金四边形公路网证据</p>
+    <p class="meta">Abhiman Das, Ejaz Ghani, Arti Grover, William Kerr, Ramana Nanda · 2024 · Journal of Urban Economics</p>
+    <p class="kw">市场可达性、金融摩擦</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-003.html" data-mod="D" data-search="d-003 the spatial impacts of a massive rail disinvestment program: the beeching axe 大规模铁路撤资计划的空间影响：比钦斧 stephen gibbons, stephan heblich, edward w. pinchbeck 市场可达性、路径依赖、集聚经济 大规模铁路网络撤资（线路与车站削减）引起的可达性变化，是否以及如何影响英国小地理单元的人口分布、人口构成与就业？撤资效应与建设效应是否对称？空间格局是否具有持久性？" style="--mc:#A61C24">
+  <div class="item-no">D-003</div>
+  <div>
+    <h3>The Spatial Impacts of a Massive Rail Disinvestment Program: The Beeching Axe</h3>
+    <p class="cn">大规模铁路撤资计划的空间影响：比钦斧</p>
+    <p class="meta">Stephen Gibbons, Stephan Heblich, Edward W. Pinchbeck · 2024 · Journal of Urban Economics</p>
+    <p class="kw">市场可达性、路径依赖、集聚经济</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-004.html" data-mod="D" data-search="d-004 measuring cross-border road accessibility in the european union 测度欧盟跨境公路可达性 aris christodoulou, panayiotis christidis 市场可达性、边界效应 如何测度可达性；跨境可达性与国家领土内可达性相比如何；可达性分析如何用于政策分析。" style="--mc:#A61C24">
+  <div class="item-no">D-004</div>
+  <div>
+    <h3>Measuring Cross-Border Road Accessibility in the European Union</h3>
+    <p class="cn">测度欧盟跨境公路可达性</p>
+    <p class="meta">Aris Christodoulou, Panayiotis Christidis · 2020 · Sustainability</p>
+    <p class="kw">市场可达性、边界效应</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-005.html" data-mod="D" data-search="d-005 for whom do we densify? explaining income variation across densification projects in the region of utrecht, the netherlands 我们为谁提高密度？荷兰乌得勒支地区加密项目的收入差异 vera götze, josje anna bouwmeester, mathias jehling 产权、收入分布、城市空间结构 在城市区域层面，加密项目间的家庭收入分布如何？项目区位、转型类型、土地所有权和规划干预如何影响家庭收入？" style="--mc:#A61C24">
+  <div class="item-no">D-005</div>
+  <div>
+    <h3>For Whom Do We Densify? Explaining Income Variation across Densification Projects in the Region of Utrecht, the Netherlands</h3>
+    <p class="cn">我们为谁提高密度？荷兰乌得勒支地区加密项目的收入差异</p>
+    <p class="meta">Vera Götze, Josje Anna Bouwmeester, Mathias Jehling · 2024 · Urban Studies</p>
+    <p class="kw">产权、收入分布、城市空间结构</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-006.html" data-mod="D" data-search="d-006 rent control, market segmentation, and misallocation: causal evidence from a large-scale policy intervention 租金管制、市场分割与错配：大规模政策干预的因果证据 andreas mense, claus michelsen, konstantin a. kholodilin 价格上限、市场分割、资源错配 在部分市场实施租金上限（第二代租金管制）是否导致市场分割与家庭—住房错配，并进而对受管制与自由市场租金、居民迁移、拆除与新供给、住房质量产生何种短期因果影响？" style="--mc:#A61C24">
+  <div class="item-no">D-006</div>
+  <div>
+    <h3>Rent Control, Market Segmentation, and Misallocation: Causal Evidence from a Large-Scale Policy Intervention</h3>
+    <p class="cn">租金管制、市场分割与错配：大规模政策干预的因果证据</p>
+    <p class="meta">Andreas Mense, Claus Michelsen, Konstantin A. Kholodilin · 2023 · Journal of Urban Economics</p>
+    <p class="kw">价格上限、市场分割、资源错配</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-007.html" data-mod="D" data-search="d-007 urban traffic externalities: quasi-experimental evidence from housing prices 城市交通外部性：来自住房价格的准实验证据 ioulia v. ossokina, gerard verweij 拥堵外部性、享乐价格理论、资本化 城市本地街道交通密度下降（由新建绕城公路n14引起）在多大程度上被资本化进住房价格？即居民对交通外部性减少的支付意愿是多少，且该效应在不同交通密度、不同距离和不同住房上是否存在异质性？" style="--mc:#A61C24">
+  <div class="item-no">D-007</div>
+  <div>
+    <h3>Urban Traffic Externalities: Quasi-Experimental Evidence from Housing Prices</h3>
+    <p class="cn">城市交通外部性：来自住房价格的准实验证据</p>
+    <p class="meta">Ioulia V. Ossokina, Gerard Verweij · 2015 · Regional Science and Urban Economics</p>
+    <p class="kw">拥堵外部性、享乐价格理论、资本化</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-008.html" data-mod="D" data-search="d-008 when walmart comes to town: always low housing prices? always? 沃尔玛进驻：住房价格总是更低吗？ devin g. pope, jaren c. pope 享乐价格理论、外部性、资本化 沃尔玛进驻是否以及如何影响附近住房价格？" style="--mc:#A61C24">
+  <div class="item-no">D-008</div>
+  <div>
+    <h3>When Walmart Comes to Town: Always Low Housing Prices? Always?</h3>
+    <p class="cn">沃尔玛进驻：住房价格总是更低吗？</p>
+    <p class="meta">Devin G. Pope, Jaren C. Pope · 2015 · Journal of Urban Economics</p>
+    <p class="kw">享乐价格理论、外部性、资本化</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-009.html" data-mod="D" data-search="d-009 superstar cities 超级明星城市 joseph gyourko, christopher mayer, todd sinai 土地供给弹性、收入分布、空间均衡 能否用部分独特区位土地供给缺乏弹性，叠加全国高收入家庭数量增加这一总需求因素，来解释大都市区间及大都市区内部长期房价升值与收入分布的分化？" style="--mc:#A61C24">
+  <div class="item-no">D-009</div>
+  <div>
+    <h3>Superstar Cities</h3>
+    <p class="cn">超级明星城市</p>
+    <p class="meta">Joseph Gyourko, Christopher Mayer, Todd Sinai · 2013 · American Economic Journal: Economic Policy</p>
+    <p class="kw">土地供给弹性、收入分布、空间均衡</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-010.html" data-mod="D" data-search="d-010 cities without skylines: worldwide building-height gaps and their possible determinants and implications 没有天际线的城市：全球建筑高度差距及其决定因素与影响 remi jedwab, jason barr, jan k. brueckner 单中心模型、住房供给弹性 各国城市在给定收入与农业地租条件下，建筑高度（以单位土地面积的楼面面积即高度密度衡量）相对于&#x27;供给弹性较高&#x27;的基准国家存在多大差距？这些差距与哪些因素相关，又会产生哪些城市后果？" style="--mc:#A61C24">
+  <div class="item-no">D-010</div>
+  <div>
+    <h3>Cities Without Skylines: Worldwide Building-Height Gaps and Their Possible Determinants and Implications</h3>
+    <p class="cn">没有天际线的城市：全球建筑高度差距及其决定因素与影响</p>
+    <p class="meta">Remi Jedwab, Jason Barr, Jan K. Brueckner · 2022 · Journal of Urban Economics</p>
+    <p class="kw">单中心模型、住房供给弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-011.html" data-mod="D" data-search="d-011 the economics of skyscrapers: a synthesis 摩天大楼经济学：综合研究 gabriel m. ahlfeldt, jason barr 单中心模型、集聚经济、通勤成本 如何在一个包含用途特定垂直成本与收益的开放城市一般均衡模型中，解释摩天大楼高度与城市水平、垂直结构的形成；高度决策在多大程度上由经济基本面驱动，而非由非经济动机（如争夺&#x27;最高建筑&#x27;）驱动；高度管制与集聚、交通创新如何影响…" style="--mc:#A61C24">
+  <div class="item-no">D-011</div>
+  <div>
+    <h3>The Economics of Skyscrapers: A Synthesis</h3>
+    <p class="cn">摩天大楼经济学：综合研究</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Jason Barr · 2022 · Journal of Urban Economics</p>
+    <p class="kw">单中心模型、集聚经济、通勤成本</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-012.html" data-mod="D" data-search="d-012 viewing urban spatial history from tall buildings 从高层建筑观察城市空间史 gabriel m. ahlfeldt, jason barr 竞租理论、地价梯度 高层建筑的高度数据能否作为推断城市历史空间结构（地价、需求空间分布）的代理变量，以及如何将其用于城市空间史研究？" style="--mc:#A61C24">
+  <div class="item-no">D-012</div>
+  <div>
+    <h3>Viewing Urban Spatial History from Tall Buildings</h3>
+    <p class="cn">从高层建筑观察城市空间史</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Jason Barr · 2022 · Regional Science and Urban Economics</p>
+    <p class="kw">竞租理论、地价梯度</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-013.html" data-mod="D" data-search="d-013 tall buildings and land values: height and construction cost elasticities in chicago, 1870-2010 高层建筑与土地价值：芝加哥建筑高度与建设成本弹性（1870-2010） gabriel m. ahlfeldt, daniel p. mcmillen 单中心模型、替代弹性 高层建筑高度对土地价格的弹性是多少？建设成本对高度的弹性是多少？土地与资本之间的替代弹性是多少？这些弹性如何随时间变化并解释城市垂直结构？" style="--mc:#A61C24">
+  <div class="item-no">D-013</div>
+  <div>
+    <h3>Tall Buildings and Land Values: Height and Construction Cost Elasticities in Chicago, 1870-2010</h3>
+    <p class="cn">高层建筑与土地价值：芝加哥建筑高度与建设成本弹性（1870-2010）</p>
+    <p class="meta">Gabriel M. Ahlfeldt, Daniel P. McMillen · 2018 · Review of Economics and Statistics</p>
+    <p class="kw">单中心模型、替代弹性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a><a class="item" href="D-014.html" data-mod="D" data-search="d-014 to burn a slum: urban land conflicts and the use of arson against favelas 焚烧贫民窟：城市土地冲突与针对贫民窟的纵火 rafael pucci 产权、机会成本、外部性 城市中是否存在由土地价值驱动的、以纵火为手段的战略性贫民窟清除？纵火概率是否随土地价值非线性上升，且仅在私人土地上出现？" style="--mc:#A61C24">
+  <div class="item-no">D-014</div>
+  <div>
+    <h3>To Burn a Slum: Urban Land Conflicts and the Use of Arson against Favelas</h3>
+    <p class="cn">焚烧贫民窟：城市土地冲突与针对贫民窟的纵火</p>
+    <p class="meta">Rafael Pucci · 2025 · Journal of Public Economics</p>
+    <p class="kw">产权、机会成本、外部性</p>
+  </div>
+  <div class="item-tail"><span class="go">导读 →</span><span class="pdf">PDF</span></div>
+</a></div>
+</section>
+  <div class="empty" id="empty" hidden>没有匹配的导读</div>
+  <footer class="foot">区域与城市经济学知识库 · 文献导读 · 169 篇</footer>
+</main>
+<script>
+const q = document.getElementById('q');
+const count = document.getElementById('count');
+const empty = document.getElementById('empty');
+const items = [...document.querySelectorAll('.item')];
+let mod = '';
+function apply() {
+  const s = q.value.trim().toLowerCase();
+  let n = 0;
+  items.forEach(el => {
+    const okMod = !mod || el.dataset.mod === mod;
+    const okText = !s || (el.dataset.search || '').includes(s);
+    const show = okMod && okText;
+    el.style.display = show ? '' : 'none';
+    if (show) n++;
+  });
+  count.textContent = n + ' 篇导读';
+  empty.hidden = n !== 0;
+  document.querySelectorAll('.section').forEach(sec => {
+    const any = [...sec.querySelectorAll('.item')].some(el => el.style.display !== 'none');
+    sec.style.display = any ? '' : 'none';
+  });
+}
+q.addEventListener('input', apply);
+document.querySelectorAll('#chips .chip').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#chips .chip').forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    mod = btn.dataset.mod || '';
+    apply();
+  });
+});
+apply();
+</script>
+</body>
+</html>

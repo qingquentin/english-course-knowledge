@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delivery in the City: Differentiated Products Competition among New York Restaurants · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-006 · B 模块 · 数字经济与数字地理</p>
+  <h1>Delivery in the City: Differentiated Products Competition among New York Restaurants</h1>
+  <p class="cn-title">城市配送：纽约餐厅之间的差异化产品竞争</p>
+  <p class="meta"><b>Nathan Schiff, Jacob Cosman, Tianran Dai</b> · 2023 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、产业组织理论、空间竞争、垄断竞争</p>
+  <div class="kwbar"><span class="kwchip">空间竞争<small>spatial competition · Vol.1 Ch.2 生产活动区位（空间寡头垄断）</small></span><span class="kwchip">垄断竞争<small>monopolistic competition · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-006</span><a href="../papers_pdf/B-006.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-006.pdf#view=FitH" title="Delivery in the City: Differentiated Products Competition among New York Restaurants PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>许多行业的企业在拥有大量竞争者且产品高度差异化的市场中竞争。作者指出，关于差异化市场中本地竞争反应（local competitive responses）的实证研究较少，而纽约餐厅市场提供了一个可观察菜单价格与产品、且进入事件频繁的环境，可用于检验空间竞争模型与垄断竞争模型对进入反应的预测差异。</p></div><div class="field"><h3>研究问题</h3><p>当附近（地理空间或产品空间）有新餐厅进入时，现有餐厅是否会调整其菜单价格与产品（菜单项目数、价格分布）？竞争是局部的（空间模型）还是全局的（垄断竞争模型）？</p></div><div class="field"><h3>研究假说</h3><ul><li>空间竞争模型预测：在位餐厅会对附近进入者作出反应（本地竞争，邻居重要）。</li><li>垄断竞争模型预测：企业策略不影响其他企业支付，市场力量伴随低水平战略互动，因此对进入无反应（全局竞争）。</li><li>若竞争发生在产品空间而非地理空间，则菜单相似度高的进入者应引发更强反应。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>在大量分析中，作者发现几乎没有证据表明在位餐厅会通过改变菜单上可观察的价格或产品来回应新进入者。</li><li>该结果在地理空间与菜单空间都非常接近的竞争者、不同持续时间、多种异质性与多种基于菜单的结果变量下均保持一致。</li><li>将样本限制为所有在位餐厅均面临新进入者、并允许反应随地理/菜单距离变化的最直接检验中，仍未发现显著反应。</li><li>退出分析显示：新进入者带来的竞争会提高退出可能性，但仅在进入密集的地区明显；最高进入十分位的相对风险比最低十分位高26个百分点，52周失败率约高22%（16.4%对13.4%），差异约为平均失败率15%的20%。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了关于差异化市场中本地竞争反应的实证证据，补充了以往多关注市场规模对平均企业结果影响的文献。</li><li>提出并实现了两阶段匹配方法（先匹配区位属性，再匹配菜单文本相似度），可用于其他以文本传递差异化产品属性的市场（如房地产挂牌）。</li><li>记录了高进入强度地区的人口特征与餐厅菜单特征不同于低进入地区，指出这会给进入反应研究带来偏误。</li><li>使用Grubhub菜单面板数据与文本相似度度量产品空间距离。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>垄断竞争模型（CES框架及其VES扩展，如Behrens and Murata 2007; Zhelobodko et al. 2012; Dhingra and Morrow 2019; Bertoletti and Etro 2016; Parenti et al. 2017）与空间竞争模型（Mas-Colell et al. 1995; Anderson and de Palma 2000 的“本地”与“全局”竞争区分）。</p></div><div class="field"><h3>关键假设</h3><ul><li>匹配方法的核心假设：对于两个子市场中的两家相似餐厅，在给定短时期内哪个市场获得进入本质上是随机的。</li><li>进入时间的变化是识别策略的关键：同一餐厅在不同时期既可作为处理组也可作为控制组。</li><li>条件均值独立假设：E[ΔY0_rk | P̂(X(L)), M_r, ΔD_rk=1] = E[ΔY0_rk | P̂(X(L)), M_r, ΔD_rk=0]。</li><li>连续竞争度量扩展的识别假设：在进入者1500米范围内，与进入者的距离在反事实情形下与菜单变化行为不相关。</li><li>退出分析使用广义倾向得分（GPS）平衡区位特征，并施加共同支撑修剪。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>若为空间（本地）竞争：附近进入者会分流需求，在位者应降价或调整产品以应对。</li><li>若为垄断竞争（全局竞争）：企业策略互不影响，进入不改变在位者菜单价格与产品。</li><li>产品空间竞争机制：消费者在相似产品间替代，菜单距离近的进入者应引发更强反应。</li><li>退出机制：进入密集地区竞争加剧，提高在位餐厅退出（离开网站）的风险。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为附近（地理距离）或菜单距离阈值内新进入者的出现（及进入者数量）；结果变量为菜单中位价格、95分位价格、菜单项目数、项目层面平均价格变化、对数中位价格及价格分布的其他分位数；退出分析中处理为前期进入者数量，结果为退出风险。</p></div><div class="field"><h3>机制链条</h3><ul><li>新餐厅进入（地理邻近或菜单相似）→ 在位餐厅面临竞争环境变化</li><li>若空间竞争成立 → 在位者调整价格/产品 → 菜单价格或项目数变化</li><li>若垄断竞争成立 → 无战略互动 → 菜单无可观察变化</li><li>进入密集地区 → 竞争加剧 → 退出风险上升</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Grubhub网站（美国最大外卖平台，截至2018年末有1640万活跃用户和95000家餐厅）的标准化文本菜单数据；纽约市餐厅检查数据（City of New York，含Food Establishment Permit许可前检查日期，数据始于2011年8月）；Yelp.com餐厅评论数据。</p></div><div class="field"><h3>样本期</h3><p>原文未说明具体起止年份（检查数据始于2011年8月；Grubhub数据截至2018年末被提及为平台规模背景）。</p></div><div class="field"><h3>变量</h3><ul><li>中位菜单项目价格（median item price）：单期内菜单所有项目价格的中位数，餐厅-期平均为8.62美元，中位数为8美元。</li><li>95分位菜单项目价格（p95 item price）：菜单95分位价格，平均为18.66美元。</li><li>菜单项目数（number of menu items）：平均每份菜单124项。</li><li>平均项目价格（mean item price）：平均为9.4美元。</li><li>项目层面平均价格变化（mean price change at the item level）。</li><li>对数中位价格（natural logarithm of median price）。</li><li>处理变量：指定距离与时间窗口内至少一个新进入者出现（基线500米），以及菜单距离百分位（基线第2百分位）与1500米地理范围内的Grubhub站点进入者。</li><li>退出分析处理变量：前期进入者数量（计数变量）。</li><li>其他结果：质量评分、营业时间（未发现反应）。</li></ul></div><div class="field"><h3>计量模型</h3><p>餐厅层面固定效应设定：Y_rt = β1*post_rt + β2*(post_rt × D_rt) + β3*open_rt + η_h + η_r + ε_rt，其中β2捕捉处理组餐厅的处理后效应；另使用项目层面固定效应设定。退出分析使用Cox比例风险模型并结合广义倾向得分（GPS）估计剂量-反应函数（Hirano and Imbens 2004）。</p></div><div class="field"><h3>识别策略</h3><p>比较经历竞争环境变化的餐厅与未经历变化的餐厅：先按距离与时间定义处理（限定持续时间内附近一个或多个进入者开业）与控制（该距离内无进入者），再通过两阶段匹配（先匹配区位属性，再匹配菜单文本）为每个处理餐厅在完全相同期间配对控制餐厅，在匹配样本上回归。连续竞争度量扩展中，在面临同一进入者的1500米内在位者集合中，比较距进入者更近与更远的在位者进入后菜单变化差异。</p></div><div class="field"><h3>内生性处理</h3><p>作者指出高进入强度地区的人口特征与菜单特征不同于低进入地区，会导致进入反应研究偏误；主要处理方式为两阶段匹配（用进入模型平衡区位特征、用菜单成对相似度平衡餐厅特征），并强调进入时间变化使同一餐厅可同时充当处理与控制观测。退出分析中使用GPS平衡区位特征并做共同支撑修剪（仅剔除14家餐厅）。</p></div><div class="field"><h3>稳健性检验</h3><p>尝试一系列距离与三种不同持续时间；检验其他结果（质量评分、营业时间）未发现反应；长差分设定结果与主表相似；允许更长进入后反应期的“shifted”设定结果相似，但18个回归中有2个处理系数统计显著且幅度很小；对菜单项目数的事前差异施加额外匹配约束（差异不超过100项，使事前差异降至约6项、约4%平均菜单长度）后结果相似；连续竞争度量作为替代识别策略；单进入者与多进入者分析；退出分析中比较不同模型设定并检验比例风险假设。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：餐厅特征描述统计（菜单项目数、中位价格、95分位价格等）。</li><li>Table 3：主要固定效应回归结果。</li><li>Table A4：匹配平衡表。</li><li>Table A.11：生存时间对进入者数量的OLS回归（含与不含预测进入者控制）。</li><li>Figure A8：原始均值图。</li><li>Fig. 1：站点进入者与实体店进入者示意。</li><li>Fig. 2：纽约街道实体店进入示意。</li><li>Fig. 4：处理时间规则示意。</li><li>Fig. 8：单进入者与多进入者的中位价格反应。</li><li>Fig. 9：按预测进入者十分位分组的生存时间与前期进入者数量关系。</li><li>Fig. 10：进入强度对退出风险的效应（相对风险，含1000次bootstrap的95%置信区间）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文以清晰的“本地vs全局竞争”理论二分组织实证检验，将空间竞争模型与垄断竞争模型对进入反应的相反预测转化为可检验的菜单结果，为差异化产品市场的竞争性质提供了直接证据；其菜单文本相似度度量将产品空间竞争操作化，具有方法论意义。</p></div><div class="field"><h3>方法优点</h3><p>两阶段匹配（区位属性+菜单文本相似度）针对进入选址内生性设计巧妙；利用进入时间变化使同一餐厅在不同时期充当处理与控制；在完全相同期间配对处理与控制；连续竞争度量扩展提供了不依赖匹配的替代识别；退出分析使用GPS与剂量-反应函数处理计数型处理。</p></div><div class="field"><h3>局限</h3><ul><li>数据主要限于线上菜单，无法排除餐厅通过堂食菜单或堂食服务（如装修、服务质量）回应竞争的可能性。</li><li>并非所有餐厅都使用Grubhub，样本存在选择性。</li><li>仅观察纽约一个大型城市，外部有效性受限。</li><li>退出度量是“离开网站”，作者明确表示不知道它多好地近似实际退出纽约餐厅市场。</li><li>菜单数据存在噪声：餐厅菜单随时段（早餐、午餐、晚餐）变化，歇业时也常列出较短菜单，而数据在不同时段收集。</li><li>原文未说明样本具体起止年份与样本量细节（如11,200家餐厅为退出分析起始样本）。</li><li>导读所依据文本缺失引言（intro）章节，部分研究背景与文献定位无法从现有文本确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>匹配方法的核心假设（相似餐厅在哪个子市场获得进入本质上是随机的）难以直接检验；处理定义依赖研究者选择的距离与时间窗口；多进入者分析中处理组餐厅较少且进入者计数有限，部分源于要求进入窗口外无进入的识别约束；退出分析中前期进入强度仍可能与影响退出的其他区位特征相关，偏误方向不明确（可能是消费者易变或商业租金波动，也可能是需求低迷）。</p></div><div class="field"><h3>替代解释</h3><p>作者在讨论中列举：管理者注意力不足（Arcidiacono et al. 2020对超市不回应Walmart的解释）；开业后产品调整受约束的“putty-clay”模型（Aaronson et al. 2018）；企业内部激励约束价格与产品调整（Kaplan and Henderson 2005; Gibbons and Henderson 2012）；企业“身份”限制产品变化。此外，线上菜单可能不是竞争反应的主要渠道。</p></div><div class="field"><h3>未决问题</h3><ul><li>餐厅是否通过堂食菜单、装修或服务质量等不可观察渠道回应竞争？</li><li>离开Grubhub网站与实际市场退出之间的关系如何？</li><li>在进入者更多的市场中，为何菜单价格与产品仍无反应——是约束、注意力还是竞争性质所致？</li><li>多进入者情形下反应是否更大，因样本限制无法充分回答。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将两阶段文本匹配方法应用于其他以文本描述差异化产品的市场（如房地产挂牌）。</li><li>结合堂食菜单与服务质量数据检验不可观察渠道的竞争反应。</li><li>区分管理者注意力、产品调整约束与企业身份等替代机制。</li><li>在更多城市或跨市场样本中检验外部有效性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">空间竞争（spatial competition）</span><span class="tag">垄断竞争（monopolistic competition）</span><span class="tag">产品差异化（product differentiation）</span><span class="tag">本地vs全局竞争（local versus global competition）</span><span class="tag">菜单文本相似度/产品空间距离</span><span class="tag">两阶段匹配（区位匹配+菜单匹配）</span><span class="tag">广义倾向得分（GPS）与剂量-反应函数</span><span class="tag">Cox比例风险模型</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Mas-Colell, Whinston and Green (1995) 关于垄断竞争与空间模型战略互动的讨论</li><li>Anderson and de Palma (2000) 关于本地与全局竞争的区分</li><li>Syverson (2004) 空间竞争模型与市场规模</li><li>Campbell and Hopenhayn (2005) 非空间垄断竞争与市场进入</li><li>Parenti et al. (2017)、Zhelobodko et al. (2012)、Dhingra and Morrow (2019) 等VES模型文献</li><li>Hirano and Imbens (2004) 广义倾向得分与剂量-反应函数</li><li>Rubin and Thomas (2000) 匹配方法</li><li>Arcidiacono et al. (2020) 与 Aaronson et al. (2018) 关于企业不回应竞争与putty-clay模型的解释</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

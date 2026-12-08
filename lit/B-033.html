@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybrid working from home improves retention without damaging performance · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-033 · B 模块 · 数字经济与数字地理</p>
+  <h1>Hybrid working from home improves retention without damaging performance</h1>
+  <p class="cn-title">混合居家办公在不损害绩效的同时提高留任</p>
+  <p class="meta"><b>N. Bloom, R. Han, J. Liang</b> · 2024 · Nature · 期刊论文</p>
+  <p class="meta">研究领域：劳动经济学、组织经济学、区域经济学</p>
+  <div class="kwbar"><span class="kwchip">通勤成本<small>commuting costs · Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-033</span><a href="../papers_pdf/B-033.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-033.pdf#view=FitH" title="Hybrid working from home improves retention without damaging performance PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>COVID-19大流行后居家办公（WFH）激增，但以往因果研究主要关注完全远程办公的独立任务岗位（如呼叫中心、数据录入），发现对生产率常有负面影响；然而全球超过70%的WFH员工采用混合办公模式，且多为大学学历的创意团队工作，这一群体缺乏因果证据。</p></div><div class="field"><h3>研究问题</h3><p>混合居家办公（每周两天居家、三天到岗）对大学毕业的创意团队员工的留任、绩效、晋升以及管理者认知有何因果影响？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（论文未明确列出研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>混合办公使离职率降低三分之一（控制组均值7.20%，处理组均值4.80%，t(1610)=2.02，P=0.043），工作满意度提高（控制组均值7.84，处理组均值8.19，t(1343)=4.17，P&lt;0.001）。</li><li>离职率下降在非管理者（降低40%）、女性员工（降低54%）和长通勤员工（降低52%）中显著。</li><li>零等价检验表明混合办公在随后两年的绩效评级中没有影响，在晋升方面整体及主要子群体中均无显著差异。</li><li>零等价检验表明混合办公对计算机工程师编写的代码行数没有影响。</li><li>395名管理者在实验后对混合办公生产率效应的看法从实验前的平均负向（−2.6%）转变为实验后的正向（+1.0%）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次通过随机对照试验检验混合办公（每周两天居家）的因果效应，弥补以往研究聚焦完全远程办公的空白。</li><li>聚焦大学学历的软件工程、市场营销、会计和金融等创意团队员工，而非重复性数据录入或呼叫处理任务。</li><li>提供绩效评级、晋升、代码行数等多维度绩效证据，并揭示管理者认知的更新。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（论文未明确阐述理论框架）</p></div><div class="field"><h3>关键假设</h3><ul><li>随机分组（按生日奇偶）确保处理组与控制组在可观测和不可观测特征上均衡。</li><li>实验期间上海COVID感染率低，员工在办公室无需戴口罩或保持社交距离，办公环境正常。</li><li>绩效评级与薪酬和职业发展紧密挂钩，管理者和员工均投入大量努力使其成为有信息量的绩效度量。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>混合办公节省通勤时间和成本，提供灵活性以处理偶发个人事务（可在晚间或周末补回），从而提高工作满意度和留任。</li><li>混合办公减少离职的效应在长通勤员工中更大，与通勤节省机制一致。</li><li>女性员工从远程办公中获益更大，可能因为她们更看重远程办公的灵活性。</li><li>混合办公未损害绩效，可能因为节省通勤、减少体力疲劳，以及团队时间与安静个人时间交替可提高绩效。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为混合办公（每周三和周五居家，其余三天到岗），结果变量包括离职率、工作满意度、绩效评级、晋升、代码行数、自我评估生产率信念；调节变量包括管理者身份、性别、通勤时长。</p></div><div class="field"><h3>机制链条</h3><ul><li>随机分组（生日奇偶） → 混合办公处理</li><li>混合办公 → 节省通勤时间与成本、增加灵活性 → 工作满意度提高 → 离职率下降</li><li>混合办公 → 绩效评级无显著变化、晋升无显著变化、代码行数无显著变化</li><li>混合办公体验 → 管理者对生产率的信念从负向转为正向</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>中国大型在线旅行技术跨国公司Trip.com（携程）的Airfare和IT部门员工；实验数据包括基线调查（2021年7月29-30日）、期末调查（2022年1月21日）、公司人事数据（离职、绩效评级、晋升、代码行数）。</p></div><div class="field"><h3>样本期</h3><p>实验期2021年8月至2022年1月；绩效和晋升追踪至2023年6月（四个半年期）。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：混合办公（每周三和周五居家，其余三天到岗），按生日奇偶随机分配。</li><li>离职率：实验期间至2022年1月23日的离职比例。</li><li>工作满意度：0-10量表，包括工作生活平衡、工作满意度、生活满意度、推荐朋友、离职意向。</li><li>绩效评级：半年一次，字母等级D到A（赋值为1-5），四个半年期。</li><li>晋升：半年一次晋升结果。</li><li>代码行数：653名计算机工程师每日上传的代码行数。</li><li>自我评估生产率信念：基线调查和期末调查中关于混合办公对生产率影响的正负及幅度（分箱取中点）。</li><li>子群体：管理者/非管理者、性别、通勤时长（中位数90分钟双向通勤）。</li></ul></div><div class="field"><h3>计量模型</h3><p>原文未说明（未给出回归方程；主要报告双尾t检验的组间差异）。</p></div><div class="field"><h3>识别策略</h3><p>随机对照试验：按生日奇偶（奇数生日为处理组）随机分配员工进入混合办公组或全勤办公室组。</p></div><div class="field"><h3>内生性处理</h3><p>随机分配本身处理了选择偏误；原文未说明其他内生性处理。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文提及零等价检验、子群体分析、替代通勤定义等，但未以稳健性检验章节形式呈现）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1：Trip.com员工在办公室工作的照片。</li><li>Fig. 2：混合办公使整体离职率降低33%，对非管理者、女性和长通勤者效应更强。</li><li>Fig. 3：混合办公在随后两年对绩效评级无显著影响。</li><li>Fig. 4：混合办公在随后两年对晋升无显著影响。</li><li>Fig. 5：实验后对混合办公生产率效应的看法改善，尤其是管理者。</li><li>Extended Data Table 1：员工特征描述。</li><li>Extended Data Table 2：工作满意度调查结果。</li><li>Extended Data Table 3：志愿者与非志愿者通勤时长差异。</li><li>Extended Data Table 4：绩效评级回归结果。</li><li>Extended Data Table 5：子群体绩效和晋升分析。</li><li>Extended Data Table 6：九类绩效子项分析。</li><li>Extended Data Fig. 1：代码行数分析。</li><li>Extended Data Fig. 4：公司收入趋势。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文为混合办公的因果效应提供了首个随机对照试验证据，将文献从完全远程办公拓展到更普遍的混合模式，并聚焦创意团队员工；同时揭示了管理者认知的更新，对组织实践有直接启示。</p></div><div class="field"><h3>方法优点</h3><p>随机对照试验设计干净地识别因果效应；使用公司人事数据（绩效评级、晋升、代码行数）而非仅自我报告；追踪期长达两年；零等价检验用于支持无效应结论；子群体分析揭示异质性。</p></div><div class="field"><h3>局限</h3><ul><li>样本仅来自一家中国科技公司（Trip.com），外部有效性有限，作者也承认可能无法完全复制到其他情境。</li><li>实验仅检验每周三天到岗、两天居家的混合模式，无法推断其他混合安排（如每周一天或四天到岗）的效果。</li><li>绩效评级和晋升可能受主观因素影响，尽管作者论证其与薪酬挂钩而具有信息量。</li><li>实验期间上海COVID感染率低，办公环境正常，可能影响结果的可推广性。</li><li>原文为部分节选，缺失摘要、引言、理论、数据、方法、结果、稳健性、结论等章节，无法确认完整的方法细节和稳健性检验。</li></ul></div><div class="field"><h3>识别问题</h3><p>随机化按生日奇偶进行，若生日与某些不可观测特征相关则可能威胁识别，但随机化本身通常能保证均衡；控制组离职率低于实验前和同期其他部门，作者认为可能是控制组预期政策将推广所致，这提示实验环境可能存在预期效应。</p></div><div class="field"><h3>替代解释</h3><p>离职率下降可能部分源于控制组因被随机排除而不满导致离职增加，但作者用实验前离职率和同期其他部门离职率反驳了这一解释；绩效无差异可能因为绩效评级不够敏感，但代码行数等客观指标也支持无效应。</p></div><div class="field"><h3>未决问题</h3><ul><li>混合办公对创新和团队协作的长期影响如何？</li><li>不同混合模式（如每周一天或四天到岗）的效果是否不同？</li><li>混合办公的效应在其他行业、国家和文化中是否可复制？</li><li>管理者认知的更新是否持久，以及如何影响政策制定？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>在不同行业和企业中复制混合办公的随机对照试验。</li><li>研究混合办公对创新产出和团队协作的长期影响。</li><li>探讨不同混合比例（如每周一天、三天、四天到岗）的因果效应。</li><li>分析混合办公对性别差异和职业发展的长期影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">混合居家办公（Hybrid WFH）</span><span class="tag">随机对照试验（Randomized Control Trial）</span><span class="tag">离职率（Attrition）</span><span class="tag">工作满意度（Job Satisfaction）</span><span class="tag">绩效评级（Performance Reviews）</span><span class="tag">晋升（Promotions）</span><span class="tag">零等价检验（Null Equivalence Tests）</span><span class="tag">通勤时长（Commute Length）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Bloom, N., Liang, J., Roberts, J. &amp; Ying, Z. J. Does working from home work? Evidence from a Chinese experiment. Quarterly Journal of Economics 130, 165–218 (2015).</li><li>Aksoy, C. G. et al. Working from Home Around the Globe: 2023 Report. EconPol Policy Brief No. 53 (2023).</li><li>Choudhury, P., Foroughi, C. &amp; Larson, B. Work-from-anywhere: The productivity effects of geographic flexibility. Strategic Management Journal 42, 655–683 (2021).</li><li>Gibbs, M., Mengel, F. &amp; Siemroth, C. Work from home &amp; productivity: Evidence from personnel &amp; analytics data on IT professionals. Journal of Political Economy 132, 000–000 (2024).</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

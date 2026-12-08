@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional innovation networks &amp; high-growth entrepreneurship · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-035 · B 模块 · 创业、知识网络与区域创新</p>
+  <h1>Regional innovation networks &amp; high-growth entrepreneurship</h1>
+  <p class="cn-title">区域创新网络与高增长创业</p>
+  <p class="meta"><b>M. E. Araki, D. L. Bennett, G. A. Wagner</b> · 2024 · Research Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新地理学、创业经济学</p>
+  <div class="kwbar"><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">吸收能力<small>absorptive capacity · 创新经济学与演化经济地理 (Cohen &amp; Levinthal)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-035</span><a href="../papers_pdf/B-035.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-035.pdf#view=FitH" title="Regional innovation networks &amp; high-growth entrepreneurship PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>知识溢出创业理论（KSTE）强调知识过滤器的存在阻碍知识商业化，而创新地理学文献关注创新活动的空间集聚；作者试图将两支文献结合，考察区域创新网络（RINs）作为知识扩散机制如何影响区域高增长创业，并检验该关系是否因区域创业资本水平而异。</p></div><div class="field"><h3>研究问题</h3><p>区域创新网络的强度是否促进区域高增长创业？这一关系是否依赖于区域的创业资本水平（即是否存在条件性/异质性效应）？</p></div><div class="field"><h3>研究假说</h3><ul><li>H1：区域创新网络是知识扩散的关键机制，能够促进高增长创业。</li><li>H2：RINs与高增长创业的关系并非在各区域同质，而是以区域创业资本水平为条件（创业资本越高，RINs的边际效应越大）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>基准双向固定效应模型中，RIN每增加一个单位与每万家 establishments 增加0.310家高增长企业相关（β=0.310；p=0.049；95%CI=[0.001,0.619]），支持H1。</li><li>创业资本对高增长创业有显著正向直接效应：创业资本率高一个百分点对应每万家 establishments 多3.25家高增长企业（β=3.254；p=0.000）。</li><li>RIN与创业资本交互项系数为正（β=0.175；p=0.128），方向与H2一致，但精度不足；RIN主效应项为负（β=-3.076；p=0.158），意味着RIN的边际效应仅在创业资本率高于约17.5%的区域为正。</li><li>RIN与交互项的联合显著性检验p值为0.039（Model 2），表明二者合并效应统计显著。</li><li>使用2年期与3年期专利窗口构造的RIN度量结果与基准一致（如2年期RIN：β=0.143；p=0.000）。</li><li>工具变量估计与OLS接近：外部工具变量下RIN系数为0.328（p=0.044），Lewbel生成工具变量下为0.381（p=0.021）；H2在外部工具变量（Panel A）下仍获支持，但在数据生成工具变量（Panel B）下不再统计显著。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>从显著方式扩展了KSTE，将区域创新网络纳入知识扩散与商业化的分析框架。</li><li>将创新地理学与高增长创业地理学文献相连接，提出并检验RINs对高增长创业的条件性效应。</li><li>构建基于专利发明人社会邻近度的MSA层面RIN度量，并系统检验其与高增长创业的关系。</li><li>考察了创业政策（自下而上与自上而下）与区域专利产出等潜在调节因素。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>知识溢出创业理论（KSTE）中的知识过滤器概念，以及创新地理学关于知识扩散受地理邻近与社会联系约束的观点；作者据此提出概念模型（Fig. 1）。</p></div><div class="field"><h3>关键假设</h3><ul><li>RINs是知识扩散的关键机制，使知识得以流向创业商业化。</li><li>知识过滤器（障碍与摩擦）阻碍知识从源头流向创业商业化。</li><li>区域创业资本（以自雇率衡量）反映区域企业家的禀赋水平。</li><li>发明人在同一MSA内若在t年共同获得专利即视为直接相连，网络强度可由发明人间的社会邻近度刻画。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>区域创新网络通过发明人之间的直接与间接联系促进知识扩散，降低知识过滤器的摩擦，从而提高知识被创业商业化的概率。</li><li>创业资本较高的区域拥有更多愿意承担创业风险的主体，能更充分地吸收和利用网络扩散的知识，因此RINs的效应被放大。</li></ul></div><div class="field"><h3>变量关系</h3><p>RINs为自变量，高增长创业（MSA层面Inc. 5000企业数/每万家企业）为因变量，区域创业资本（自雇率）为调节变量，并控制人力资本、集聚、集群强度、净就业创造率、税收自由、净迁移率等区域特征；预期RINs与创业资本的交互项为正。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域创新网络（发明人社会邻近度）→ 知识扩散/降低知识过滤器摩擦 → 知识创业商业化 → 区域高增长企业数量</li><li>区域创业资本 → 调节（放大）RINs对高增长创业的边际效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>PatentsView项目（USPTO与多所大学及私营机构合作）的实用专利数据（授权专利1976年至今、专利申请2001年至今），用于构造RIN；Inc. 5000最快成长私营企业榜单；美国人口普查局Business Dynamics Statistics（BDS）数据库的企业总数；经济分析局（BEA）的非农自雇者与非农工资雇员数据；National Establishment Time Series（NETS）数据库；Statistics of Income的县际地址变更数据等。</p></div><div class="field"><h3>样本期</h3><p>样本首年为2003年，RIN工具变量使用1978–1982年与1983–1987年的专利窗口；正文未明确给出样本终止年份，原文未说明。</p></div><div class="field"><h3>变量</h3><ul><li>高增长创业（HGE）：MSA层面Inc. 5000企业数除以每万家企业（BDS企业总数），榜单年份按三年增长期起点赋值。</li><li>区域创新网络（RIN）：基于Breschi and Lenzi（2016）的发明人内部社会邻近度指标，MSA内发明人为节点，t年共同获得专利视为直接相连，先计算测地社会距离（最短路径）。</li><li>区域创业资本（EC）：自雇率，即非农自雇者人数与非农工资雇员人数之比（BEA）。</li><li>人力资本：区域25岁及以上拥有大学学历的成年人比例（2003–2008年用含线性趋势项与州层面大学学历人口的线性回归插补）。</li><li>产业集聚：Ellison and Glaeser（1997）集聚指数，基于NETS组织数据。</li><li>控制变量：风险投资、企业更替率、净就业创造率、R&amp;D投资、净迁移率、政府规模、税收自由、劳动力市场自由、专利率、创新拨款、集群强度、创意阶层、组织专利占比、大型组织集中度、女性CEO企业占比等。</li><li>政策变量：自下而上与自上而下两类区域创业政策（具体度量原文节选未完整给出）。</li></ul></div><div class="field"><h3>计量模型</h3><p>双向固定效应模型（Eq. 2）：HGEm,t = β0 + β1RINm,t + β2ECm,t + νXm,t + λt + μm + ϵm,t，其中λt为年份固定效应、μm为MSA固定效应；OLS估计，标准误按州层面聚类；另设RIN与创业资本的交互项模型，以及2年期、3年期RIN窗口模型。</p></div><div class="field"><h3>识别策略</h3><p>以双向固定效应控制年份共同冲击与MSA时不变不可观测因素；进一步采用两类工具变量：一是外部工具变量，即用滞后15年（1983–1987年五年期）与滞后20年（1978–1982年五年期）的RIN得分作为当期RIN的工具；二是Lewbel（2012）基于异方差的高阶矩约束生成工具变量，由人力资本、创意阶层与净迁移率构造。</p></div><div class="field"><h3>内生性处理</h3><p>针对RIN潜在内生性，使用滞后15/20年的历史RIN作为外部工具变量（依据是区域协作文化具有持续性，且专利引用在授权后数年内达峰后迅速衰减、仅不到2%的发明人专利跨度达二十年，从而论证排除性约束的可信性）；并以Lewbel生成工具变量作为补充稳健性检验；报告Sargan过度识别检验与Cragg-Donald工具强度统计量。</p></div><div class="field"><h3>稳健性检验</h3><p>（1）改变RIN度量窗口：2年期与3年期专利窗口（Models 3–6）；（2）外部工具变量IV估计（Panel A）；（3）Lewbel数据生成工具变量IV估计（Panel B）；（4）Sargan过度识别检验未能拒绝工具变量与残差不相关的原假设；（5）Cragg-Donald工具强度统计量，Panel A最小F统计量为572.87，远高于Lee et al.（2022）的阈值104.7，Panel B含交互项模型F统计量为77.89–128.46；（6）Moran&#x27;s I检验未发现残差空间自相关；（7）Hausman检验支持固定效应模型；（8）post-hoc分析纳入创业政策与专利率；（9）初步分析中纳入区域间RIN连通性未改变主要发现。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1 概念模型</li><li>Table 2 固定效应回归估计（Models 1–6）</li><li>Table 3 工具变量估计（Panel A外部工具变量、Panel B Lewbel生成工具变量）</li><li>Fig. 4 按创业资本水平划分的RIN边际效应图</li><li>Fig. 5 受调节变量影响的区域创新网络边际效应图</li><li>Appendix Figures A.3、A.4 2年期与3年期RIN窗口下的边际效应图</li><li>Appendix Tables B3–B6 两种IV方法的完整结果（含第一阶段）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将KSTE的知识过滤器逻辑与创新地理学的网络/邻近性视角整合，提出RINs作为知识扩散机制并受创业资本调节的概念框架，为高增长创业的区域异质性提供了理论解释路径；其贡献在于把网络结构引入知识溢出创业的分析，而非仅停留在知识存量或专利产出层面。</p></div><div class="field"><h3>方法优点</h3><p>使用双向固定效应吸收年份共同冲击与MSA时不变异质性；采用两类识别假设不同的IV方法相互印证；工具强度检验（Cragg-Donald远高于阈值）与过度识别检验报告较为规范；对RIN度量窗口（2年、3年）做了敏感性检验；报告了Moran&#x27;s I空间自相关检验与Hausman检验。</p></div><div class="field"><h3>局限</h3><ul><li>H2的核心证据较弱：交互项系数p=0.128，在OLS下不显著，仅在外部工具变量下获得支持，在Lewbel工具变量下不再显著，作者亦承认估计不精确。</li><li>RIN主效应在含交互项模型中为负且不显著，边际效应为正的创业资本阈值（约17.5%）是样本内推断，缺乏独立验证。</li><li>高增长创业以Inc. 5000上榜企业数度量，受榜单门槛（营收增长、起始与期末营收规模）与榜单编制方式影响，可能遗漏未上榜的高成长企业。</li><li>RIN基于专利合作网络，可能低估非专利形式的知识扩散（如隐性知识、人员流动）。</li><li>外部工具变量的排除性约束本质上不可检验，作者仅以专利引用衰减与发明人专利跨度论证其可信性。</li><li>正文缺失intro与robustness章节，部分变量定义（如政策变量、部分控制变量）与样本终止年份无法从现有文本确认，导读存在局限。</li></ul></div><div class="field"><h3>识别问题</h3><p>核心解释变量RIN可能与高增长创业共同受区域不可观测的创业文化、创新氛围或经济活力驱动，双向固定效应无法排除时变遗漏变量；滞后15/20年的历史RIN虽与当期RIN相关，但若区域创新文化高度持续，历史网络也可能通过其他渠道（如长期人力资本积累、产业结构）直接影响当期高增长创业，从而违反排除性约束；Lewbel工具变量依赖异方差假设，且含交互项时工具强度不足（F统计量77.89–128.46，部分接近或低于阈值），导致H2的IV证据不稳定。</p></div><div class="field"><h3>替代解释</h3><p>RIN与高增长创业的正相关可能反映区域整体经济活力或创业文化，而非知识扩散机制本身；高增长企业可能反向选择创新网络强的区域（反向因果）；专利合作网络可能只是区域人力资本或产业集聚的代理变量；Inc. 5000企业选址可能受榜单编制与总部所在地影响，而非实际创新活动所在地。</p></div><div class="field"><h3>未决问题</h3><ul><li>RIN影响高增长创业的具体知识扩散渠道（人员流动、衍生创业、合作研发）未被直接识别。</li><li>创业资本调节效应的因果证据不稳健，阈值17.5%的经济含义与外部有效性有待检验。</li><li>区域间（inter-RIN）连通性对高增长创业的作用在初步分析中不显著，知识扩散的地理边界问题未解决。</li><li>创业政策（自下而上与自上而下）如何调节RINs效应，正文节选未给出完整结果。</li><li>样本终止年份与完整样本区间未在现有文本中说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用企业层面或发明人层面微观数据识别RIN影响高增长创业的具体知识扩散渠道。</li><li>采用外生政策冲击或网络形成的外生变化改进RIN的因果识别。</li><li>考察跨区域创新网络连通性与知识扩散地理边界的变化。</li><li>比较自下而上与自上而下创业政策对RINs—高增长创业关系的调节作用。</li><li>将RIN度量拓展至非专利知识扩散形式（如人员流动、合作发表、技术许可）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域创新网络（RINs）</span><span class="tag">高增长创业/瞪羚企业</span><span class="tag">知识溢出创业理论（KSTE）</span><span class="tag">知识过滤器</span><span class="tag">知识扩散</span><span class="tag">创业资本（自雇率）</span><span class="tag">发明人社会邻近度</span><span class="tag">地理邻近性</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Breschi, S., &amp; Lenzi, C. (2016). 发明人社会邻近度与区域创新网络度量（本文RIN指标来源）。</li><li>Acs, Z. J., Audretsch, D. B., &amp; Lehmann, E. E. 关于知识溢出创业理论（KSTE）与知识过滤器的研究。</li><li>Lewbel, A. (2012). 基于异方差生成工具变量的方法（本文Panel B识别策略来源）。</li><li>Ellison, G., &amp; Glaeser, E. L. (1997). 产业集聚指数（本文集聚控制变量来源）。</li><li>Friesenbichler &amp; Hölzl (2020)、Sleuwaegen &amp; Ramboer (2020) 关于区域高增长企业度量的研究。</li><li>Colombo et al. (2019) 关于自下而上与自上而下创业政策的分类研究。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-06</footer>
+</main>
+</body>
+</html>

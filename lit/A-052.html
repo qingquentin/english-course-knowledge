@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-052 · A 模块 · 空间计量与因果推断</p>
+  <h1>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews</h1>
+  <p class="cn-title">PRISMA 2020 声明：系统综述报告更新指南</p>
+  <p class="meta"><b>M. J. Page, et al.</b> · 2021 · BMJ · 期刊论文</p>
+  <p class="meta">研究领域：研究方法学、循证医学、研究综合（系统综述方法学）</p>
+  <div class="kwbar"><span class="kwchip">信息不对称<small>information asymmetry · 信息经济学与金融/劳动力市场</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-052</span><a href="../papers_pdf/A-052.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-052.pdf#view=FitH" title="The PRISMA 2020 statement: an updated guideline for reporting systematic reviews PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>PRISMA 2009 声明自发布以来已过去十年，系统综述方法与术语出现诸多进展，原文指出这些进展使得更新该指南成为必要（&#x27;Over the last decade, there have been many advances in systematic review methodology and terminology, which have necessitated an update to the guideline&#x27;）。同时原文强调系统综述承担多种关键角色，作者应提供透明、完整、准确的报告，以确保综述对用户有价值。</p></div><div class="field"><h3>研究问题</h3><p>如何更新 PRISMA 2009 声明，形成适用于系统综述报告的新版指南（PRISMA 2020），以促进系统综述报告的透明、完整与准确。</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（该文为报告指南制定类文献，未提出可检验的研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>制定了 PRISMA 2020 声明，用于系统综述的报告（&#x27;To develop the PRISMA 2020 statement for reporting systematic reviews&#x27;）。</li><li>制定过程包括：审查 60 份含系统综述报告指导的文件以生成对 PRISMA 2009 的修改建议；通过在线调查（110 名系统综述相关人员参与，具体表述在节选中被截断）征求对修改建议的反馈。</li><li>PRISMA 2020 相较 2009 版有多项值得注意的变更，例如：将摘要报告清单纳入 PRISMA 2020（见条目 #2 与 Table 2）；将&#x27;Protocol and registration&#x27;条目从 Methods 部分移至新的 Other 部分并增加关于登记或方案信息修订的子条目（#24a-24c）；修改&#x27;Search&#x27;条目，建议作者呈现所有检索数据库、注册库与网站的完整检索策略，而非仅至少一个数据库（#7）；修改 Methods 部分的&#x27;Study selection&#x27;条目，强调报告多少名综述作者筛选了每条记录。</li><li>作者预期 PRISMA 2020 将惠及系统综述的作者、编辑、同行评审者以及指南制定者、政策制定者、卫生服务提供者、患者等不同用户，并希望指南的采用能带来更透明、完整和准确的系统综述报告，从而促进循证决策。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了更新版的系统综述报告指南（PRISMA 2020），替代 2009 版声明。</li><li>将摘要报告清单纳入 PRISMA 2020，扩展了报告要求的覆盖范围。</li><li>基于对 60 份报告指导文件的审查与在线调查反馈形成修改建议，具有一定的方法学程序基础（原文仅给出概要描述）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（该文为报告指南制定类文献，未提出理论模型或理论框架；节选中缺失 theory 章节）。</p></div><div class="field"><h3>关键假设</h3><ul><li>系统综述能够综合某领域知识现状、回答单个研究无法回答的问题、识别原始研究中应纠正的问题，并生成或评估关于现象发生原因的理论。</li><li>透明、完整、准确的报告是系统综述对用户具有价值的前提（&#x27;To ensure a systematic review is valuable to users, authors should prepare a transparent, complete and accurate account of why...&#x27;）。</li><li>系统综述方法与术语的进展使得 2009 版指南需要更新。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>报告指南机制：通过提供结构化清单（含条目编号与报告要素）规范系统综述的报告内容，从而提升报告的透明性、完整性与准确性。</li><li>指南更新机制：通过审查既有报告指导文件生成修改建议，并经在线调查收集反馈，形成更新版声明。</li><li>预期传导链：指南采用 → 报告更透明、完整、准确 → 促进循证决策。</li></ul></div><div class="field"><h3>变量关系</h3><p>原文未说明（无计量模型或变量设定；该文以清单条目与报告要素的形式组织内容，而非变量间因果或相关关系）。</p></div><div class="field"><h3>机制链条</h3><ul><li>系统综述方法与术语的进展 → 更新 PRISMA 2009 的必要性</li><li>审查 60 份报告指导文件 → 生成修改建议</li><li>在线调查（110 名参与者）收集反馈 → 修订建议</li><li>形成 PRISMA 2020 声明与清单 → 作者、编辑、评审者等采用 → 更透明、完整、准确的报告 → 循证决策</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>原文说明：审查了 60 份含系统综述报告指导的文件（&#x27;We reviewed 60 documents with reporting guidance for systematic reviews&#x27;）；并通过在线调查收集反馈（&#x27;an online survey of 110 systematic...&#x27;，节选文本在此处截断，调查对象的完整描述无法从现有文本确认）。</p></div><div class="field"><h3>样本期</h3><p>原文未说明</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论/指南制定类文献，非实证变量分析）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论/指南制定类文献）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论/指南制定类文献）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论/指南制定类文献）</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（节选标注缺失 robustness 章节）</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 2：PRISMA 2020 for Abstracts checklist（摘要报告清单）</li><li>Box 1：Glossary（术语表，含 Systematic review、Statistical synthesis、Meta-analysis of effect estimates 等定义）</li><li>Box 2：Noteworthy changes to the PRISMA 2009 statement（相较 2009 版的值得注意的变更）</li><li>Figure 1：研究筛选流程图（正文条目 16a 提及 &#x27;ideally using a flow diagram (see Figure 1)&#x27;）</li><li>PRISMA 2020 主清单（含条目编号，如 #2、#7、#24a-24c 等）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>该文属报告指南制定类文献，其贡献在于方法学规范而非理论建构：它把系统综述的报告要求系统化为带编号的清单条目，并明确区分主清单与摘要清单，为后续报告质量评价提供了可操作的标准框架。原文未提出理论模型，因此不宜以理论贡献标准衡量。</p></div><div class="field"><h3>方法优点</h3><p>制定过程具有一定程序透明度：先审查 60 份报告指导文件生成修改建议，再通过在线调查收集反馈，并设置开发会议讨论（致谢中提及完成调查的贡献者参与开发会议讨论）。相较 2009 版，新版在检索策略报告（要求呈现所有数据库、注册库与网站的完整策略）、筛选过程报告（报告筛选人数）与方案修订披露（#24a-24c）等方面提高了要求。</p></div><div class="field"><h3>局限</h3><ul><li>本文为指南声明而非实证研究，未提供指南采用效果的因果证据；原文仅表达对益处的预期（&#x27;We anticipate that...&#x27;）。</li><li>节选文本缺失 theory 与 robustness 章节，且 Methods 部分在&#x27;110 systematic...&#x27;处截断，调查对象构成、反馈处理方式、共识形成规则等关键程序细节无法从现有文本确认。</li><li>节选文本主要为清单条目与参考文献，缺少对各项修改建议取舍理由的完整论证。</li><li>作为报告指南，其效力依赖期刊、编辑与作者的采纳，原文未说明实施与监测机制的具体安排（现有文本无法确认）。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（非因果识别类实证研究）。但需注意：指南制定过程本身涉及专家判断与共识形成，节选文本未说明调查反馈如何转化为最终条目，存在程序可复现性方面的信息缺口。</p></div><div class="field"><h3>替代解释</h3><p>原文将报告不透明归因于缺乏统一报告指南，并预期指南采用可改善报告质量。替代解释可能包括：报告质量受期刊编辑政策、同行评审强度、作者资源与训练等因素影响，单靠指南文本未必足以改变报告行为；但原文节选未提供检验这些替代机制的证据，此处仅为分析判断。</p></div><div class="field"><h3>未决问题</h3><ul><li>PRISMA 2020 相较 2009 版在多大程度上改善了实际报告质量，原文未提供效果评估数据。</li><li>在线调查的参与者构成、反馈整合与共识形成规则，现有文本无法确认。</li><li>指南在不同类型系统综述（如定性证据综合、非健康领域综述）中的适用性边界，原文未说明。</li><li>如何监测与评价指南的采纳与依从性，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>PRISMA 2020 采纳率与依从性的实证评价（前后对比或横断面研究）。</li><li>PRISMA 2020 与各扩展版（如 PRISMA-S、PRISMA-ScR、PRISMA-DTA 等，原文参考文献中列出）之间的衔接与一致性。</li><li>报告指南对同行评审与编辑决策影响的实验或准实验研究。</li><li>将 PRISMA 2020 报告要求应用于非健康领域系统综述的适用性研究。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">系统综述（Systematic review）：使用明确、系统的方法汇集与综合针对清晰表述问题的研究发现的综述（Box 1）。</span><span class="tag">统计合成（Statistical synthesis）：合并两项或以上研究的定量结果，包括效应估计的 Meta 分析以及其他方法，如合并 P 值、计算观测效应的范围与分布、基于效应方向的投票计数（Box 1）。</span><span class="tag">效应估计的 Meta 分析（Meta-analysis of effect estimates）：当研究效应估计及其方差可得时用于合成结果的统计技术，产出定量汇总（Box 1）。</span><span class="tag">PRISMA 2020 清单：含条目编号与报告要素的结构化报告清单，另设 PRISMA 2020 for Abstracts 摘要清单（Table 2）。</span><span class="tag">PICO 框架：用于陈述将进行的比较（条目 4 提及）。</span><span class="tag">报告偏倚评估（Reporting bias assessment）：评估因缺失结果导致的合成偏倚风险的方法（条目 14）。</span><span class="tag">证据确定性评估（Certainty assessment）：评估某结局证据体确定性（或信心）的方法（条目 15）。</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>原文参考文献 4-7：Moher D, Liberati A, Tetzlaff J, Altman DG, Group P. The PRISMA 2009 statement（多期刊版本），用于对照 2009 版与 2020 版差异。</li><li>原文参考文献 31：Page MJ, McKenzie JE, Bossuyt PM, et al. Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement（指南更新制定过程）。</li><li>原文参考文献 37：Page MJ, Moher D, Bossuyt PM, et al. PRISMA 2020 explanation and elaboration（条目解释与示例）。</li><li>原文参考文献 38：Rethlefsen ML, Kirtley S, Waffenschmidt S, et al. PRISMA-S（文献检索报告扩展）。</li><li>原文参考文献 17：Page MJ, Moher D. Evaluations of the uptake and impact of PRISMA Statement and extensions: a scoping review（指南采纳与影响评价）。</li><li>原文参考文献 39：Cochrane Handbook for Systematic Reviews of Interventions（Version 6.0），系统综述方法学参考。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

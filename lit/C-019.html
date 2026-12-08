@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Location-Based Tax Incentives: Evidence from India · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-019 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Location-Based Tax Incentives: Evidence from India</h1>
+  <p class="cn-title">基于区位的税收激励：印度证据</p>
+  <p class="meta"><b>Ritam Chaurey</b> · 2017 · Journal of Public Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、公共经济学、发展经济学</p>
+  <div class="kwbar"><span class="kwchip">空间均衡<small>spatial equilibrium · Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-019</span><a href="../papers_pdf/C-019.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-019.pdf#view=FitH" title="Location-Based Tax Incentives: Evidence from India PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>已有基于区位的政策评估文献主要集中于发达国家（美国联邦赋权区、州企业区、英国RSA、法国ZFU、意大利Law 488/1992），针对发展中国家的证据很少，且集中于中国SEZ；作者希望严格评估一个发展中国家基于区位的税收激励政策的 incidence 与福利影响，并补充关于地方劳动力市场成本收益的少量文献。</p></div><div class="field"><h3>研究问题</h3><p>印度2003年起对Himachal Pradesh和Uttarakhand两邦实施的中央税收豁免（消费税、企业所得税、资本投资补贴）是否促进了企业进入与现有企业增长、是否带来就业/产出/资本/工资等工业结果与家庭结果的改善、是否存在对控制区的挤出或溢出、以及政策是否成本有效？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失intro与theory章节，未给出明确的研究假说表述）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>州-产业层面：处理州相对控制州就业增加43%、工厂数增加31%、总产出增加56%、固定资本增加71%、工业工资总额增加41%；到2007-08年政策共创造约33000个岗位、550-630家工厂、约80亿卢比工业工资。</li><li>企业层面（仅现有企业，intensive margin）：就业增加7.5-11%（政策前均值39.63人）、产出增加8.7-18%（政策前均值约1.1亿卢比）、厂房与机器设备新增25-28%。</li><li>政策吸引了更大、更高生产率的企业进入处理区，但对现有企业的TFP没有差异化影响；作者解释可能是集聚经济需要时间才能被现有企业内化，本文只研究短期。</li><li>家庭/个人层面：处理区实际工资与实际人均支出分别差异化上升12%和10%，住房租金无效应；跨邦迁移无显著差异，与印度劳动力跨区域流动性低的文献一致。</li><li>未发现企业关闭、多厂企业跨厂重新配置生产、或对邻近控制区的溢出/挤出证据。</li><li>成本收益分析：企业利润与工人工资总额的收益超过补贴实际成本与放弃的税收收入，估计净收益6.5-21.3十亿卢比（1.023-3.35亿美元），约为两邦2007-08年GDP的0.1-0.4%，政策具有成本有效性。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>严格评估发展中国家基于区位的政策（此前发展中国家证据主要集中于中国SEZ），使用工业与企业层面及家庭层面的综合结果集。</li><li>补充关于企业区位决策对税收差异反应的研究（与Duranton et al. 2011、Rathelot &amp; Sillard 2008形成对比，本文发现企业进入大幅增加）。</li><li>利用估计结果进行成本收益分析，补充基于区位政策成本收益的少量文献（Busso, Gregory &amp; Kline 2013; Kline &amp; Moretti 2014a）。</li><li>政策含义：在劳动力流动性低的环境下，空间 targeting 政策可能是创造就业、产出与实际收入的有效方式；激励企业迁移比激励人口迁移更容易。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（正文缺失theory章节）；文中引用Roback (1982)、Moretti (2011)关于地方劳动力市场一般均衡的框架，以及Greenstone, Hornbeck &amp; Moretti (2010)、Kline &amp; Moretti (2014a)、Glaeser &amp; Gottlieb (2008)关于集聚经济的论述，但未给出正式理论模型。</p></div><div class="field"><h3>关键假设</h3><ul><li>政策处理状态（两邦被列入special category states并获得税收豁免）相对于控制州是外生的；作者用事件研究与州级pre-trends控制来支持。</li><li>控制区不受政策影响（无挤出或溢出），作者通过企业关闭、多厂企业、邻近vs远处控制区比较来检验。</li><li>劳动力跨区域流动性低，因此名义工资上升不被住房租金与生活成本上升抵消。</li><li>企业固定效应回归识别的是现有企业（incumbent）的intensive margin，新进入企业的效应被固定效应吸收。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>税收豁免降低企业进入与扩张的有效成本 → 新企业进入、现有企业通过“substantial expansion”条款扩大投资（厂房与机器设备）→ 就业、产出、资本与工资总额上升。</li><li>企业进入带来集聚经济（更大、更高生产率的企业进入）→ 可能对现有企业产生生产率溢出，但短期内TFP效应未显现。</li><li>劳动需求上升 → 名义工资上升；由于迁移反应弱，住房租金未上升 → 实际工资与实际人均支出上升。</li><li>若企业仅从控制区迁移至处理区，则估计效应会高估总量效应；若存在正向集聚溢出到邻近控制区，则会低估效应；作者检验后未发现这些渠道。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理状态×政策后（post×treat）交互项 → 州-产业层面的就业、工厂数、产出、固定资本、工资总额；企业层面的就业、产出、工资总额、固定资本、固定资本新增、厂房与机器设备新增、TFP；个人层面的工资与迁移；家庭层面的租金与人均支出。</p></div><div class="field"><h3>机制链条</h3><ul><li>中央税收豁免（消费税、企业所得税、资本投资补贴）→ 企业进入与现有企业substantial expansion</li><li>→ 就业、工厂数、产出、固定资本、工资总额上升</li><li>→ 劳动需求上升 → 名义工资上升；迁移反应弱 → 实际工资与实际人均支出上升、租金不变</li><li>→ 企业利润与工资总额收益 vs 补贴成本与放弃税收 → 成本有效性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>(i) Annual Survey of Industries (ASI) 州×3位行业面板（2000-01至2007-08）；(ii) ASI 企业层面面板（2000-01至2007-08）；(iii) NSS Employment-Unemployment rounds 1999-2000、2004-05、2005-06、2007-08；(iv) NSS Housing Conditions rounds 2002（第58轮）与2008（第65轮）；(v) 州级GDP平减指数（作者构建）。</p></div><div class="field"><h3>样本期</h3><p>2000-01至2007-08（政策自2003年起）；NSS就业调查为1999-2000、2004-05、2005-06、2007-08；NSS住房调查为2002与2008。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：post×treat交互项（treat为Himachal Pradesh与Uttarakhand两邦，post为2003年政策后）。</li><li>州-产业层面结果：log employment、log total factories、log total output、log fixed capital、log wage bill。</li><li>企业层面结果：就业、总产出、工资总额、固定资本、固定资本新增、厂房与机器设备新增、TFP。</li><li>个人层面结果：工资、迁移状态（外部/内部移民定义：上一常住地为他邦/他国为外部移民，同邦他区为内部移民）。</li><li>家庭层面结果：住房租金、月度人均支出。</li><li>控制变量：企业年龄与年龄平方；个人层面控制年龄、性别、婚姻状况、教育状况、工作行业；租金回归控制屋顶类型、住房类型、楼层、房间数、面积；时变控制包括2001年普查的州级预处理变量（人口、工业与农业工人数、主要与边际工人数、识字人数）与年份虚拟变量交互。</li><li>州级GDP平减指数用于平减名义值。</li></ul></div><div class="field"><h3>计量模型</h3><p>双重差分（DID）：州-产业层面与个人/家庭层面回归形如 y = δ + λ + β(post×treat) + γX + ε；企业层面回归包含企业、年份、4位行业固定效应，部分列加入4位行业-年份固定效应，并控制年龄与年龄平方；标准误在州级聚类，并用Cameron, Gelbach &amp; Miller (2008) wild cluster bootstrap-t（999次重复）计算p值。</p></div><div class="field"><h3>识别策略</h3><p>利用2003年中央政府对两邦的税收豁免作为准自然实验，比较处理州与控制州（所有主要州、邻近州、边界地区）政策前后的结果差异；企业固定效应回归识别现有企业的intensive margin；边界地区回归作为严格识别检验。</p></div><div class="field"><h3>内生性处理</h3><p>处理非随机放置的担忧通过加入州级趋势（δst）控制结果变量的差异化pre-trends，以及时变控制（2001年普查预处理变量×年份虚拟变量）来处理；原文未说明其他内生性处理（如工具变量）。</p></div><div class="field"><h3>稳健性检验</h3><p>(1) 比较邻近控制区与更远控制区的结果以检验挤出/溢出；(2) 以关闭企业数为因变量的州-产业回归检验企业关闭的差异化影响；(3) 剔除多厂企业（multi-establishment firms）的回归以排除跨厂生产转移；(4) 边界地区回归（比较处理州边界县与邻近控制州边界县）；(5) 加入州级pre-trends与时变控制的多种设定；(6) wild cluster bootstrap-t推断。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1 Panel A：州×3位行业层面描述统计（处理州政策前工业规模远小于其他州）。</li><li>Table 5：企业层面DID结果（就业、产出、工资总额、固定资本、固定资本新增、厂房与机器设备新增）。</li><li>Table A3：邻近州控制组的州×行业结果（就业、工厂数、产出、固定资本、工资总额）。</li><li>Figure 1：Himachal Pradesh与Uttarakhand地理位置图。</li><li>Appendix Table A1：边界县列表。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文是实证评估，理论贡献有限；其主要贡献在于为发展中国家基于区位的税收激励政策提供严格因果证据与成本收益核算，并补充企业区位对税收差异反应以及地方劳动力市场成本收益的文献。</p></div><div class="field"><h3>方法优点</h3><p>使用多套数据（工业面板、企业面板、家庭与个人调查）进行综合评估；DID设计结合企业固定效应、行业-年份固定效应、州级pre-trends、边界地区比较与多种挤出/溢出检验，识别策略较为严谨；标准误采用州级聚类与wild cluster bootstrap，适合处理州级处理变量下聚类数少的问题；成本收益分析将估计效应转化为福利含义。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失intro、theory、robustness、conclusion章节，导读只能依据已给出的节选文本，部分细节（如完整回归表、事件研究图、成本收益的具体计算细节）无法确认。</li><li>处理仅涉及两个邦，处理组聚类数很少，尽管使用wild cluster bootstrap，推断仍可能受限。</li><li>企业层面结果仅识别现有企业的intensive margin，新进入企业的效应只能从州-产业层面推断，无法直接观察新企业的特征与动态。</li><li>TFP无效应可能反映短期限制，作者也承认无法排除集聚经济需要更长时间才能显现。</li><li>成本收益分析为back-of-the-envelope，依赖多项假设（如利润与工资收益的加总、放弃税收收入的估计），原文未说明其全部细节。</li><li>政策并非随机分配，尽管控制了pre-trends，仍可能存在未观察到的同期冲击（如其他中央或邦级政策）与处理状态相关。</li></ul></div><div class="field"><h3>识别问题</h3><p>处理状态在州级分配，处理组仅两个邦，控制组选择（所有主要州、邻近州、边界县）可能影响估计；DID依赖平行趋势假设，作者用州级趋势与pre-treatment变量交互来控制，但无法完全排除未观察到的时变混杂因素；企业层面固定效应回归排除了新进入企业，可能低估政策的总效应；边界地区回归虽增强可信度，但样本可能较小且边界县选择可能受政策影响。</p></div><div class="field"><h3>替代解释</h3><p>观察到的工业增长可能部分来自同期其他政策或宏观经济冲击（如全国性工业扩张），而非税收豁免本身；企业进入可能只是从控制区（尤其是邻近州）重新配置，而非净创造；实际工资上升可能反映劳动力构成变化（如新进入企业雇佣更高技能工人）而非同一工人的工资上升；成本收益结论对补贴成本与放弃税收收入的估计敏感。</p></div><div class="field"><h3>未决问题</h3><ul><li>新进入企业的特征、动态与生存率如何？政策是否吸引了更高生产率企业并带来长期集聚效应？</li><li>现有企业TFP无效应是短期现象还是长期现象？集聚经济需要多长时间显现？</li><li>政策的总量效应中有多少是净创造、多少是从其他地区重新配置？</li><li>在劳动力流动性低的环境下，政策的长期一般均衡效应（如人口增长、住房供给调整）如何？</li><li>成本收益分析中放弃税收收入与补贴实际成本的具体估计及其敏感性如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用更长面板研究集聚经济与生产率溢出的长期动态。</li><li>比较不同发展中国家基于区位政策的成本有效性（如中国SEZ、印度其他邦）。</li><li>研究劳动力迁移摩擦与空间政策福利的交互。</li><li>评估政策对企业进入、退出与生存的动态影响。</li><li>将一般均衡效应（住房市场、迁移）纳入结构模型进行福利分析。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">基于区位的政策（place-based policy）</span><span class="tag">税收激励（tax incentives）</span><span class="tag">双重差分（DID）</span><span class="tag">企业进入与现有企业增长（intensive margin）</span><span class="tag">集聚经济（agglomeration economies）</span><span class="tag">挤出与溢出（relocation and spillovers）</span><span class="tag">成本收益分析（cost-benefit analysis）</span><span class="tag">劳动力流动性（labor mobility）</span><span class="tag">实际工资与实际支出（real wages and expenditure）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Busso, Gregory &amp; Kline (2013) 关于美国联邦赋权区的就业与工资效应及效率成本。</li><li>Kline &amp; Moretti (2014a) 关于基于区位政策的福利分析与集聚经济。</li><li>Greenstone, Hornbeck &amp; Moretti (2010) 关于大厂进入对现有企业生产率的溢出。</li><li>Glaeser &amp; Gottlieb (2008) 关于空间政策与集聚经济的理论讨论。</li><li>Criscuolo et al. (2012) 关于英国Regional Selective Assistance的评估。</li><li>Lu, Wang &amp; Zhu (2015) 与 Alder, Shao &amp; Zilibotti (2016) 关于中国SEZ的评估。</li><li>Roback (1982) 与 Moretti (2011) 关于地方劳动力市场一般均衡与工资-租金关系。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

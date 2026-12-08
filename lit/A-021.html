@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Spatial Mismatch between Innovation and Joblessness · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-021 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>The Spatial Mismatch between Innovation and Joblessness</h1>
+  <p class="cn-title">创新与失业的空间错配</p>
+  <p class="meta"><b>Edward L. Glaeser, Naomi Hausman</b> · 2019 · NBER Working Paper No. 25913 · 工作论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、创新经济学、劳动经济学</p>
+  <div class="kwbar"><span class="kwchip">空间错配<small>spatial mismatch · Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality</small></span><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span><span class="kwchip">庇古税<small>Pigouvian taxation · Vol.6 Spatial Environmental Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-021</span><a href="../papers_pdf/A-021.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-021.pdf#view=FitH" title="The Spatial Mismatch between Innovation and Joblessness PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>美国创新活动高度集中于少数高教育地区（如硅谷、西雅图），而长期失业问题集中在原制造业中心等困境地区；同时跨区域迁移率下降、区域收敛停滞，使传统的市场自发调节机制失效，因此需要讨论是否应实施空间定向的创新政策。</p></div><div class="field"><h3>研究问题</h3><p>创新与失业在地理上为何持续错配？应否以及如何将创新相关政策（NIH/NSF研究资助、研发税收抵免、土地利用管制、教育支持、创业政策）进行空间定向，以兼顾全国知识产出与困境地区就业？</p></div><div class="field"><h3>研究假说</h3><ul><li>创新活动与失业在地理上存在持续错配，创新发生在远离困境经济体的地方（原文以描述性比较呈现，未以正式假说形式列出）</li><li>空间定向研发税收抵免的理由可能强于空间定向研究资助，因为前者可小幅度实施且不危及现有评审机制</li><li>若地方创新对地方产出的边际影响（dFj/dIj）在困境地区更大，则空间定向研究资助更具吸引力</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>创新（上游发明与下游创业）集中于高人力资本地区，而男性失业率高的地区远离这些创新中心</li><li>1969—1993年制造业就业份额从26.3%降至15.1%，制造业就业人数从1979年1950万降至1993年1670万；服务业就业从1979年6490万增至1993年8860万</li><li>2000年后就业年增长率仅约0.7%，服务业就业年增长约1%，就业需求增长放缓</li><li>男性失业率从1960年代约5%升至近十年多数年份超过15%</li><li>空间定向发明补贴的实证记录有限，NIH的IDEA、NSF的EPSCoR等项目的效果缺乏确立的与地方就业或收入的联系</li><li>作者提出“O&#x27;Neill Corollary”：长期看“所有工作都是本地的”，可贸易品全球市场激励以固定资本替代可变劳动成本，剩余非技能劳动需求将来自服务业</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>系统刻画创新地理与失业地理的空间错配事实</li><li>提出并形式化一个简单的全国创新政策空间配置模型，给出空间定向的一阶条件</li><li>从理论上区分空间定向研究资助与研发税收抵免的政策理由强弱</li><li>梳理并评估美国空间定向创新与人力资本政策的实证记录</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以地方创新生产函数与全国知识存量外部性为基础的最优公共支出配置框架；结合集聚外部性、人力资本外部性、地方导向政策三大理由（区位外部性、地方与贫困相关、地方条件异质性）以及Pigouvian式就业外部性论证。</p></div><div class="field"><h3>关键假设</h3><ul><li>地方创新为联邦支出函数 Ij(Sj)，全国知识为各地创新之和</li><li>地方产出为本地创新与全国知识的函数 Fj(Ij, I_US)</li><li>政府在全国分配固定支出以最大化各地产出之和</li><li>NSF/NIH评审小组在无空间定向时已使 I&#x27;j(Sj) 在空间上大致相等</li><li>失业产生负外部性，就业在不同地区的外部性可能不同</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>技能偏向型技术变迁与资本深化使创新者不再需要邻近大量低技能劳动力</li><li>工厂因每工人占地面积上升（福特早期约200平方英尺/工人，现代工厂可达两三千平方英尺）而迁出城市中心</li><li>服务业岗位需要与消费者邻近，制造业岗位不需要，导致就业地理与创新地理分离</li><li>技能空间分异加剧（Berry and Glaeser, 2005），高技能集群与低技能地区分离</li><li>私人与公共安全网（尤其残疾保险）降低低工资工作意愿，且依赖亲友实物转移降低迁移能力，使失业地理持续</li></ul></div><div class="field"><h3>变量关系</h3><p>联邦创新支出通过地方创新影响全国知识存量，再通过地方产出函数影响地方福利；空间配置取决于地方研究边际回报 I&#x27;j(Sj) 与地方创新对地方产出的边际影响 dFj/dIj 的乘积在空间上是否均等。</p></div><div class="field"><h3>机制链条</h3><ul><li>技能偏向型技术变迁 → 创新者与低技能劳动力空间分离</li><li>工厂占地扩大与运输改善 → 制造业迁出城市中心</li><li>制造业衰退 + 服务业增长放缓 → 原制造业中心失业上升</li><li>安全网扩张与迁移下降 → 失业地理持续</li><li>空间定向支出 → 地方创新 → 全国知识存量与地方就业（取决于 I&#x27;j 与 dFj/dIj 的空间差异）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明（正文为描述性统计与文献引用，未给出系统数据来源清单）</p></div><div class="field"><h3>样本期</h3><p>原文未说明（描述性统计涉及1940—2000年就业数据、1969—1993年制造业与服务业数据、1960年代至近十年男性失业率）</p></div><div class="field"><h3>变量</h3><ul><li>地方创新 Ij(Sj)：联邦在j地的支出（直接拨款或税收抵免）</li><li>全国知识 I_US：各地创新之和</li><li>地方产出 Fj(Ij, I_US)</li><li>I&#x27;j(Sj)：支出对知识存量的边际影响</li><li>dFj/dIj：地方创新对地方产出的边际影响</li><li>男性失业率、制造业就业份额、服务业就业人数（描述性指标）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）；正文给出高度风格化的全国创新政策配置模型及一阶条件</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 12、Figure 13（原制造业导向地区男性就业下降）</li><li>原文未说明其他图表编号与内容</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将空间定向创新政策讨论纳入一个简洁的最优公共支出框架，把政策争论归结为 I&#x27;j(Sj) 与 dFj/dIj 的空间异质性这两个可实证检验的量，为后续经验研究提供了清晰的对象。</p></div><div class="field"><h3>方法优点</h3><p>以描述性事实与文献证据支撑空间错配判断，并以一阶条件区分研究资助与研发税收抵免两类工具的政策理由强弱，论证结构清晰。</p></div><div class="field"><h3>局限</h3><ul><li>本文为工作论文节选，intro、data、methods、robustness章节缺失，无法确认完整的数据来源、变量定义与任何计量结果</li><li>空间错配的论证主要依赖描述性统计与文献引用，未提供系统的因果识别</li><li>模型高度风格化，未给出 I&#x27;j(Sj) 与 dFj/dIj 的估计值，政策结论停留在定性层面</li><li>对EPSCoR、IDEA等项目的评估仅作叙述性讨论，未给出定量效果估计</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明（非实证论文）；但作者明确指出缺乏对创新支出空间效应的估计，使得任何新的空间定向政策都难以有把握地推行。</p></div><div class="field"><h3>替代解释</h3><p>原文提及贸易与机器人渗透（Abraham and Kearney, 2018；Autor, Dorn and Hanson, 2015）以及安全网（尤其残疾保险）扩张作为失业上升的替代解释，作者并未排除这些因素，而是将其纳入解释框架。</p></div><div class="field"><h3>未决问题</h3><ul><li>I&#x27;j(Sj) 与 dFj/dIj 在空间上的实际大小与异质性如何</li><li>空间定向研发税收抵免的就业效应是否确实大于空间定向研究资助</li><li>如何在不政治化现有同行评审机制的前提下实施空间定向</li><li>哪些服务业创新能在困境地区形成可出口的就业基础</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>估计联邦研究支出对地方创新与就业的空间效应</li><li>研发税收抵免空间差异化的准实验评估</li><li>服务业在线匹配平台（如Uber模式）对困境地区就业的因果影响</li><li>大学技术转移与地方创业的政策实验</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">空间错配（spatial mismatch）</span><span class="tag">地方导向政策（place-based policy）</span><span class="tag">集聚外部性</span><span class="tag">人力资本外部性</span><span class="tag">技能偏向型技术变迁</span><span class="tag">O&#x27;Neill Corollary（所有工作都是本地的）</span><span class="tag">研发税收抵免</span><span class="tag">EPSCoR与IDEA项目</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Gruber and Johnson (2019), Jump-starting America</li><li>Austin, Glaeser and Summers (2018)</li><li>Autor and Dorn (2013)</li><li>Berry and Glaeser (2005)</li><li>Hausman (2018), University innovation and local economic growth</li><li>Jaffe, Trachtenberg and Henderson (1993)</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Spatial Impacts of a Massive Rail Disinvestment Program: The Beeching Axe · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-003 · D 模块 · 交通基础设施与可达性</p>
+  <h1>The Spatial Impacts of a Massive Rail Disinvestment Program: The Beeching Axe</h1>
+  <p class="cn-title">大规模铁路撤资计划的空间影响：比钦斧</p>
+  <p class="meta"><b>Stephen Gibbons, Stephan Heblich, Edward W. Pinchbeck</b> · 2024 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、交通经济学、经济史</p>
+  <div class="kwbar"><span class="kwchip">市场可达性<small>market access · Vol.4 The Empirics of Agglomeration and Trade; Vol.5 Transportation Costs; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-003</span><a href="../papers_pdf/D-003.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-003.pdf#view=FitH" title="The Spatial Impacts of a Massive Rail Disinvestment Program: The Beeching Axe PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>既有文献主要研究交通基础设施投资（尤其是铁路建设）的经济效应，而大规模交通基础设施撤资（disinvestment）的空间影响鲜有研究；同时英国20世纪中叶的比钦斧（Beeching Axe）铁路削减计划长期存在争议——受影响地区是因此相对衰退，还是本就处于下行轨道。作者希望借此同时补充基础设施效应文献与路径依赖/地理持久性文献。</p></div><div class="field"><h3>研究问题</h3><p>大规模铁路网络撤资（线路与车站削减）引起的可达性变化，是否以及如何影响英国小地理单元的人口分布、人口构成与就业？撤资效应与建设效应是否对称？空间格局是否具有持久性？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未以正式假说形式列出；从行文可推断的核心命题是：铁路中心性下降导致受影响地区人口相对下降，且该效应在控制人口前趋势与同期冲击后依然存在（原文未说明正式假说编号）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>铁路中心性下降显著的地区经历了相对人口下降，估计的人口对网络中心性的弹性约为0.3。</li><li>可解释性辅助回归显示：可达性削减最严重（最高五分位）的地区人口增长比受影响最轻的地区低约24个百分点。</li><li>人口损失伴随高技能与劳动年龄人口减少、退休人口增加、人均本地就业岗位减少；但通勤模式未变，说明人口流动由就业岗位向连通性更好地区转移驱动。</li><li>撤资效应并不完全对称：1951–1981年间最近车站关闭的教区的人口损失不到车站开通时人口增益的一半。</li><li>效应具有持久性：1991与2001年人口结果仍显示影响（原文表5），体现集聚经济与耐用住房等基础设施带来的路径依赖。</li><li>铁路削减的影响被高速公路网络的发展所缓解：未受益于高速公路的地区人口下降更大。</li><li>局部车站移除的效应（系数0.423）大于全局网络变化的效应（系数0.144）。</li><li>结论部分的反事实测算显示：铁路削减带来的净生产率损失约为1.8%，而城市间人口再分布带来的效应很小，约0.2%。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次系统研究大规模交通基础设施撤资（而非投资）的空间经济影响，补充交通基础设施效应文献。</li><li>补充路径依赖与地理持久性文献，评估集聚经济与耐用区位投资相对于市场准入的重要性。</li><li>通过比较撤资与建设效应，揭示交通基础设施建与拆之间的不对称性。</li><li>为英国比钦斧的历史争论提供因果证据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以网络中心性/市场准入（market access）指数衡量可达性，结合路径依赖与集聚经济理论解释人口分布的持久性；原文未给出正式理论模型章节（缺失 theory 部分）。</p></div><div class="field"><h3>关键假设</h3><ul><li>铁路削减的选址在控制人口前趋势后近似随机（决策规则模糊、主观，且1963年报告明确未考虑未来人口分布）。</li><li>出行时间可按历史时刻表推断，人们按时刻表出行以最小化延误，因此估计为『意向性处理』（intent to treat）效应。</li><li>网络不区分货运与客运线路，二者通常共用线路，故无法区分客货运效应。</li><li>集聚经济与耐用住房及其他基础设施导致空间人口分布具有持久性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>铁路线路与车站削减 → 本地与全局网络中心性下降 → 相对可达性下降 → 人口向可达性保持或改善的地区再分布。</li><li>可达性下降 → 本地就业岗位减少 → 劳动年龄与高技能人口流出、退休人口相对增加。</li><li>高速公路网络扩张提升公路可达性 → 缓解铁路削减的负面人口效应。</li><li>集聚经济与耐用住房/基础设施 → 人口分布调整不完全、效应长期持续。</li></ul></div><div class="field"><h3>变量关系</h3><p>核心解释变量为1951–1981年对数网络中心性变化；被解释变量为1981年（及1991、2001年）对数人口变化，以及LGD层面的教育、社会阶层、年龄结构、人均就业与通勤等构成变量；控制初始（1951）中心性与人口、1901–1931年历史人口及其平方或前趋势分位虚拟变量；并考察与汽车拥有率、高速公路中心性的交互。</p></div><div class="field"><h3>机制链条</h3><ul><li>铁路削减 → 网络中心性下降</li><li>网络中心性下降 → 相对可达性下降</li><li>可达性下降 → 本地就业岗位减少</li><li>就业岗位减少 → 劳动年龄与高技能人口流出</li><li>人口流出 + 集聚经济与耐用基础设施 → 空间人口格局持久改变</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>人口与构成变量来自英国人口普查（1971年前由 Vision of Britain 项目数字化，1971年后小区域普查数据按1951年教区与LGD边界以土地面积重新加权）；铁路网络数据数字化自 Cobb (2003) 英国铁路历史地图集，含1900–2000年按十年关闭的车站与线路；就业数据来自普查 Usual Residence and Workplace 报告及 UK Data Service  ward 级通勤流；数据见 Gibbons et al. (2024)。</p></div><div class="field"><h3>样本期</h3><p>主要分析期为1951–1981年；长期结果延伸至1991与2001年普查；历史控制变量回溯至1901年。</p></div><div class="field"><h3>变量</h3><ul><li>Δlog centrality 51–81：1951–1981年对数铁路网络中心性变化（核心解释变量）。</li><li>log population：普查人口（教区层面，全英国）。</li><li>qualified workers：受雇资格人口（早期为受教育至20岁以上，后期为学位及以上）。</li><li>social class groups：职业社会阶层（1专业至5非熟练）。</li><li>broad age categories：宽年龄组（含退休年龄以上男性数）。</li><li>total employment of residents 与 out-commuters：居民总就业与外出通勤人数。</li><li>jobs per resident：人均本地就业岗位。</li><li>car ownership 1951：1951年汽车拥有率（交互变量）。</li><li>motorway centrality：高速公路中心性（交互变量）。</li><li>local vs global centrality：局部车站移除与全局网络变化分解的中心性指数。</li></ul></div><div class="field"><h3>计量模型</h3><p>式(1)：ln y_i81 = β(ln cent_i81 − ln cent_i51) + γ ln cent_i51 + δ ln y_i51 + x_i′λ + ε_i；即1981年对数结果对1951–1981年对数中心性变化的回归，控制1951年中心性与人口；另用按人口前趋势排序的相邻观测配对差分半参数估计量。</p></div><div class="field"><h3>识别策略</h3><p>使用三个新工具变量预测铁路削减引起的本地可达性变化：前两个分别基于英国铁路历史特征与网络几何，第三个利用英国南北走向、以教区东西向线路长度预测可达性变化；替代策略是直接控制同期中心性变化、高速公路网络发展与新镇（New Towns）冲击。</p></div><div class="field"><h3>内生性处理</h3><p>通过(i)加入回溯至1901年的历史普查人口滞后项及其平方、(ii)以前趋势分位虚拟变量直接控制人口前趋势、(iii)配对差分半参数估计消除前趋势；并以工具变量与同期冲击控制处理选址内生性。</p></div><div class="field"><h3>稳健性检验</h3><p>附录C报告多项检验：控制空间中心性、乡村性与新镇政策（附录表A3）后结果稳健；剔除苏格兰离岛乃至整个苏格兰结果稳健；对中心性距离衰减参数（含−1指数）不敏感；聚类层级（LGD、网格方块）变化下结果大体相似；考察被提议但未关闭车站地区的表现；与汽车拥有率、高速公路中心性交互。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：1825–1911年英国铁路里程年变化（引自 Bogart et al., 2018a）。</li><li>图2：1950年与1980年铁路线路网络及车站分布对比。</li><li>图4：按1950–1980年铁路削减深度五分位分组的教区对数人口趋势。</li><li>表1：铁路网络中心性变化与1981年教区人口（OLS无前趋势、滞后人口、全前趋势、各配对差分及匹配估计，系数约0.27–0.37）。</li><li>表4：局部与全局中心性变化分解（局部0.423，全局0.144）。</li><li>表5：1991与2001年普查的长期人口结果。</li><li>表6：LGD层面教育、社会阶层、年龄结构、人均就业与通勤结果。</li><li>附录表A3：空间中心性、乡村性与新镇稳健性检验；附录表A5：撤资与建设效应的事后测算比较。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将基础设施研究从『建设』扩展到『撤资』，并以中心性/市场准入框架统一刻画可达性变化；通过建与拆的对比揭示不对称性，对路径依赖与集聚经济相对重要性的讨论具有理论意义。但原文缺失正式理论模型章节，机制更多以经验规律与文献对话呈现，未给出可检验的结构性均衡条件。</p></div><div class="field"><h3>方法优点</h3><p>利用历史制度背景（决策规则模糊、报告明确未考虑未来人口分布）构造准随机性论证；三个基于铁路历史、网络几何与南北走向的工具变量设计有创意；对人口前趋势采用多种互补处理（滞后项、分位虚拟变量、配对差分）；数据构建细致（网络数字化、按土地面积重加权、历史时刻表推断速度）。</p></div><div class="field"><h3>局限</h3><ul><li>原文缺失理论章节，导读中理论基础与假说部分只能依据实证叙述推断，无法确认正式模型设定。</li><li>网络不区分客货运，无法分离客运与货运削减的效应。</li><li>缺乏服务频率与完整时刻表数据，出行时间依赖速度假设，结果为『意向性处理』而非实际出行效应。</li><li>1971年前普查微观数据受100年保密规则限制，可观测变量有限。</li><li>LGD层面构成变量仅覆盖英格兰与威尔士，教区人口覆盖全英国，样本范围不一致。</li><li>效应以相对（地区间再分布）形式识别，作者明确不主张对全国总量人口、年龄或技能的效应。</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量的排他性依赖较强假设（铁路历史、网络几何与南北走向仅通过可达性影响人口）；尽管作者论证决策未考虑未来人口分布，但削减针对低流量不盈利线路，低流量可能与未观测的地方经济衰退相关；同期高速公路与新镇政策虽被控制或交互，仍可能存在未观测的同期空间冲击；配对差分依赖前趋势排序的正确性。</p></div><div class="field"><h3>替代解释</h3><p>受影响地区人口下降可能源于削减前已存在的经济衰退或低需求（作者以控制前趋势与IV回应）；也可能是高速公路网络使铁路变得不必要（作者发现高速公路缓解而非解释铁路削减效应）；新镇政策或政治游说可能导致选择性关闭（作者以稳健性检验与历史记录反驳）。</p></div><div class="field"><h3>未决问题</h3><ul><li>撤资效应与建设效应不对称的具体机制（为何损失不到增益一半）未被完全解释。</li><li>全国总量层面的生产率与福利效应仅以事后测算给出（净生产率损失约1.8%），缺乏结构性估计。</li><li>客货运分离的效应无法识别。</li><li>服务频率与班次变化的作用无法从现有数据确认。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>在其他国家或情境下检验大规模交通撤资的空间效应。</li><li>结合更完整的时刻表与服务频率数据重新估计实际出行可达性效应。</li><li>区分客运与货运铁路削减的异质性影响。</li><li>评估恢复已关闭铁路服务（reopening）的成本收益与空间效应。</li><li>将撤资效应纳入包含集聚经济与耐用住房的结构性空间均衡模型。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">比钦斧（Beeching Axe）</span><span class="tag">铁路撤资（rail disinvestment）</span><span class="tag">网络中心性/接近中心性（network closeness centrality）</span><span class="tag">市场准入（market access）</span><span class="tag">路径依赖（path dependence）</span><span class="tag">集聚经济</span><span class="tag">意向性处理（intent to treat）</span><span class="tag">新镇（New Towns）</span><span class="tag">配对差分估计量</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Bogart, Shaw-Taylor &amp; You (2018a)：英国1825–1911年铁路网络发展（本文网络数据与图1来源）。</li><li>Bogart et al. (2022)：英国铁路网络建设对本地增长的影响，与本文撤资研究直接对照。</li><li>Donaldson &amp; Hornbeck (2016)：美国铁路与市场准入的经典研究。</li><li>Ahlfeldt &amp; Feddersen (2017)：德国铁路可达性与城市增长的长期效应。</li><li>Jedwab &amp; Moradi (2016)、Jedwab et al. (2017)：非洲殖民铁路与城市路径依赖。</li><li>Brooks &amp; Lutz (2019)：洛杉矶有轨电车线路移除后的邻里集聚与区划持久性。</li><li>Davis &amp; Weinstein (2002)：二战轰炸与日本城市恢复的路径依赖研究。</li><li>Bleakley &amp; Lin (2012)：港口转运点与路径依赖。</li><li>Gibbons, Heblich &amp; Pinchbeck (2024)：本文配套数据与附录材料。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

@@ -5,19 +5,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>区域与城市经济学知识库</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%239B3A2A'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F8F2E5' font-family='serif'%3E%E8%8B%B1%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2317406A'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F8F2E5' font-family='serif'%3E%E8%8B%B1%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
-  --paper:#F4EFE4;
-  --paper-2:#FBF8F0;
-  --ink:#1B2029;
-  --muted:#736B5C;
-  --line:#D8CFBE;
-  --line-2:#E7DFD0;
-  --red:#9B3A2A;
-  --rail:#141A22;
-  --rail-ink:#EDE5D4;
+  --paper:#F7F4EC;
+  --paper-2:#FDFBF6;
+  --ink:#1A222D;
+  --muted:#655E53;
+  --line:#DCD4C4;
+  --line-2:#EAE3D5;
+  --red:#17406A;
+  --rail:#17406A;
+  --rail-ink:#F3EFE4;
   --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
   --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
   --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
@@ -45,12 +45,12 @@ button{font:inherit}
 .rail{
   position:fixed;inset:0 auto 0 0;width:300px;z-index:40;
   display:flex;flex-direction:column;padding:32px 26px 26px;
-  background:radial-gradient(130% 90% at 0% 0%,#1D2632 0%,#11161D 62%,#0D1117 100%);
+  background:radial-gradient(130% 90% at 0% 0%,#1F4C7A 0%,#17406A 58%,#0F2C4C 100%);
   color:var(--rail-ink);border-right:1px solid rgba(255,255,255,.06);
 }
 .rail::after{
   content:"";position:absolute;top:0;left:0;right:0;height:3px;
-  background:linear-gradient(90deg,var(--red) 0%,#C98A5A 38%,transparent 100%);
+  background:linear-gradient(90deg,#BF9B30 0%,#E5C562 38%,transparent 100%);
 }
 .brand{display:flex;align-items:center;gap:14px}
 .seal{
@@ -546,6 +546,7 @@ html.js .module.in{opacity:1;transform:none}
               aria-selected="true" aria-controls="view-papers" data-tab="papers">文献 <em>__N_PAPERS__</em></button>
       <button class="tab" id="tab-cases" role="tab" type="button"
               aria-selected="false" aria-controls="view-cases" data-tab="cases">案例 <em>__N_CASES__</em></button>
+      <a class="tab" href="lit/index.html" title="浏览全部文献导读">文献导读 <em>__N_GUIDES__</em></a>
     </div>
     <span class="tab-hint" id="tab-hint">READINGS</span>
   </div>
@@ -624,6 +625,8 @@ function paperHTML(p, idx) {
          title="在线打开原文：${esc(href)}">原文 ↗</a>` : ''}
       ${p.hasPdf ? `<a class="paper-link" href="papers_pdf/${encodeURIComponent(p.cat)}.pdf" target="_blank"
          rel="noopener" title="打开库内 PDF">PDF ↗</a>` : ''}
+      ${p.hasGuide ? `<a class="paper-link" href="lit/${encodeURIComponent(p.cat)}.html"
+         title="打开这篇文献的导读">导读 ↗</a>` : ''}
     </div>
   </article>`;
 }

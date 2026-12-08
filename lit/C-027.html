@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Impact of Investments in Special Economic Zones on Regional Development: The Case of Poland · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-027 · C 模块 · 开发区、经济特区与产业园区</p>
+  <h1>The Impact of Investments in Special Economic Zones on Regional Development: The Case of Poland</h1>
+  <p class="cn-title">经济特区投资对区域发展的影响：波兰案例</p>
+  <p class="meta"><b>Adam A. Ambroziak, Christopher A. Hartwell</b> · 2017 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、区域政策评估</p>
+  <div class="kwbar"><span class="kwchip">新经济地理学<small>new economic geography · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-027</span><a href="../papers_pdf/C-027.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-027.pdf#view=FitH" title="The Impact of Investments in Special Economic Zones on Regional Development: The Case of Poland PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>波兰1994年在欠发达地区设立了14个经济特区（SEZ），作为区域经济发展的核心政策工具，旨在促进社会经济发展、提升区域竞争力、发展新技术、创造就业、发展出口并利用现有基础设施。作者希望评估这些特区在多大程度上实现了立法设定的目标。</p></div><div class="field"><h3>研究问题</h3><p>波兰经济特区的投资激励是否以及在多大程度上促进了区域发展（以企业固定资产投资、企业数量和失业率衡量）？</p></div><div class="field"><h3>研究假说</h3><ul><li>假说1：某一地区经济特区的资本流入应伴随其他投资者的兴趣，导致该地区每家企业固定资产总值（GVFA）增加。</li><li>假说2：某一地区经济特区的资本流入应伴随企业实体数量（区域层面的合作者、供应商和商业客户）的整体增加。</li><li>假说3：经济特区的投资流入增加新就业岗位数量，从而降低该地区的失业率。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>经济特区对波兰最不发达地区的发展有强烈正向影响，而在相对较富裕地区效果微弱甚至为负。</li><li>经济特区似乎增加了其所在地区的就业岗位，并提高了特定企业的总增加值。</li><li>新企业进入在有SEZ和无SEZ地区之间无法区分。</li><li>波兰的SEZ并未带来广泛的区域发展，而是使少数大型企业受益。</li><li>在SEZ投资强度超过GVFA 5%的poviat，每家企业GVFA出现统计显著增长；但按区域发展水平分组后，处理组与对照组GVFA变化差异在5%水平上统计不显著。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>采用反事实评估方法（双重差分）评估波兰全部14个SEZ子区对区域发展的经济社会影响，而非仅关注特区内资本流入和就业创造的绝对效应。</li><li>以poviat（NUTS-4）为分析单元，克服以往按管理SEZ的国有公司名称划分导致的地理错配问题。</li><li>将区域发展水平（voivodeship和poviat两级，按人均GDP相对欧盟平均水平）与SEZ投资强度纳入分组，识别SEZ影响的异质性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>新经济地理学（NEG）理论，特别是经济集聚思想（Krugman, 1990, 1991; Fujita, Krugman &amp; Venables, 1999; Venables, 2006），并涉及Weber（1929）的产业区位与运输成本理论。</p></div><div class="field"><h3>关键假设</h3><ul><li>规模报酬递增（源于知识溢出效应）、国内市场引致的需求或贸易成本可解释产业在较发达地区的集聚。</li><li>集聚激励还可能来自要素禀赋之外的商业环境因素，如技术条件改善、与其他企业家、大学和研究机构合作的前景，以及地方政府更高效的治理。</li><li>经济特区设立后，新投资者带来新技术和新生产过程，使区域内此前未利用的要素上线，从而产生收益。</li><li>每个公共干预也可能对竞争产生负面后果。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>SEZ投资流入 → 吸引其他投资者兴趣 → 集聚过程 → 每家企业GVFA增加。</li><li>SEZ投资流入 → 本地和外部创业繁荣、本地企业与新企业间建立联系 → 企业实体数量增加。</li><li>SEZ投资流入 → 新投资者带来新技术和新生产过程、利用未使用要素 → 创造新且更好的就业 → 失业率下降。</li><li>SEZ提供的税收减免与区域既有优势叠加 → 特区内企业表现优于区外企业。</li></ul></div><div class="field"><h3>变量关系</h3><p>SEZ投资强度（SEZ投资占poviat GVFA比重）越高，预期对增加值和整体区域发展的影响越大；区域发展水平（voivodeship与poviat人均GDP相对欧盟平均）调节SEZ效果，欠发达地区效果更强。</p></div><div class="field"><h3>机制链条</h3><ul><li>SEZ设立与投资激励 → 资本流入SEZ</li><li>资本流入 → 其他投资者兴趣/集聚 → 每家企业GVFA增加</li><li>资本流入 → 创业与产业联系 → 企业实体数量增加</li><li>资本流入 → 新岗位创造 → 失业率下降</li><li>区域初始发展水平与SEZ投资强度 → 调节上述效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>SEZ投资存量数据来自波兰企业家向经济部（现经济发展部）报告的特区活动数据；区域发展指标（每家企业GVFA、经济运营者数量含SEZ许可持有者、失业率）来自波兰中央统计局（GUS）地方数据银行。</p></div><div class="field"><h3>样本期</h3><p>2005–13年（共九年，从波兰加入欧盟后第一个完整年份开始）。</p></div><div class="field"><h3>变量</h3><ul><li>每家企业固定资产总值（GVFA）：购买或制造固定资产的金额，不扣除其消耗。</li><li>经济运营者数量（包括持有SEZ许可者）。</li><li>失业率。</li><li>SEZ投资强度：给定年份末SEZ累计投资总值占企业GVFA的比重，分为≤5%、&gt;5%且≤20%、&gt;20%三档。</li><li>区域发展水平：voivodeship（NUTS-2）和poviat（以NUTS-3数据近似）人均GDP相对欧盟2005年平均水平，分为≤45%、&gt;45%且≤60%、&gt;60%且≤75%三档。</li></ul></div><div class="field"><h3>计量模型</h3><p>双重差分（difference-in-difference）评估方法：将对照组干预前后结果差异从实验组同一差异中扣除，以近似SEZ对各指标的影响。</p></div><div class="field"><h3>识别策略</h3><p>反事实评估：以全部有SEZ的poviat为处理组、无SEZ的poviat为对照组；按区域援助强度上限（外生于voivodeship发展水平）、区域发展水平和SEZ投资强度划分七个poviat类别，使处理组与对照组在相关方面可比。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（未报告针对内生性的专门处理；仅通过按外生的区域援助强度上限和发展水平分组来消除外部因素差异）。</p></div><div class="field"><h3>稳健性检验</h3><p>由于部分poviat类别样本量差异大且某些类别样本少，同时进行参数检验（Student t检验）和非参数检验（Mann–Whitney U检验），两种检验得出相同结论。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：经济特区（SEZ）影响机制图</li><li>Table 1：按voivodeship区域发展水平划分的poviat类别（处理组与对照组，共376个poviat）</li><li>Table 2：有SEZ与无SEZ的poviat类别间若干指标变化差异，2005–13（含SEZ投资占GVFA比重）</li><li>Table 3：按类别划分的有SEZ的poviat每家企业GVFA变化（与无SEZ的poviat相比），2005–13（百分点）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将NEG集聚理论应用于波兰SEZ这一具体区域政策工具，提出并检验三个可操作假说；在理论上区分了SEZ可能带来的广泛区域发展效应与仅惠及少数大企业的效应。</p></div><div class="field"><h3>方法优点</h3><p>采用反事实/双重差分方法，避免以往研究仅关注特区内资本流入和就业创造绝对效应的问题；以poviat为分析单元克服SEZ边界频繁变动和管理公司名称与地理不重合的问题；按外生的区域援助强度上限分组，并同时使用参数与非参数检验。</p></div><div class="field"><h3>局限</h3><ul><li>原文为部分文本，缺失摘要、引言、理论、数据、方法、结果、稳健性和结论等章节的完整内容，本导读仅基于已提供文本，部分字段无法确认。</li><li>GVFA按区域发展水平分组后，处理组与对照组差异在5%水平上统计不显著，作者自己也对结果的统计显著性持谨慎态度。</li><li>部分poviat类别样本量很小（如某些类别仅1–2个单位），可能影响估计可靠性。</li><li>研究期2005–13年无法涵盖SEZ早期项目（1994年起）的完整效应。</li><li>原文未说明对内生性问题的专门处理。</li></ul></div><div class="field"><h3>识别问题</h3><p>处理组与对照组的划分并非随机，SEZ选址本身可能与区域发展潜力相关（政府将最不具备投资准备条件的地区排除在SEZ候选之外，替换为较发达地区），存在选择偏误；按可观测特征分组只能部分缓解，无法排除不可观测因素。</p></div><div class="field"><h3>替代解释</h3><p>作者指出，欠发达地区每家企业GVFA的正向变化可能仅反映落后地区每家企业资本值远低于发达地区；较发达地区SEZ投资相对既有投资存量太小，难以影响GVFA变化；部分SEZ投资无论SEZ是否存在都可能发生（尤其波兰企业）。此外，波兰加入欧盟和SEZ国家援助规则的重大修改也可能影响指标。</p></div><div class="field"><h3>未决问题</h3><ul><li>SEZ对竞争的具体负面影响（作者提及但未在给定文本中评估）。</li><li>新企业进入为何在有SEZ和无SEZ地区之间无法区分。</li><li>SEZ收益是否集中于少数大型企业及其福利含义。</li><li>SEZ长期（超出2005–13年）的动态效应。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>以企业层面数据检验SEZ收益是否集中于大型企业。</li><li>评估SEZ对竞争和市场竞争结构的影响。</li><li>比较波兰SEZ与其他国家（如出口加工区EPZ）模式的区域发展效果。</li><li>考察SEZ边界频繁调整对区域发展政策有效性的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">经济特区（SEZ）</span><span class="tag">区域发展</span><span class="tag">集聚效应</span><span class="tag">新经济地理学（NEG）</span><span class="tag">反事实评估</span><span class="tag">双重差分</span><span class="tag">每家企业固定资产总值（GVFA）</span><span class="tag">区域国家援助强度上限</span><span class="tag">poviat（NUTS-4）</span><span class="tag">voivodeship（NUTS-2）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Krugman (1990, 1991) 关于新经济地理学与集聚的文献（原文引用）</li><li>Fujita, Krugman &amp; Venables (1999) 空间经济学（原文引用）</li><li>Gertler et al. (2011) 影响评估方法（原文引用）</li><li>Ambroziak (2009, 2015b) 关于波兰SEZ与国家援助的研究（原文引用）</li><li>World Bank (1992, 2008) 关于出口加工区的研究（原文引用）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

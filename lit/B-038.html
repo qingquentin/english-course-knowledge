@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Frontiers: The Origins and Content of New Work, 1940–2018 · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-038 · B 模块 · 数字经济与数字地理</p>
+  <h1>New Frontiers: The Origins and Content of New Work, 1940–2018</h1>
+  <p class="cn-title">新前沿：新工作的起源与内容（1940—2018）</p>
+  <p class="meta"><b>D. Autor, C. Chin, A. Salomons, B. Seegmiller</b> · 2024 · The Quarterly Journal of Economics · 期刊论文</p>
+  <p class="meta">研究领域：劳动经济学、技术变迁与就业、区域与城市经济学</p>
+  <div class="kwbar"><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span><span class="kwchip">结构转型<small>structural transformation · Vol.6 Spatial Dynamics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-038</span><a href="../papers_pdf/B-038.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-038.pdf#view=FitH" title="New Frontiers: The Origins and Content of New Work, 1940–2018 PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>既有文献主要关注自动化对劳动的替代效应（任务替代、就业极化、工资结构变化），却相对忽视了技术变迁的另一面：劳动增强与新工作任务、新职业类别的创造。作者指出，广泛使用的任务框架将技术—劳动互补视为残差力量，缺乏对新工作起源与内容的直接测度，因此需要系统研究新工作的内容、来源及其对劳动需求的影响。</p></div><div class="field"><h3>研究问题</h3><p>围绕新出现的工作类别（new work）在抵消任务替代型自动化对劳动需求侵蚀中的作用，回答三个核心问题：新工作的实质内容是什么；它从何而来；它对劳动需求有何影响。</p></div><div class="field"><h3>研究假说</h3><ul><li>劳动增强型创新（augmentation）会促进新工作任务和新职业头衔的出现，而自动化创新（automation）不预测新工作的出现位置。</li><li>职业产出需求的正向冲击会加速新工作的出现，负向需求冲击（如中国贸易冲击）会减缓新工作的出现。</li><li>暴露于劳动增强型创新的职业，其就业与工资总额上升；暴露于自动化创新的职业，其就业与工资总额下降。</li><li>上述增强与自动化创新对新工作创造和职业劳动需求的影响在创新外生到达时成立。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>当前就业的大多数集中在1940年后引入的新职业专长（new work）中；新工作创造的地点从战后最初四十年的中等收入生产与文书职业，转向1980年后的高收入专业职业以及次要的低收入服务职业。</li><li>劳动增强型创新强烈预测新任务创造的位置（以新职业头衔出现衡量），而自动化创新尽管与增强型创新在跨职业上正相关，却不预测新工作出现的位置。</li><li>新工作创造对职业产出需求变化有弹性：负向需求冲击（中国贸易冲击）减缓暴露职业的新工作任务出现，正向需求冲击（人口结构变化）加速新工作出现。</li><li>暴露于增强型创新的职业就业与工资总额增长，暴露于自动化创新的职业就业与工资总额收缩；尽管增强与自动化创新流正相关，这两种相反效应仍显著。</li><li>使用二十年前突破性创新作为工具变量的2SLS估计确认了增强与自动化创新对新工作出现和劳动需求的影响。</li><li>近四十年自动化创新的需求侵蚀效应有所加强，而增强型创新的需求增加效应并未加强。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>构建了跨越八个十年、将新职业头衔与美国人口普查微观数据以及基于专利的职业增强/自动化创新暴露度量相链接的新数据库。</li><li>在Acemoglu and Restrepo (2018) 静态框架基础上，将其拓展为两个技能密集度不同的部门，以研究部门需求冲击如何重塑新工作创造的位置。</li><li>在实证上扩展了Lin (2011) 测量新工作的方法，并扩展其范围。</li><li>为新工作的起源、内容及其对劳动需求的影响提供了系统的直接测度与因果证据，补充了以任务替代为主的文献。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以Acemoglu and Restrepo (2018) 的任务创造与任务自动化内生化的任务框架为基础，将其单部门设定推广为两个技能密集度不同的部门，并引入劳动力流动与异质技能。</p></div><div class="field"><h3>关键假设</h3><ul><li>任务创造（增强）与任务自动化是内生的，企业家根据要素价格选择增强劳动或资本替代劳动的创新。</li><li>存在两个技能密集度不同的部门（文中记为U与S），高技能与低技能劳动在部门间可流动。</li><li>每个部门内高技能与低技能劳动以不同比例按Cobb-Douglas组合，技能遵循一价定律。</li><li>自动化对应部门自动化阈值Ij上升，增强对应部门新劳动任务数Nj上升。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>增强型创新引入新的劳动使用型任务，提高该部门对高技能和低技能劳动的需求，并从另一部门吸引劳动力。</li><li>自动化创新将既有劳动任务转移给资本，提高部门自动化阈值，降低该部门对两类劳动的需求，劳动力流向另一部门。</li><li>消费者需求变化通过改变创新激励影响任务自动化与新任务创造，从而重塑新工作创造的位置。</li><li>部门间劳动力流动与异质技能使任一部门的增强或自动化都影响两个部门的劳动需求，导致部门间劳动再配置。</li></ul></div><div class="field"><h3>变量关系</h3><p>增强型创新暴露与新职业头衔出现正相关；自动化创新暴露在控制增强型创新后不预测新工作出现；正向需求冲击加速、负向需求冲击减缓新工作出现；增强型创新暴露提高就业与工资总额，自动化创新暴露降低就业与工资总额。</p></div><div class="field"><h3>机制链条</h3><ul><li>增强型创新 → 新劳动任务引入 → 新职业头衔出现 → 职业就业与工资总额上升</li><li>自动化创新 → 既有任务转由资本生产 → 该部门劳动需求下降 → 劳动力向另一部门流动</li><li>需求冲击（贸易/人口） → 创新激励变化 → 任务自动化与新任务创造 → 新工作创造位置变化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>IPUMS Census 1940—2000年样本与Census ACS 2014—2018年样本（提供职业—行业单元的就业与收入）；以及为本研究专门构建的三类数据：新职业头衔（基于Census Bureau 1930—2018年职业与行业历史编码卷）、增强型创新流与自动化创新流（基于专利数据，并与CAI、DOT文本链接）。</p></div><div class="field"><h3>样本期</h3><p>1940—2018年，并分为1940—1980年与1980—2018年两个四十年区间。</p></div><div class="field"><h3>变量</h3><ul><li>新工作（new work）：以新职业头衔出现衡量，按Lin (2011) 方法用新头衔份额乘以职业总就业估算新工作就业。</li><li>增强型创新暴露（augmentation exposure）：基于专利与CAI文本链接构建的IHS加权匹配专利数。</li><li>自动化创新暴露（automation exposure）：基于专利与DOT文本链接构建的IHS加权匹配专利数。</li><li>就业与工资总额：职业—行业单元的就业与收入。</li><li>需求冲击：以中国贸易冲击衡量负向需求冲击，以人口结构变化衡量正向需求冲击。</li></ul></div><div class="field"><h3>计量模型</h3><p>以十年为期的职业层面回归：因变量为100×IHS新职业头衔数，核心自变量为增强型与自动化创新暴露（均为前十年累计流量），控制十年期初职业就业份额、十年固定效应，部分设定加入广泛职业组固定效应及其交互；并采用2SLS工具变量估计。</p></div><div class="field"><h3>识别策略</h3><p>利用二十年前突破性创新（Kelly et al., 2021的突破性创新度量）预测两十年后的下游专利流，以下游专利流作为观测专利流的工具变量；识别假设是突破发生时点不可预期（在既有趋势条件下），而后续创新的到达受先前突破时点的因果影响。需求冲击方面，负向冲击用中国贸易冲击识别，正向冲击用DellaVigna and Pollet (2007) 式人口结构变化识别。</p></div><div class="field"><h3>内生性处理</h3><p>针对增强与自动化创新可能受职业需求变化驱动的内生性，构建基于二十年前突破性创新的工具变量策略，使用下游专利流作为观测专利流的工具进行2SLS估计。</p></div><div class="field"><h3>稳健性检验</h3><p>附录表A4报告了新头衔出现的替代设定稳健性：因变量改为新头衔百分位、泊松模型的新头衔计数、新头衔虚拟变量的线性概率模型，并控制职业就业份额、时间固定效应、广泛职业×时间固定效应；此外在两个四十年区间分别估计以检验跨时期稳定性。</p></div><div class="field"><h3>关键图表</h3><ul><li>表2：1940—2018年职业新头衔出现与增强/自动化暴露（含1940—2018、1940—1980、1980—2018三个面板）</li><li>图5：增强与自动化暴露百分位的双变量关系</li><li>图6：十二个广泛职业组内增强型创新流与新头衔出现的分箱散点图</li><li>图7：工具变量策略步骤示意图</li><li>图9：需求冲击与新头衔出现</li><li>图12：就业与构成调整工资总额</li><li>表A1：增强与自动化暴露的描述统计</li><li>表A3：高增强型与高自动化型专利示例</li><li>表A4：新头衔出现的替代设定稳健性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将Acemoglu and Restrepo (2018) 的单部门任务创造—自动化框架拓展为两部门异质技能设定，使部门需求冲击如何重塑新工作创造位置成为可检验的理论命题，为连接技术变迁与职业结构变化提供了更完整的框架。</p></div><div class="field"><h3>方法优点</h3><p>构建了跨越八个十年、链接人口普查微观数据与专利文本的新数据库，对新工作进行了直接测度；利用突破性创新构造工具变量以缓解创新流的内生性；在两个四十年区间使用不同专利队列、不同任务描述符与不同产出描述符分别估计，增强了结果的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>原文标注缺失results章节，本导读只能依据已给出的节选文本填写，部分估计细节与完整结果无法从现有文本确认。</li><li>作者自述增强与自动化暴露度量缺乏足够基数性，难以就数十年间的加速或减速得出确定性结论。</li><li>新工作就业与工资的估算依赖将宏观职业特征插补到新头衔，无法直接观测从事新工作工人的任务与收入。</li><li>新头衔识别依赖人工判定与模糊匹配规则，可能存在分类误差。</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量识别依赖突破发生时点不可预期这一假设，若突破性创新与未观测的职业需求趋势相关则可能违反排他性；需求冲击（中国贸易冲击、人口结构变化）的识别同样依赖外生性假设。作者也指出，若增强与自动化创新本身受职业需求变化驱动，理论预测的经验含义就不那么明确。</p></div><div class="field"><h3>替代解释</h3><p>新头衔的出现可能反映职业分类体系本身的修订或编码细化，而非真实的新工作创造；就业与工资总额的变化也可能部分来自劳动供给而非劳动需求，作者以工资总额随就业同向变动来论证其为净需求效应，但该论证依赖Cobb-Douglas与技能一价定律假设。</p></div><div class="field"><h3>未决问题</h3><ul><li>自动化相对增强是否在加速，还是仅仅是自动化与增强的位置在职业与技能组之间转移。</li><li>新工作是否比更多的工作（more work）更具劳动增强性，新工作是否带来技能形成与收入增长的额外机会。</li><li>增强与自动化位置随时间转移的原因，以及二者对激励的弹性有多大。</li><li>人工智能的快速发展是否会将创新平衡推向更广泛的自动化，以及会催生哪些新专长。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>直接观测从事新工作工人的任务与收入，识别新工作的稀缺性溢价。</li><li>测量增强与自动化对激励的弹性及其位置转移的驱动因素。</li><li>评估人工智能相关创新在专利分类方法中的覆盖度及其增强与自动化潜力。</li><li>将新工作创造纳入区域或部门层面的劳动需求与工资动态分析。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">新工作（new work）</span><span class="tag">任务创造（task creation）</span><span class="tag">任务自动化（task automation）</span><span class="tag">劳动增强型创新（augmentation innovation）</span><span class="tag">自动化创新（automation innovation）</span><span class="tag">劳动再安置（labor reinstatement）</span><span class="tag">就业极化（job polarization）</span><span class="tag">新职业头衔（new job titles）</span><span class="tag">突破性创新（breakthrough innovation）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Acemoglu and Restrepo (2018, 2019) 关于任务创造、自动化与劳动再安置的理论框架</li><li>Autor, Levy and Murnane (2003) 任务框架与技能偏向型技术变迁</li><li>Lin (2011) 新工作测量方法的开创性研究</li><li>Autor et al. (2016) 中国贸易冲击与地方劳动力市场调整</li><li>DellaVigna and Pollet (2007) 人口结构与需求冲击的识别方法</li><li>Kelly et al. (2021) 突破性创新的自然语言处理度量</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

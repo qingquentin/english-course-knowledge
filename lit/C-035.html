@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart specialization policy in the European Union: relatedness, knowledge complexity and regional diversification · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-035 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Smart specialization policy in the European Union: relatedness, knowledge complexity and regional diversification</h1>
+  <p class="cn-title">欧盟智能专业化政策：关联性、知识复杂度与区域多样化</p>
+  <p class="meta"><b>P.-A. Balland, R. Boschma, J. Crespo, D. L. Rigby</b> · 2019 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、演化经济地理学、创新政策</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">创业发现<small>entrepreneurial discovery · Smart Specialisation (Foray / McCann &amp; Ortega-Argilés)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-035</span><a href="../papers_pdf/C-035.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-035.pdf#view=FitH" title="Smart specialization policy in the European Union: relatedness, knowledge complexity and regional diversification PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>智能专业化已成为欧盟凝聚政策的标志，但缺乏一套连贯的分析工具来指导政策指令，其操作化程度相当有限。</p></div><div class="field"><h3>研究问题</h3><p>关联性密度与知识复杂度如何影响区域进入新技术领域（entry）与技术增长（growth），并如何据此构建智能专业化政策框架？</p></div><div class="field"><h3>研究假说</h3><ul><li>假说1：关联性密度对区域进入新技术领域有正向影响</li><li>假说2：关联性密度对技术增长有正向影响</li><li>假说3：知识复杂度对进入有负向影响</li><li>假说4：知识复杂度对增长有正向影响</li><li>假说6：关联性调节知识复杂度对技术增长的影响（高关联性下复杂度促进增长）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>关联性密度对区域获得新技术相对技术优势（RTA&gt;1）的概率有正向显著影响；关联性密度提高10%对应进入概率相对提高23%至26%</li><li>知识复杂度对进入的影响方向不确定且幅度很小：最简单设定下为正且显著，加入控制变量后不显著，固定效应模型中为负且显著</li><li>关联性密度与知识复杂度对技术增长均有正向显著影响</li><li>在高关联性样本（前10%）中，知识复杂度提高10点使技术增长提高约2.27%至3.25%；在低关联性样本（后10%）中复杂度影响为负但多不显著（固定效应设定下显著但很小）</li><li>关联性调节知识复杂度对增长的作用，区域需依托相关的既有能力升级技术结构</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将智能专业化文献与区域多样化、经济复杂度文献相连接，提出关联性与知识复杂度是智能专业化的关键构件</li><li>构建以关联性密度与知识复杂度为两轴的智能专业化政策框架（四象限：high road、slow road、casino、dead end）</li><li>用282个NUTS2区域、617项技术、1985-2009年的面板数据对上述关系进行计量检验</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的区域多样化与关联性理论（Hidalgo et al. 2007; Neffke et al. 2011）、经济复杂度文献（Hidalgo and Hausmann 2009）、智能专业化文献（Foray et al. 2009, 2011），以及知识生产作为既有思想重组过程的观点（Weitzman 1998）</p></div><div class="field"><h3>关键假设</h3><ul><li>区域经济是体现地方性技术能力、惯例与制度安排的本地化实践共同体</li><li>知识生产是重组既有思想的过程，区域沿地方性技术轨迹演进</li><li>区域依托既有能力更新与升级经济结构（place-based policy）</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>关联性：与区域既有技术组合邻近度高的新技术更易被开发，进入成本更低</li><li>知识复杂度：复杂知识对区域更具吸引力但更难生产，形成『多样化困境』</li><li>关联性调节复杂度作用：只有当技术与区域能力相关时，复杂度才促进增长</li></ul></div><div class="field"><h3>变量关系</h3><p>关联性密度↑→进入概率↑、增长↑；知识复杂度对进入方向不确定且效应小，对增长为正但受关联性调节；区域层面控制变量（人口、人均GDP、人口密度、技术存量）与技术层面控制变量（技术规模）共同影响进入与增长</p></div><div class="field"><h3>机制链条</h3><ul><li>关联性密度 → 进入概率↑</li><li>关联性密度 → 技术增长↑</li><li>知识复杂度 × 关联性 → 技术增长（高关联性下为正）</li><li>关联性密度与知识复杂度 → 政策框架四象限 → 区域技术机会识别</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>专利数据（技术领域按Schmoch 2008定义，技术分类为IPC）；知识复杂度指数采用Hidalgo &amp; Hausmann (2009)与Balland &amp; Rigby (2017)的网络方法；区域为NUTS2</p></div><div class="field"><h3>样本期</h3><p>1985-2009年，按不重叠的五年期平均（回归样本标注为1990-2009）</p></div><div class="field"><h3>变量</h3><ul><li>Entry：区域r在技术i上获得新的相对技术优势（RTA&gt;1）取1，否则取0</li><li>Growth：区域r技术i从t到t+1的专利权利要求数增长率</li><li>Relatedness Density：给定技术与区域整体技术组合的关联性密度（0-100）</li><li>Knowledge Complexity：技术的知识复杂度指数（0-100）</li><li>Population (log)：区域人口对数</li><li>GDP per capita：区域人均GDP</li><li>Population Density：区域人口密度</li><li>Technological stock：区域技术存量（区域技术权利要求总数）</li><li>Technological size：技术规模（某技术的权利要求总数）</li></ul></div><div class="field"><h3>计量模型</h3><p>区域-技术层面的线性概率模型（LPM）估计进入概率，增长模型采用类似设定；基准为双向固定效应模型（区域固定效应与时间固定效应），标准误在区域与技术层面聚类；所有自变量均值中心化并滞后一期</p></div><div class="field"><h3>识别策略</h3><p>双向固定效应加自变量滞后一期以缓解潜在内生性；原文未说明其他识别策略</p></div><div class="field"><h3>内生性处理</h3><p>将所有自变量滞后一期以规避潜在内生性问题；原文未说明其他内生性处理</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节）；仅通过分样本（高/低关联性前10%与后10%）与不同模型设定（基线、复杂度、控制变量、全模型、固定效应）进行比较</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 2 变量描述性统计</li><li>Table 3 进入模型（全样本）</li><li>Table 5 增长模型（全样本）</li><li>Table 6 按关联性水平分组的增长模型</li><li>Figure 3 智能专业化框架（关联性×复杂度四象限）</li><li>Figures 4-7 四个代表性NUTS2区域案例（Île-de-France、Noord-Brabant、Lancashire、Extremadura）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>把关联性与知识复杂度整合为智能专业化的分析构件，并将计量结果转化为可操作的政策四象限框架，为place-based政策提供了理论化表达</p></div><div class="field"><h3>方法优点</h3><p>大样本区域-技术面板（282个NUTS2区域、617项技术）、双向固定效应与区域/技术层面聚类标准误、自变量滞后一期、分样本检验关联性的调节作用</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的文本缺失引言、稳健性检验与结论章节，无法确认完整的理论动机、稳健性结果与政策结论</li><li>进入模型采用线性概率模型，因变量为0/1，函数形式设定值得商榷</li><li>知识复杂度对进入的系数在不同设定下符号翻转且幅度极小，结论稳健性存疑</li><li>增长模型R2很低（全样本固定效应模型约0.067），解释力有限</li><li>案例部分仅作图示说明，缺乏系统比较证据</li></ul></div><div class="field"><h3>识别问题</h3><p>双向固定效应与滞后一期只能缓解部分内生性；关联性密度与知识复杂度可能仍与未观测的区域-技术冲击相关；进入与增长可能互为因果；原文未说明工具变量或准实验设计</p></div><div class="field"><h3>替代解释</h3><p>进入与增长可能由未观测的区域政策、研发补贴或企业进入退出驱动，而非关联性与复杂度本身；专利指标可能反映创新活动的测量偏差而非技术能力</p></div><div class="field"><h3>未决问题</h3><ul><li>知识复杂度对进入的非线性与区域异质性关系（『多样化困境』）如何被识别</li><li>智能专业化框架四象限的政策效果是否经过评估</li><li>不同区域类型（核心、高技术、老工业、落后边缘）在框架中的差异化含义</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>对智能专业化政策干预效果进行因果评估</li><li>引入企业层面或发明人层面数据检验微观机制</li><li>将框架扩展到非专利类知识与服务业技术</li><li>比较不同区域类型在关联性与复杂度上的政策路径选择</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">智能专业化（smart specialization）</span><span class="tag">关联性密度（relatedness density）</span><span class="tag">知识复杂度（knowledge complexity）</span><span class="tag">区域多样化（regional diversification）</span><span class="tag">相对技术优势（RTA）</span><span class="tag">place-based policy</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hidalgo et al. (2007) 产品空间与比较优势演化</li><li>Hidalgo and Hausmann (2009) 经济复杂度</li><li>Neffke et al. (2011) 关联性与区域产业进入退出</li><li>Foray et al. (2009, 2011) 智能专业化政策</li><li>Boschma (2014) 区域多样化与智能专业化</li><li>Hausmann et al. (2014) 国家未来经济机会识别策略</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

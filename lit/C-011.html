@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Continuity and Change in Regional Planning and Policy: Scholarship in the Style of William Alonso · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-011 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Continuity and Change in Regional Planning and Policy: Scholarship in the Style of William Alonso</h1>
+  <p class="cn-title">区域规划与政策的延续与变迁：William Alonso 风格的研究</p>
+  <p class="meta"><b>Ann Markusen</b> · 2001 · International Regional Science Review · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、区域规划与政策、区域科学思想史</p>
+  <div class="kwbar"><span class="kwchip">农业区位论<small>agricultural location theory · Vol.2 Ch.17 城市经济的沿革; Vol.5 Urban Land Use</small></span><span class="kwchip">制度变迁<small>institutional change · 制度经济学与演化经济地理</small></span><span class="kwchip">增长极<small>growth poles · Vol.1 Ch.16 发展中国家的区域政策</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-011</span><a href="../papers_pdf/C-011.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-011.pdf#view=FitH" title="Continuity and Change in Regional Planning and Policy: Scholarship in the Style of William Alonso PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域科学长期受到批评，认为它缺乏区域政策与规划方面的处方；很少有区域科学家积极把自身洞见运用于现实的不均衡区域发展过程。作者以William Alonso为例，考察一位区域科学理论家如何持续介入其时代的重要政策议题。</p></div><div class="field"><h3>研究问题</h3><p>原文未说明（正文缺失摘要与引言，无法确认明确的研究问题表述）。从可见文本推断，本文关注的问题是：区域规划与政策领域经历了哪些延续与变迁，以及Alonso风格的研究如何回应这些变化。</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为思想评述性文章，未见明确研究假说）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>区域政策制定经历了若干阶段性高点：发展经济学的兴起及其对落后地区的关注、对发展经济学的幻灭、去工业化成为区域挑战、分权与国族建构的相反趋势、环境议题的兴起，以及大都市规划兴趣的复兴。</li><li>Alonso从Walter Isard的学生起步，早期构建了大都市土地利用理论（Alonso 1964），这是对冯·杜能农业土地利用模型的杰出应用。</li><li>Alonso“被政策 bug 咬中”，其职业生涯持续写作并建言于当时的重大区域政策议题，从区域政策到迁移政策。</li><li>Alonso理解战后新古典经济学对区域科学的深刻挑战，并在《From Alfred Weber to Max Weber》（Alonso 1990）中加以讨论；他还评论1970年代大都市增长模式的新发展，思考1980年代去工业化对区域政策的影响，并在晚年深入参与1990年代欧洲区域重构的辩论（Alonso 1989b, 1991, 1992, 1993）。</li><li>与Friedmann和Alonso旧文集相比，新文集的重点会有所不同：空间几何让位于制度主义与政治经济学路径；区域规划与政策已下放到更低层级的政府，更接近普通公民、更具冲突性、资金更少但无疑更具创新性；从首都办公室决定增长极与基础设施支出的远程专家规划师已不复存在。</li><li>延续性同样存在：对公平与效率的双重关注处于“metropolitics”运动的核心（Orfield 1997）；自然环境仍是焦点，只是形式新颖；经济发展的空间与区域维度持续吸引政策制定者与公民的关注。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>以William Alonso为线索，梳理区域规划与政策领域从战后到1990年代的延续与变迁。</li><li>记录了Alonso在区域科学理论（大都市土地利用理论）与区域政策实践两方面的贡献，展示理论家如何介入时代政策议题。</li><li>指出区域规划与政策的研究重心从空间几何转向制度主义与政治经济学，从中央专家规划转向地方分权与创新实验。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>区域科学（Walter Isard传统）、冯·杜能农业土地利用模型、新古典经济学对区域科学的挑战，以及制度主义与政治经济学路径。</p></div><div class="field"><h3>关键假设</h3><ul><li>原文未说明（正文缺失理论章节，无法确认系统假设）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>区域科学长期缺乏政策处方，区域科学家较少参与现实不均衡发展过程，这构成Alonso式政策介入的背景。</li><li>区域政策议题随时代更替：发展经济学与落后地区 → 去工业化 → 分权与国族建构 → 环境关切 → 大都市规划复兴。</li><li>规划权力下放使区域规划更接近公民、更具冲突性、资金更少但更具创新性，取代了首都远程专家决定增长极的模式。</li></ul></div><div class="field"><h3>变量关系</h3><p>原文未说明（本文为思想评述，未设定可检验的变量关系）。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域科学缺乏政策处方 → Alonso“被政策 bug 咬中” → 持续介入时代政策议题（区域政策、迁移政策、去工业化、欧洲区域重构）→ 空间几何让位于制度主义与政治经济学 → 规划权力下放与地方创新实验 → 公平与效率并重的“metropolitics”延续</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>样本期</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论/评述性文章）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论/评述性文章）</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明（节选文本中未见图表）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文属于思想评述与学术史梳理，而非构建新理论；其价值在于以Alonso为个案，勾勒区域规划与政策从空间几何到制度主义与政治经济学的范式转移，并强调公平与效率并重的规范关切。</p></div><div class="field"><h3>方法优点</h3><p>以人物学术生涯为线索串联领域变迁，叙事具体、有历史纵深感；引用Alonso多篇代表作，展示理论与政策实践的互动。</p></div><div class="field"><h3>局限</h3><ul><li>正文严重不完整（缺失摘要、引言、理论、数据、方法、结果、稳健性），无法确认研究设计、论证结构与系统证据。</li><li>本文为评述性文章，未提供可检验的假说或系统实证证据，结论主要依赖作者对学术史的叙述与判断。</li><li>对“延续与变迁”的论证以举例为主，未说明选择Alonso作为个案的方法论依据。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（非实证论文）；但作为学术史论证，其因果性叙述（如议题更替的驱动力）缺乏系统识别。</p></div><div class="field"><h3>替代解释</h3><p>原文未说明（节选文本未讨论替代解释）。</p></div><div class="field"><h3>未决问题</h3><ul><li>区域科学为何长期缺乏政策处方，这一状况是否以及如何改变，原文未系统回答。</li><li>分权化规划在公平与效率上的实际效果如何，原文未说明。</li><li>Alonso式政策介入对区域政策实际产出的影响，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>区域规划与政策从空间几何向制度主义与政治经济学转向的系统性文献梳理。</li><li>分权化地方经济开发实验的效果评估。</li><li>区域科学家的政策参与度及其对区域发展结果的影响。</li><li>“metropolitics”运动中的公平与效率议题。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域科学</span><span class="tag">区域规划</span><span class="tag">区域政策</span><span class="tag">大都市土地利用理论</span><span class="tag">去工业化</span><span class="tag">分权（devolution）</span><span class="tag">增长极</span><span class="tag">metropolitics</span><span class="tag">制度主义与政治经济学路径</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Alonso (1964)：大都市土地利用理论。</li><li>Alonso (1990)：From Alfred Weber to Max Weber。</li><li>Alonso (1989b)：新整合欧盟中区域政策的未来。</li><li>Alonso (1991, 1992)：欧洲城市体系的震荡。</li><li>Alonso (1993)：后苏联东欧实验。</li><li>Orfield (1997)：metropolitics 运动。</li><li>原文未说明（节选文本未提供其他延伸阅读）。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

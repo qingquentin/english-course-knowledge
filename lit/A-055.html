@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>International Technology Diffusion · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-055 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>International Technology Diffusion</h1>
+  <p class="cn-title">国际技术扩散</p>
+  <p class="meta"><b>W. Keller</b> · 2004 · Journal of Economic Literature · 期刊论文</p>
+  <p class="meta">研究领域：国际技术扩散、知识溢出、内生增长</p>
+  <div class="kwbar"><span class="kwchip">技术扩散<small>technology diffusion · 创新地理; 衔接 Vol.1 Ch.6 区域增长模型中的技术创新与扩散</small></span><span class="kwchip">内生增长<small>endogenous growth · Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-055</span><a href="../papers_pdf/A-055.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-055.pdf#view=FitH" title="International Technology Diffusion PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>绝大多数国家的生产率增长并非仅靠本土研发，而是高度依赖来自国外的技术扩散，因此亟需系统梳理国际技术扩散的理论与实证证据。</p></div><div class="field"><h3>研究问题</h3><p>国际技术扩散有多重要？贸易与外商直接投资（FDI）等具体渠道各起多大作用？技术知识的空间分布呈现怎样的地理衰减规律？</p></div><div class="field"><h3>研究假说</h3><ul><li>OECD 及发展中国家的技术进步很大比例源自国外研发溢出</li><li>国际贸易与 FDI 是国际技术扩散的核心载体，且技术溢出存在显著地理局部性</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>对多数国家而言，国外技术来源对本土生产率增长的贡献不亚于甚至超过本土研发</li><li>进口贸易（尤其是资本品与中间品贸易）和 FDI 是最重要的跨境技术扩散渠道</li><li>技术知识溢出随地理距离显著衰减，呈现强烈空间局部性，但近年来局部化程度有所减弱</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>从内生技术变迁视角建立国际技术扩散的统一概念与实证综述框架</li><li>系统比较贸易、FDI、专利引用与空间衰减等不同实证证据的优缺点</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>内生技术变迁与开放经济内生增长理论（Romer, Grossman-Helpman, Aghion-Howitt, Eaton-Kortum），将技术视为非竞争性但部分排他且含隐性成分的知识。</p></div><div class="field"><h3>关键假设</h3><ul><li>技术包含可编码知识与需面对面传递的隐性知识</li><li>跨境经济互动（贸易、FDI、人员往来）携带技术溢出</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>贸易渠道：进口物化新技术的中间品与资本品并通过逆向工程学习</li><li>FDI 渠道：跨国公司通过上下游关联、人员流动与示范效应向东道国企业溢出技术</li><li>空间衰减机制：隐性知识传递依赖地理邻近与面对面交流，导致跨国溢出随距离下降</li></ul></div><div class="field"><h3>变量关系</h3><p>国外研发存量 ×（贸易/FDI 联系强度、地理距离衰减）→ 本土全要素生产率（TFP）增长。</p></div><div class="field"><h3>机制链条</h3><ul><li>前沿国家 R&amp;D 投入</li><li>贸易 / FDI / 知识网络传导</li><li>受地理距离与吸收能力调制</li><li>东道国 TFP 提升</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>review</p></div><div class="field"><h3>数据来源</h3><p>综述 OECD 国家及发展中国家的宏观研发—TFP 面板、微观企业 FDI 数据与国际专利引用数据。</p></div><div class="field"><h3>样本期</h3><p>主要涵盖 1970–2000 年代实证文献</p></div><div class="field"><h3>变量</h3><ul><li>全要素生产率（TFP）</li><li>国内与国外 R&amp;D 存量</li><li>双边进口权重</li><li>FDI 占比</li><li>地理距离与语言邻近度</li></ul></div><div class="field"><h3>计量模型</h3><p>梳理 Coe-Helpman 式国际 R&amp;D 溢出回归、微观企业 FDI 溢出面板回归与空间距离衰减估计。</p></div><div class="field"><h3>识别策略</h3><p>对比行业/国家面板与微观企业面板在识别外生技术溢出、剥离内生选择偏差上的方法演进。</p></div><div class="field"><h3>内生性处理</h3><p>讨论跨国公司选址内生性、贸易权重构造偏误及计量纠偏方案。</p></div><div class="field"><h3>稳健性检验</h3><p>比较不同 R&amp;D 权重矩阵、不同国家样本与不同时期溢出系数的稳健性。</p></div><div class="field"><h3>关键图表</h3><ul><li>国内外 R&amp;D 对生产率弹性汇总表</li><li>技术溢出随地理距离衰减曲线</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将分散在国际贸易、增长理论与经济地理中的技术溢出研究整合成清晰框架。</p></div><div class="field"><h3>方法优点</h3><p>系统指出了宏观加总回归与微观 FDI 溢出估计中的核心识别难题。</p></div><div class="field"><h3>局限</h3><ul><li>成文于 2004 年，尚未涵盖全球价值链深度分工、数字平台与远程协作时代的跨境知识流动</li></ul></div><div class="field"><h3>识别问题</h3><p>纯知识溢出与市场竞争/租金溢出在实证上仍难以完全剥离。</p></div><div class="field"><h3>替代解释</h3><p>生产率同步提升可能源于共同全球冲击而非单向技术扩散。</p></div><div class="field"><h3>未决问题</h3><ul><li>数字通信技术兴起后，国际技术溢出的地理衰减是否已根本改变。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>全球价值链中的技术升级</li><li>跨国远程科研合作与知识溢出</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">国际技术扩散 (international technology diffusion)</span><span class="tag">知识溢出 (knowledge spillovers)</span><span class="tag">地理局部性 (geographic localization)</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Comin &amp; Hobijn (2010) An Exploration of Technology Diffusion</li><li>Jaffe, Trajtenberg &amp; Henderson (1993) Geographic Localization of Knowledge Spillovers</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 </footer>
+</main>
+</body>
+</html>

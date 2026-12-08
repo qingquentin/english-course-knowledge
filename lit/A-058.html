@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Branching and Key Enabling Technologies: Evidence from European Patent Data · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-058 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Regional Branching and Key Enabling Technologies: Evidence from European Patent Data</h1>
+  <p class="cn-title">区域分支与关键使能技术：来自欧洲专利数据的证据</p>
+  <p class="meta"><b>S. Montresor, F. Quatraro</b> · 2017 · Economic Geography · 期刊论文</p>
+  <p class="meta">研究领域：经济地理学、区域经济学、创新经济学</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">技术扩散<small>technology diffusion · 创新地理; 衔接 Vol.1 Ch.6 区域增长模型中的技术创新与扩散</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span><span class="tag">空间计量与空间统计 · Spatial Econometrics &amp; Spatial Statistics</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-058</span><a href="../papers_pdf/A-058.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-058.pdf#view=FitH" title="Regional Branching and Key Enabling Technologies: Evidence from European Patent Data PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域分支理论认为新产业和技术更容易在与其已有产业技术相关的区域出现，该理论已成为欧盟智能专业化战略的科学背景。智能专业化战略的另一个重要元素——通用目的技术（GPTs），特别是关键使能技术（KETs）——在区域分支中的作用在理论和实证上均被忽视。欧洲委员会建议将KETs纳入智能专业化政策工具箱，但缺乏明确的理论基础。本文旨在填补这一空白，探讨KETs在区域分支中的作用。</p></div><div class="field"><h3>研究问题</h3><p>KETs在区域分支中扮演什么角色？KETs知识能否减弱技术关联性对区域分支的约束效应，使区域有更大空间进行技术多样化？落后区域能否通过来自邻近KETs领先区域的溢出效应获益？</p></div><div class="field"><h3>研究假说</h3><ul><li>KETs知识能够增强区域分支，并减弱技术关联性对区域新专业化出现的正向效应，使区域有更大空间进行技术多样化。</li><li>KETs知识能够增加区域新技术专业化的数量（广延边际）。</li><li>KETs对区域分支的净影响为正。</li><li>落后区域可以通过来自地理邻近的KETs领先区域的跨区域溢出效应获益。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>KETs负向调节技术关联性对区域在新兴技术领域专业化的作用。</li><li>KETs知识增加了区域新技术专业化的数量。</li><li>KETs的正向效应超过负向调节效应，因此KETs对区域分支的净影响为正。</li><li>支持KETs跨区域溢出效应的证据存在。</li><li>KETs使区域能够探索远离现有技术基础并专业化于距离其已知知识更远的技术领域。</li><li>跨区域溢出证据表明，只要地理上靠近领先区域，落后区域也能从KETs中获益。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>从理论上将KETs的GPT属性与重组创新理论相结合，为区域分支提供更深入的理论基础。</li><li>在方法论上扩展了Hidalgo et al. (2007)的模型：关注广延边际的区域分支、将KETs知识作为调节变量纳入回归、并加入空间计量稳健性检验以考察KETs的跨区域溢出效应。</li><li>为欧洲委员会将KETs纳入智能专业化政策工具箱的建议提供了科学支持。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>重组创新理论（Weitzman, 1998; Schumpeter的重新组合现有思想的洞见）以及区域分支理论（Frenken and Boschma, 2007; Boschma and Frenken, 2011a）。KETs被视为通用目的技术（GPTs），具有横向应用性和发明与应用之间的互补性。</p></div><div class="field"><h3>关键假设</h3><ul><li>KETs具有GPT的“罕见属性”：横向应用于国家/区域经济知识基础，以及发明与应用之间的互补性。</li><li>区域分支通过重组创新机制发生：本地产业多样性促进知识交叉 fertilisation（Jacobs溢出），而技术关联性使重组更容易。</li><li>KETs知识为区域提供额外的思想重组缓冲，并推动区域技术前沿前移。</li><li>KETs的发明与应用共同模式产生真正重组性的创新，而非沿特定技术路径的软分支创新。</li><li>区域并非孤立地进行分支，跨区域知识溢出（通过技术转移、研究合作、劳动力流动等）可能存在，尤其是KETs的显性知识。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>KETs通过推动区域一般技术前沿前移，减弱现有技术范式对现有思想组合过程的限制，从而在广延边际上增加区域分支（增加区域能够掌握的新技术数量）。</li><li>KETs的发明与应用共同模式使区域能够获得与现有技术距离更远的新重组，从而减弱技术关联性对区域分支的约束效应。</li><li>KETs知识通过跨区域溢出效应从领先区域传播到地理邻近的落后区域，使落后区域也能获益。</li></ul></div><div class="field"><h3>变量关系</h3><p>KETs知识负向调节技术关联性（Av_Density）对新区域技术专业化（New_RTAit）的正向效应；KETs知识直接正向影响新区域技术专业化数量；KETs对区域分支的净效应为正；跨区域溢出效应使邻近领先区域的落后区域也能从KETs中获益。</p></div><div class="field"><h3>机制链条</h3><ul><li>KETs知识 → 推动区域技术前沿前移 → 减弱现有技术范式对思想重组的限制 → 增加广延边际上的区域分支</li><li>KETs知识 → 发明与应用共同模式 → 产生距离现有技术更远的新重组 → 减弱技术关联性的约束效应</li><li>KETs知识 → 跨区域溢出（地理邻近） → 落后区域获益</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>区域专利数据来自OECD Reg Pat数据集（2014年7月），NUTS2层级；区域经济数据来自Cambridge Econometrics维护的European Regional Database；区域R&amp;D数据来自EUROSTAT区域统计（因观测值较少，仅在部分模型设定中有限使用）。KETs识别使用EC Feasibility Study on KETs（Vezzani et al., 2014）的IPC转换表。</p></div><div class="field"><h3>样本期</h3><p>1980–2010年（正文摘要称三十年面板；数据部分称1981–2010年）</p></div><div class="field"><h3>变量</h3><ul><li>New_RTAit：区域i在时间t新获得的技术专业化数量（排除KETs类技术），为计数变量，基于显性技术优势（RTA）指标构建。</li><li>New_RTAist：区域i在时间t是否新获得技术s的显性技术优势的二分变量（1=新获得，0=其他），用于区域-技术层面分析（稳健性检验）。</li><li>Av_Density：区域新技术集合与现有技术集合之间技术关联性的平均密度指标，基于Hidalgo et al. (2007)的产品空间方法 adapted 到区域技术空间。</li><li>KETs知识：以区域在KETs映射的IPC类别中的专利申请数量代理。</li><li>New_RTAit-k：滞后期的因变量，用于控制路径依赖。</li><li>区域R&amp;D：来自EUROSTAT的区域研发数据，仅在部分设定中使用。</li><li>其他区域经济控制变量：来自European Regional Database（具体定义原文未完整说明）。</li></ul></div><div class="field"><h3>计量模型</h3><p>扩展Hidalgo et al. (2007)的计量模型，将New_RTAit对滞后因变量、Av_Density、KETs知识及其与Av_Density的交互项进行回归，并加入区域经济控制变量。具体函数形式和估计方法（如负二项、泊松等）原文未完整说明。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（仅提及扩展Hidalgo et al. (2007)模型并加入空间计量稳健性检验，但具体识别策略无法从现有文本确认）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>包括：在区域-技术层面（New_RTAist）进行估计以与现有文献比较（附录A.3）；空间计量稳健性检验以考察KETs跨区域溢出效应（Quatraro, 2010; Essletzbichler, 2015）。其他稳健性检验原文未完整说明。</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明（正文节选未包含具体图表信息）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将GPTs（特别是KETs）的横向应用性和发明-应用互补性属性引入区域分支的重组创新理论框架，提出KETs通过推动技术前沿前移和产生远距离重组来减弱技术关联性约束的机制，为智能专业化战略中KETs的角色提供了理论依据。</p></div><div class="field"><h3>方法优点</h3><p>本文在方法上有三方面优势：一是关注广延边际的区域分支（新技术专业化数量），而非仅关注单一技术层面的集约边际；二是将KETs知识作为调节变量纳入模型，直接检验其对技术关联性效应的调节作用；三是加入空间计量稳健性检验以考察跨区域溢出效应，这与智能专业化中核心-边缘区域的逻辑一致。</p></div><div class="field"><h3>局限</h3><ul><li>本文正文为部分节选，缺失摘要、引言、理论、数据、方法、结果、稳健性和结论等章节的完整内容，因此许多细节（如具体估计方法、控制变量定义、稳健性检验细节、图表信息）无法从现有文本确认。</li><li>KETs的六类技术（工业生物技术、纳米技术、微纳电子、光子学、先进材料、先进制造技术）在生命周期阶段和主要扩散行业/国家方面存在异质性，但本文未在理论上区分这些异质性对区域分支的差异化影响，而是将其留待实证揭示和未来研究。</li><li>区域R&amp;D数据因观测值较少仅有限使用，可能影响对研发投入作用的控制。</li><li>样本为26个欧洲国家NUTS2区域，结论的外部有效性（对非欧洲区域的适用性）无法从现有文本确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明具体的识别策略和内生性处理。KETs知识与区域分支之间可能存在反向因果（已有多样化技术基础的区域更可能发展KETs）和遗漏变量问题（如区域创新政策、人力资本等），现有文本无法确认作者如何处理这些识别问题。</p></div><div class="field"><h3>替代解释</h3><p>KETs对区域分支的正向效应可能部分反映区域整体创新能力的提升而非KETs的特有属性；KETs知识丰富的区域可能本身具有更强的吸收能力和更广泛的合作网络，从而更容易实现远距离技术重组；跨区域溢出效应可能反映其他未观测的区域间联系（如贸易、投资）而非KETs知识溢出。</p></div><div class="field"><h3>未决问题</h3><ul><li>六类KETs在生命周期阶段和扩散模式上的异质性是否导致其对区域分支的差异化影响？</li><li>KETs知识影响区域分支的具体微观机制（企业层面、大学层面、政策层面）如何运作？</li><li>KETs对区域分支的效应在不同类型区域（核心、边缘、落后）之间是否存在系统性差异？</li><li>KETs知识积累与区域分支之间的动态关系（短期与长期效应）如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>区分六类KETs对区域分支的异质性影响。</li><li>从企业层面或微观数据角度检验KETs影响区域分支的微观机制。</li><li>考察KETs政策（如智能专业化战略中的KETs优先化）对区域技术多样化的因果效应。</li><li>研究KETs跨区域溢出效应的空间衰减边界和吸收能力条件。</li><li>将KETs纳入区域分支模型时考虑区域间技术网络和合作专利等更丰富的空间联系。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域分支（Regional Branching）</span><span class="tag">关键使能技术（Key Enabling Technologies, KETs）</span><span class="tag">通用目的技术（General Purpose Technologies, GPTs）</span><span class="tag">技术关联性（Technological Relatedness）</span><span class="tag">重组创新（Recombinant Innovation）</span><span class="tag">显性技术优势（Revealed Technological Advantage, RTA）</span><span class="tag">智能专业化战略（Smart Specialization Strategies, S3）</span><span class="tag">广延边际与集约边际（Extensive and Intensive Margins）</span><span class="tag">跨区域溢出（Interregional Spillovers）</span><span class="tag">技术空间（Technology Space）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hidalgo et al. (2007) 关于产品空间与比较优势演化的研究（本文方法论的直接基础）。</li><li>Frenken and Boschma (2007) 和 Boschma and Frenken (2011a) 关于区域分支的理论文献。</li><li>Castaldi, Frenken, and Los (2015) 关于重组创新与区域技术分支的研究。</li><li>Weitzman (1998) 关于重组创新的经典理论。</li><li>Foray, David, and Hall (2009) 关于智能专业化战略的原始框架。</li><li>Neffke, Henning, and Boschma (2011) 关于区域分支的实证研究。</li><li>Colombelli, Krafft, and Quatraro (2014) 关于技术关联性与区域分支的研究。</li><li>Tanner (2014) 关于应用关联性与区域分支机制的研究。</li><li>欧洲委员会（EC, 2014）关于KETs的政策文件。</li><li>Boschma, Minondo, and Navarro (2013) 关于区域分支的实证研究。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

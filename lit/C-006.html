@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Development through Place-Based Policies: Evidence from a Spatial Discontinuity · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-006 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Regional Development through Place-Based Policies: Evidence from a Spatial Discontinuity</h1>
+  <p class="cn-title">通过地方导向政策实现区域发展：空间断点证据</p>
+  <p class="meta"><b>Ajay Shenoy</b> · 2018 · Journal of Development Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、发展经济学、公共财政</p>
+  <div class="kwbar"><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">公共资本<small>public capital · Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">断点回归 / 边界设计 · Regression Discontinuity / Spatial Boundary Design</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-006</span><a href="../papers_pdf/C-006.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-006.pdf#view=FitH" title="Regional Development through Place-Based Policies: Evidence from a Spatial Discontinuity PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>国家内部富裕地区与贫困地区之间的差距可能几乎与国与国之间的差距一样大；已有关于地方导向政策（place-based policies）的研究结论不一，且多数文献集中研究发达国家，对发展中国家研究很少；已有文献多采用双重差分、动态面板或倾向得分匹配，这些方法依赖平行趋势或无混淆性假设。</p></div><div class="field"><h3>研究问题</h3><p>印度Uttarakhand邦获得的一揽子地方导向政策（新基础设施建设、改善现有基础设施接入、对工业区内企业的商业税收豁免）是否对区域经济产出产生了因果影响？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未明确列出正式研究假说；研究设计隐含的识别假设是：在新邦边界处，处理地区与对照地区在政策前具有平行趋势（边界处不存在系统性差异趋势）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>政策开始前各设定下均无统计显著效应，2001年建邦当年也无效应；政策实施第一年夜间灯光出现大幅上升。</li><li>政策对区域产出及家庭福利代理变量有较大效应。</li><li>只有一小部分效应可由集聚经济解释，大部分效应直接来自税收减免和基础设施改善。</li><li>结果并非由对照地区受损所驱动（原文结论部分提及）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将地方导向政策文献扩展到发展中国家（据作者称，此前只有两篇论文研究发展中国家之外的地方导向项目）。</li><li>采用空间断点上的difference-in-discontinuities估计，相比双重差分、动态面板、倾向得分匹配所需假设更弱。</li><li>补充关于税收与企业进入/投资以及基础设施对发展中国家经济发展影响的文献，表明减税可能刺激中期（至少10年）经济发展。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未提供正式理论模型；机制讨论基于地方导向政策文献（税收优惠刺激企业进入与正规化、基础设施改善降低企业成本）以及集聚经济假说。</p></div><div class="field"><h3>关键假设</h3><ul><li>新邦边界沿既有县界划定，边界划分并非由经济原因内生决定。</li><li>边界两侧在政策前存在平行趋势（任何既有差异固定不随时间变化）。</li><li>边界处人口跨边界分选（迁移）很少，不足以驱动结果。</li><li>政策效应可归因于地方导向财政政策而非建邦本身（分权效应）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>税收减免降低企业税负，刺激新企业进入及非正规企业正规化，从而提高产出。</li><li>基础设施（尤其是电力）改善提高企业生产率与家庭福利。</li><li>集聚经济可能放大效应，但作者发现只能解释一小部分。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为新邦（受政策覆盖地区）指示变量；结果变量为夜间灯光强度（经济产出代理）；控制函数为经纬度的三阶多项式；效应通过年份虚拟变量与处理指示变量的交互项逐年估计。</p></div><div class="field"><h3>机制链条</h3><ul><li>地方导向政策（基础设施+税收豁免） → 企业进入/正规化与基础设施接入改善 → 产出上升（夜间灯光增强）</li><li>政策 → 集聚经济 → 部分产出上升</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>夜间灯光时间序列（Nighttime Lights Time Series，1992–2012，美国国家地球物理数据中心，基于国防气象卫星计划数据）；行政区划边界来自ML Infomap；村庄表变量（用于趋势检验）；数据由Sam Asher与Paul Novosad提供。</p></div><div class="field"><h3>样本期</h3><p>1992–2012年（夜间灯光数据）；政策自2002年起分阶段实施。</p></div><div class="field"><h3>变量</h3><ul><li>结果变量：夜间灯光强度指数（30弧秒网格单元的平均光强，经云层与自然光源校正）。</li><li>处理变量：位于受政策覆盖的新邦（Uttarakhand）内的指示变量。</li><li>控制函数：单元质心经纬度的三阶多项式（参照Dell, 2010）。</li><li>其他：到新边界的距离（作为单变量running variable的第二种设定）；村庄表变量（用于检验1991–2001年差异趋势）。</li></ul></div><div class="field"><h3>计量模型</h3><p>difference-in-discontinuities估计：比较边界断点在不同年份间的差异。作者比较三种空间断点设定，其中第一种为：Light_{i,t} = 固定效应_i + Σ_{t=1993}^{2012} κ_t·年份虚拟变量_t + Σ_t 年份虚拟变量_t×P3(Lat_i, Lon_i) + Σ_t β^S_t·年份虚拟变量_t×Targeted_i + 误差_{i,t}；系数β^S_t度量相对1992年各年在新边界处的效应。第二种设定以到新边界的距离作为单变量running variable（原文该段被截断，细节无法从现有文本确认）。</p></div><div class="field"><h3>识别策略</h3><p>利用2000年印度三个新邦拆分（Uttarakhand自Uttar Pradesh分出，另有Chhattisgarh、Jharkhand）形成的空间断点；新边界沿既有县界划定，边界县在决策至建邦期间未变动；通过比较边界断点在政策前后的变化识别政策效应，并检验政策前无断点效应。</p></div><div class="field"><h3>内生性处理</h3><p>通过空间断点设计处理边界内生性问题（边界沿既有县界划定）；通过检验政策前趋势与断点效应排除预先趋势；通过检验迁移（人口增长约0.7%年均，作者认为过小不足以驱动结果）排除人口分选；通过检验建邦当年（2001年）无效应来区分建邦（分权）效应与政策效应。</p></div><div class="field"><h3>稳健性检验</h3><p>原文标注robustness章节缺失；正文中可见的检验包括：安慰剂政策（假定1996年开始）的双重差分估计（100km内0.240***，20km内0.146**，4km内−0.022不显著）；处理地区差异线性趋势（100km内0.045***，20km内0.026**，4km内−0.005不显著）；1991–2001年村庄表变量的差异变化（40km内有强差异趋势，4km内变小且不显著）；三种空间断点设定结果比较；政策前各年无显著效应检验。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 2：Firms Respond to the Policy</li><li>Fig. 3：The New State Border Follows Existing Districts（1991年县界与新边界叠加）</li><li>Fig. 4：Raw Light Emissions</li><li>Fig. 7：三种设定下逐年的difference-in-discontinuities估计（虚线为政策第一年）</li><li>Table 2：Difference-in-Differences Estimates are Biased by Pre-Trends（安慰剂政策与差异趋势，按100/20/4 km距离分列）</li><li>Table 3：1991–2001年各变量的差异变化（正文提及，表未完整给出）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文为实证研究，主要贡献在于将地方导向政策的因果证据扩展到发展中国家，并提供减税可能产生中期发展效应的证据；未构建正式理论模型，因此理论贡献有限。</p></div><div class="field"><h3>方法优点</h3><p>空间断点上的difference-in-discontinuities设计利用了边界沿既有县界划定这一制度特征，所需假设弱于双重差分、动态面板与倾向得分匹配；作者用安慰剂政策与差异趋势检验直接展示了双重差分在100km与20km带宽下的偏误，并证明该偏误在4km内消失，论证较为透明；同时报告三种空间断点设定以应对设定选择问题。</p></div><div class="field"><h3>局限</h3><ul><li>原文标注theory与robustness章节缺失，本文导读无法确认完整的稳健性检验与任何理论模型内容。</li><li>第二种以距离为running variable的设定细节在节选中被截断，无法确认其具体形式。</li><li>结果仅对区域发展有信息量，作者本人承认项目对国家整体是否带来净收益并不清楚。</li><li>夜间灯光作为产出代理变量存在测量局限（原文未讨论其效度）。</li><li>政策是一揽子措施的组合（基础设施+税收豁免），难以分离各组成部分的独立贡献；作者仅通过集聚经济解释比例间接推断直接效应。</li><li>边界县（如Haridwar与Udham Singh Nagar）并非山区，处理地区内部存在异质性，原文未系统分析。</li></ul></div><div class="field"><h3>识别问题</h3><p>识别依赖边界处平行趋势假设；虽然4km内预趋势不显著，但4km带宽样本很小（90个观测、26个subdistrict），检验功效有限，无法完全排除微小预趋势。建邦与政策实施在时间上接近，作者以2001年无效应作为区分依据，但分权效应可能存在滞后，无法完全排除。政策覆盖范围是“少数工业区”（a handful of industrial estates），而处理指示变量按整个新邦定义，可能存在处理错配（原文未说明如何处理这一错配）。</p></div><div class="field"><h3>替代解释</h3><p>建邦本身带来的分权收益（更贴合地方条件的政策）可能滞后显现；边界两侧不可观测的地方性冲击；人口向新邦迁移（作者估计约0.7%年均，认为过小）；集聚经济（作者称只能解释一小部分）。</p></div><div class="field"><h3>未决问题</h3><ul><li>政策各组成部分（基础设施 vs 税收豁免）各自的贡献是多少？</li><li>项目对国家整体是否带来净收益（而非仅缩小区域差距）？</li><li>效应在更长时期（超过10年）是否持续？</li><li>夜间灯光之外的其他福利指标是否同样改善？</li><li>该结论能否推广到其他发展中国家与不同类型的地区？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用企业层面数据分解税收豁免与基础设施的独立效应</li><li>评估地方导向政策的一般均衡效应与全国净福利</li><li>将空间断点设计应用于其他发展中国家的地方导向项目</li><li>研究政策效应的长期持续性与动态</li><li>检验集聚经济在地方导向政策中的作用大小</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方导向政策（place-based policy）</span><span class="tag">空间断点（spatial discontinuity）</span><span class="tag">difference-in-discontinuities估计</span><span class="tag">夜间灯光数据作为经济产出代理</span><span class="tag">平行趋势假设</span><span class="tag">集聚经济</span><span class="tag">税收优惠与企业进入</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Busso, Gregory &amp; Kline (2013) 关于美国Empowerment Zones的研究</li><li>Kline &amp; Moretti (2014a) 关于田纳西流域管理局基础设施项目的研究</li><li>Dell (2010) 关于秘鲁米塔边界空间断点的方法论文献</li><li>Von Ehrlich &amp; Seidel (2015) 关于德国地方导向政策的断点回归研究</li><li>Grembi et al. (2014) 关于difference-in-discontinuities估计量有效性假设的论文</li><li>Jalan &amp; Ravallion (1998) 与 Park et al. (2002) 关于中国地方导向项目的研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

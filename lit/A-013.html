@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Effect of Science and Technology Parks on Tenant Firms: A Literature Review · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-013 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>The Effect of Science and Technology Parks on Tenant Firms: A Literature Review</h1>
+  <p class="cn-title">科技园对入驻企业的影响：文献综述</p>
+  <p class="meta"><b>Alberto Albahari, Andrés Barge-Gil, Salvador Pérez-Canto, Paolo Landoni</b> · 2023 · Journal of Technology Transfer · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新经济学、科技政策</p>
+  <div class="kwbar"><span class="kwchip">区域创新系统<small>regional innovation system · Innovation Geography (Cooke / Asheim / Tödtling)</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-013</span><a href="../papers_pdf/A-013.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-013.pdf#view=FitH" title="The Effect of Science and Technology Parks on Tenant Firms: A Literature Review PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>科技园（STPs）在全球范围内快速扩散并吸引了大量（往往是公共的）投资，但关于其作为地方发展、技术与创新政策工具的有效性，现有证据和观点相互矛盾；已有综述在几乎所有维度上都得出混合结论，因此需要一篇系统、深入的综述来超越这种不确定性。</p></div><div class="field"><h3>研究问题</h3><p>科技园区位对入驻企业（tenant firms）的影响究竟如何？已有定量研究的结论是否对样本与方法敏感？是否存在按园区和企业特征划分的异质性效应？文献的趋势与空白何在？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为文献综述，未提出正式研究假说；但作者在分析中提出预期：样本量越大，越可能发现显著正向效应；仅使用均值比较的研究更可能得到正向STP效应，因为园区区位存在内生性）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>发现正向显著效应的概率随样本量增大而显著提高（样本量越大，标准误越小、p值越小、统计显著性越强）。</li><li>多数作者考察的是园区区位的平均效应，而证据显示存在按园区特征和企业特征划分的异质性效应。</li><li>定量研究主要围绕三个维度评估入驻企业收益：经济绩效、创新绩效与合作模式。</li><li>许多研究依赖较小的园区和企业样本；有较大数据集时倾向使用回归分析，但园区内外均值比较也很常见。</li><li>许多研究忽视选择偏差问题，即园区内企业可能因不可观测因素而先天不同于园区外企业，未处理该内生性会导致有偏结果。</li><li>文献仍处于萌芽阶段：221篇综述论文中59篇（27%）发表于最近4年；研究聚焦中国、西班牙、台湾、瑞典、美国和英国的STP，新兴经济体证据约占样本25%。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>对STP对入驻企业影响的定量文献进行系统综述，超越以往综述的“无定论”状态。</li><li>识别出结论对样本量和方法敏感：样本量越大越易发现显著正向效应。</li><li>系统梳理了按园区和企业特征划分的异质性效应证据。</li><li>指出文献趋势与空白，并提出未来研究方向。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以非自发型集聚（non-spontaneous agglomerations）与自发集群（如硅谷、128公路）的成功为背景，将STP视为技术与创新政策工具；园区管理团队主动促进园区内技术与知识型企业的形成与成长。原文未说明更具体的理论模型框架。</p></div><div class="field"><h3>关键假设</h3><ul><li>STP是非自发型集聚，其管理团队积极介入入驻企业的形成与成长。</li><li>园区区位可能通过集聚、知识转移、大学—产业关系等渠道影响企业。</li><li>园区内外企业在不可观测特征上可能先天不同（选择偏差的来源）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>集聚与园区管理介入促进技术与知识型企业的形成和成长。</li><li>大学与研究机构参与，促进学术研究商业化与知识转移（如英国STP多为大学倡议）。</li><li>园区内企业与大学及企业间的合作模式变化。</li><li>园区准入筛选（基于商业想法可行性与成长潜力）导致园区内企业可能“更好”，从而在简单比较中高估STP效应。</li></ul></div><div class="field"><h3>变量关系</h3><p>园区区位（on-park location）→ 企业经济绩效、创新绩效、合作模式；效应受样本量、方法（均值比较vs回归、是否处理内生性）、园区特征（如大学参与、管理公司规模、租户互补性）与企业特征（如年龄、成长性）调节。</p></div><div class="field"><h3>机制链条</h3><ul><li>园区区位 → 集聚与园区管理介入 → 企业形成与成长</li><li>园区区位 → 大学—产业联系 → 知识转移与商业化 → 创新绩效</li><li>园区准入筛选 → 园区内外企业先天差异 → 简单均值比较高估效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Web of Knowledge数据库（现由Clarivate Analytics管理）的Web of Science核心合集，通过关键词检索（如Science Park*、Science and Technology Park*、Research Park*、Innovation Cent*、Technology Park*等），并结合后向与前向引文追踪及人工筛选。</p></div><div class="field"><h3>样本期</h3><p>检索执行于2022年1月8日；文献覆盖至2021年（近5年即2017–2021年占三分之一）。</p></div><div class="field"><h3>变量</h3><ul><li>园区区位（on-park vs off-park）</li><li>经济绩效</li><li>创新绩效</li><li>合作模式（与企业及与大学）</li><li>样本量</li><li>方法类型（均值比较、回归等）</li><li>是否处理内生性</li><li>园区特征（如大学参与、管理公司规模、租户互补性）</li><li>企业特征（如年龄、成长性）</li></ul></div><div class="field"><h3>计量模型</h3><p>对定量研究结果进行元回归/Probit分析：以是否发现任一显著产出效应（Any output）为因变量，Probit模型报告均值边际效应，控制样本量、是否处理内生性（Endog）、是否仅用均值比较（Meandiff）、样本是否较旧（Old）及国家虚拟变量（西班牙、意大利、瑞典），并报告稳健标准误与按论文聚类的标准误。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（本文为文献综述，其自身分析为对已有研究结果的元分析，不涉及因果识别策略）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（本文自身不处理内生性；但综述指出所评文献普遍忽视选择偏差这一内生性来源）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文标注缺失robustness章节；元分析中报告了稳健标准误与按论文聚类标准误两种设定）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1 检索参数（数据库、文献类型、研究领域）</li><li>Table 2 各关键词识别的论文数</li><li>Figure 1 按发表年份的论文分布</li><li>Figure 2 按期刊的论文分布</li><li>Figure 3 按地区的论文数</li><li>Figure 4 作者最常用关键词</li><li>Table 4 定量研究效应汇总（投入、产出、合作等维度，+/−/ns）</li><li>Table 6 STP对入驻企业任一产出效应的Probit结果</li><li>Table 10（Annex 2）定量论文清单</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>作为综述，其贡献主要在于整合与再分析而非理论创新：通过元分析揭示结论对样本量与方法敏感，并强调异质性效应，为后续理论构建（如园区与企业特征交互）提供经验基础。</p></div><div class="field"><h3>方法优点</h3><p>系统检索流程透明（关键词、筛选步骤、引文追踪可复现）；对定量研究进行元回归，量化“样本量—显著性”关系；区分平均效应与异质性效应；明确指出选择偏差这一普遍方法缺陷。</p></div><div class="field"><h3>局限</h3><ul><li>正文标注缺失robustness章节，元分析的稳健性信息有限。</li><li>元分析以“是否发现任一显著效应”为因变量，可能损失效应大小与方向的信息。</li><li>对异质性效应的梳理以叙述性汇总为主，未做统一的定量综合。</li><li>新兴经济体证据仅约25%，发展中国家研究不足。</li><li>多数案例研究的是成功案例，可能存在选择偏差。</li></ul></div><div class="field"><h3>识别问题</h3><p>综述指出所评文献普遍存在选择偏差：园区内企业可能因不可观测因素（如对科学的偏好）先天不同于园区外企业，未处理会导致有偏估计；仅用均值比较的研究更可能高估STP效应。本文自身的元分析亦非因果识别。</p></div><div class="field"><h3>替代解释</h3><p>园区内企业的更优表现可能源于园区准入筛选（管理团队基于商业想法可行性与成长潜力筛选），而非园区区位本身的因果效应；样本量与方法差异也可解释文献结论的混合。</p></div><div class="field"><h3>未决问题</h3><ul><li>STP对入驻企业的因果效应究竟多大，尚缺乏可靠识别。</li><li>异质性效应（按园区与企业特征）的系统性证据仍不充分。</li><li>发展中国家与新兴经济体的证据不足。</li><li>失败或表现不佳的园区案例研究缺乏。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>采用能处理选择偏差的识别策略（如匹配、工具变量、面板固定效应）评估STP效应。</li><li>系统研究园区层面与企业层面的异质性效应。</li><li>加强对发展中国家与新兴经济体STP的研究。</li><li>研究失败案例与园区退出/迁出的效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">科技园（STP）</span><span class="tag">非自发型集聚</span><span class="tag">入驻企业（tenant firms）</span><span class="tag">选择偏差</span><span class="tag">异质性效应</span><span class="tag">创新绩效</span><span class="tag">合作模式</span><span class="tag">大学—产业关系</span><span class="tag">三元螺旋（triple helix）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Link &amp; Scott (2007)</li><li>Diez-Vial &amp; Montoro-Sanchez (2017)</li><li>Henriques et al. (2018b)</li><li>Hobbs et al. (2017a)</li><li>Lecluyse et al. (2019)</li><li>Mora-Valentín et al. (2018)</li><li>Poonjan &amp; Tanner (2020)</li><li>Theeranattapong et al. (2021)</li><li>Albahari et al. (2018)</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

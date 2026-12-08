@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Measuring the Size and Growth of Cities Using Nighttime Light · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-013 · B 模块 · 空间数据与城市测度</p>
+  <h1>Measuring the Size and Growth of Cities Using Nighttime Light</h1>
+  <p class="cn-title">用夜间灯光测度城市规模与增长</p>
+  <p class="meta"><b>Rafael Ch, Diego A. Martin, Juan F. Vargas</b> · 2021 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、空间数据分析</p>
+  <div class="kwbar"><span class="kwchip">齐普夫定律<small>Zipf&#x27;s law · Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics</small></span><span class="kwchip">城市规模分布<small>city size distribution · Vol.3 Ch.35 城市区域规模和结构变化趋势; Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-013</span><a href="../papers_pdf/B-013.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-013.pdf#view=FitH" title="Measuring the Size and Growth of Cities Using Nighttime Light PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>现有城市定义依赖行政边界或国别人口密度阈值，导致跨国、跨区域推断不完全可比（原文指出OECD不同国家采用不同密度阈值使跨国比较不完全可比）；同时已有基于地理参考人口数据的方法各有局限，因此需要一种统一、可比、透明且可复制的城市规模与增长测度。</p></div><div class="field"><h3>研究问题</h3><p>能否利用夜间灯光卫星数据，经过系统校正后构建全球可比的城市范围（metropolitan area）测度，并用其重新检验城市规模分布（Zipf定律）与城市增长（Gibrat定律）等基本 stylized facts？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（缺失intro、theory章节，未给出正式研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>构建了BEAM数据集，覆盖2000与2010年全球城市，识别出人口至少5万的城市；表1显示2000年城市数在4248至6635之间、2010年在4656至7660之间（随像素稳定性阈值与分割阈值变化）。</li><li>Zipf定律检验：美国系数范围2000年0.71–0.84、2010年0.81–0.85；巴西2000年0.82–0.97、2010年0.84–0.92；印度2000年0.76–0.95、2010年0.82–0.96；中国2000年0.94–1.06、2010年0.92–1.00。中国城市规模分布最接近位序规模法则；美国、印度、巴西最大城市相对Zipf预测偏大或偏多。</li><li>Gibrat定律检验：估计系数多数为负，美国与印度在所有设定下显著，中国约三分之一设定显著，巴西仅15个设定中2个显著；作者认为若成立，Gibrat定律仅适用于巴西；美国与印度初始较小城市增长更快，与Zipf系数在2010年绝对值更大相一致。</li><li>能源消费与城市规模的相关性不显著异于零（表A-2），作者认为这提供了反对能源消费梯度显著偏误的间接证据。</li><li>控制云覆盖后，Zipf与Gibrat系数与不控制时基本无显著差异（表A-9、A-10），仅中国2000年在20%或50%稳定性阈值下为例外。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出BEAM方法：结合人口网格聚类与AUE城市清单确定城市核心，经去模糊、跨卫星校准、像素稳定性阈值、城市分割与水体裁剪等程序，生成全球可比的城市范围测度。</li><li>提供透明、可复制的数据与复制材料，研究者可用不同阈值自行估计数据集。</li><li>将BEAM与Landscan、GHS、WorldPop等人口栅格叠加，生成城市规模、城市人口、人口密度及国家层面城市化率等可比指标。</li><li>用统一可比测度重新检验全球及分区域的城市规模分布与增长规律。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以夜间灯光在广延边际上识别经济活动空间集聚为基本依据；城市规模分布检验依托Zipf定律（位序规模法则），城市增长检验依托Gibrat定律；原文提及Gibrat定律在一定条件下蕴含Zipf定律（Gabaix 1999a；Duranton &amp; Puga 2014）。</p></div><div class="field"><h3>关键假设</h3><ul><li>夜间灯光可反映城市经济活动的空间范围，且不设DN阈值、仅在广延边际使用灯光识别城市。</li><li>人口密度阈值300人/km²与总人口5万阈值可识别城市核心。</li><li>130km缓冲区足以覆盖都市圈范围（作者称洛杉矶为质心到最远边界最远的都市区，约110km）。</li><li>像素稳定性阈值（0%、20%、50%）与城市分割阈值（1–5km）的不同选择不改变核心结论。</li><li>城市人口至少5万可排除炼油厂等其他发光区域。</li><li>Gibrat定律检验中城市增长率与初始规模无关；测量误差可能导致增长率向均值回归（作者引Gabaix &amp; Ioannides 2004作为警示）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>夜间灯光去模糊（Abrahams et al. 2018两步滤波）→ 校正城市规模测度中的空间相关。</li><li>跨卫星/跨年校准（Wu et al. 2013）与栅格对齐 → 提高跨源、跨时可比性。</li><li>双卫星年内比较剔除不稳定发光像素并取平均DN → 生成年内稳定合成影像。</li><li>像素分类为连续稳定发光多边形 → 识别城市范围；按连接走廊宽度阈值分割相连大都市区。</li><li>叠加人口栅格计算分区统计 → 得到城市人口、密度与城市化率。</li><li>用位序—规模回归与增长率—初始规模回归检验Zipf与Gibrat定律。</li></ul></div><div class="field"><h3>变量关系</h3><p>城市范围（面积）由稳定发光像素多边形界定；城市人口由BEAM范围与人口栅格叠加得到；城市化率为国家层面聚合；Zipf系数来自城市规模位序回归斜率；Gibrat系数来自2000–2010年人口对数增长对2000年人口对数的回归斜率；能源消费、云覆盖、GDP per capita与城市化率为辅助控制或相关性检验变量。</p></div><div class="field"><h3>机制链条</h3><ul><li>DMSP-OLS夜间灯光影像 → 去模糊与像素稳定性阈值处理 → 跨卫星校准与栅格对齐 → 年内稳定合成 → 发光像素多边形识别 → 城市分割与水体裁剪 → BEAM城市范围 → 叠加人口栅格 → 城市规模/人口/密度/城市化率 → Zipf与Gibrat定律检验</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>DMSP-OLS夜间灯光卫星数据（卫星F14、F15、F18等）；2015年Global Human Settlement（GHS）地理参考人口栅格；AUE城市清单；Landscan人口栅格（基线，2000与2010）；GHS（2000）与WorldPop（2000与2010，仅覆盖拉美、非洲、亚洲）用于稳健性；Natural Earth与DIVA-GIS国界及水体数据；Natural Earth 2.0.0水体数据。</p></div><div class="field"><h3>样本期</h3><p>2000年与2010年两个时间截面。</p></div><div class="field"><h3>变量</h3><ul><li>城市范围：连续稳定发光像素多边形（至少1km²），按1–5km走廊宽度阈值分割。</li><li>像素稳定性阈值：0%、20%、50%。</li><li>城市人口：BEAM范围与人口栅格叠加的分区统计，样本限定人口至少5万。</li><li>人口密度：城市人口除以城市面积。</li><li>城市化率：国家层面聚合。</li><li>Zipf系数：城市规模位序回归斜率。</li><li>Gibrat系数：2000–2010年人口对数增长对2000年人口对数的回归斜率。</li><li>辅助变量：人均能源消费（log kWh）、云覆盖、GDP per capita、城镇化率。</li></ul></div><div class="field"><h3>计量模型</h3><p>Zipf定律：按国家估计城市规模位序关系（原文方程3，正文未完整给出具体形式）；Gibrat定律：log(PopGrowth)2000–2010_i = α + β log(Population)2000_i + ε_i（方程4）；城市化率与GDP per capita回归（表3）；能源消费与城市规模相关性回归（表A-2，控制国家与时间固定效应、GDP per capita与城镇化率）。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（本文为测度方法论文，主要识别策略为构建可比测度并进行定律检验，未给出因果识别设计）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（未讨论因果识别意义上的内生性处理）。</p></div><div class="field"><h3>稳健性检验</h3><p>15个BEAM版本（3个像素稳定性阈值×5个分割阈值）；替换人口栅格（Landscan、GHS、WorldPop，表A-8）；控制云覆盖（表A-9、A-10）；能源消费相关性检验（表A-2）；与Chauvin et al. (2017)、Soo (2014, 2005)、Black &amp; Henderson (2003)等结果比较；剔除人口少于10万城市以避免估计不精确（图3）。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：分区域城市规模分布（面积、人口、密度，2000年）</li><li>图3：2010年分区域Zipf定律β估计</li><li>表1：城市数量（2000、2010，最小/最大）</li><li>表2：分区域城市化率</li><li>表3：城市化率与人均GDP（15个BEAM数据库）</li><li>表4：分国家Zipf系数（2010，第2部分）</li><li>表5：Gibrat定律斜率系数（美、巴西、中国、印度，15个版本）</li><li>表A-2：能源消费与城市规模相关性</li><li>表A-7：Zipf系数与城市数量</li><li>表A-8：不同人口栅格下的Zipf系数比较</li><li>表A-9、A-10：控制云覆盖的Zipf与Gibrat系数</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文主要贡献在测度层面而非理论层面：提供全球可比、透明可复制的城市范围测度，使跨国城市规模分布与增长规律可在统一口径下重新检验；对Zipf与Gibrat定律的检验属于对既有城市经济学 stylized facts 的再验证，而非提出新理论。</p></div><div class="field"><h3>方法优点</h3><p>处理流程系统且透明：去模糊、跨卫星校准、栅格对齐、年内稳定合成、像素稳定性阈值、城市分割与水体裁剪多环节校正；15个版本组合提供了较充分的敏感性分析；复制材料公开，研究者可自行估计；与多种人口栅格及既有文献结果交叉验证。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据文本为partial，缺失intro、theory、results、conclusion，因此研究假说、完整结果与结论无法从现有文本确认。</li><li>DMSP-OLS分辨率为1km×1km，作者承认BEAM可能仍高估城市规模，尤其难以准确识别都市区边缘。</li><li>DMSP-OLS在2013年后不可用，样本仅覆盖2000与2010两个截面，无法刻画更细时间动态。</li><li>城市分割阈值（1–5km）与像素稳定性阈值的选择虽做稳健性，但仍属研究者设定，可能影响城市数量与边界。</li><li>WorldPop仅覆盖拉美、非洲、亚洲，GHS缺2010年数据，人口栅格替换的稳健性检验覆盖不完整。</li><li>能源消费偏误的检验仅为国家层面相关性，作者自称是“间接”证据。</li><li>Gibrat检验中测量误差可能导致增长率向均值回归，作者已提示该警示但未给出正式处理。</li></ul></div><div class="field"><h3>识别问题</h3><p>本文非因果识别论文，不存在处理效应识别问题；但测度误差是核心隐忧：夜间灯光与人口栅格的空间错配、云覆盖、能源消费梯度、像素分辨率均可能使城市规模测度产生系统性偏误，进而影响Zipf与Gibrat系数估计。作者通过多版本、替换人口源、控制云覆盖等方式缓解，但无法完全排除测度误差对定律检验的影响。</p></div><div class="field"><h3>替代解释</h3><p>Zipf系数偏离1可能反映都市区（agglomeration）而非行政城市口径（作者引Rosen &amp; Resnick 1980）；美国、印度、巴西最大城市偏大或偏多也可能由郊区化趋势解释（作者提及过去数十年郊区化）；Gibrat系数为负可能部分源于测量误差导致的均值回归（作者引Gabaix &amp; Ioannides 2004）；能源消费与城市规模相关性不显著也可能因国家层面聚合掩盖了城市层面异质性。</p></div><div class="field"><h3>未决问题</h3><ul><li>BEAM在撒哈拉以南非洲、中国、亚马逊流域、南亚与中东未能确认AUE或GHS列出的部分城市核心，作者归因于这些集聚更偏农村，但未完全排除其他解释。</li><li>去模糊与校准参数基于模糊影像估计（Wu et al. 2013），作者指出未来需用全球去模糊影像重新估计参数。</li><li>如何将BEAM与VIIRS等高分辨率数据衔接以延伸至2013年以后，原文仅作为未来方向提及。</li><li>城市分割的自动化程序虽已提出，但阈值选择对城市数量与规模分布的影响程度未在现有文本中充分量化。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>用全球去模糊影像重新估计跨卫星校准参数（作者明确提出）。</li><li>利用VIIRS高分辨率数据或模拟DMSP-OLS合成影像研究长期城市足迹变化（作者引Li et al. 2017）。</li><li>将BEAM用于更多城市化 stylized facts 的再检验（作者在结论中提及可 revisit 基本事实）。</li><li>在城市层面而非国家层面检验能源消费梯度对灯光测度的影响。</li><li>将BEAM与其他城市定义（行政边界、AUE、GHS）系统比较，评估测度差异对城市经济学实证结果的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">夜间灯光数据（DMSP-OLS）</span><span class="tag">BEAM（Built-up Area Estimation from nightlights Methodology，原文未给出全称，无法从现有文本确认）</span><span class="tag">城市核心与都市区</span><span class="tag">去模糊（deblurring）</span><span class="tag">像素稳定性阈值</span><span class="tag">Zipf定律（位序规模法则）</span><span class="tag">Gibrat定律</span><span class="tag">城市化率</span><span class="tag">人口栅格分区统计</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Abrahams et al. (2018)：本文去模糊滤波与像素稳定性阈值的来源。</li><li>Wu et al. (2013)：跨卫星校准程序来源。</li><li>Chauvin et al. (2017)：本文Zipf与Gibrat系数的主要比较对象。</li><li>Soo (2005, 2014)：Pareto指数与巴西Zipf系数比较。</li><li>Black &amp; Henderson (2003)：美国城市规模分布研究。</li><li>Gabaix (1999a, 1999b) 与 Duranton &amp; Puga (2014)：Gibrat与Zipf定律的理论联系。</li><li>Roberts et al. (2016) 与 Dijkstra &amp; Poelman (2014)：城市定义与聚类方法。</li><li>Li et al. (2017)：用VIIRS模拟DMSP-OLS合成影像的校准模型。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

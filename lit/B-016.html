@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entrepreneurship in China&#x27;s Structural Transitions: Network Expansion and Overhang · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-016 · B 模块 · 创业、知识网络与区域创新</p>
+  <h1>Entrepreneurship in China&#x27;s Structural Transitions: Network Expansion and Overhang</h1>
+  <p class="cn-title">中国结构转型中的创业：网络扩张与悬垂</p>
+  <p class="meta"><b>Ruochen Dai, Dilip Mookherjee, Kaivan Munshi, Xiaobo Zhang</b> · 2023 · NBER Working Paper No. 31477 · 工作论文</p>
+  <p class="meta">研究领域：区域经济学、发展经济学、国际贸易、创业研究</p>
+  <div class="kwbar"><span class="kwchip">社会网络<small>social networks · Vol.5 Neighborhood and Network Effects</small></span><span class="kwchip">范围不经济<small>diseconomies of scope · 产业组织与多产品企业理论</small></span><span class="kwchip">结构转型<small>structural transformation · Vol.6 Spatial Dynamics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-016</span><a href="../papers_pdf/B-016.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-016.pdf#view=FitH" title="Entrepreneurship in China&#x27;s Structural Transitions: Network Expansion and Overhang PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>中国在1990年代市场改革后，农村出生人口中哪些群体更可能成为企业家？传统观点认为早期工业化阶段创业与历史经济发展（以人口密度衡量）正相关。本文旨在解释中国结构转型中创业的网络机制，特别是国内网络如何促进创业但可能阻碍出口转型。</p></div><div class="field"><h3>研究问题</h3><p>出生县网络如何影响创业（国内生产）和出口倾向？网络扩张与网络悬垂如何解释中国结构转型中的创业和出口模式？</p></div><div class="field"><h3>研究假说</h3><ul><li>出生县网络规模越大，个体成为企业家的概率越高，且该效应随出生县人口密度增加而增强（Fact 1）。</li><li>出口倾向随出口网络规模（及其与人口密度的交互）增加而增加，但随国内网络规模（及其与人口密度的交互）增加而减少（Fact 2）。</li><li>国内网络悬垂足够强，使得净网络效应对人口密度的导数在出口倾向上为负。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>企业收入和生产率随网络规模增加而增加，且网络效应随出生县人口密度增加而增强。</li><li>成为企业家的倾向随国内网络规模及其与人口密度的交互增加而增加。</li><li>成为出口商的倾向随出口网络规模与人口密度的交互增加而增加，随国内网络规模与人口密度的交互减少。</li><li>国内网络悬垂足够强，导致出口倾向随人口密度下降，从而解释Fact 2。</li><li>国内网络对第一次转型（农业到工业）的企业进入有实质性贡献，但对第二次转型（出口）的出口商数量有抑制效应。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次基于发展中国家全部注册企业数据，估计本土网络对成员国内生产和出口结果的因果效应。</li><li>记录了企业网络在宏观经济结构转型中的作用，跨越从农业到工业生产以及随后向出口的转型。</li><li>揭示了基于出口网络的新机制，该机制提高出口生产率，但现有国内网络阻碍向更高价值出口的转型。</li><li>发现了国内网络悬垂导致出口企业数量过少，并讨论了针对性政策（如临时出口补贴）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于Melitz（2003）模型，但引入范围不经济（设立国内工厂和出口工厂的固定成本），导致纯出口商的存在。网络通过降低进入门槛和提升企业绩效发挥作用。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业生产同质产品，是价格接受者，但生产函数具有规模报酬递减。</li><li>存在三种能力阈值：国内生产、纯出口、混合出口。</li><li>网络规模随出生县人口密度增加而增加，且网络效率随人口密度增加而提高（θ&#x27;(p)&gt;0）。</li><li>资本投资不可逆，企业不退出，企业数量随时间增加。</li><li>每个潜在企业家从出生县网络获得一次推荐，推荐概率与网络在目的地的份额成比例。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>国内网络降低国内生产进入门槛，促进创业。</li><li>出口网络降低纯出口进入门槛，促进出口。</li><li>国内网络悬垂：国内网络规模大使得纯出口的边际企业家选择国内生产而非出口，因为范围不经济导致国内生产和出口之间的非可分性。</li><li>网络效率随出生县人口密度增加而提高，因为密集县的社会网络更有效。</li></ul></div><div class="field"><h3>变量关系</h3><p>网络规模与人口密度的交互影响企业收入和生产率；国内网络规模及其与人口密度的交互正向影响创业倾向；出口网络规模与人口密度的交互正向影响出口倾向，国内网络规模与人口密度的交互负向影响出口倾向。</p></div><div class="field"><h3>机制链条</h3><ul><li>出生县人口密度 → 网络规模 ↑ 和网络效率 ↑ → 国内生产进入门槛 ↓ → 创业倾向 ↑（Fact 1）</li><li>出口网络规模 ↑ 且与人口密度交互 → 纯出口进入门槛 ↓ → 出口倾向 ↑</li><li>国内网络规模 ↑ 且与人口密度交互 → 纯出口机会成本 ↑（网络悬垂）→ 出口倾向 ↓（Fact 2）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>SAIC注册数据库（企业注册信息）、海关数据库（出口数据）、人口普查（1982、1990、2000）、经济普查（2004、2008）、CFPS（2010、2012）、FAO-GAEZ数据库（潜在作物产量）。</p></div><div class="field"><h3>样本期</h3><p>创业分析：1994-2009年；出口分析：2002-2009年。</p></div><div class="field"><h3>变量</h3><ul><li>创业倾向：出生县注册私营企业数量除以潜在企业家数量（25-55岁男性）。</li><li>出口倾向：出生县出口企业数量除以潜在企业家数量。</li><li>网络规模：出生县-目的地级市的企业数量（国内网络和出口网络分别定义）。</li><li>出生县人口密度：1982年人口普查的县人口密度。</li><li>企业结果：收入、TFP、出口收入（Z-score相对于同地级市-行业-时间其他企业）。</li><li>工具变量：潜在作物产量（FAO-GAEZ）用于人口密度；网络持续时间与初始进入的交互用于网络增长。</li></ul></div><div class="field"><h3>计量模型</h3><p>企业层面结果方程（包含企业固定效应、网络规模及其与人口密度交互）；一阶差分后的倾向方程（线性概率模型），使用工具变量估计。</p></div><div class="field"><h3>识别策略</h3><p>使用shift-share工具变量（世界作物价格冲击×出生县作物份额×距离）处理网络规模的内生性；使用网络持续时间与初始进入的交互作为网络增长的工具变量。</p></div><div class="field"><h3>内生性处理</h3><p>企业层面结果方程中，使用农业冲击构建的shift-share工具变量处理网络规模的内生性；倾向方程中，使用网络持续时间与初始进入的交互作为工具变量，并控制出生县-目的地级市固定效应和地级市-年份固定效应。</p></div><div class="field"><h3>稳健性检验</h3><p>对shift-share工具变量进行Goldsmith-Pinkham等（2020）提出的验证测试；使用替代的潜在企业家度量；对初始进入加不同常数（0.05、0.15）；排除2002年前注册的出口商；控制网络持续时间；使用Sjk,t-1修正。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1: 创业倾向、出口倾向与人口密度的关系（OLS和2SLS估计）。</li><li>Table 2: 信任、社会互动与人口密度（CFPS数据）。</li><li>Table 6: 企业构成（国内生产商、纯出口商、混合出口商的数量和收入）。</li><li>Table 7: 创业倾向和出口倾向的IV估计结果。</li><li>Figure 2: 不同类型企业的收入分布。</li><li>Figure A2: 出口核算（直接和间接出口）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将网络引入结构转型模型，区分国内网络和出口网络，并识别出国内网络悬垂这一新机制，解释了为何国内网络成功可能阻碍出口升级。</p></div><div class="field"><h3>方法优点</h3><p>使用全样本注册企业数据，具有代表性；采用多种工具变量策略处理内生性；结合结构模型和简化式估计，相互印证；进行了丰富的稳健性检验。</p></div><div class="field"><h3>局限</h3><ul><li>模型假设企业不退出，可能忽略退出动态。</li><li>网络效率参数θ(p)线性假设可能过于简化。</li><li>出口倾向分析中，模型未明确包含Melitz型出口商（从国内生产转向出口），尽管作者尝试排除2002年前注册的出口商。</li><li>工具变量的排除性限制依赖于初始进入因素不影响后续进入（除网络乘数效应外），这一假设可能受到质疑。</li><li>原文未提供完整的描述性统计和部分稳健性检验细节（如缺失intro和robustness章节）。</li></ul></div><div class="field"><h3>识别问题</h3><p>企业层面结果方程中，shift-share工具变量的排除性限制可能受出生县-目的地级市冲击影响；倾向方程中，网络持续时间与初始进入的交互作为工具变量，若初始进入因素持续影响后续进入，则排除性限制违反。</p></div><div class="field"><h3>替代解释</h3><p>出口倾向随人口密度下降可能源于其他因素，如人口密度高的县更远离出口目的地或基础设施较差，而非网络悬垂。作者通过控制出生县-目的地级市固定效应和地级市-年份固定效应，以及使用工具变量，试图排除这些替代解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>网络悬垂导致的出口企业数量过少是否意味着需要政策干预？何种政策最优？</li><li>网络机制在其他国家或地区的适用性如何？取决于社会结构。</li><li>国内网络和出口网络的形成和演化过程如何？初始进入的偶然性有多大？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>评估临时出口补贴等政策对纠正网络悬垂的效率。</li><li>将模型扩展到允许企业退出和动态进入。</li><li>比较不同社会结构下网络作用的差异。</li><li>研究网络悬垂对长期经济增长和结构转型的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">网络扩张</span><span class="tag">网络悬垂</span><span class="tag">结构转型</span><span class="tag">纯出口商</span><span class="tag">范围不经济</span><span class="tag">出生县网络</span><span class="tag">创业倾向</span><span class="tag">出口倾向</span><span class="tag">shift-share工具变量</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Melitz (2003) - 异质性企业模型</li><li>Munshi (2011) - 网络与迁移</li><li>Imbert et al. (2022) - 中国迁移与农业冲击</li><li>Goldsmith-Pinkham, Sorkin and Swift (2020) - shift-share工具变量</li><li>Fan et al. (2020) 和 Almunia et al. (2021) - 扩展Melitz模型允许边际成本递增</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

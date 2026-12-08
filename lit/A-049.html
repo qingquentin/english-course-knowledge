@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-049 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions</h1>
+  <p class="cn-title">地区如何随时间多样化？产业关联性与地区新增长路径的发展</p>
+  <p class="meta"><b>F. Neffke, M. Henning, R. Boschma</b> · 2011 · Economic Geography · 期刊论文</p>
+  <p class="meta">研究领域：演化经济地理学、区域经济学、产业经济学</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-049</span><a href="../papers_pdf/A-049.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-049.pdf#view=FitH" title="How Do Regions Diversify over Time? Industry Relatedness and the Development of New Growth Paths in Regions PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>作者指出，新区域增长路径如何涌现是经济地理学的核心问题之一（引Scott 1988；Storper and Walker 1989；Martin and Sunley 2006；Simmie and Carpenter 2007）。既有研究（如相关多样性文献、Hausmann and Klinger 2007、Hidalgo et al. 2007）多将区域产业基础视为稳定属性，关注既有产业的增量增长，而较少考察产业关联性如何驱动区域生产结构的剧烈变动，即新产业进入与旧产业退出这一区域层面的创造性破坏过程。</p></div><div class="field"><h3>研究问题</h3><p>产业关联性（technological relatedness）如何影响区域产业组合的结构变迁，具体而言：产业与区域既有产业组合的技术邻近程度如何影响该产业在区域中的存在（membership）、进入（entry）与退出（exit）概率？区域如何随时间通过分支进入与自身产业相关的产业而实现多样化？</p></div><div class="field"><h3>研究假说</h3><ul><li>与区域既有产业组合技术关联性越高的产业，越可能存在于该区域（membership概率更高）。</li><li>与区域既有产业组合技术关联性越高的产业，越可能进入该区域（entry概率更高）。</li><li>处于区域产业组合技术边缘的产业，越可能退出该区域（exit概率更高）。</li><li>若与某产业强关联的产业在区域中缺失，该产业更可能不出现、更少进入、更易退出（原文未以正式假说形式列出，但由closeness(non-PF)变量的分析体现）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>区域多样化是强路径依赖过程：区域通过分支进入与现有产业相关的产业实现多样化。</li><li>产业若在技术上接近区域产业组合，则更可能进入该区域；但进入的产业通常比既有组合成员之间的平均技术邻近度更低，因此进入会降低区域技术一致性，类似演化中的突变。</li><li>产业在区域组合中越处于技术边缘，退出概率越高；退出提高区域技术一致性，类似选择带来的多样性减少。</li><li>若区域缺失与某产业强关联的产业，该产业也更可能退出，可能引发连锁退出（多米诺效应），导致整个技术集群离开区域；Linköping地区纺织产业集群的逐个流失即为案例。</li><li>显性关联性（revealed relatedness）与产业空间可作为案例分析和区域政策的有力工具。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出并运用新的技术关联性指标——显性关联性（revealed relatedness, RR）方法，基于瑞典制造业工厂产品组合的共现数据估计产业间关联。</li><li>将产业关联性研究从既有产业的增量增长拓展到区域产业组合的进入与退出，即区域层面的创造性破坏过程。</li><li>以瑞典区域为对象系统检验关联性对membership、entry、exit的影响，并结合Linköping案例展示多米诺退出效应。</li><li>提出“区域分支”（regional branching）视角下的未来研究议程，包括集群兴起、区域韧性、分支机制、桥接产业与跨区域溢出。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学框架，强调路径依赖与创造性破坏；借鉴Nelson and Winter（1982）的企业能力与不确定性论述、Boschma and Frenken（2009）的“区域分支”概念，以及相关多样性文献（Frenken et al. 2007）关于关联产业间学习机会与知识溢出的观点。</p></div><div class="field"><h3>关键假设</h3><ul><li>新产业可通过多种知识转移机制与既有产业连接，从而支持其出现与成长。</li><li>这些知识转移机制主要（虽非 exclusively）在区域（次国家）层面运作，因此分支过程本质上是区域现象。</li><li>企业多元化倾向于依托既有能力，因为进入新市场与新技术面临根本不确定性（Nelson and Winter 1982）。</li><li>区域产业组合在年度尺度上变化缓慢，但关联性可能驱动更剧烈的结构变动。</li><li>原文承认区域多样化还有其他途径（如FDI进入不相关产业），但本文聚焦关联性驱动的多样化。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>企业多元化（firm diversification）：企业依托既有能力向相关产业扩展。</li><li>创业/衍生（entrepreneurship in the form of spinoffs）：新企业从既有企业衍生。</li><li>劳动力流动（labour mobility）：知识随劳动力在产业间流动。</li><li>社会网络（social networking）：产业间社会网络促进知识转移。</li><li>上述机制主要在区域层面运作，使新产业与既有相关产业连接，支持其出现与成长；同时，缺失相关产业会提高退出概率，可能引发连锁退出。</li></ul></div><div class="field"><h3>变量关系</h3><p>产业与区域产业组合的技术邻近度（closeness(PF)）正向影响membership与entry概率、负向影响exit概率；产业与区域中缺失产业（non-PF）的邻近度负向影响membership与entry、正向影响exit；区域与产业就业规模（log(emp(r))、log(emp(i))）作为控制变量纳入回归。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域既有产业组合 → 知识转移机制（企业多元化、衍生、劳动力流动、社会网络） → 相关新产业进入 → 区域技术一致性短期下降（突变）</li><li>产业处于组合技术边缘 → 退出概率上升 → 区域技术一致性提高（选择）</li><li>区域缺失强关联产业 → 相关产业更易退出 → 连锁退出/多米诺效应 → 整个技术集群离开区域</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>瑞典统计局（Statistics Sweden）两套数据集：用于估计产业关联性的数据包含1969—2002年瑞典制造业工厂生产的产品信息，产品被转换为标准产业代码（SNI69）并用于定义工厂产品组合；两产品分属产业i与j即计为产业i与j的一次共现。</p></div><div class="field"><h3>样本期</h3><p>关联性估计数据为1969—2002年；回归分析采用五年期样本（原文提及five-yearly sample，具体年份区间原文未完整说明）。</p></div><div class="field"><h3>变量</h3><ul><li>membership虚拟变量：产业i在时间t属于区域r的产业组合时取1。</li><li>entry虚拟变量：产业i在t不属于区域r组合、但在t+5进入时取1。</li><li>exit虚拟变量：产业i在t属于区域r组合、但在t+5离开时取1。</li><li>closeness(PF)：产业与区域产业组合的接近度（基于RR指数）。</li><li>closeness(non-PF)：产业与区域中缺失产业的接近度。</li><li>log(emp(r))：区域就业规模（对数）。</li><li>log(emp(i))：产业就业规模（对数）。</li><li>RR指数：基于共现观测值与基于盈利能力、雇员数、工厂数预测的基线共现数之比，再乘以常数得到的产业关联性指标。</li></ul></div><div class="field"><h3>计量模型</h3><p>以membership、entry、exit虚拟变量为因变量的OLS、probit与logit回归；表中报告系数与标准误，并比较probit与logit在closeness变量均值处的平均边际效应。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（现有文本未呈现明确的因果识别策略，主要为控制区域与产业就业规模后的概率模型估计）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（现有文本仅展示OLS、probit、logit不同模型设定的估计结果比较，未明确称为稳健性检验）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：产业空间网络图，节点为174个6位产业，连线表示RR关联。</li><li>Table 1：membership、entry、exit与接近度变量的相关系数（member 0.278，entry 0.142，exit -0.112，均p&lt;0.001）。</li><li>Table 2：membership概率回归（OLS、probit、logit）。</li><li>Table 3：entry概率回归（OLS、probit、logit）。</li><li>Table 4：exit概率回归（OLS、probit、logit）。</li><li>Figure 9：Linköping地区接近度指标演化。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将产业关联性从静态的产业组合属性拓展为解释区域产业组合进入与退出的动态机制，把相关多样性与区域分支文献同区域层面的创造性破坏联系起来；提出多米诺退出效应这一机制性洞见，对理解区域集群瓦解与区域韧性具有理论意义。</p></div><div class="field"><h3>方法优点</h3><p>基于工厂产品组合共现构建显性关联性指标，避免直接依赖SIC层级结构；同时使用OLS、probit、logit多种设定并比较边际效应；结合大样本回归与Linköping单案例，形成统计证据与案例证据的互补。</p></div><div class="field"><h3>局限</h3><ul><li>现有文本缺失intro、methods、robustness章节，导读对识别策略、内生性处理与稳健性检验的说明受限，相关字段只能标注原文未说明。</li><li>关联性指标基于瑞典制造业产品共现，可能受采样机制变化与制造业向服务业转移的影响（原文提及注册工厂数随时间下降）。</li><li>回归以五年期虚拟变量为主，未在现有文本中呈现明确的因果识别设计。</li><li>案例研究仅Linköping一例，外部效度有限。</li><li>原文承认研究聚焦区域内部组合，忽视跨区域效应。</li></ul></div><div class="field"><h3>识别问题</h3><p>现有文本未呈现工具变量、自然实验或断点等因果识别策略；closeness变量与entry/exit可能互为因果（如产业进入改变组合接近度），且存在遗漏变量（如区域政策、要素禀赋、需求冲击）问题，原文未说明相应处理。</p></div><div class="field"><h3>替代解释</h3><p>产业进入与退出可能由比较优势、要素价格、市场需求、区域政策或FDI等非关联性因素驱动；原文虽在回归中控制区域与产业就业规模，并在概念上承认FDI等非关联多样化途径，但现有文本未系统排除这些替代解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>区域分支的四种机制（企业多元化、衍生、劳动力流动、社会网络）各自的相对重要性尚未被检验。</li><li>桥接两个技术集群的新产业进入对区域长期发展的影响缺乏实证证据。</li><li>跨区域关联性与知识溢出如何影响区域分支过程尚待研究。</li><li>关联性视角如何用于理解空间集群兴起与老工业区重构/区域韧性，仍需进一步研究。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>空间集群兴起与区域分支</li><li>老工业区重构与区域韧性（尤其在经济危机背景下）</li><li>区域分支具体机制的实证识别</li><li>桥接型产业的长期区域影响</li><li>跨区域关联性与知识溢出</li><li>将显性关联性与产业空间用于区域政策工具开发</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">产业关联性（industry relatedness）</span><span class="tag">显性关联性（revealed relatedness, RR）</span><span class="tag">产业空间（industry space）</span><span class="tag">区域分支（regional branching）</span><span class="tag">相关多样性（related variety）</span><span class="tag">创造性破坏（creative destruction）</span><span class="tag">路径依赖（path dependence）</span><span class="tag">产业组合（industrial portfolio）</span><span class="tag">多米诺效应（domino effect）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma and Frenken (2009)：区域分支概念</li><li>Frenken et al. (2007)：相关多样性与区域就业增长</li><li>Hausmann and Klinger (2007)：出口组合与产品空间中的多样化</li><li>Hidalgo et al. (2007)：产品空间与经济发展</li><li>Nelson and Winter (1982)：企业能力与不确定性</li><li>Martin and Sunley (2006)：区域增长路径与新路径涌现</li><li>原文引用的Linköping案例相关文献与瑞典制造业数据说明</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

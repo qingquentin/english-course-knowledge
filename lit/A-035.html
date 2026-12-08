@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spatial Econometrics in RSUE: Retrospect and Prospect · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-035 · A 模块 · 空间计量与因果推断</p>
+  <h1>Spatial Econometrics in RSUE: Retrospect and Prospect</h1>
+  <p class="cn-title">RSUE 中的空间计量经济学：回顾与展望</p>
+  <p class="meta"><b>Luc Anselin</b> · 2007 · Regional Science and Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：空间计量经济学、区域经济学、计量经济学</p>
+  <div class="kwbar"><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">空间计量与空间统计 · Spatial Econometrics &amp; Spatial Statistics</span><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-035</span><a href="../papers_pdf/A-035.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-035.pdf#view=FitH" title="Spatial Econometrics in RSUE: Retrospect and Prospect PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>作者旨在回顾空间计量经济学自20世纪70年代初创立以来的发展阶段，特别是以RSUE（Regional Science and Urban Economics）期刊发表成果为代表，并对未来发展方向进行展望。</p></div><div class="field"><h3>研究问题</h3><p>空间计量经济学作为一个学科领域经历了哪些发展阶段？各阶段的关注焦点、学者学科构成和发表渠道有何变化？未来可能的发展方向是什么？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为回顾与展望性文章，未提出可检验的研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>空间计量经济学的发展可划分为三个时期：成长期前提条件（20世纪70年代初至80年代末）、起飞期（20世纪90年代）和稳态期（2000年以后）。</li><li>每个时期都以关注焦点的变化、参与学者学科构成的演变和发表渠道的多样化为特征。</li><li>1971–1990年间RSUE发表了七篇明确涉及空间计量经济学主题的文章（见表1），与Geographical Analysis和Environment and Planning A并列为该领域主要发表渠道。</li><li>1990年代RSUE在1992年出版了首个完全 devoted to 空间计量经济学的期刊专刊，但此后到1990年代末该领域在RSUE中的呈现较为稀疏，仅再发表两篇文章（见表2）。</li><li>2000年以后出现重大转折，空间计量经济学的理论和应用论文数量大幅增加，RSUE在21世纪前五卷中发表了四篇方法论文章和九篇应用论文（见表3）。</li><li>空间计量经济学现已被广泛应用于房地产经济学、环境经济学、公共经济学和区域经济学的实证研究中。</li><li>RSUE中最明显缺席的主题是经济增长收敛的空间计量分析，而这是区域经济学中实证空间计量经济学的主要线索之一。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了空间计量经济学学科发展史的三阶段划分框架。</li><li>系统梳理了RSUE期刊在空间计量经济学发展中的角色演变。</li><li>基于理论、数据、方法和计算四个驱动力展望了空间计量经济学的未来方向。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>空间计量经济学的学科演进理论，以关注焦点变化、学者学科构成演变和发表渠道多样化三个维度刻画学科发展阶段。</p></div><div class="field"><h3>关键假设</h3><ul><li>空间计量经济学的发展可划分为三个可识别的阶段：成长期前提条件、起飞期和稳态期。</li><li>每个阶段以关注焦点、学者学科构成和发表渠道的变化为特征。</li><li>理论、数据、方法和计算是驱动空间计量经济学发展的四个力量。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>理论进步（社会与空间互动）和技术进步（地理信息系统）刺激了经济学及其他社会科学对空间分析的兴趣增长。</li><li>主流理论计量经济学家的关注和顶级计量经济学期刊的发表推动了领域的成熟和合法化。</li><li>计算能力的提升和可及软件的出现降低了空间计量方法的应用门槛。</li><li>数据可得性的变化（传感器、实时位置记录等）将驱动对更复杂空间计量方法的需求。</li></ul></div><div class="field"><h3>变量关系</h3><p>原文未说明（本文为学科回顾与展望，未建立变量间的因果或统计关系模型）。</p></div><div class="field"><h3>机制链条</h3><ul><li>理论进步（社会与空间互动）→ 空间分析兴趣增长</li><li>技术进步（GIS）→ 空间分析兴趣增长</li><li>主流计量经济学家的关注 → 领域成熟与合法化</li><li>计算能力提升与软件可及 → 应用门槛降低</li><li>数据可得性变化 → 对更复杂空间计量方法的需求</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明（本文为学科回顾与展望性文章，非实证研究；分析对象为RSUE期刊发表文献的编目与分类）</p></div><div class="field"><h3>样本期</h3><p>1971年至2007年（回顾覆盖1971–2000年及2000年后至发表时的文献）</p></div><div class="field"><h3>变量</h3><ul><li>原文未说明（非实证研究，无变量定义）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：Spatial econometrics in RSUE — 1971 to 1990（列出七篇文献）</li><li>Table 2：Spatial econometrics in RSUE — the 1990s（列出1992年专刊及后续文献）</li><li>Table 3：Spatial econometrics in RSUE — Post 2000（列出四篇方法论文章和九篇应用论文）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文作为学科发展史的回顾性文章，提出了空间计量经济学三阶段划分框架（成长期前提条件、起飞期、稳态期），并以关注焦点、学者学科构成和发表渠道三个维度刻画各阶段特征，为理解该学科的演进提供了组织性框架。</p></div><div class="field"><h3>方法优点</h3><p>以RSUE期刊为窗口，通过文献编目（表1–3）系统呈现了空间计量经济学在该期刊中的发表轨迹，将学科发展与具体文献对应，具有较强的史料价值。</p></div><div class="field"><h3>局限</h3><ul><li>本文为回顾与展望性文章，非系统性文献计量研究，文献选取和阶段划分带有作者主观判断。</li><li>正文为部分节选，缺失intro、theory、data、results、robustness、conclusion等章节，导读仅能依据已给出文本填写，部分信息无法确认。</li><li>对未来的展望部分基于推测，缺乏可检验的预测框架。</li><li>以单一期刊（RSUE）为分析窗口，可能无法全面反映空间计量经济学在整个学科中的发展全貌。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（本文为回顾与展望性文章，非实证研究，不存在因果识别问题）。</p></div><div class="field"><h3>替代解释</h3><p>原文未说明（本文为学科史回顾，未讨论替代性解释）。</p></div><div class="field"><h3>未决问题</h3><ul><li>空间计量经济学未来在理论、数据、方法和计算四个驱动力下将如何具体演变？</li><li>为何经济增长收敛的空间计量分析在RSUE中明显缺席？</li><li>RSUE期刊未来在空间计量经济学发表版图中的地位将如何变化？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>空间计量经济学在经济增长收敛分析中的应用。</li><li>社会与空间网络、agent based models对空间计量方法的需求。</li><li>计算算法与并行化在空间计量中的应用。</li><li>传感器和实时位置数据对空间计量方法的挑战与机遇。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">空间计量经济学</span><span class="tag">空间自相关</span><span class="tag">空间滞后模型</span><span class="tag">空间误差模型</span><span class="tag">空间依赖</span><span class="tag">地理信息系统</span><span class="tag">空间计量经济学协会</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Anselin (1988)：空间计量经济学的正式定义与框架</li><li>Anselin et al. (2004)：空间计量经济学在经济学期刊中的传播概览</li><li>Cliff and Ord (1981)：空间自相关分析的经典著作（爱尔兰县数据）</li><li>Fisher (1971)：RSUE首篇涉及空间依赖的计量估计文章</li><li>Kelejian and Prucha (2002)：空间自回归模型中的2SLS与OLS</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

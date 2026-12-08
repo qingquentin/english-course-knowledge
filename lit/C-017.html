@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Place-Based Tax Incentives Create Jobs? · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-017 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Do Place-Based Tax Incentives Create Jobs?</h1>
+  <p class="cn-title">地方税收激励能创造就业吗？</p>
+  <p class="meta"><b>Hyejin Ku, Uta Schönberg, Ragnhild C. Schreiner</b> · 2020 · Journal of Public Economics · 期刊论文</p>
+  <p class="meta">研究领域：公共经济学、区域经济学、劳动经济学</p>
+  <div class="kwbar"><span class="kwchip">税收归宿<small>tax incidence · Vol.2 Ch.29 地方公共经济学; Vol.5 Taxes in Cities; Vol.6 Spatial Sorting and Inequality</small></span><span class="kwchip">工资刚性<small>wage rigidity · Vol.3 Ch.39 城市劳动力市场</small></span><span class="kwchip">劳动供给弹性<small>labor supply elasticity · Vol.6 Local Labor Markets</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-017</span><a href="../papers_pdf/C-017.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-017.pdf#view=FitH" title="Do Place-Based Tax Incentives Create Jobs? PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>挪威对雇主工资税实行地理差异化，目的是刺激偏远地区就业；1999年欧洲自由贸易联盟监督局裁定该制度不符合欧盟/欧洲经济区贸易规则，挪威经抗辩后于2004—2006年被强制统一税率。作者利用这一外生政策废除，评估地方工资税激励对区域工资与就业的因果影响。</p></div><div class="field"><h3>研究问题</h3><p>地方性工资税激励能否创造就业？具体而言：(i) 法定工资税上升后，区域总体就业与工资如何调整？(ii) 大企业（受税收上升影响）与小企业（因补贴计划豁免）的调整是否不同？</p></div><div class="field"><h3>研究假说</h3><ul><li>工资税上升会降低区域就业（若工资不能完全向下调整）。</li><li>若工资可完全转嫁到工人工资上，则就业不响应；若工资刚性，则就业下降。</li><li>受税收上升影响的大企业就业下降幅度大于豁免的小企业。</li><li>劳动密集型企业的就业下降幅度大于资本密集型企业（劳动需求弹性更高）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>事件研究表明，改革后处理组通勤区相对控制组就业下降约6%（改革后三年），而区域工资在改革前后均以约4%/年增长，改革对区域工资影响不大。</li><li>基准回归显示，法定税率每上升1个百分点，区域总就业下降1.37%。</li><li>工资对税率上升的响应为-0.32%（不精确），可拒绝完全转嫁（完全转嫁隐含-0.7）。</li><li>结合工资与就业响应，在完全竞争模型下推断劳动需求弹性约为-3.60，处于文献估计的上限区间。</li><li>就业下降主要来自大企业（受税收上升影响），小企业因补贴豁免未受同等冲击；劳动密集型企业就业下降更大。</li><li>作者结论：在存在一定工资刚性的环境下，地方性工资税激励可以有效刺激地方就业。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>在地方性政策文献中，单独识别工资税激励（而非一揽子政策组合）对区域工资和就业的影响。</li><li>提出基于既有地理差异化工资税被外生废除的新研究设计，为估计自身工资劳动需求弹性提供新证据。</li><li>利用同一地方劳动力市场内大企业（受税升影响）与小企业（补贴豁免）的差异，识别企业异质性调整。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>完全竞争劳动力市场基准模型，采用Cobb-Douglas生产函数，区分固定资本与完全流动资本（参照Glaeser and Gottlieb, 2009）；并讨论挪威制度下可能偏离竞争基准的渠道（工资刚性、流动性约束、集聚/本地乘数效应）。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业按Cobb-Douglas生产函数组合劳动与资本，产出在国际市场以价格p=1出售。</li><li>资本分为固定于企业的资本K与完全流动资本K，μ为完全流动资本份额。</li><li>只有大企业（工资总额超过410万挪威克朗）受工资税上升影响，小企业因补贴计划豁免。</li><li>基准情形下同一地方劳动力市场存在统一的市场出清工资。</li><li>地方劳动供给弹性εS可从0（完全无弹性）到无穷（完全弹性）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>工资税上升提高企业劳动成本；若工资不能完全向下调整，劳动需求下降导致就业减少。</li><li>工资转嫁程度取决于劳动供给弹性与劳动需求弹性：劳动供给完全无弹性或劳动需求无限弹性时工资完全转嫁，就业不变。</li><li>资本固定时，Cobb-Douglas生产函数隐含劳动需求弹性等于1除以资本份额（资本份额1/3时约为-3）。</li><li>大企业受税升冲击、小企业豁免，导致同一地方劳动力市场内企业间有效税率分化，产生差异化调整。</li><li>劳动密集型企业（高α）劳动需求弹性更高，就业下降更大。</li><li>就业调整可通过流入减少与流出增加两个边际实现。</li></ul></div><div class="field"><h3>变量关系</h3><p>法定工资税税率↑ → 企业劳动成本↑ → （工资刚性下）劳动需求↓ → 区域就业↓；工资转嫁程度由劳动供给弹性与劳动需求弹性共同决定；就业响应幅度随劳动需求弹性（从而劳动密集度）上升而增大。</p></div><div class="field"><h3>机制链条</h3><ul><li>ESA裁定 → 2004—2006年工资税统一 → 各通勤区法定税率外生上升</li><li>法定税率↑ → 大企业有效税率↑（小企业因补贴豁免）</li><li>劳动成本↑ + 工资向下刚性 → 劳动需求↓</li><li>区域就业↓（流入减少、流出增加），工资小幅下降</li><li>就业与工资响应 → 推断劳动需求弹性约-3.60</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>挪威统计局提供的行政登记数据，可通过企业、机构与工人唯一标识符链接；主要数据源为连接雇主—雇员登记数据（2000—2006年），包含就业天数、工资、起止日期、机构与企业标识、机构与企业所在市镇及行业；并匹配工人人口特征数据（教育、劳动市场经验、年龄、性别、原籍国）及纵向数据。</p></div><div class="field"><h3>样本期</h3><p>2000—2006年（改革前至改革后三年）。</p></div><div class="field"><h3>变量</h3><ul><li>区域就业（对数）：通勤区就业人数。</li><li>区域日工资（对数）：通勤区平均日工资。</li><li>预测法定工资税税率：基于2003年工人构成加权的各居住税区法定税率。</li><li>处理变量：通勤区法定税率变化≥4个百分点为处理组（11个），&lt;4个百分点为控制组（34个）。</li><li>企业规模分类：2003年工资总额高于/低于410万挪威克朗（约58万美元）分为大/小企业。</li><li>劳动密集度：按劳动密集型与非劳动密集型机构分组。</li><li>流入与流出：进入区域私营部门就业的来源（其他区域、失业、非就业、公共部门或自雇）与退出。</li></ul></div><div class="field"><h3>计量模型</h3><p>事件研究回归（Eq. 8）与基准回归（Eq. 9）：ln y_{c,t} = β ln(1+τ̂_{c,t}) + δ_c + ρ_t·S_c + ε_{c,t}，其中τ̂_{c,t}为基于2003年工人构成的预测法定税率，δ_c为通勤区固定效应，ρ_t·S_c为按通勤区行业结构差异化的年份固定效应；对大企业与小企业分别估计。</p></div><div class="field"><h3>识别策略</h3><p>利用ESA裁定导致既有地理差异化工资税被外生废除这一冲击；以通勤区为分析单位（45个，排除奥斯陆），将工人构成固定在改革前2003年以构造暴露度，使变异来自法定税率变化而非内生性的工人构成变化；采用空间双重差分比较暴露程度不同的通勤区在改革前后的变化。</p></div><div class="field"><h3>内生性处理</h3><p>通过外生政策废除（ESA裁定）获得政策变异；将通勤区工人构成固定在改革前年份，避免工人构成内生变化；使用通勤区固定效应与按行业结构差异化的年份固定效应控制不可观测异质性；原文未说明其他内生性处理（如工具变量）。</p></div><div class="field"><h3>稳健性检验</h3><p>限制样本为挪威出生工人以排除2004年欧盟东扩带来的劳动力流入差异；考察ESA允许第5税区保留零税率的影响；作者称主要结论不依赖于4个百分点的处理切分；Table 2报告了一系列稳健性检验。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1：各税区工资税变化</li><li>Fig. 2：2003—2006年平均有效税率上升与企业规模</li><li>Fig. 3：处理组与控制组通勤区就业与工资的原始均值时间序列</li><li>Fig. 4：事件研究回归系数（区域就业）</li><li>Fig. 5：大企业与小企业的事件研究</li><li>Fig. 6：区域就业下降的流入/流出分解</li><li>Table 1：处理组与控制组通勤区描述性统计</li><li>Table 2：基准回归与稳健性检验</li><li>Table 4：按劳动密集度与企业规模的异质性效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将地方性工资税激励的就业效应置于完全竞争基准与工资刚性框架下分析，并通过推断劳动需求弹性（约-3.60）把政策评估与劳动需求弹性文献连接起来；强调工资转嫁程度是地方税收激励有效性的关键条件。</p></div><div class="field"><h3>方法优点</h3><p>利用外生政策废除（ESA裁定）构造准实验，识别策略清晰；以通勤区为地方劳动力市场单位，并将工人构成固定在改革前，减少内生性；利用同一地方劳动力市场内大企业受税升、小企业豁免的差异，识别企业异质性调整；结合事件研究与回归分析，并提供流入/流出分解。</p></div><div class="field"><h3>局限</h3><ul><li>原文intro缺失，研究动机与贡献的完整表述无法从现有文本确认。</li><li>作者自述无法考虑一般均衡效应（区域间贸易、生活成本、集聚、公共品供给等），并明确提及集聚/本地乘数效应可能解释较大的就业响应。</li><li>工资响应估计不精确，工资转嫁结论的统计力度有限。</li><li>处理组/控制组按4个百分点切分被作者称为任意选择，虽称结论不依赖该切分。</li><li>推断的劳动需求弹性依赖完全竞争模型与资本固定的假设，作者也提出流动性约束等替代解释。</li></ul></div><div class="field"><h3>识别问题</h3><p>空间双重差分设计无法排除一般均衡效应与区域间溢出；改革与2004年欧盟东扩同期，作者通过限制挪威出生工人样本处理；工资税上升可能与地方经济条件相关（尽管政策由ESA裁定外生触发）；处理组与控制组在初始税率、工资、就业规模与行业结构上存在差异（Table 1），可能影响平行趋势假设。</p></div><div class="field"><h3>替代解释</h3><p>作者提出：资本在三年研究期内固定可解释较大的劳动需求弹性；流动性约束企业面对意外损失可能快速削减劳动成本（Saez et al., 2019）；集聚溢出效应或本地乘数效应可放大就业下降；工资刚性（集体谈判与劳动市场制度）解释工资未完全转嫁。</p></div><div class="field"><h3>未决问题</h3><ul><li>工资转嫁的精确程度及其统计不确定性如何影响政策结论？</li><li>集聚/本地乘数效应与劳动需求弹性各自贡献多大？</li><li>长期（超过三年）效应是否与短期不同？</li><li>小企业是否因补贴豁免而扩张、从而部分抵消大企业就业下降？</li><li>一般均衡效应（区域间贸易、生活成本、公共品）如何改变福利评估？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>在存在工资刚性的制度环境下评估地方性工资税激励的福利效应。</li><li>将空间一般均衡模型（如Fajgelbaum et al., 2019）用于地方税收政策评估。</li><li>区分集聚/本地乘数效应与劳动需求弹性的实证策略。</li><li>不同企业规模与流动性约束下税收转嫁与就业调整的异质性。</li><li>跨国比较工资税转嫁与就业效应（如Chile、US、Sweden等工会化程度不同的国家）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方性税收激励（place-based tax incentives）</span><span class="tag">工资税（payroll tax）</span><span class="tag">地理差异化税率</span><span class="tag">通勤区（commuting zone）/地方劳动力市场</span><span class="tag">工资转嫁（pass-through）</span><span class="tag">工资刚性</span><span class="tag">劳动需求弹性</span><span class="tag">空间双重差分</span><span class="tag">事件研究</span><span class="tag">集聚溢出与本地乘数效应</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Kline and Moretti (2014a)：地方性政策综述</li><li>Lichter et al. (2015)：劳动需求弹性元研究</li><li>Saez et al. (2019)：流动性约束与工资税转嫁</li><li>Glaeser and Gottlieb (2009)：空间模型中的资本与劳动</li><li>Fajgelbaum et al. (2019)：空间一般均衡模型</li><li>Gruber (1997)、Anderson and Meyer (1997, 2000)：工资税转嫁经典研究</li><li>Moretti (2010)、Greenstone et al. (2010)：本地乘数与集聚效应</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

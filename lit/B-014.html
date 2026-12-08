@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building(s and) Cities: Delineating Urban Areas with a Machine Learning Algorithm · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-014 · B 模块 · 空间数据与城市测度</p>
+  <h1>Building(s and) Cities: Delineating Urban Areas with a Machine Learning Algorithm</h1>
+  <p class="cn-title">建筑与城市：用机器学习算法划定城市区域</p>
+  <p class="meta"><b>Daniel Arribas-Bel, Miquel-Àngel Garcia-López, Elisabet Viladecans-Marsal</b> · 2021 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、空间数据分析</p>
+  <div class="kwbar"><span class="kwchip">城市规模分布<small>city size distribution · Vol.3 Ch.35 城市区域规模和结构变化趋势; Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics</small></span><span class="kwchip">城市空间结构<small>urban spatial structure · Vol.2 Ch.20 城市均衡的结构; Vol.3 Ch.36 分散化就业的城市区域; Vol.6 Quantitative Urban Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-014</span><a href="../papers_pdf/B-014.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-014.pdf#view=FitH" title="Building(s and) Cities: Delineating Urban Areas with a Machine Learning Algorithm PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>城市经济学家面临的主要挑战之一是如何定义城市。使用行政单元数据存在问题：土地面积和土地利用多样，人口和经济活动分布不均；城市可能超出行政边界扩张。基于经济特征的城市定义意义不大，而行政区域往往不反映功能现实，可能影响政策效果。因此，更准确地定义城市区域有助于分析政策影响的异质性、跨功能区的溢出效应以及政策评估对经济区域定义的敏感性。</p></div><div class="field"><h3>研究问题</h3><p>如何利用高精度建筑地理位置数据，通过机器学习算法自下而上地划定城市区域？划定结果与现有方法（AUDES和市镇）相比有何差异？城市规模分布和交通与城市规模的关系是否依赖于城市定义？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>算法划定了717个城市区域，占西班牙约75%的人口，面积不到国土的5%。</li><li>建筑垂直面积（建筑面积乘以楼层数）是水平占地面积的三倍，提供了城市规模的新视角。</li><li>识别出2056个就业中心，占垂直土地面积的63%，但只有70个中心拥有超过1万个就业岗位，7个超过5万个。</li><li>与AUDES相比，本文划定的城市区域人口平均少15%，面积少三分之一；与市镇相比差异更大（调整兰德指数仅0.003）。</li><li>城市规模分布（Zipf定律）和交通对城市规模的影响因城市定义不同而变化。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>开发了一种新的基于密度机器学习算法（A-DBSCAN）划定城市区域的方法，不依赖行政单元聚合。</li><li>利用西班牙所有建筑的高精度地理位置数据（约1200万栋建筑），自下而上划定城市区域。</li><li>算法具有可扩展性和推断稳健性，可复制到其他国家。</li><li>利用建筑高度和用途信息，刻画城市的垂直维度和就业中心内部结构。</li><li>比较了不同城市定义对城市规模分布和交通效应估计的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>城市经济学中关于城市定义和城市规模分布的文献（如Duranton and Puga, 2014; Rozenfeld et al., 2011），以及密度聚类机器学习算法（DBSCAN）。</p></div><div class="field"><h3>关键假设</h3><ul><li>城市区域可以通过建筑密度来识别，密度足够高的连续区域构成城市。</li><li>建筑是均匀的单位，跨国可比。</li><li>通过多次随机子采样和标签聚合可以提高划定的稳健性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>基于密度的聚类：核心点、边界点和噪声点的定义。</li><li>近似DBSCAN：在随机子样本上运行DBSCAN，然后将标签分配给最近邻点，重复多次。</li><li>通过多数投票和阈值（90%）确定最终城市区域标签。</li></ul></div><div class="field"><h3>变量关系</h3><p>建筑密度决定城市区域边界；建筑高度影响垂直土地面积；建筑用途区分居住和非居住，进而识别就业中心。</p></div><div class="field"><h3>机制链条</h3><ul><li>建筑地理位置数据 → 密度聚类（A-DBSCAN） → 城市区域边界 → 垂直土地和就业中心分析 → 与替代定义比较</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>西班牙地籍局（Dirección General del Cadastro）提供的2017年所有建筑的三维地理定位数据，包括建筑位置、占地面积、楼层数、用途（住宅/非住宅）等。</p></div><div class="field"><h3>样本期</h3><p>2017年</p></div><div class="field"><h3>变量</h3><ul><li>城市区域：通过A-DBSCAN算法划定的建筑集群。</li><li>人口：城市区域内的人口数。</li><li>表面积：城市区域的土地面积（km²）。</li><li>垂直面积：建筑占地面积乘以楼层数（km²）。</li><li>楼层数：建筑的平均楼层数。</li><li>就业中心：非住宅建筑密度高的区域。</li><li>高速公路长度：城市区域内高速公路网络长度（km）。</li><li>铁路长度：城市区域内铁路网络长度（km）。</li><li>社会经济控制变量：收入中位数、大学学历比例等。</li><li>地理控制变量：海拔、地形崎岖度指数、含水层土地面积等。</li><li>历史控制变量：原文未具体说明。</li></ul></div><div class="field"><h3>计量模型</h3><p>城市规模与交通的回归模型：ln(City size) = α0 + α1 ln(Length of highways) + α2 ln(Length of railroads) + 控制变量 + 区域固定效应 + 误差项。城市规模分别用人口、表面积和垂直面积衡量，并分别用A-DBSCAN、AUDES和市镇三种定义。</p></div><div class="field"><h3>识别策略</h3><p>通过比较不同城市定义下的回归结果来检验城市规模与交通关系的稳健性。未使用外生冲击或工具变量。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文提到附录B有稳健性检验，但未提供具体内容）</p></div><div class="field"><h3>关键图表</h3><ul><li>表3：A-DBSCAN划定的城市区域主要结果（数量、人口、建筑等）。</li><li>表6：不同划定方法下西班牙主要城市区域比较（A-DBSCAN、AUDES、市镇）。</li><li>图4：A-DBSCAN算法示例（核心点、边界点、噪声点）。</li><li>图8：不同城市划定方法的重叠情况（AUDES和市镇在A-DBSCAN边界内的包含情况）。</li><li>图9：不同城市规模测度的Zipf图（人口、表面积、垂直面积）。</li><li>表7：城市规模与交通的回归结果。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文主要是一项方法学贡献，提出了基于建筑密度和机器学习划定城市区域的新方法，并展示了如何利用建筑数据刻画城市垂直维度和内部结构。对城市定义文献有推进作用。</p></div><div class="field"><h3>方法优点</h3><p>使用高精度、全覆盖的建筑数据，避免了行政单元聚合的问题；算法具有可扩展性和稳健性；通过多次重采样和投票提高边界稳定性；能够同时考虑水平 and 垂直维度。</p></div><div class="field"><h3>局限</h3><ul><li>原文未提供理论模型或明确的研究假说。</li><li>算法参数（最小点数、距离阈值）的选择基于西班牙通勤模式，可能不适用于其他国家。</li><li>仅应用于西班牙，外部有效性有待检验。</li><li>与AUDES和市镇的比较主要基于调整兰德指数和重叠分析，缺乏更深入的统计检验。</li><li>交通与城市规模的回归分析可能受内生性影响，但原文未讨论。</li><li>正文缺失理论 and 稳健性章节，无法全面评估。</li></ul></div><div class="field"><h3>识别问题</h3><p>交通与城市规模的回归分析中，交通基础设施的布局可能与城市规模互为因果，存在内生性问题。原文未采用工具变量或其他识别策略，因此估计结果可能不是因果效应。</p></div><div class="field"><h3>替代解释</h3><p>城市规模与交通的正相关可能源于不可观测的城市吸引力因素，而非交通的因果效应。不同城市定义下的结果差异也可能反映数据或方法差异而非定义本身。</p></div><div class="field"><h3>未决问题</h3><ul><li>A-DBSCAN算法的最优参数如何确定？</li><li>划定结果对参数选择的敏感性如何？</li><li>如何将方法推广到数据质量较差的国家？</li><li>城市垂直维度的经济含义是什么？</li><li>就业中心的识别标准是否合理？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将A-DBSCAN应用于其他国家或地区，检验其普适性。</li><li>结合通勤数据或手机数据验证划定结果。</li><li>利用划定结果重新审视城市经济学中的经典问题（如集聚效应、城市增长）。</li><li>改进算法以处理三维数据或动态变化。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">城市区域划定</span><span class="tag">DBSCAN</span><span class="tag">A-DBSCAN</span><span class="tag">密度聚类</span><span class="tag">垂直土地</span><span class="tag">就业中心</span><span class="tag">调整兰德指数</span><span class="tag">Zipf定律</span><span class="tag">可修改面积单元问题（MAUP）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Rozenfeld et al. (2011) - 基于密度聚合的城市定义</li><li>Bellefon et al. (2019) - 类似的自下而上城市划定方法</li><li>Duranton (2015) - 通勤模式与城市定义综述</li><li>Henderson et al. (2018) - 夜间灯光数据在经济学中的应用</li><li>Ester et al. (1996) - DBSCAN原始论文</li><li>Gabaix (1999) - Zipf定律与城市规模分布</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

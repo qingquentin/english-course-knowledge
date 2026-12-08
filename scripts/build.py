@@ -23,8 +23,12 @@ def main():
         m["caseCount"] = sum(1 for c in cases if c["m"] == m["id"])
 
     pdf_dir = ROOT / "papers_pdf"
+    guide_dir = DATA / "guides"
+    theory = load("theory_keywords.json")
     for p in papers:
         p["hasPdf"] = (pdf_dir / f"{p['cat']}.pdf").is_file()
+        p["hasGuide"] = (guide_dir / f"{p['cat']}.json").is_file()
+        p["theoryKeywords"] = theory.get(p["cat"], [])
 
     payload = {"modules": modules, "papers": papers, "cases": cases}
 
@@ -37,6 +41,7 @@ def main():
 
     tpl = tpl.replace("__N_PAPERS__", str(len(papers)))
     tpl = tpl.replace("__N_CASES__", str(len(cases)))
+    tpl = tpl.replace("__N_GUIDES__", str(sum(1 for p in papers if p["hasGuide"])))
 
     if "__DATA__" not in tpl:
         raise SystemExit("模板缺少 __DATA__ 占位符")

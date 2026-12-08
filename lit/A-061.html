@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>An evolutionary approach to regional studies on global value chains · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-061 · A 模块 · 城市与区域经济理论</p>
+  <h1>An evolutionary approach to regional studies on global value chains</h1>
+  <p class="cn-title">全球价值链区域研究的演化视角</p>
+  <p class="meta"><b>R. Boschma</b> · 2024 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、演化经济地理学、全球价值链研究</p>
+  <div class="kwbar"><span class="kwchip">功能升级<small>functional upgrading · Global Value Chains &amp; 区域产业升级</small></span><span class="kwchip">复杂度<small>economic complexity · Economic &amp; Technological Complexity (Hidalgo &amp; Hausmann / Balland)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-061</span><a href="../papers_pdf/A-061.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-061.pdf#view=FitH" title="An evolutionary approach to regional studies on global value chains PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>全球价值链（GVC）研究正被数字技术、COVID-19、去全球化与国际地缘政治紧张等全球发展所触发，同时World Input-Output、OECD Inter-Country Input-Output等纵向数据的公开推动了GVC研究；但次国家尺度上这一数据革命尚未发生，城市与区域尺度分析GVC仍面临数据挑战。此外，学者观察到近年来GVC文献理论发展不足，Yeung（2021）与Boschma（2022）发起了全球生产网络（GPN）与演化经济地理学（EEG）文献交叉对话，本文旨在为该对话作出贡献。</p></div><div class="field"><h3>研究问题</h3><p>如何基于演化经济地理学中的相关性与经济复杂性文献，构建一个面向区域尺度GVC研究的理论-分析框架，以理解区域发展新GVC、升级现有GVC的能力，以及区域为何会经历现有GVC的丧失或降级。</p></div><div class="field"><h3>研究假说</h3><ul><li>区域发展复杂价值链和升级现有价值链的能力，很可能取决于其与区域内既有价值链的相关程度（原文以&#x27;would claim&#x27;形式表述的理论主张，而非正式统计假设）。</li><li>区域在产业-功能空间中若专业化于网络核心的众多产业-功能，则拥有较多向新产业-功能多元化的选择；若专业化于边缘的少数产业-功能，则多元化机会很少。</li><li>高收入区域往往位于产业-功能空间核心、拥有较多发展复杂产业-功能的选择，低收入区域往往位于边缘、多元化机会有限，从而区域收入差距可能因多元化过程而被强化（原文称此&#x27;仍需在GVC情形下检验&#x27;）。</li><li>价值链联系本身不促进功能升级，只有能获取跨区域互补能力的价值链联系才起作用。</li><li>复杂产业-功能在缺乏本地产业-功能正外部性时更可能退出区域。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>本文为理论-分析性论文，未报告实证结果；作者指出初步结果显示区域发展新复杂VC与升级现有VC的能力确实取决于与既有VC的相关程度（Cortinovis et al. 2020; Hernández-Rodríguez et al. 2023）。</li><li>初步证据倾向于表明，当缺乏来自本地产业-功能的正外部性时，复杂产业-功能更可能退出区域（Hernández-Rodríguez et al. 2023）。</li><li>Pinheiro et al. (2022)发现高收入区域往往具有向复杂活动多元化的高潜力，低收入区域更多依赖低复杂度的相关活动进行多元化。</li><li>Jaax et al. (2023)发现截至2020年没有去全球化、价值链区域化和回流的普遍趋势（作者引用的文献结论）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出一个面向区域GVC研究的理论-分析框架，将相关性、经济复杂性与区域多元化文献结合，引入一种定量方法，与GVC的定性方法互补。</li><li>提出以&#x27;区域-产业-功能&#x27;为分析单元，同时考虑横向升级（新产业）与纵向升级（新功能），并构建产业-功能间相关性测度与复杂度测度。</li><li>指出该框架可贡献于不平衡发展演化、区域多元化、低附加值陷阱、区域不平等、跨区域VC联系与升级、区域创新政策（如智慧专业化战略）以及GVC升级与降级统一分析等议题。</li><li>强调制度与地缘政治因素在区域GVC研究中的作用，并将其列为未来研究方向。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学（EEG）中的相关性、经济复杂性与区域多元化文献（Hidalgo et al. 2007, 2018; Hidalgo and Hausmann 2009; Boschma 2017, 2022; Balland et al. 2019, 2022; Rigby et al. 2022），并借鉴全球生产网络（GPN）文献与GVC集群/升级文献。</p></div><div class="field"><h3>关键假设</h3><ul><li>历史起作用：解释区域尺度GVC动态时，区域既有能力与活动路径重要。</li><li>进入新活动有风险且成本高，因为需要开发与适配能力（知识、技能、制度）；新活动所需能力与本地能力供给的匹配度越高（越相关），成本与风险越低。</li><li>复杂活动组合多种能力，其他区域难以掌握、开发与生产，因而经济价值更高；低复杂活动依赖许多区域都能掌握的能力，经济价值较低。</li><li>产业-功能之间的相关性可由地理共现（geographical co-occurrence）推断，即共享相似（但不完全相同）的能力。</li><li>复杂度可由产业-功能的非普遍性（non-ubiquity）与所需能力的多样性来衡量，且复杂度可随时间因技术变化或标准化/普遍化过程而改变。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>相关性机制：区域倾向于向与既有活动相关的活动多元化，因为相关活动所需能力与本地能力供给匹配，开发成本与风险较低。</li><li>复杂性机制：复杂活动组合多种能力、难以被其他区域复制，因而经济收益更高；区域能力既提供升级与多元化的机会，也构成限制。</li><li>低附加值陷阱机制：区域因与高复杂产业-功能的相关度低而缺乏向高复杂产业-功能多元化的机会，缺少沿GVC阶梯上移的相关能力，从而被困于低复杂度附加值陷阱。</li><li>跨区域联系机制：能获取区域缺失的互补能力的价值链联系提高区域成功多元化进入复杂产业-功能的可能性，从而促进功能升级；仅存在VC联系本身不足以促进功能升级。</li><li>降级/退出机制：未牢固锚定或嵌入本地能力的产业-功能（尤其复杂产业-功能）在缺乏本地正外部性时更可能衰退与消失。</li><li>制度机制：不利的区域制度环境（如低政府质量）可能成为GVC升级过程的障碍；既有制度可能促进需要相似制度的新产业-功能发展，也可能需要制度变迁（原文作为研究议题提出）。</li></ul></div><div class="field"><h3>变量关系</h3><p>区域在产业-功能空间中的位置（核心/边缘）决定其多元化机会集合；与既有产业-功能的相关度影响新产业-功能进入的成本与概率；产业-功能的复杂度影响多元化的经济收益及被其他区域复制的难度；跨区域VC联系提供互补能力，调节区域向复杂产业-功能多元化的可能性；本地正外部性的缺失与复杂产业-功能的退出相关。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域历史积累的能力集合 → 区域在产业-功能空间中的位置（核心或边缘）</li><li>产业-功能间相关度（地理共现）→ 新产业-功能进入的成本与风险 → 区域多元化/升级的可能性</li><li>产业-功能复杂度（非普遍性×能力多样性）→ 多元化的经济收益与难以复制性 → 区域收入与不平等</li><li>区域与高复杂产业-功能的相关度低 → 缺乏向高复杂活动多元化的机会 → 锁定于低复杂度附加值陷阱</li><li>跨区域VC联系提供区域缺失的互补能力 → 提高进入复杂产业-功能的概率 → 功能升级</li><li>本地正外部性缺失 + 产业-功能未嵌入本地能力 → 复杂产业-功能退出 → 降级</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论论文）。原文提及可用的数据包括World Input-Output数据（Timmer et al. 2015, 2019）与OECD Inter-Country Input-Output数据（OECD 2021），并指出次国家尺度数据革命尚未发生；图1的欧洲产业-功能空间示例来源于Hernández-Rodríguez et al. (2023)，以职业作为功能的代理变量。</p></div><div class="field"><h3>样本期</h3><p>不适用（理论论文）；原文未说明</p></div><div class="field"><h3>变量</h3><ul><li>区域-产业-功能（region-industry-function）：分析单元，同时刻画区域生产/出口什么（产业）与生产/出口时实际做什么（任务或功能）。</li><li>产业-功能间相关性（relatedness）：基于地理共现构建的产业-功能网络，衡量产业-功能是否共享相似能力。</li><li>产业-功能复杂度（complexity）：基于非普遍性与所需能力多样性衡量掌握该产业-功能所需能力的难度，可随时间变化。</li><li>横向升级（horizontal upgrading）：新价值链的形成，即新产业的形成。</li><li>纵向升级（vertical upgrading）：既有价值链中新功能的建立，如新的研发或管理功能。</li><li>功能升级（functional upgrading）：进入价值链上提供更高附加值的产业与功能。</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）；原文未说明具体计量模型</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）；原文未说明</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）；原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）；原文未说明</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1. An example of the industry-function space in Europe（来源：Hernández-Rodríguez et al. 2023；左图突出职业，右图标注产业；网络存在紧密连接的核心与连接稀疏或未连接的边缘）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将EEG的相关性/复杂性框架系统移植到区域尺度GVC研究，提出以&#x27;区域-产业-功能&#x27;为单元、同时涵盖横向与纵向升级的分析框架，并用复杂度而非预设的功能附加值排序来界定升级与降级，回应了GVC文献理论发展不足的问题，并与GPN-EEG交叉对话相衔接。</p></div><div class="field"><h3>方法优点</h3><p>以地理共现构建产业-功能空间、以非普遍性与能力多样性测度复杂度，为区域GVC研究提供了可操作的定量工具；复杂度测度可随时间变化，能容纳技术变化与标准化过程；框架可统一分析升级与降级，并可与跨区域联系、政策设计（如智慧专业化）对接。</p></div><div class="field"><h3>局限</h3><ul><li>本文为理论-分析性论文，未提供新的实证检验；作者自述多项主张（如高/低收入区域在产业-功能空间中的位置差异、跨区域VC联系对功能升级的作用）&#x27;仍需在GVC情形下检验&#x27;。</li><li>以职业代理功能、以地理共现推断能力共享，均为间接测度，原文未说明其效度检验。</li><li>作者本人指出，按功能预设附加值排序（如&#x27;微笑曲线&#x27;）在某些功能上可能相当任意，复杂度测度只是处理该问题的一种方式而&#x27;绝非唯一方式&#x27;。</li><li>导读所依据的正文为partial（缺失abstract、intro、theory、data、methods、results、robustness、conclusion等章节的完整内容），部分细节无法从现有文本确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（理论论文）；原文未说明。若后续将本框架用于实证，作者提出的核心因果主张（相关度与复杂度影响区域GVC升级/降级）面临相关度与复杂度指标的内生性问题，但原文未讨论识别策略。</p></div><div class="field"><h3>替代解释</h3><p>原文提及跨国公司投资可能诱发不相关多元化（Neffke et al. 2018; Elekes et al. 2019），提示区域GVC动态可能由跨国公司战略而非本地相关能力驱动；原文还强调制度与地缘政治因素（Yeung 2024）、主导企业在塑造东道区域资产与制度中的作用，这些均可作为相关度/复杂度解释之外的替代机制。</p></div><div class="field"><h3>未决问题</h3><ul><li>高收入区域位于产业-功能空间核心、低收入区域位于边缘这一预期是否在GVC数据中成立。</li><li>跨区域VC联系在何种条件下（获取互补能力）促进功能升级，何种条件下不促进。</li><li>跨国公司投资是否以及在多大程度上诱发不相关多元化。</li><li>制度与地缘政治因素如何与本地能力互动，影响GVC升级与降级。</li><li>制度互补性是否以及如何影响多元化过程与制度变迁。</li><li>次国家尺度GVC数据的构建与可得性问题如何解决。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将相关性/复杂度框架应用于区域GVC升级与降级的实证检验。</li><li>跨区域价值链联系与互补能力对功能升级的作用。</li><li>跨国公司投资与不相关多元化。</li><li>低附加值陷阱与区域收入不平等的GVC视角。</li><li>制度质量、制度互补性与GVC升级。</li><li>地缘政治与制度因素在区域GVC动态中的作用。</li><li>面向GVC升级的区域创新政策与智慧专业化战略设计，识别可提供互补能力的合作区域。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">演化经济地理学（EEG）</span><span class="tag">全球价值链（GVC）</span><span class="tag">全球生产网络（GPN）</span><span class="tag">相关性（relatedness）</span><span class="tag">经济复杂度（economic complexity）</span><span class="tag">区域多元化</span><span class="tag">产业-功能空间（industry-function space）</span><span class="tag">横向升级与纵向升级</span><span class="tag">功能升级与降级</span><span class="tag">低附加值陷阱</span><span class="tag">智慧专业化战略</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hidalgo et al. (2007)（产品空间）</li><li>Hidalgo and Hausmann (2009)（经济复杂度）</li><li>Boschma (2017)（相关性作为区域多元化驱动力）</li><li>Boschma (2022)（演化经济地理学视角下的全球价值链研究议程）</li><li>Balland et al. (2019)（智慧专业化政策：相关性、知识复杂度与区域多元化）</li><li>Yeung (2021, 2024)（全球生产网络与GVC动态）</li><li>Hernández-Rodríguez et al. (2023)（欧洲产业-功能空间）</li><li>Pinheiro et al. (2022)（区域向复杂技术/产业多元化的潜力）</li><li>Balland and Boschma (2021)（跨区域互补联系与智慧专业化）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

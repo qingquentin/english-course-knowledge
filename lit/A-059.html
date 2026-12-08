@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to reach new technological specialisation: The role of related technological capabilities and complementary technological linkages · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-059 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>How to reach new technological specialisation: The role of related technological capabilities and complementary technological linkages</h1>
+  <p class="cn-title">如何实现新的技术专业化：相关技术能力与互补性技术联系的作用</p>
+  <p class="meta"><b>M. Xu, C. Tao</b> · 2024 · Technological Forecasting and Social Change · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、技术创新经济学、经济地理学</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-059</span><a href="../papers_pdf/A-059.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-059.pdf#view=FitH" title="How to reach new technological specialisation: The role of related technological capabilities and complementary technological linkages PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>技术更新驱动经济增长与社会变革，需要不断实现新的技术专业化，因此寻找通往新技术专业化的有效路径是关键。已有研究对专业化本地技术与新技术之间关系的结论并不一致：路径依赖视角强调锁定，路径创造视角强调有意偏离，二者各有缺陷；同时已有研究缺乏对如何将相关技术能力与互补性技术联系有效结合的探讨。</p></div><div class="field"><h3>研究问题</h3><p>相关技术能力与互补性技术联系如何影响新技术专业化？二者是否存在联合影响，且这种联合影响是否具有时间与空间异质性？</p></div><div class="field"><h3>研究假说</h3><ul><li>H1：相关技术能力有利于促进新技术专业化。</li><li>H2a：跨区域技术联系的作用不是替代相关技术能力，而是补充相关技术能力以实现新技术专业化。</li><li>H2b：跨区域联系数量存在最优值，过多或过少都不利于新技术专业化的实现。</li><li>H3a：由于新技术专业化需要一定过渡期，相关技术能力与互补性技术联系的联合影响在短期内较弱。</li><li>H3b：基于不同地理位置，相关技术能力与互补性技术联系的联合影响在新技术专业化中存在差异。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>相关技术能力对新技术专业化的影响显著为正。</li><li>存在促进新技术专业化的最优跨区域技术联系数量，过多或过少都不利于新技术专业化。</li><li>上述结果保持稳健。</li><li>进一步考察发现，相关技术能力与互补性技术联系在整个样本期内可以共同推动新技术专业化，但在短期内较弱，在中国中西部地区甚至不显著。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>基于路径分支理论，探讨相关技术能力与互补性技术联系对新技术专业化的影响。</li><li>以往研究对相关技术能力的测度主要采用专利总数，缺乏对专利文本信息的挖掘；对技术关联的测度使用相关系数或HI指数，未深入检验不同技术领域间是否存在实际关联。本研究采用中国上市公司专利文本数据，参照共现原则，更精确地识别和确定新技术及其匹配的专业化本地技术。</li><li>识别出跨区域技术联系协助相关技术能力实现新技术专业化的互补能力，但实证分析显示这种作用在短期内较弱，且在中西部地区不显著。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>路径分支理论（path branching theory）；文中还讨论了路径依赖理论（David, 1985; Arthur, 1989）与路径创造理论（Garud and Karnøe, 2001）作为对照。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业具有有限理性，存在认知局限，倾向于进行渐进式创新。</li><li>企业部分地将专业化本地技术知识与新技术知识相结合，以创造新的专业化技术。</li><li>技术知识来源包括本地与非本地两条路径。</li><li>新技术专业化需要一年的过渡期（模型采用滞后一期的被解释变量）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>专业化技术企业通过向子公司转移技术知识、重组继承的专业化技术知识来开发新技术。</li><li>专业化技术企业结合生产经营经验形成新的技术部门，引入新知识培育新技术。</li><li>专业化技术企业中的部分工人追求新挑战而流向新企业，新老工人差异化技术技能之间的冲突刺激新技术产生。</li><li>新技术企业采取迂回策略，选址于本地市场边缘的利基市场以避开专业化本地技术。</li><li>利基市场作为本地与非本地边界的守门人，吸引具有前景认同感和吸收能力的专业化非本地技术企业，形成互补性技术联系，弥补知识缺口并分担实施成本。</li><li>跨区域技术联系数量需控制在合理区间：过多会使实施企业负担过重，过少则难以提供充分有效的帮助。</li></ul></div><div class="field"><h3>变量关系</h3><p>相关技术能力（RTC）线性项正向影响新技术专业化（NTS）；跨区域联系数量（NTL）以二次项形式进入模型，呈倒U型关系；RTC与互补性技术联系（CTL）的交互项刻画二者的联合影响；控制变量包括人均国民生产总值（PGDP）与技术市场成交额（TDEL），并控制省份、技术领域与年份固定效应。</p></div><div class="field"><h3>机制链条</h3><ul><li>专业化本地技术 → 相关技术能力 → 重组/引入新知识 → 新技术专业化</li><li>利基市场 → 吸引专业化非本地技术企业 → 互补性技术联系 → 弥补知识缺口、分担成本 → 新技术专业化</li><li>相关技术能力 × 互补性技术联系 → 联合推动新技术专业化（长期显著、短期较弱、区域异质）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>中国国家知识基础设施（CNKI）专利数据库中的中国上市公司专利文本数据；专利类型包括发明专利授权、发明专利公开和实用新型专利；依据专利地址归属省份，依据共同专利申请人及多类别属性信息确定跨区域联系数量与相关技术领域。</p></div><div class="field"><h3>样本期</h3><p>2000—2020年</p></div><div class="field"><h3>变量</h3><ul><li>新技术专业化（NTS）：若省份i在t-1期在技术领域h不具有比较优势（RTA=0）而t期具有比较优势（RTA=1），则NTS=1，否则为0；技术领域采用国际专利分类四位码。</li><li>相关技术能力（RTC）：省份i中与新技术领域h相关的所有专业化本地技术领域之和，与所有与h相关的技术领域之和的比值乘以100，取值0—100。</li><li>互补性技术联系（CTL）：将非本地专业化技术领域关联度（CLD）与跨区域联系数量（NTL）相乘并加总乘以100。</li><li>跨区域联系数量（NTL）：依据同一专利中共同出现的专利申请人信息，按共现原则汇总省份i与i&#x27;之间的跨区域联系。</li><li>控制变量：人均国民生产总值（PGDP）衡量经济发展；技术市场成交额（TDEL）刻画技术市场成熟度。</li></ul></div><div class="field"><h3>计量模型</h3><p>基准模型以一年滞后被解释变量NTS为因变量，纳入相关技术能力（RTC）线性项、跨区域联系数量（lnNTL）的二次项、RTC与互补性技术联系（lnCTL）的交互项，并加入控制变量及省份、技术领域、年份固定效应（式1）。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>文中称对基准模型进行了稳健性检验以验证实证结果，并称结果保持稳健；具体稳健性检验方法原文未说明。</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 1：核心变量之间的统计关系</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将路径分支理论用于整合相关技术能力与互补性技术联系两条知识来源，提出二者互补而非替代的关系，并以倒U型关系刻画跨区域联系数量的最优区间，在概念上调和了路径依赖与路径创造两种视角的张力。</p></div><div class="field"><h3>方法优点</h3><p>利用专利文本中的共现信息识别技术关联与新技术领域，相较以专利总数或相关系数、HI指数测度技术关联的做法更能反映技术领域间的实际联系；模型同时纳入二次项与交互项，可检验非线性与联合效应；采用滞后一期因变量以体现过渡期。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的正文为部分节选，缺失摘要、引言、理论、数据、方法、结果、稳健性与结论等章节，样本量、描述性统计、回归系数与显著性水平等均无法从现有文本确认。</li><li>以一年作为新技术专业化的过渡期属于设定性选择，原文未说明其依据或替代设定的检验。</li><li>以专利数据衡量技术专业化可能遗漏非专利化创新活动。</li><li>区域异质性分析仅按东中西划分，原文未说明更细的地理或制度区分。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明识别策略与内生性处理；相关技术能力、跨区域联系与新技术专业化之间可能存在反向因果（已专业化的新技术领域会反过来增加相关技术能力与联系）与遗漏变量问题（如区域创新政策、产业基础），现有文本无法确认作者如何处理。</p></div><div class="field"><h3>替代解释</h3><p>新技术专业化的实现也可能由区域研发投入强度、人力资本水平、产业政策扶持或外资进入等因素驱动，而非仅由相关技术能力与互补性技术联系决定；倒U型关系也可能反映联系数量的测度误差或规模效应而非真实的最优联系数量。</p></div><div class="field"><h3>未决问题</h3><ul><li>跨区域联系数量的最优值具体是多少，原文未说明。</li><li>短期较弱、中西部不显著的机制是认知距离、交易成本还是能力积累不足，原文未给出区分性检验。</li><li>相关技术能力与互补性技术联系之间的替代或互补关系在不同技术复杂度下是否变化，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>以更细颗粒度的专利引用或发明人流动数据刻画跨区域技术联系</li><li>对过渡期长度与联系数量阈值进行敏感性分析</li><li>引入政策冲击或准自然实验以缓解内生性</li><li>比较不同技术复杂度与不同区域制度环境下联合效应的差异</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">新技术专业化（New Technological Specialisation）</span><span class="tag">相关技术能力（Related Technological Capabilities）</span><span class="tag">互补性技术联系（Complementary Technological Linkages）</span><span class="tag">跨区域技术联系（Interregional Technological Linkages）</span><span class="tag">路径分支理论（Path Branching Theory）</span><span class="tag">路径依赖与路径创造</span><span class="tag">技术关联与共现原则</span><span class="tag">显示性技术比较优势（RTA）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma (2014) 关于路径分支与区域技术演化的研究</li><li>Hidalgo et al. (2007) 关于技术比较优势与产品空间的研究</li><li>Hidalgo et al. (2018) 关于经济复杂性与技术专业化的研究</li><li>Balland et al. (2019) 关于技术关联与新技术专业化的研究</li><li>Balland and Boschma (2021a, 2021b) 关于互补性技术与跨区域联系的研究</li><li>Laffi and Boschma (2022) 关于工业3.0技术基础与工业4.0技术的研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-06</footer>
+</main>
+</body>
+</html>

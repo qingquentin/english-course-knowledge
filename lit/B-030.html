@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>If Technology Has Arrived Everywhere, Why Has Income Diverged? · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-030 · B 模块 · 区域增长与区域差距</p>
+  <h1>If Technology Has Arrived Everywhere, Why Has Income Diverged?</h1>
+  <p class="cn-title">如果技术已无处不在，为何收入仍分化？</p>
+  <p class="meta"><b>D. Comin, M. Mestieri</b> · 2018 · American Economic Journal: Macroeconomics · 期刊论文</p>
+  <p class="meta">研究领域：技术扩散、跨国收入差距、宏观增长</p>
+  <div class="kwbar"><span class="kwchip">技术扩散<small>technology diffusion · 创新地理; 衔接 Vol.1 Ch.6 区域增长模型中的技术创新与扩散</small></span><span class="kwchip">区域收敛<small>regional convergence · Vol.4 Regional (Di)Convergence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">量化空间结构模型 · Quantitative Spatial / Structural Estimation</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-030</span><a href="../papers_pdf/B-030.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-030.pdf#view=FitH" title="If Technology Has Arrived Everywhere, Why Has Income Diverged? PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>过去两百年间新技术传入发展中国家的速度大幅加快，几乎“到达了每个角落”，但富国与穷国的人均收入差距却持续扩大（大分流），亟待统一解释。</p></div><div class="field"><h3>研究问题</h3><p>既然新技术在跨国采用滞后上已明显收敛，为什么全球跨国收入差距在过去两百年反而发散？</p></div><div class="field"><h3>研究假说</h3><ul><li>技术扩散存在两个独立边际：首次采用滞后（广延边际）与采用后的渗透强度（集约边际）</li><li>采用滞后收敛而渗透强度发散，共同主导了 1820 年以来的跨国收入大分流</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>跨国历史数据显示：富国与穷国在技术首次采用滞后（adoption lags）上显著收敛，但在采用后的渗透强度（intensity of use）上显著发散</li><li>19 世纪收入发散主要由采用滞后差异驱动，20 世纪则主要由渗透强度差异驱动</li><li>结构增长模型表明，技术扩散模式的上述演变可解释 1820 年以来约 80% 的跨国收入大分流</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次基于两百年跨国历史数据同时刻画技术扩散的广延边际与集约边际</li><li>量化证明技术渗透强度发散是当代跨国收入差距的核心驱动力</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>两部门技术采用与内生增长模型，区分新技术进入一个国家的固定采用门槛与后续在生产中深度普及的集约边际。</p></div><div class="field"><h3>关键假设</h3><ul><li>国家 TFP 取决于已采用技术的广度（滞后）与深度（渗透率）</li><li>不同国家在采用成本与使用强度扭曲上存在差异</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>广延边际（采用滞后收敛）：通信与贸易发展使新技术更快传入发展中国家</li><li>集约边际（渗透强度发散）：由于人力资本、制度与配套基础设施不足，新技术在穷国仅停留在少数部门而难以全面普及</li><li>宏观放大效应：渗透强度差距通过资本积累与 TFP 复利效应演变为长期收入大分流</li></ul></div><div class="field"><h3>变量关系</h3><p>采用滞后缩短（收敛）+ 渗透强度差距扩大（发散）→ 跨国 TFP 持续分化 → 全球收入大分流。</p></div><div class="field"><h3>机制链条</h3><ul><li>前沿新技术涌现</li><li>跨国首次引入（采用滞后收敛）</li><li>国内深度普及受阻（渗透强度发散）</li><li>解释 80% 跨国收入大分流</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>扩展版 CHAT 历史技术扩散数据库，覆盖 1820–2000 年间跨国多代技术（蒸汽船、铁路、电报、电力、汽车、电话、计算机、互联网等）。</p></div><div class="field"><h3>样本期</h3><p>1820–2000</p></div><div class="field"><h3>变量</h3><ul><li>技术采用滞后（adoption lag）</li><li>长期渗透强度（intensive margin）</li><li>人均 GDP</li><li>TFP</li></ul></div><div class="field"><h3>计量模型</h3><p>基于模型推导的非线性扩散方程分别估计各国各技术的滞后参数与渗透强度参数，并嵌入一般均衡增长模型做反事实核算。</p></div><div class="field"><h3>识别策略</h3><p>利用结构扩散方程分离广延与集约两类参数，并通过反事实模拟分解二者对 1820–2000 跨国收入方差的贡献。</p></div><div class="field"><h3>内生性处理</h3><p>通过模型结构约束与多技术跨期面板检验参数识别的稳定性。</p></div><div class="field"><h3>稳健性检验</h3><p>按西方国家 vs 非西方国家分组、分 19/20 世纪子时期及替换不同技术子集均稳健。</p></div><div class="field"><h3>关键图表</h3><ul><li>采用滞后收敛趋势图</li><li>渗透强度发散趋势图</li><li>大分流 80% 贡献度反事实分解表</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>打破「技术传到就会收敛」的直觉，用双边际框架统一解释了近两百年全球收入发散。</p></div><div class="field"><h3>方法优点</h3><p>超长历史跨度数据与严谨的结构增长核算结合，反事实分解清晰有力。</p></div><div class="field"><h3>局限</h3><ul><li>对造成渗透强度发散的深层制度与市场摩擦原因分析相对概括</li></ul></div><div class="field"><h3>识别问题</h3><p>渗透强度与人均收入水平本身存在互为因果，结构分解依赖模型参数设定。</p></div><div class="field"><h3>替代解释</h3><p>地理禀赋、殖民制度与人力资本积累差异可能是导致渗透强度发散的共同上游原因。</p></div><div class="field"><h3>未决问题</h3><ul><li>数字与生成式 AI 技术是否会延续「到达很快、深度使用发散」的历史规律。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>AI 在企业与地区间的集约边际普及差距</li><li>技术渗透与地方人力资本互补性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">采用滞后 (adoption lag)</span><span class="tag">渗透强度 (intensive margin)</span><span class="tag">大分流 (Great Divergence)</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Comin &amp; Hobijn (2010) An Exploration of Technology Diffusion</li><li>Keller (2004) International Technology Diffusion</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 </footer>
+</main>
+</body>
+</html>

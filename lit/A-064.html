@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The impact of relatedness and unrelatedness on breakthrough innovation in China: Examining the role of complementary interregional linkages · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-064 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>The impact of relatedness and unrelatedness on breakthrough innovation in China: Examining the role of complementary interregional linkages</h1>
+  <p class="cn-title">关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用</p>
+  <p class="meta"><b>H. Chen, P. Chen, S. Hu, X. Cao, G. Zeng</b> · 2025 · Applied Geography · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、创新经济学</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-064</span><a href="../papers_pdf/A-064.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-064.pdf#view=FitH" title="The impact of relatedness and unrelatedness on breakthrough innovation in China: Examining the role of complementary interregional linkages PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>在知识经济时代，创新是企业和区域获取核心竞争优势的关键因素；创新按技术新颖性和影响范围可分为渐进式创新与突破性创新。区域多样化理论认为关联与非关联多样化都是新技术产生的内生驱动力，而“蜂鸣—管道”理论强调外部联系是获取区域外多样化和互补性知识的重要渠道。但现有文献通常用国家或全球共现数据定义技术联系，假设技术间联系在所有区域固定不变，忽视了区域层面技术联系的动态性和情境依赖性。本文试图讨论本地知识基础与互补性区域间联系对区域突破性技术发展的影响。</p></div><div class="field"><h3>研究问题</h3><p>技术关联性（relatedness）与技术非关联性（unrelatedness）如何影响中国城市突破性创新的进入与增长？互补性区域间联系（complementary interregional linkages）在其中发挥什么作用，特别是其与关联性、非关联性的交互作用如何？</p></div><div class="field"><h3>研究假说</h3><ul><li>技术关联性正向促进突破性技术创新的进入与增长。</li><li>技术非关联性对突破性技术创新（尤其是增长）具有正向影响。</li><li>互补性区域间联系是突破性创新进入与增长的重要驱动力。</li><li>互补性联系与技术关联性的交互对突破性创新具有正向作用；互补性联系与技术非关联性的交互对突破性技术增长具有负向作用（原文未以规范假说形式列出，上述为根据文献综述与结论归纳的待检验命题）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>技术关联性比非关联性对中国城市突破性创新的出现和增长更为关键：技术关联性显著促进突破性创新的进入与增长，而技术非关联性仅对突破性创新的增长产生正向影响。</li><li>互补性联系是突破性创新进入与增长的重要驱动力。</li><li>互补性联系与技术非关联性的交互对既有技术领域内突破性创新的技术增长具有负向效应；作者解释为互补性联系代表技术领域内的区域间连接程度，当区域引入缺失的关联技术时，会提升区域内技术关联水平并相应削弱技术非关联水平，而在技术演化成熟阶段，突破性创新增长需要依赖非关联性知识组合。</li><li>基准回归中，关联性密度（RelD）对突破性创新进入的系数在单独回归中为0.024*，联合回归中为0.061**和0.062**；非关联性密度（UnrelD）单独回归为−0.017（不显著），联合回归为−0.063**和−0.060**；互补性联系（CL）系数为1.039***、1.043***、1.113***；RelD×CL交互项为0.226***，UnrelD×CL交互项为−0.774（不显著）。</li><li>对突破性技术增长（BP-share）的回归中，RelD系数为0.002***、0.002**、0.002**；UnrelD系数为0.002**、0.000*、0.000*；CL系数为0.042*、0.041*、0.041*；RelD×CL为0.039***，UnrelD×CL为0.035（不显著）。</li><li>时空特征方面：2000—2020年中国8个技术部门的突破性创新存在显著的部门差异，化学冶金、电气、物理和交通部门规模明显高于纺织造纸、固定结构、机械工程部门；突破性创新经历了明显的部门接续。空间上呈不均衡发展，2000—2005年仅122个城市拥有突破性专利，主要为省会、直辖市和区域中心城市，此后拥有突破性创新的城市数量持续增加，但空间差异依然显著。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>构建了一个整合技术关联性、技术非关联性与互补性联系的理论分析框架，并以中国为案例进行实证检验。</li><li>将区域层面动态的、情境依赖的技术联系纳入分析，指出互补性联系可以识别全球数据未捕捉但具有区域适用性的潜在关联（latent relatedness）技术组合。</li><li>区分突破性技术进入（二元变量）与突破性技术增长（连续变量），分别采用面板Logit模型与OLS面板模型进行回归。</li><li>揭示关联性与非关联性在突破性创新进入与增长阶段的差异化作用，以及互补性联系与二者交互的异质性效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>区域多样化理论（related and unrelated diversification、Jacobs外部性、知识溢出与知识重组）与“蜂鸣—管道”理论（buzz-pipelines，外部联系作为获取区域外多样化和互补性知识的渠道，避免认知锁定与僵化思维）。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域多样化的知识基础更有利于知识重组和创新，从而促成技术突破。</li><li>并非所有创新者都能同等从区域创新生态系统内获取新知识中获益。</li><li>并非所有区域间联系都促进技术创新，只有具有互补性和相关性的联系才有助于新知识产生。</li><li>现有文献用国家或全球共现数据定义技术联系并假设其跨区域固定，但区域层面技术联系是动态且情境依赖的；区域创新者可通过本地化知识重构和外部联系重构技术关联网络。</li><li>互补性联系指城市间围绕本地知识相关但本地缺失的额外知识进行的交流与合作。</li><li>突破性创新是沿特定技术轨迹的断裂，代表全新的产品、技术或工艺，区别于渐进式创新。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>知识重组机制：多样化知识基础促进知识重组，进而实现技术突破。</li><li>外部知识获取机制：通过区域间互补性联系连接外部知识库，避免认知锁定和僵化思维。</li><li>潜在关联识别机制：互补性联系可识别全球共现数据未捕捉但具有区域适用性的潜在关联技术组合。</li><li>关联—非关联替代机制：当区域通过互补性联系引入缺失的关联技术时，区域内技术关联水平上升、技术非关联水平相应下降；在技术演化成熟阶段，突破性创新增长需依赖非关联性知识组合，故互补性联系与非关联性的交互对突破性技术增长呈负向效应。</li></ul></div><div class="field"><h3>变量关系</h3><p>核心解释变量为技术关联性密度（RelD）、技术非关联性密度（UnrelD）、互补性联系（CL）及CL与RelD、UnrelD的交互项；被解释变量为突破性技术进入（BPenter，0/1二元变量）与突破性技术增长（BPshare，连续变量）；控制变量包括人均GDP（pcGDP）、科技投入（STI，城市科技投入占政府预算支出比重）、人口密度（Dense）、外商直接投资（FID）、技术存量（TechStock）。所有变量经Min-Max归一化处理，解释变量取滞后1期。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域多样化知识基础（关联/非关联）→ 知识重组与溢出 → 突破性创新进入与增长</li><li>区域间互补性联系 → 获取外部互补知识、避免认知锁定 → 突破性创新进入与增长</li><li>互补性联系 × 技术关联性 → 强化关联知识的区域间连接 → 促进突破性创新</li><li>互补性联系 × 技术非关联性 → 引入缺失关联技术、降低区域内非关联水平 → 抑制成熟技术领域的突破性技术增长</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>IncoPat专利数据库（https://www.incopat.com）2000年1月至2020年12月中国全部授权发明专利，剔除申请人来自外国及中国香港、澳门、台湾地区的专利后保留412万件有效授权发明专利，按申请人地址分配到城市；同时使用城市社会经济数据。数据检索于2024年6月进行，因授权专利数据存在申请与公布之间的时滞，研究期终点设为2020年。</p></div><div class="field"><h3>样本期</h3><p>2000—2020年</p></div><div class="field"><h3>变量</h3><ul><li>突破性创新：突破性技术进入（BPenter，二元变量0/1）与突破性技术增长（BPshare，连续变量）；突破性创新被界定为沿特定技术轨迹的断裂、非增量式创新。</li><li>技术关联性密度（RelD）：遵循Boschma等的方法，结合共现矩阵与比较技术优势测度；先基于专利IPC代码计算技术类别两两共现概率，单一专利涉及多个IPC代码时，任意2个IPC代码在同一专利中共现即视为技术相关。</li><li>技术非关联性密度（UnrelD）：原文未给出完整定义与公式（正文节选缺失）。</li><li>互补性联系（CL）：指城市与其他城市围绕本地知识相关但本地缺失的额外知识进行的交流与合作；例如在整体区域s中技术i与技术j关联，城市r缺乏技术j而城市u在技术j上具有比较优势，则城市r与城市u围绕技术j的合作即为互补性联系；采用Balland &amp; Boschma（2021）提出的6个步骤测度。</li><li>控制变量：人均GDP（pcGDP）；科技投入（STI，城市科技投入占政府预算支出比重）；人口密度（Dense，每平方公里人数）；外商直接投资（FID）；技术存量（TechStock）。</li><li>所有变量采用Min-Max归一化方法标准化。</li><li>技术部门按IPC分为8类：A人类生活必需；B作业运输；C化学冶金；D纺织造纸；E固定建筑；F机械工程、照明、加热、武器、爆破；G物理；H电学。</li></ul></div><div class="field"><h3>计量模型</h3><p>突破性技术进入采用面板Logit模型：Logit(BPenter_irt)=Ln[BPenter_irt/(1−BPenter_irt)]=β0+β1RelD_{i,r,t−1}+β2UnrelD_{i,r,t−1}+β3CL_{i,r,t−1}+β4Interact_{i,r,t−1}+β5Control_{i,r,t−1}+ωr+φi+αt+εirt（式7）；突破性技术增长采用OLS面板模型：BPshare_irt=β0+β1RelD_{i,r,t−1}+β2UnrelD_{i,r,t−1}+β3CL_{i,r,t−1}+β4Interact_{i,r,t−1}+β5Control_{i,r,t−1}+ωr+φi+αt+εirt（式8）。其中Interact为技术（非）关联性与互补性联系的交互项，模型包含时间、城市与技术领域固定效应（ωr、φi、αt），εirt为误差项。回归前进行共线性诊断与变量标准化，VIF诊断显示所有变量VIF值低于5，不存在共线性问题。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（正文节选缺失methods章节；从可见文本看，主要通过解释变量取1期滞后以缓解反向因果，并控制城市、时间与技术领域固定效应）。</p></div><div class="field"><h3>内生性处理</h3><p>为避免反向因果导致结果偏误，回归中对变量取1期滞后；其余内生性处理原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>采用3种方法进行稳健性检验：（1）改变回归方法，使用泊松伪最大似然估计（PPML），以处理面板数据中的零膨胀问题，并在存在过度分散时提供稳健、一致且具有经济含义的估计（表5模型1、2）；（2）替换被解释变量，改变突破性专利的界定阈值，以各技术类别当年被引最高的前2%专利作为突破性专利的定义（表5模型3、4）；（3）对样本进行缩尾处理（shrinkage treatment）后进行时间滞后回归（表5模型5、6）。此外还进行了异质性分析，按经济发展水平用自然断点法将样本城市分为高、中、低水平经济城市三类。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：变量描述性统计</li><li>表2：方差膨胀因子（VIF）共线性诊断</li><li>表3：关联性、非关联性与互补性联系对突破性创新进入的影响（模型1—5，N=9226）</li><li>表4：关联性、非关联性与互补性联系对突破性技术增长的影响（模型1—5，N=108768，R²=0.029）</li><li>表5：稳健性检验结果（PPML、前2%被引阈值、缩尾处理）</li><li>表6（异质性分析表）：高、中、低水平经济城市的回归结果</li><li>图2：2000—2020年中国8个技术部门突破性创新的时间演变</li><li>图3：不同时间窗口中国城市突破性专利数量的空间分布</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将区域多样化理论与“蜂鸣—管道”理论整合，构建了关联性、非关联性与互补性联系共同作用于突破性创新的分析框架，并强调区域层面技术联系的动态性与情境依赖性，提出互补性联系可识别全球数据未捕捉的潜在关联技术组合，这对理解突破性创新的区域知识基础与外部联系交互具有一定的理论整合意义。</p></div><div class="field"><h3>方法优点</h3><p>区分突破性技术进入与增长两类被解释变量并分别采用面板Logit与OLS面板模型，较单一指标更细致；解释变量取滞后1期以缓解反向因果；控制城市、时间与技术领域固定效应；稳健性检验采用PPML处理零膨胀、替换被解释变量阈值、缩尾处理三种方式，并辅以按经济发展水平的异质性分析，检验较为系统。</p></div><div class="field"><h3>局限</h3><ul><li>正文标注缺失methods章节，且节选文本不完整（如摘要被截断、技术非关联性密度的完整定义与公式缺失、部分表格数值不完整），本导读只能依据可见文本填写，部分字段无法确认。</li><li>突破性创新的识别依赖专利被引阈值（如各技术类别当年被引前2%），专利引用存在时间累积效应和截断问题，可能影响突破性创新的测度。</li><li>互补性联系的测度依赖Balland &amp; Boschma（2021）的6步法，但节选未展示完整步骤，测度的可复现性无法从现有文本确认。</li><li>样本为2000—2020年中国城市授权发明专利，结论的外部有效性（其他国家或非专利形式的创新）无法从现有文本确认。</li><li>异质性分析中部分核心变量系数不显著（如高水平经济城市RelD对BP-enter为−0.023，低水平经济城市UnrelD对BP-enter为0.048），分组结论的稳健性有限。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文仅以解释变量滞后1期缓解反向因果，未见工具变量、准自然实验或外生冲击等更强的因果识别策略；互补性联系可能与区域创新能力互为因果，遗漏变量（如区域创新政策、产业政策、高校与科研机构布局）也可能同时影响互补性联系与突破性创新，因果解释需谨慎。</p></div><div class="field"><h3>替代解释</h3><p>突破性创新的时空集聚可能部分由区域经济发展水平、创新政策、科研机构与人才分布等未观测因素驱动，而非仅由技术关联性与互补性联系驱动；互补性联系与非关联性交互的负向效应也可能反映技术生命周期阶段差异或专利引用截断，而非作者所强调的“引入缺失关联技术降低区域内非关联水平”机制。</p></div><div class="field"><h3>未决问题</h3><ul><li>技术非关联性密度（UnrelD）的完整测度方法与公式是什么？</li><li>互补性联系的6步测度法的具体操作细节及其稳健性如何？</li><li>突破性创新识别阈值的选取（如前2%被引）对结论的敏感性如何？</li><li>关联性与非关联性在突破性创新进入与增长阶段作用差异的微观机制是什么？</li><li>互补性联系与非关联性交互的负向效应在不同技术生命周期阶段是否一致？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>采用工具变量或政策冲击等更强识别策略检验互补性联系对突破性创新的因果效应。</li><li>比较不同突破性创新测度（专利被引、技术新颖性、专家评价）下结论的稳健性。</li><li>将分析拓展至企业层面或跨区域创新网络层面，检验微观主体行为机制。</li><li>考察技术生命周期阶段对关联性、非关联性与互补性联系作用的调节效应。</li><li>开展跨国比较研究，检验中国情境下结论的外部有效性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">突破性创新（breakthrough innovation）</span><span class="tag">渐进式创新（incremental innovation）</span><span class="tag">技术关联性（technological relatedness）</span><span class="tag">技术非关联性（technological unrelatedness）</span><span class="tag">技术关联性密度（RelD）</span><span class="tag">技术非关联性密度（UnrelD）</span><span class="tag">互补性区域间联系（complementary interregional linkages）</span><span class="tag">区域多样化理论（regional diversification theory）</span><span class="tag">雅各布斯外部性（Jacobs&#x27; externalities）</span><span class="tag">蜂鸣—管道理论（buzz-pipelines）</span><span class="tag">潜在关联（latent relatedness）</span><span class="tag">比较技术优势</span><span class="tag">IPC共现矩阵</span><span class="tag">知识重组</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma et al. (2023)：本文技术关联性密度测度所遵循的方法来源。</li><li>Balland &amp; Boschma (2021)：本文互补性联系6步测度方法的来源。</li><li>Balland &amp; Boschma (2022)：技术关联性密度作为技术间连通性有效指标的文献。</li><li>Balland &amp; Rigby (2017)：多样化知识基础促进知识重组与突破性创新的文献。</li><li>Bathelt et al. (2004)：“蜂鸣—管道”理论原始文献。</li><li>Hidalgo et al. (2007)：技术联系共现数据定义的经典文献。</li><li>Boschma &amp; Iammarino (2009)：多样化集聚知识溢出与创新的文献。</li><li>Miguelez &amp; Moreno：区域间联系互补性与相关性促进新知识的文献（原文引用信息不完整）。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-08</footer>
+</main>
+</body>
+</html>

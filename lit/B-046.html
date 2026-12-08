@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional inequality in Europe: evidence, theory and policy implications · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-046 · B 模块 · 区域增长与区域差距</p>
+  <h1>Regional inequality in Europe: evidence, theory and policy implications</h1>
+  <p class="cn-title">欧洲的区域不平等：证据、理论与政策含义</p>
+  <p class="meta"><b>S. Iammarino, A. Rodríguez-Pose, M. Storper</b> · 2019 · Journal of Economic Geography · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、区域政策</p>
+  <div class="kwbar"><span class="kwchip">区域收敛<small>regional convergence · Vol.4 Regional (Di)Convergence</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">发展陷阱<small>regional development trap · Evolutionary Economic Geography (Iammarino / Rodríguez-Pose / Balland &amp; Boschma)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-046</span><a href="../papers_pdf/B-046.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-046.pdf#view=FitH" title="Regional inequality in Europe: evidence, theory and policy implications PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>欧洲区域经济分化已成为经济进步、社会凝聚力和政治稳定的威胁，市场过程和支持繁荣扩散的政策不再足够有效。主流和非正统理论在解释不同区域轨迹和趋同过程薄弱方面存在空白，因此需要一种新方法。</p></div><div class="field"><h3>研究问题</h3><p>为什么欧洲区域不平等持续存在并加剧？现有理论在解释区域分化方面有何不足？应如何设计政策以同时促进效率和公平？</p></div><div class="field"><h3>研究假说</h3><ul><li>市场力量（包括技术变革、全球化和欧洲一体化）并未导致繁荣向落后地区扩散，反而使财富向高收入和高收入区域集中。</li><li>区域发展轨迹受长期技术经济周期和区域演化特征（禀赋、制度、创新能力）共同作用，自1970年代以来导致分化而非趋同。</li><li>传统空间盲政策和地方基于政策均无法单独同时实现效率和公平，需要一种“地方敏感型分布式发展政策”。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>欧洲区域可划分为四个发展群体：极高收入（VH）、高收入（H）、中等收入（M）和低收入群体，各群体面临不同挑战。</li><li>自1970年代以来，技术变革和全球化强化了集聚经济，使高技能岗位和創新活动向大都市区集中，导致区域分化。</li><li>欧洲一体化未能缓解国家内部区域差异，金融危机后差异加剧。</li><li>中等收入区域面临“中等收入陷阱”，既无低成本优势也缺乏高度创新能力。</li><li>制度质量是发展的关键障碍，薄弱制度阻碍落后地区抓住经济机会。</li><li>需要采取“地方敏感型分布式发展政策”，在加强最强区域的同时，促进衰退和欠发达地区的机会。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了欧洲区域不平等的系统证据，将区域划分为四个发展群体。</li><li>识别了主流和新经济地理等理论在解释区域分化方面的空白。</li><li>提出了“地方敏感型分布式发展政策”框架，超越传统的空间盲与地方基于政策的二分法。</li><li>强调了制度质量在区域发展中的关键作用。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>新古典增长理论、内生增长理论、新经济地理学（NEG）、演化经济地理学、制度经济学。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域发展受两类长期力量驱动：经济结构的长周期（技术变革）和区域演化特征（禀赋、制度、创新能力）。</li><li>集聚经济在特定阶段促进创新和增长，但也可能导致空间集中和分化。</li><li>制度是发展的关键，薄弱制度阻碍落后地区发展。</li><li>未来创新具有不确定性，分散化参与可提高整体创新产出概率。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>技术变革（自动化、全球化）减少中间和低技能岗位，增加高技能岗位，导致技能空间集中。</li><li>集聚经济吸引高技能劳动力向大都市区迁移，强化人才分化和区域差距。</li><li>落后地区出现“陷阱”：低收入、低技能、低劳动参与率、制度僵化和社会失调，导致人口外流和边缘化。</li><li>制度质量影响投资回报、创业和创新，薄弱制度导致资源错配和“白象工程”。</li></ul></div><div class="field"><h3>变量关系</h3><p>技术变革和全球化 → 集聚经济强化 → 高技能劳动力向大都市区集中 → 区域分化加剧；区域特征（制度、技能、创新）调节这一过程，落后地区因制度薄弱和人口外流陷入陷阱。</p></div><div class="field"><h3>机制链条</h3><ul><li>技术变革与全球化 → 集聚经济强化 → 高技能岗位集中 → 区域分化</li><li>区域特征（制度、技能） → 调节发展轨迹 → 落后地区陷阱</li><li>制度质量差 → 投资效率低、创新不足 → 发展受阻</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明具体数据来源，但提及使用DG REGIO提供的数据集和地图。</p></div><div class="field"><h3>样本期</h3><p>原文未说明</p></div><div class="field"><h3>变量</h3><ul><li>人均个人收入或人均GDP（用于划分发展群体）</li><li>就业率、人口增长、教育水平、生产率增长等（用于描述区域特征）</li></ul></div><div class="field"><h3>计量模型</h3><p>原文未说明（本文主要为证据综述和理论分析，未报告计量模型）</p></div><div class="field"><h3>识别策略</h3><p>原文未说明</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明</p></div><div class="field"><h3>关键图表</h3><ul><li>Map 2（展示领先区域群体产生的财富份额）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文系统梳理了区域不平等理论，指出主流理论在解释区域分化方面的不足，并整合集聚经济、演化经济地理和制度经济学，提出了“地方敏感型分布式发展”框架，对区域政策理论有重要贡献。</p></div><div class="field"><h3>方法优点</h3><p>结合描述性证据、理论批判和政策分析，提供了欧洲区域分化的宏观图景，并基于区域特征划分发展群体，使政策建议更具针对性。</p></div><div class="field"><h3>局限</h3><ul><li>本文主要为证据综述和理论分析，缺乏系统的计量识别和因果推断。</li><li>区域分组基于人均收入等指标，但分组标准和方法未详细说明。</li><li>政策建议较为宏观，未提供具体的政策工具设计和实施细节。</li><li>原文未说明数据来源和样本区间，影响证据的可重复性。</li></ul></div><div class="field"><h3>识别问题</h3><p>本文未采用因果识别策略，主要依赖描述性证据和理论推理，难以排除其他因素对区域分化的影响。</p></div><div class="field"><h3>替代解释</h3><p>区域分化可能还受国家政策、财政转移、政治因素等影响，本文未充分控制这些因素。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何精确识别不同区域群体的实际需求和潜在机会？</li><li>地方敏感型分布式发展政策的具体工具组合和权重应如何设计？</li><li>制度质量改善的可行路径和优先级是什么？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>地方敏感型分布式发展政策的实证评估</li><li>中等收入区域陷阱的形成机制和破解策略</li><li>制度质量与区域创新能力的因果关系</li><li>欧洲一体化对不同类型区域影响的异质性分析</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域不平等</span><span class="tag">经济分化</span><span class="tag">集聚经济</span><span class="tag">地方敏感型分布式发展</span><span class="tag">中等收入陷阱</span><span class="tag">制度质量</span><span class="tag">空间盲政策</span><span class="tag">地方基于政策</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Iammarino, S., Rodríguez-Pose, A., &amp; Storper, M. (2019). Regional inequality in Europe: evidence, theory and policy implications. Journal of Economic Geography.</li><li>Rodríguez-Pose, A. (2013). Do institutions matter for regional development? Regional Studies.</li><li>Duranton, G., &amp; Puga, D. (2001). Nursery cities: urban diversity, process innovation, and the life cycle of products. American Economic Review.</li><li>McCann, P., &amp; Ortega-Argilés, R. (2015). Smart specialization, regional growth and applications to European Union cohesion policy. Regional Studies.</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

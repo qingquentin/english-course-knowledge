@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bar Talk: Informal Social Interactions, Alcohol Prohibition, and Invention · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-017 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Bar Talk: Informal Social Interactions, Alcohol Prohibition, and Invention</h1>
+  <p class="cn-title">酒吧交谈：非正式社会互动、禁酒令与发明</p>
+  <p class="meta"><b>Michael Andrews</b> · 2019 · Working Paper · 工作论文</p>
+  <p class="meta">研究领域：区域经济学、创新经济学、经济史、社会网络经济学</p>
+  <div class="kwbar"><span class="kwchip">社会网络<small>social networks · Vol.5 Neighborhood and Network Effects</small></span><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-017</span><a href="../papers_pdf/A-017.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-017.pdf#view=FitH" title="Bar Talk: Informal Social Interactions, Alcohol Prohibition, and Invention PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>理解非正式社会网络对发明的重要性，利用美国历史上最大规模的非自愿社会网络中断之一——酒精禁酒令——作为自然实验。</p></div><div class="field"><h3>研究问题</h3><p>非正式社会互动（以酒吧为场所）的减少如何影响发明（专利产出）？社会网络在发明生产函数中扮演什么角色？</p></div><div class="field"><h3>研究假说</h3><ul><li>州级禁酒令实施后，先前‘湿’县相对于持续‘干’县的专利数量会下降。</li><li>禁酒令对专利的影响在实施后的前三年最大，之后反弹。</li><li>对不太可能频繁出入酒吧的群体（女性和特定族裔），禁酒令的负向效应较小。</li><li>非正式互动与正式互动在发明生产函数中是互补的。</li><li>社会网络表现出路径依赖。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>州级禁酒令实施后，先前湿县相对于持续干县每年专利数量减少8-18%。</li><li>效应在禁酒令实施后的前三年最大，之后反弹。</li><li>对女性和非酒吧常客族裔的专利影响较小。</li><li>非正式互动与正式互动在发明生产函数中是互补的。</li><li>社会网络表现出路径依赖。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了非正式社会网络对发明重要性的因果证据。</li><li>利用禁酒令作为社会网络中断的自然实验，识别社会互动对创新的影响。</li><li>区分了社会网络通过暴露于新想法和促进合作两种机制的作用。</li><li>证明了正式与非正式互动在发明生产函数中的互补性。</li><li>揭示了社会网络结构的路径依赖特征。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>社会网络理论与发明生产函数，假设发明产出取决于个体在网络中的位置和距离。</p></div><div class="field"><h3>关键假设</h3><ul><li>每个节点对发明产出的贡献是可加的。</li><li>发明产出是节点间距离的函数。</li><li>禁酒令关闭酒吧，增加了非正式社会互动的距离。</li><li>正式联系（如同事）在禁酒令前后保持不变。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>酒吧作为社会枢纽，促进信息交流和新想法传播。</li><li>禁酒令关闭酒吧，减少非正式互动，增加社会距离，从而降低发明产出。</li><li>个体通过其他场所重建连接，导致专利反弹。</li><li>非正式互动与正式互动互补，共同促进发明。</li></ul></div><div class="field"><h3>变量关系</h3><p>禁酒令（处理）→ 非正式社会互动减少 → 发明产出下降；效应受群体特征（性别、族裔）和正式互动调节。</p></div><div class="field"><h3>机制链条</h3><ul><li>州级禁酒令实施 → 酒吧关闭 → 非正式社会互动减少 → 新想法暴露减少和合作机会减少 → 专利产出下降 → 个体重建网络 → 专利产出反弹</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>专利数据来自Petralia, Balland, and Rigby (2016b)，补充专利类别数据来自Marco et al. (2015)；县级数据来自National Historical Geographic Information Series (NHGIS)；禁酒令数据来自Sechrist (2012)，补充州级禁酒令法律信息来自Lewis (2008)和Merz (1930)。</p></div><div class="field"><h3>样本期</h3><p>各州禁酒令实施前后五年（基线回归），具体年份因州而异，最早1852年马萨诸塞州，最晚1919年俄亥俄州和肯塔基州。</p></div><div class="field"><h3>变量</h3><ul><li>专利数量：log(Num.Patents+1)、arcsinh(Num.Patents)、专利率（每10万人口专利数）。</li><li>WetCounty：虚拟变量，县在禁酒令前持续湿（至少5年）。</li><li>StatewideProhibition：虚拟变量，州级禁酒令实施后为1。</li><li>控制变量：log(人口)、城市人口比例、州际移民比例。</li><li>性别和族裔：基于发明人名字推断。</li><li>正式互动：基于公司内部专利合作。</li></ul></div><div class="field"><h3>计量模型</h3><p>双重差分模型：Patenting_ct = β1 WetCounty_c * StatewideProhibition_ct + β2 StatewideProhibition_ct + X_ct α + County_c + Year_t + ε_ct；动态效应模型：Patenting_ct = β0 + Σ τ β1τ WetCounty_c * Time_τ + β2τ Time_τ + X_ct α + County_c + Year_t + ε_ct；三重差分模型用于‘bone dry’法律。</p></div><div class="field"><h3>识别策略</h3><p>利用州级禁酒令作为外生冲击，比较先前湿县与持续干县在禁酒令前后的专利变化。限制样本为长期持续湿或干的县，以最小化内生性问题。</p></div><div class="field"><h3>内生性处理</h3><p>限制样本为长期持续湿或干的县；控制县固定效应和年份固定效应；控制时变协变量；排除一战影响；使用三重差分区分‘bone dry’法律。</p></div><div class="field"><h3>稳健性检验</h3><p>排除一战年份；排除一战期间通过禁酒令的州；排除1912年后通过禁酒令的州；使用不同时间窗口定义持续湿/干（10年、15年）；控制人口、城市化、移民等变量；使用替代因变量变换；检查其他行业 establishment 数量。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 3: 湿县和干县的专利趋势（原始和残差化）</li><li>Table 2: 基线结果</li><li>Figure 4: 动态效应</li><li>Table 3: 稳健性检验（排除一战）</li><li>Table 6: 族裔分组结果</li><li>Table 15: 替代时间窗口的稳健性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将社会网络理论应用于发明生产，提供了非正式互动与正式互动互补性的理论框架，并强调了网络路径依赖。</p></div><div class="field"><h3>方法优点</h3><p>利用历史自然实验，双重差分设计，样本量大，多种稳健性检验，区分性别和族裔群体，使用三重差分排除替代解释。</p></div><div class="field"><h3>局限</h3><ul><li>专利数据作为发明代理的局限性（未涵盖非专利创新）。</li><li>县级数据十年一次，线性插值可能引入测量误差。</li><li>禁酒令实施并非完全外生，可能存在选择性。</li><li>样本期较早，外部有效性有限。</li><li>原文未提供结论部分，导读基于现有文本。</li></ul></div><div class="field"><h3>识别问题</h3><p>禁酒令的通过可能内生于当地创新或社会态度变化；虽然限制样本为持续湿/干县，但仍可能存在未观测的时变混淆因素；专利数据可能受经济条件影响。</p></div><div class="field"><h3>替代解释</h3><p>禁酒令可能导致经济衰退或资源重新配置，从而减少专利；但作者通过检查其他行业 establishment 数量排除了经济条件变化。</p></div><div class="field"><h3>未决问题</h3><ul><li>非正式社会网络通过何种具体机制（如信息传播 vs. 合作机会）影响发明？</li><li>长期效应如何？网络重建后是否完全恢复？</li><li>其他类型的非正式互动（如咖啡馆、俱乐部）是否具有类似作用？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用现代数据研究非正式社会互动对创新的影响。</li><li>探讨社会网络中断对不同技术领域发明的异质性影响。</li><li>研究政策如何缓解社会网络中断的负面创新效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">非正式社会网络</span><span class="tag">发明生产函数</span><span class="tag">社会距离</span><span class="tag">路径依赖</span><span class="tag">正式与非正式互动互补性</span><span class="tag">双重差分</span><span class="tag">自然实验</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hasan &amp; Koning (2019) 关于社会网络与发明暴露于新想法。</li><li>Boudreau et al. (2017) 和 Catalini (2018) 关于合作者寻找。</li><li>Sokoloff &amp; Khan (1990) 和 Khan (2005) 关于发明民主化。</li><li>Petralia, Balland, and Rigby (2016b) 专利数据构建。</li><li>Sechrist (2012) 禁酒令数据。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

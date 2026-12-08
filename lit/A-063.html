@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complementary interregional linkages and Smart Specialisation: an empirical study on European regions · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-063 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Complementary interregional linkages and Smart Specialisation: an empirical study on European regions</h1>
+  <p class="cn-title">互补性区域间联系与智能专业化：欧洲地区实证研究</p>
+  <p class="meta"><b>P.-A. Balland, R. Boschma</b> · 2021 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、创新经济学</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">创业发现<small>entrepreneurial discovery · Smart Specialisation (Foray / McCann &amp; Ortega-Argilés)</small></span><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-063</span><a href="../papers_pdf/A-063.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-063.pdf#view=FitH" title="Complementary interregional linkages and Smart Specialisation: an empirical study on European regions PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域能力被视为智能专业化战略（S3）的支柱，但S3政策对区域间联系的作用关注不足；已有文献主要关注区域内部能力对区域多样化的影响，对区域间联系如何影响新活动发展、能否补偿区域能力缺失缺乏理解。</p></div><div class="field"><h3>研究问题</h3><p>区域间联系（尤其是提供互补能力的联系）是否以及如何影响欧洲地区进入新技术（技术多样化）的概率？这种联系能否补偿区域内部能力的不足？</p></div><div class="field"><h3>研究假说</h3><ul><li>区域内部相关能力（相关度密度）提高区域进入新技术的概率。</li><li>区域间联系数量与区域技术多样化正相关。</li><li>与提供互补（且与本地能力相关）能力的区域相连，会提高区域进入新技术的概率。</li><li>互补性区域间联系会强化而非替代本地相关能力的作用。</li><li>在边缘地区，区域间联系（尤其是互补性联系）对多样化的作用更强。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>相关度密度（RD）在所有模型中对技术进入概率均有显著正向影响。</li><li>区域间联系数量（NL）单独加入时为正，但在控制互补性联系（CL）后转为负，说明“与谁连接”比“是否连接”更重要。</li><li>互补性区域间联系（CL）对技术进入概率有显著正向影响。</li><li>RD与CL的交互项显著为正，互补性区域间联系强化而非削弱本地能力的作用。</li><li>边缘地区总体多样化概率更低，但区域间联系（尤其互补性联系）对边缘地区的作用更强。</li><li>作者构建了可识别互补能力区域作为S3战略伙伴的新指标，并以氢技术及Île-de-France为例说明。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将区域间联系（特别是互补性联系）纳入区域技术多样化的实证分析，弥补S3政策对区域间联系关注不足的缺口。</li><li>提出并构建“互补性区域间联系”（CL）新指标，捕捉区域缺失但可通过共同发明人联系获取的相关能力。</li><li>提出可用于S3政策、按技术与区域识别战略伙伴的互补性测度工具。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的相关性与区域能力理论（产品空间、相关多样化文献），以及区域间联系提供外部知识、避免锁定（lock-in）的相关论述。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域更可能发展与其现有活动相关的活动，因为相关活动提供相似（但不完全相同）的能力（知识、技能、制度）。</li><li>不相关多样化需要本地能力的完全转变，成本高、失败风险大，因而难以发生。</li><li>区域需要吸收能力才能利用通过区域间联系流入的外部知识。</li><li>共同发明人联系可反映区域间知识联系。</li><li>专利数据可用来测度区域技术专业化与多样化。</li><li>边缘地区定义为人均GDP低于欧盟平均75%的“欠发达”地区和75%—90%的“转型”地区（依据欧盟凝聚政策标准）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>本地相关能力降低新活动所需新能力的获取成本，从而提高进入新技术的概率。</li><li>区域间联系使区域获取外部知识，缓解锁定风险。</li><li>当联系指向拥有与新技术相关、但本区域缺失的技术的区域时，区域可获得互补能力，提高进入新技术的概率。</li><li>无互补性的联系可能带来成本，因而在控制互补性后联系数量的净效应可能为负。</li><li>互补性外部联系与本地能力互补（而非替代），共同强化多样化。</li><li>边缘地区本地能力较弱，更依赖外部互补能力。</li></ul></div><div class="field"><h3>变量关系</h3><p>RD、NL、CL均作为技术进入概率的解释变量；CL在控制NL后显著为正并使NL转负；RD×CL交互项为正；边缘地区虚拟变量与RD、NL、CL的交互用于检验异质性。</p></div><div class="field"><h3>机制链条</h3><ul><li>本地相关能力（RD）→ 降低新能力获取成本 → 技术进入概率上升</li><li>区域间联系（NL）→ 获取外部知识 → 技术进入概率变化（控制CL后为负）</li><li>与拥有互补能力的区域相连（CL）→ 获取缺失但相关的互补能力 → 技术进入概率上升</li><li>RD × CL → 本地能力与外部互补能力相互强化 → 技术进入概率进一步上升</li><li>边缘地区 + CL → 弥补本地能力不足 → 多样化概率上升</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>OECD REGPAT专利数据集（2019版）；专利按发明人地址分配给292个欧洲NUTS-2地区（含EU-28国家及冰岛、列支敦士登、挪威、瑞士四个EFTA国家）和654个技术类（4位CPC）。</p></div><div class="field"><h3>样本期</h3><p>1992—2016年，划分为5个五年窗口（1992—1996；1997—2001；2002—2006；2007—2011；2012—2016）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：区域是否在某一技术上形成新专业化（进入），以相对技术优势（RTA）二元变量衡量，RTA&gt;1取1，否则取0。</li><li>相关度密度（RD）：某技术与区域内已具RTA技术的相关度之和，除以该技术与参考区域（欧洲整体）所有其他技术的相关度之和，乘以100，取值0—100。</li><li>技术间相关度：基于654个CPC技术类共现的余弦相似度。</li><li>区域间联系数量（NL）：区域内发明人与其他NUTS2区域发明人的共同发明人联系数量。</li><li>互补性区域间联系（CL）：对每个潜在新技术i，区域r与在技术i相关、但区域r缺失（RTA&lt;1）的技术j上专业化（RTA&gt;1）的区域s之间的联系程度，按六步构建；替代版本按区域间联系总数平均化。</li><li>控制变量：人均GDP、人口（对数）、时期。</li><li>边缘地区虚拟变量：人均GDP低于欧盟平均75%的欠发达地区及75%—90%的转型地区。</li><li>交互项：RD×CL、RD×peripheral、NL×peripheral、CL×peripheral。</li></ul></div><div class="field"><h3>计量模型</h3><p>线性概率模型（LPM）估计区域进入新技术的概率（entry model），按五年时间窗口估计，解释变量均取时间窗口之前的值。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（未见工具变量、自然实验或外生冲击等识别策略的说明）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>原文提到将CL按区域间联系总数平均化（取每条联系平均增加的RD）后重新估计，结果保持不变；其余稳健性检验原文未说明（正文缺失robustness章节）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：多样化模型（全样本，4个模型，观测值379,876）</li><li>Figure 2：边缘地区设定的多样化模型（观测值378,463）</li><li>Figure 3：区域通过互补性区域间联系实现多样化的机会示意</li><li>Figure 4：Île-de-France在氢技术方面可获得互补能力的欧洲区域地图</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将区域间联系尤其是互补性联系引入相关多样化框架，提出“与谁连接”而非“是否连接”的理论命题，并把吸收能力思想操作化为CL指标，对S3政策文献形成补充。</p></div><div class="field"><h3>方法优点</h3><p>使用大样本（292个NUTS-2区域、654个技术类、约38万观测）面板式进入模型；CL指标按技术—区域逐一构建，具有技术针对性和政策可操作性；通过交互项检验本地能力与外部联系的互补/替代关系，并区分边缘地区异质性。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的正文缺失intro、theory、robustness章节，理论推导细节与稳健性检验无法完整确认。</li><li>以专利和共同发明人联系测度技术多样化与区域间联系，可能低估非专利创新及非正式知识流动，作者本人也承认专利数据的常规局限。</li><li>线性概率模型对二元因变量的拟合存在固有局限。</li><li>CL指标构建依赖技术相关度与RTA阈值设定，阈值敏感性原文未说明。</li><li>边缘地区定义仅基于人均GDP，可能遗漏其他维度。</li><li>识别策略与内生性处理在现有文本中未说明，因果解释需谨慎。</li></ul></div><div class="field"><h3>识别问题</h3><p>现有文本未说明任何识别策略或内生性处理；区域间联系与多样化可能互为因果（已多样化的区域更可能建立联系），且存在遗漏变量（如国家政策、制度质量、研发投入）问题，OLS/LPM系数不宜直接作因果解读。</p></div><div class="field"><h3>替代解释</h3><p>NL在控制CL后转负，作者解释为无互补性联系的成本，但也可能反映共线性或指标构造的机械关系；CL的正效应也可能由区域整体创新活力、地理位置邻近或国家创新体系等未观测因素驱动；RD×CL为正也可能源于测量误差或规模效应。</p></div><div class="field"><h3>未决问题</h3><ul><li>区域间联系对多样化的因果效应如何识别？</li><li>CL指标对技术相关度阈值、RTA阈值和联系强度加权的敏感性如何？</li><li>非专利形式的知识联系（如人员流动、贸易、合作网络）是否产生类似结论？</li><li>互补性联系在长期是否能替代本地能力，还是仅短期强化？</li><li>S3政策实践中如何将CL指标转化为可执行的伙伴选择与政策工具？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用工具变量或准实验设计识别区域间联系对多样化的因果效应</li><li>将CL指标扩展到产业、科学领域及非专利知识流动</li><li>研究互补性联系对区域路径创造与路径依赖的长期动态影响</li><li>评估以互补性为依据的S3跨区域伙伴政策效果</li><li>比较不同边缘性定义下区域间联系作用的异质性</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">智能专业化战略（S3）</span><span class="tag">相关度（relatedness）</span><span class="tag">相关度密度（RD）</span><span class="tag">相对技术优势（RTA）</span><span class="tag">区域间联系（共同发明人网络）</span><span class="tag">互补性区域间联系（CL）</span><span class="tag">区域技术多样化</span><span class="tag">边缘地区</span><span class="tag">吸收能力</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hidalgo et al. (2007) 产品空间与比较优势演化</li><li>Boschma et al. (2015) 区域技术多样化与相关度</li><li>Balland et al. (2019) 复杂性与智能专业化</li><li>Boschma (2017) 相关多样化研究综述</li><li>Foray (2015) 智能专业化战略</li><li>Grillitsch and Nilsson (2015) 边缘地区创新与外部知识</li><li>Whittle et al. (2020) 区域间联系与区域多样化</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

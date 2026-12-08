@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Spatial Perspective on the Econometrics of Program Evaluation · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-033 · A 模块 · 空间计量与因果推断</p>
+  <h1>A Spatial Perspective on the Econometrics of Program Evaluation</h1>
+  <p class="cn-title">政策评估计量经济学的空间视角</p>
+  <p class="meta"><b>Marynia Kolak, Luc Anselin</b> · 2019 · International Regional Science Review · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、空间计量经济学、政策评估</p>
+  <div class="kwbar"><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">空间计量与空间统计 · Spatial Econometrics &amp; Spatial Statistics</span><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-033</span><a href="../papers_pdf/A-033.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-033.pdf#view=FitH" title="A Spatial Perspective on the Econometrics of Program Evaluation PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域科学实证研究对因果推断兴趣日增，但空间效应（空间依赖SD与空间异质性SH）在政策评估中的作用理解不足；这类空间效应违反Rubin框架下的稳定单位处理值假设（SUTVA），因此需要更细致地考察空间效应并扩展既有处理效应评估方法。</p></div><div class="field"><h3>研究问题</h3><p>空间效应（空间依赖与空间异质性）如何进入政策评估的计量框架并违反SUTVA？如何在双重差分、倾向得分匹配、回归断点等识别策略中纳入空间因素？以及如何构建一个空间显式的反事实框架并用最低饮酒年龄政策对机动车事故死亡率的影响加以说明？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（本文为方法性/综述与示例性论文，未以正式假说形式列出可检验命题）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>空间效应（空间依赖与空间异质性）会违反Rubin的处理效应分析基础框架中的SUTVA。</li><li>既有处理效应评估方法（DID、倾向得分匹配、RDD、IV）已有若干纳入空间因素的初步扩展，但均不完整。</li><li>在最低饮酒年龄与MVA死亡率的示例中，作者提出并估计了五种纳入空间效应的设定：空间滞后因变量、空间滞后处理变量（SLX）、时间滞后处理变量、时空滞后处理变量等。</li><li>空间滞后因变量设定下，死亡率结果不仅取决于本州处理，还通过空间乘数效应取决于系统中其他所有州的处理。</li><li>原文未说明（结论章节缺失，无法确认完整的实证结果与最终结论）</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>系统梳理了DID、倾向得分匹配、RDD、IV等识别策略中纳入空间效应的已有尝试及其假设。</li><li>提出并说明了一个空间显式的反事实框架，用于在政策评估中处理空间依赖与空间异质性。</li><li>以最低饮酒年龄政策为例，展示了将标准多州回归DD扩展为空间面板设定的具体做法。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>Rubin因果模型/潜在结果框架与SUTVA；空间计量经济学（空间依赖、空间异质性、空间乘数、空间权重矩阵）；DID的共同趋势假设。</p></div><div class="field"><h3>关键假设</h3><ul><li>SUTVA（稳定单位处理值假设）——空间效应会使其被违反。</li><li>DID的共同趋势假设，作者通过州特定时间趋势项加以放松。</li><li>空间权重矩阵wih为常数（不随时间变化）。</li><li>SLX与时间滞后设定假定不存在其他形式的模型误设，可用标准面板OLS估计。</li><li>空间滞后因变量模型经一阶差分去除州固定效应后，用最大似然或IV获得空间参数与回归系数的一致估计（但不包括州固定效应）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>空间依赖：邻州结果通过空间滞后因变量进入本州结果，形成空间乘数效应，使本州结果受系统中所有州处理的影响。</li><li>空间溢出：邻州处理通过SLX中的空间滞后处理变量影响本州结果。</li><li>空间异质性：未被州固定效应捕捉的内在异质性导致空间模式。</li><li>处理采纳的同伴效应：空间依赖可能同时影响结果（死亡率溢出）与处理采纳（同伴效应）。</li><li>时间扩散：处理在时间与空间上的滞后扩散（时空滞后处理变量）。</li></ul></div><div class="field"><h3>变量关系</h3><p>结果变量Yit（18–20岁每10万人MVA死亡率）取决于本州处理LEGALit、州固定效应、年份固定效应、州特定时间趋势（在扩展设定中）以及空间滞后项（邻州结果或邻州处理）；处理效应由系数d度量。</p></div><div class="field"><h3>机制链条</h3><ul><li>空间效应（SD/SH）→ 违反SUTVA</li><li>邻州处理 → 空间滞后处理变量（SLX）→ 本州结果</li><li>邻州结果 → 空间滞后因变量 → 空间乘数 → 本州结果受所有州处理影响</li><li>处理采纳的同伴效应 → 处理分配非随机</li><li>空间依赖 → logit/probit倾向得分估计有偏 → 匹配结果有偏</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>州饮酒购买年龄政策数据来自Du Mouchel, Williams, and Zador (1987)，分析使用Angrist and Pischke (2015)教材网站补充的数据集；全部死亡、MVA、自杀与内因死亡数据来自美国死亡普查（National Center for Health Statistics提供）。</p></div><div class="field"><h3>样本期</h3><p>1970–1983年，共14个时期；面板含51个“州”（含哥伦比亚特区）；空间扩展仅考虑大陆州，得到49个截面观测。</p></div><div class="field"><h3>变量</h3><ul><li>Yit：18–20岁每10万人MVA死亡率。</li><li>LEGALit：州i在t年中对18–20岁合法的年份比例（年中改政策则为分数）。</li><li>STki：州固定效应（以阿拉巴马为基准）。</li><li>YRjt：年份固定效应（以1970年为基准）。</li><li>STki×t：州特定时间趋势。</li><li>啤酒税：控制变量（仅大陆州与DC，因夏威夷无啤酒税）。</li><li>wih：空间权重（不随时间变化）。</li><li>ρ：空间自回归系数。</li><li>ζ：邻州处理对本州结果的效应系数。</li><li>δ：处理效应系数。</li></ul></div><div class="field"><h3>计量模型</h3><p>基准为Angrist and Pischke (2015)的多州回归DD：Yit = a + δLEGALit + ΣbkSTki + ΣgjYRjt + eit；放松共同趋势后加入州特定趋势Σθk(STki×t)。空间扩展五种设定：(4) 空间滞后因变量 Yit = ρΣwihYht + δLEGALit + APit + eit，一阶差分后估计；(5) SLX Yit = δLEGALit + ζΣwihLEGALht + APit + eit，面板OLS；(6) 时间滞后处理 Yit = δLEGALi(t−1) + APit + eit，OLS；(7) 时空滞后处理 Yit = δLEGALit + ζΣwihLEGALh(t−1) + APit + eit。</p></div><div class="field"><h3>识别策略</h3><p>利用各州最低饮酒年龄在不同时点（部分为年中）变化所形成的政策拼凑自然实验，通过州与年份固定效应及州特定趋势识别处理效应；空间扩展通过空间权重矩阵刻画邻州结果或邻州处理的影响。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（正文未系统讨论处理内生性及相应处理策略；仅提及空间依赖可能同时影响结果与处理采纳）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（稳健性章节缺失；仅提及用HC1异方差稳健标准误复现结果，以及因一阶差分需丢弃1970年观测导致复现估计略有差异）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 3：Identification Strategies with Spatial Implementations（DID、倾向得分匹配、RDD、IV的空间实现及假设）</li><li>Figure 1：Mortality rate heterogeneity over time（死亡率随时间的异质性）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将空间计量经济学的空间依赖与空间异质性概念系统引入Rubin因果框架，明确指出空间效应构成对SUTVA的违反，并给出空间显式反事实框架的雏形，对区域政策评估的方法论整合具有框架性意义。</p></div><div class="field"><h3>方法优点</h3><p>按识别策略（DID、匹配/倾向得分、RDD、IV）逐类梳理空间扩展及其假设，结构清晰；以最低饮酒年龄政策为统一示例，将标准多州DD扩展为多种空间面板设定，示范性强；使用HC1稳健标准误并在R中复现STATA结果，具有一定可重复性。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失data、robustness、conclusion章节，无法确认完整的实证结果、稳健性检验与最终结论，本导读对实证发现的覆盖有限。</li><li>示例部分仅报告处理变量估计（脚注2），固定效应估计未在正文呈现。</li><li>对空间权重矩阵的设定与选择缺乏系统讨论，而空间模型的识别高度依赖权重设定。</li><li>对处理内生性缺乏系统处理策略的说明。</li></ul></div><div class="field"><h3>识别问题</h3><p>空间滞后因变量模型中的ρ与处理效应δ可能相互混淆；空间权重矩阵的外生性假定若被违反（如权重与遗漏冲击相关），空间参数的因果解释不成立；邻州处理可能并非外生（同伴效应与共同冲击），SLX中ζ的因果解释存疑；一阶差分丢弃1970年观测改变了样本与时间固定效应结构。</p></div><div class="field"><h3>替代解释</h3><p>MVA死亡率下降可能由同期安全带法规、酒驾执法、车辆安全技术改进、啤酒税变化或全国性趋势驱动，而非最低饮酒年龄政策；州特定趋势的引入本身可能吸收部分处理效应；空间滞后项可能捕捉的是共同区域冲击而非真实溢出。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何在空间设定下正式检验并恢复SUTVA或界定其违反的边界？</li><li>空间权重矩阵应如何设定与检验，其误设对处理效应估计的偏误有多大？</li><li>空间DID中邻域效应的反馈（双向）如何识别，而非仅单向处理？</li><li>空间倾向得分与空间RDD中空间自相关导致的估计偏误如何一致地校正？</li><li>空间效应下处理效应的标准误与推断如何进行有效校正？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>空间DID估计量的正式性质与反馈效应识别</li><li>空间权重矩阵选择与敏感性分析</li><li>空间倾向得分匹配与空间probit/logit的一致估计</li><li>地理断点设计中的空间自相关与边界效应推断</li><li>空间乘数下处理效应的直接效应与间接效应分解</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">稳定单位处理值假设（SUTVA）</span><span class="tag">空间依赖（SD）</span><span class="tag">空间异质性（SH）</span><span class="tag">空间乘数效应</span><span class="tag">空间权重矩阵</span><span class="tag">空间滞后因变量模型</span><span class="tag">SLX模型</span><span class="tag">多州回归双重差分</span><span class="tag">倾向得分匹配</span><span class="tag">空间断点设计（spatial regime design）</span><span class="tag">空间面板模型</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Angrist and Pischke (2015), Mastering &#x27;Metrics（本文示例的基准模型来源）</li><li>Anselin (1988), Spatial Econometrics: Methods and Models（空间计量基础）</li><li>Anselin (2003b), Spatial Externalities, Spatial Multipliers, and Spatial Econometrics</li><li>Delgado and Florax (2015), Difference-in-differences Techniques for Spatial Data</li><li>Dubé et al. (2014), A Spatial Difference-in-differences Estimator</li><li>Keele and Titiunik (2015)（地理RDD的政治学视角综述）</li><li>Gibbons, Overman, and Eleonora (2015), Spatial Methods</li><li>Conley and Taber (2011), Inference with Difference in Differences with a Small Number of Policy Changes</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-010 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés</h1>
+  <p class="cn-title">第三空间与社区创业：星巴克门店的证据</p>
+  <p class="meta"><b>Jinkyong Choi, Jorge Guzman, Mario L. Small</b> · 2024 · NBER Working Paper No. 32604 · 工作论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、创业经济学</p>
+  <div class="kwbar"><span class="kwchip">社会资本<small>social capital · Vol.5 Neighborhood and Network Effects</small></span><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-010</span><a href="../papers_pdf/A-010.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-010.pdf#view=FitH" title="Third Places and Neighborhood Entrepreneurship: Evidence from Starbucks Cafés PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>作者指出网络对经济活动（包括创业）很重要，但网络的形成受空间制约；Oldenburg（1989）的“第三空间”概念认为共享场所能促进邻里社交与社区行动，星巴克明确将自身定位为提供“第三空间体验”，但第三空间是否以及如何影响社区创业缺乏系统证据。</p></div><div class="field"><h3>研究问题</h3><p>在社区（人口普查区）引入星巴克咖啡店这一“第三空间”后，是否会提高该社区的创业（新企业注册）数量？其机制是网络机制还是信号机制？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未明确列出正式研究假说；从实证设计可推断的隐含假说是：在原本没有咖啡店的社区引入星巴克会提高新企业数量（第三空间/网络机制），且该效应不会出现在不提供第三空间体验的其他大型连锁咖啡店上。原文未说明正式假说表述。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>在原本没有咖啡店的普查区首次引入星巴克后，新创业数量显著增加；Table 4显示主设定（Gets First Starbucks—No Prior Café）下Extended TWFE估计为0.053（标准误0.015），即约5.3%的比例增加。</li><li>效应集中在原本没有咖啡店的社区；在已有咖啡店的社区引入星巴克效应不显著（Table 4中为-0.017，仅p&lt;0.1）。</li><li>Magic Johnson合作（UCO）星巴克门店的效应更大：前七年平均增加30%至36%，即相对该样本每普查区平均创业数增加4.3至5.9家企业。</li><li>在从未有过咖啡店的普查区样本中，线性设定估计增加13.6%，泊松模型为5.5%，作者认为平均效应为正但存在离群普查区。</li><li>效应随距离快速衰减（Table 7按1公里内、1-2公里、2-5公里、5-10公里分组的Callaway &amp; Sant&#x27;Anna估计）。</li><li>按企业类型看，效应在股份公司（0.079）、特拉华注册企业（0.079）和高科技企业（0.034，仅p&lt;0.1）上存在差异（Table 8）。</li><li>作者总结称结果与网络机制一致，而未发现与信号机制一致的证据。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了第三空间（星巴克咖啡店）引入对社区创业影响的因果证据。</li><li>将Oldenburg的“第三空间”社会学概念与创业的邻里/空间决定因素文献相连接。</li><li>利用交错双重差分与对处理效应异质性稳健的估计量（Wooldridge 2021；Callaway and Sant&#x27;Anna 2021）进行识别。</li><li>利用Startup Cartography Project的工商注册数据在普查区层面测量创业数量与质量。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>Oldenburg（1989）的“第三空间”理论，以及Jacobs（1961）、Putnam（2000）、Klinenberg（2018）关于共享场所促进邻里社交与社区行动的观点；同时关联创业中的网络与集聚/邻近性文献（如Rosenthal and Strange 2005；Arzaghi and Henderson 2008）。</p></div><div class="field"><h3>关键假设</h3><ul><li>星巴克门店被设计为鼓励顾客停留、社交与连接的“第三空间”。</li><li>人口普查区可近似代表“邻里”。</li><li>在样本期内，非星巴克咖啡店更侧重销量与快速周转，而非营造社区环境（原文以此论证星巴克第三空间属性的独特性）。</li><li>未接受星巴克选址的普查区可作为反事实对照（作者用未处理或尚未处理普查区作对照，并承认选址可能存在不可观测差异）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>网络机制：第三空间促进邻里面对面互动，便利社交网络形成，从而降低创业的信息与协调成本、促进新企业进入。</li><li>信号机制：星巴克进入可能向其他企业发出社区有商业潜力的信号（作者引用Magic Johnson关于哈莱姆门店“锚定”其他企业的说法），但作者称未发现与信号机制一致的证据。</li><li>作者指出估计的是星巴克进入后创业变化的“完整因果路径”，可能同时通过影响现有居民行为、吸引新居民、带动银行/信用社/社区发展组织等支持性机构进入等多渠道发挥作用。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为普查区首次获得星巴克（区分此前有无咖啡店）；结果变量为普查区年度新注册企业数量（及按企业类型划分的数量）；控制变量包括普查区固定效应与年份固定效应；异质性分析按距离、门店面积与访问量、企业类型展开。</p></div><div class="field"><h3>机制链条</h3><ul><li>星巴克作为第三空间进入社区 → 促进邻里面对面社交与网络形成 → 降低创业的信息/协调成本并吸引支持性机构 → 社区新企业注册数量增加</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>星巴克及其他第三空间位置来自Reference USA（Infogroup）1997-2021年年度快照（经WRDS获取）；创业数据来自Startup Cartography Project（基于49个州及华盛顿特区1988-2022年工商注册记录）；人口与人口结构数据来自2000年十年一次人口普查（ZIP层面，经HUD 2012 Q1 ZIP-to-Tract Crosswalk转换为2010年版普查区）；人口密度用地面积来自2010年ACS的Tiger Line shapefile；普查区平均工资来自美国人口普查ZIP Code Business Patterns。</p></div><div class="field"><h3>样本期</h3><p>主要分析期为1990-2010年（作者称从1990年开始以覆盖所有观测的处理前时期；Reference USA数据始于1997年，但因Magic Johnson星巴克1998年前不存在而不受此限制）；创业数据覆盖1988-2022年。</p></div><div class="field"><h3>变量</h3><ul><li>Gets First Starbucks—No Prior Café：主处理变量，表示该年为普查区首次出现星巴克且此前无任何咖啡店。</li><li>Gets First Starbucks—Has Prior Café：该年为普查区首次出现星巴克且此前已有咖啡店。</li><li>Gets First Café—No Prior Café：该年为普查区首次出现任何咖啡店。</li><li>Gets First Restaurant—No Prior Restaurant、Gets First Bar—No Prior Bar：其他第三空间类型的对应指标。</li><li>结果变量：普查区年度新注册企业数量（另按股份公司、特拉华注册、高科技企业分类）。</li><li>其他咖啡店（NAICS 722515）、酒吧（722410）、餐馆（722511）的进入。</li><li>普查区人口、黑人/西班牙裔/亚裔人口、人口密度、平均工资等邻里特征。</li></ul></div><div class="field"><h3>计量模型</h3><p>交错双重差分（staggered DiD）加双向固定效应；主设定为泊松模型：Y_it = β×D_it + γ_i + λ_t + ε_it；并采用Wooldridge（2021）的扩展TWFE，按处理队列与年份分别估计系数：Y_it = β_tτ×g_iτ×λ_t + γ_i + λ_t + ε_it，报告平均边际效应（泊松弹性）；辅以Callaway and Sant&#x27;Anna（2021）事件研究估计（线性回归、双重稳健控制）。标准误在县层面聚类。</p></div><div class="field"><h3>识别策略</h3><p>利用星巴克进入普查区的时间交错变化进行双重差分；主分析将处理普查区与尚未处理普查区比较（以部分处理选址问题），拒绝星巴克的分析则比较被接受与被拒绝（从未处理）的普查区；使用对处理效应异质性稳健的估计量避免“禁止比较”导致的偏误。</p></div><div class="field"><h3>内生性处理</h3><p>作者承认适合开咖啡店的社区可能在不可观测维度上与其他社区不同，因此以尚未处理（但同样吸引星巴克、只是较晚获得）的普查区作对照来部分处理选择问题；并利用“被星巴克拒绝”的普查区做补充比较。原文未说明其他内生性处理（如工具变量）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未设独立稳健性章节；正文提及：用更严格的咖啡店定义剔除糖果店与冰淇淋店后结果基本不变；使用泊松与线性两种设定；使用Extended TWFE与Callaway &amp; Sant&#x27;Anna两种估计量；按距离、门店面积与访问量、企业类型做异质性分析。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 2：各样本组（首次获得星巴克且此前无咖啡店、首次获得星巴克且此前有咖啡店等）的邻里人口特征。</li><li>Table 4：其他类型普查区中星巴克开业后邻里创业的增加（含Extended TWFE与Callaway &amp; Sant&#x27;Anna估计、分年份边际效应）。</li><li>Table 7：按1公里内、1-2公里、2-5公里、5-10公里分组的Callaway &amp; Sant&#x27;Anna距离衰减估计。</li><li>Table 8：按企业类型（股份公司、特拉华注册、高科技）划分的星巴克对创业的效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将Oldenburg的第三空间概念操作化为可检验的实证设定，并把社会学中的场所/社会基础设施视角引入创业的空间决定因素研究，为“网络受空间制约”提供了新的经验场景。</p></div><div class="field"><h3>方法优点</h3><p>采用对交错处理与异质性处理效应稳健的估计量（Wooldridge 2021；Callaway and Sant&#x27;Anna 2021），并以尚未处理普查区作对照以缓解选址选择问题；利用被拒绝的星巴克选址作为补充比较；使用普查区层面高频工商注册数据测量创业数量与质量；通过距离衰减、门店面积/访问量、企业类型与不同第三空间类型的对比来区分机制。</p></div><div class="field"><h3>局限</h3><ul><li>原文缺失theory、robustness、conclusion章节的完整内容，本导读只能依据给定节选填写，部分细节（如完整稳健性检验、正式理论框架）无法从现有文本确认。</li><li>作者自述估计的是星巴克进入后创业变化的“完整因果路径”，无法区分网络机制与其他并行渠道（如吸引新居民、带动支持性机构进入）。</li><li>星巴克选址非随机，作者仅以尚未处理普查区与被拒绝选址部分缓解选择问题，仍可能存在不可观测的选址因素。</li><li>信号机制与网络机制的区分主要依赖间接证据（如其他大型连锁咖啡店无效应），原文未说明更直接的机制检验。</li></ul></div><div class="field"><h3>识别问题</h3><p>核心识别依赖平行趋势假设，但作者指出扩展TWFE因按队列完全交互而无法估计处理前趋势，需借助Callaway &amp; Sant&#x27;Anna事件研究补充；星巴克进入的时点与地点可能与当地经济前景相关（如 gentrification 预期），若存在随时间变化的不可观测冲击，DiD估计可能有偏；被拒绝选址样本中“拒绝”本身可能反映未观测的社区特征。</p></div><div class="field"><h3>替代解释</h3><p>创业增加可能源于星巴克进入带来的商业信号（吸引其他企业跟进）而非社交网络；也可能反映社区绅士化、人口流入或整体商业活力上升，而非第三空间本身的网络效应；还可能是大型连锁品牌进入带来的普遍需求冲击，但作者称其他不提供第三空间体验的大型连锁咖啡店未出现类似效应，以此反驳该解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>第三空间通过哪些具体渠道（现有居民行为改变、新居民迁入、支持性金融机构进入）促进创业，各自贡献多大？</li><li>网络机制与信号机制如何被更直接地分离检验？</li><li>效应在不同城市规模、不同社区类型（如欠服务社区）中的异质性如何？</li><li>第三空间对创业质量（存活率、成长性）而非仅数量的长期影响如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用地理定位与个体流动大数据研究空间对社交网络与创业的作用。</li><li>第三空间与艺术活动、社区组织等社会基础设施的互动（如Jeong 2023）。</li><li>第三空间政策对欠服务社区创业与经济发展的作用评估。</li><li>不同类型第三空间（酒吧、餐馆、社区中心）对创业的差异化影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">第三空间（third places）</span><span class="tag">邻里创业（neighborhood entrepreneurship）</span><span class="tag">社会基础设施</span><span class="tag">网络与邻近性</span><span class="tag">交错双重差分</span><span class="tag">创业生态系统</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Oldenburg, R. (1989). The Great Good Place.</li><li>Jacobs, J. (1961). The Death and Life of Great American Cities.</li><li>Putnam, R. D. (2000). Bowling Alone.</li><li>Klinenberg, E. (2018). Palaces for the People.</li><li>Arzaghi, M., &amp; Henderson, J. V. (2008). Networking off Madison Avenue. Review of Economic Studies.</li><li>Callaway, B., &amp; Sant&#x27;Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. Journal of Econometrics.</li><li>Wooldridge, J. M. (2021). Two-way fixed effects, the two-way Mundlak regression, and difference-in-differences estimators.</li><li>Andrews, R. J., Fazio, C., Guzman, J., Liu, Y., &amp; Stern, S. (2022). The Startup Cartography Project. Research Policy.</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

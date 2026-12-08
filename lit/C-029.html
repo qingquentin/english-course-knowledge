@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>It Worked in China, So Why Not in Africa? The Political Economy Challenge of Special Economic Zones · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-029 · C 模块 · 开发区、经济特区与产业园区</p>
+  <h1>It Worked in China, So Why Not in Africa? The Political Economy Challenge of Special Economic Zones</h1>
+  <p class="cn-title">中国行得通，非洲为何不行？经济特区的政治经济学挑战</p>
+  <p class="meta"><b>Thomas Farole, Lotta Moberg</b> · 2014 · WIDER Working Paper 2014/152 · 工作论文</p>
+  <p class="meta">研究领域：区域经济学、政治经济学、发展经济学</p>
+  <div class="kwbar"><span class="kwchip">公共选择<small>public choice · Vol.2 Ch.29; Vol.3 Ch.47 分类与投票; Vol.4 Urban Political Economics</small></span><span class="kwchip">激励扭曲<small>incentive distortion · Vol.4 Fiscal Decentralization; Vol.5 Place-Based Policies</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-029</span><a href="../papers_pdf/C-029.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-029.pdf#view=FitH" title="It Worked in China, So Why Not in Africa? The Political Economy Challenge of Special Economic Zones PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>非洲国家试图通过实施经济特区（SEZ）复制东亚出口导向型增长的成功，但大多数SEZ项目远低于预期，尤其是在撒哈拉以南非洲地区。尽管国际社会已有数十年的SEZ经验，但为何非洲SEZ仍难以成功？本文试图从政治经济学角度解释这一现象。</p></div><div class="field"><h3>研究问题</h3><p>为什么非洲国家难以成功复制东亚经济特区的成功？政治经济学因素如何导致非洲SEZ项目的失败？</p></div><div class="field"><h3>研究假说</h3><ul><li>非洲SEZ的失败主要归因于SEZ计划中的政治经济学缺陷，包括激励扭曲和知识不足。</li><li>政治经济学问题具有情境特异性，限制了‘最佳实践’在SEZ开发和管理中的复制。</li><li>一个‘稳健政治经济学’框架可以帮助识别和缓解SEZ中的政治经济学问题。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>非洲SEZ在投资、就业和出口方面未能产生显著改善，相对于内部目标和国际比较均表现不佳。</li><li>SEZ失败的原因不仅在于全球环境变化（如‘亚洲工厂’的崛起、多纤维协定终止等），更在于区域规划和实施中的政治经济学问题。</li><li>政治经济学问题主要表现为两类：激励扭曲（如政治家追求可见政绩、土地掠夺、政治分肥）和知识不足（如错误预测比较优势、忽视长期规划、设计不当的财政激励）。</li><li>协调失败源于机构激励不一致，导致多重SEZ制度并存、政策混乱和资源分散。</li><li>通过透明度、公众辩论和制度设计等程序性解决方案，可以缓解政治经济学挑战。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出了一个‘稳健政治经济学’框架，将政治经济学问题分为知识不足和激励扭曲两类，为分析SEZ成败提供了新视角。</li><li>系统梳理了非洲SEZ的经验，将常见失败原因追溯到政治经济学根源。</li><li>为政策制定者提供了在SEZ规划和实施中考虑政治经济学因素的思路和解决方案。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>公共选择理论（Buchanan and Tullock, 1962; Niskanen, 1971）、奥地利学派关于知识分散和计算 debate 的论述（Hayek, 1935; Lavoie, 1985; Boettke, 1998）、稳健政治经济学（Leeson and Subrick, 2006; Pennington, 2011）。</p></div><div class="field"><h3>关键假设</h3><ul><li>政府并非仁慈且全知全能，政策制定者和官员是理性自利的，且面临信息不对称。</li><li>政策是内生的，源于政治机构中 actors 的互动，且具有情境特异性。</li><li>政治经济学问题可分为两类：激励扭曲（缺乏仁慈）和知识不足（缺乏全知）。</li><li>稳健政治经济学制度环境可以对齐官员自利与公共利益，并在不完全信息下做出正确决策。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>激励扭曲：政治家追求可测量的、可见的政绩（如基础设施硬件），忽视难以测量的软环境建设；利用SEZ特权进行土地掠夺和腐败；将SEZ作为政治分肥工具，导致资源分散和错误选址；降低SEZ许可标准以吸引企业，忽视财政成本。</li><li>知识不足：政府难以预测比较优势，错误选择目标产业；忽视长期规划（如多纤维协定终止的影响）；无法准确评估财政激励的成本收益；选择缺乏经验的私人开发商。</li><li>协调失败：机构间激励不一致导致多重SEZ制度并存、政策混乱和资源浪费。</li></ul></div><div class="field"><h3>变量关系</h3><p>政治经济学问题（激励扭曲和知识不足）→ SEZ政策设计缺陷（如硬件偏向、错误选址、财政激励过度、多重制度）→ SEZ实施效果不佳（投资、就业、出口低于预期）。</p></div><div class="field"><h3>机制链条</h3><ul><li>政治经济学缺陷（激励扭曲/知识不足）→ SEZ战略规划和政策设计偏离最优 → 实施中的协调失败和资源错配 → SEZ表现低于预期</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>不适用（理论论文）</p></div><div class="field"><h3>样本期</h3><p>不适用（理论论文）</p></div><div class="field"><h3>变量</h3><ul><li>不适用（理论论文）</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure A1（稳健政治经济学框架图，原文未提供具体内容）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将公共选择理论和奥地利学派知识论整合为‘稳健政治经济学’框架，并应用于SEZ分析，为理解SEZ成败提供了新的理论视角。</p></div><div class="field"><h3>方法优点</h3><p>采用案例分析和理论推演相结合的方法，通过多个非洲国家的实例（如塞内加尔、坦桑尼亚、尼日利亚、南非等）具体阐释政治经济学机制，增强了论证的说服力。</p></div><div class="field"><h3>局限</h3><ul><li>本文为理论性工作论文，缺乏系统的实证检验，结论主要基于案例描述和逻辑推演。</li><li>案例选择可能具有选择性，未能全面覆盖所有非洲SEZ经验。</li><li>未提供具体的政策效果量化评估，难以判断政治经济学因素相对于其他因素（如全球经济环境）的相对重要性。</li><li>原文未说明稳健政治经济学框架的操作化指标，难以直接用于实证研究。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（理论论文），但案例分析的因果推断主要依赖叙事，未能排除其他潜在解释。</p></div><div class="field"><h3>替代解释</h3><p>非洲SEZ失败也可能源于全球经济环境变化（如亚洲竞争、多纤维协定终止）、初始条件不足（如基础设施落后、人力资本缺乏）等非政治经济学因素，本文虽提及但未系统比较其相对重要性。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何量化政治经济学因素对SEZ绩效的影响？</li><li>稳健政治经济学框架在不同制度环境下的适用性如何？</li><li>提出的解决方案（如透明度、公众辩论）在非洲具体情境中如何有效实施？</li><li>政治经济学问题与其他因素（如地理位置、市场规模）的交互作用如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>对非洲SEZ绩效进行跨国的实证研究，检验政治经济学变量的解释力。</li><li>比较不同非洲国家SEZ政治经济学特征的差异及其对绩效的影响。</li><li>研究如何设计制度机制以缓解SEZ中的激励扭曲和知识不足。</li><li>将稳健政治经济学框架应用于其他发展政策领域（如产业政策、基础设施投资）的评估。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">经济特区（SEZ）</span><span class="tag">稳健政治经济学（robust political economy）</span><span class="tag">激励扭曲（distorted incentives）</span><span class="tag">知识不足（inadequate knowledge）</span><span class="tag">公共选择理论</span><span class="tag">协调失败</span><span class="tag">寻租</span><span class="tag">土地掠夺</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Farole, T. (2011). Special Economic Zones in Africa: Comparing Performance and Learning from Global Experience. World Bank.</li><li>Buchanan, J.M. and G. Tullock (1962). The Calculus of Consent.</li><li>Hayek, F.A. (1935). Collectivist Economic Planning.</li><li>Leeson, P.T. and J.R. Subrick (2006). Robust Political Economy.</li><li>Pennington, M. (2011). Robust Political Economy: Classical Liberalism and the Future of Public Policy.</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

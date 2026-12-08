@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile-and-go. Regional performance through global value chains in Europe · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-025 · B 模块 · 区域增长与区域差距</p>
+  <h1>Smile-and-go. Regional performance through global value chains in Europe</h1>
+  <p class="cn-title">微笑与离开：欧洲通过全球价值链实现的地区表现</p>
+  <p class="meta"><b>R. Capello, R. Dellisanti</b> · 2024 · Papers in Regional Science · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、全球价值链、经济增长</p>
+  <div class="kwbar"><span class="kwchip">价值链治理<small>global value chain governance · Global Value Chains (Gereffi) &amp; 经济地理</small></span><span class="kwchip">比较优势<small>comparative advantage · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-025</span><a href="../papers_pdf/B-025.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-025.pdf#view=FitH" title="Smile-and-go. Regional performance through global value chains in Europe PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>全球价值链（GVCs）的复杂化和密集化是现代经济的重要特征，但缺乏区域层面（次国家层面）关于GVCs参与对本地增长影响的研究，部分原因是区域层面GVCs数据的稀缺。本文旨在填补这一空白，理解谁从GVCs参与中获益，以及区域在价值链中的定位如何影响增长。</p></div><div class="field"><h3>研究问题</h3><p>区域是否从更高程度的GVCs参与中获益？是否存在动态微笑曲线（即区域在GVCs中的定位与增长之间的U形关系）？</p></div><div class="field"><h3>研究假说</h3><ul><li>区域在制造业GVCs中的参与度越高，经济增长越快。</li><li>存在动态微笑曲线：位于价值链两端（上游资源丰富或下游高技能总部）的区域从GVCs参与中获得的增长收益大于仅从事生产活动的区域。</li><li>GVCs参与对增长的影响在不同时期（危机前后）存在差异。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>制造业GVCs参与度对区域增长有正向且显著的影响。</li><li>GVCs参与对增长的影响具有周期性：在扩张期（后危机时期）正向显著，在危机期效果减弱。</li><li>上游度（positioning）单独不显著，但二次项显著，呈现U形关系，表明存在微笑曲线效应。</li><li>边际效应分析显示，微笑曲线效应在定位低于50百分位的区域显著，对于上游度更高的区域不显著。</li><li>基于区域角色分类，只有资源丰富区域（初级资源区域）和总部区域能够通过GVCs参与实现增长，工厂区域和其他区域无法获益。</li><li>动态微笑曲线在后危机时期（2013-2019）明显出现，而在危机时期（2008-2012）不明显。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了区域层面GVCs定位对经济增长重要性的概念性解释：资源丰富区域能够通过GVCs参与获得有利贸易条件，尤其在动态意义上。</li><li>在区域（次国家）尺度上阐明和描绘了这一概念推理，弥补了经典国际贸易文献忽视的区域维度。</li><li>绘制了欧洲不同类型的区域（总部、工厂、初级资源区域）在GVCs中的参与方式及其增长轨迹的差异。</li><li>提出了动态微笑曲线概念，并通过实证验证了其在经济扩张期的存在。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>微笑曲线理论（Stan Shih, 1996）：在个人电脑产业中，产品附加值最高处位于价值链两端（研发、营销等），而非中间的生产环节。本文将其动态化并应用于区域层面，结合GVCs参与和定位的文献。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域在GVCs中的定位（上游度）反映其生产阶段距离最终需求的远近。</li><li>资源稀缺性（自然资源或高技能）赋予区域在GVCs中的议价能力，从而影响增长收益。</li><li>区域在制造业GVCs中的主要角色（初级资源、工厂、总部）可作为其定位的代理变量。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>参与GVCs使区域能够利用稀缺资源（自然资源或技能）获得有利贸易条件，从而促进增长。</li><li>动态微笑曲线机制：当区域参与GVCs增加时，对稀缺资源的需求上升，资源丰富区域能够提高价格，增加附加值获取。</li><li>经济扩张期GVCs作为增长源泉的作用更强，危机期则减弱。</li></ul></div><div class="field"><h3>变量关系</h3><p>区域制造业增加值增长率是GVCs参与度和定位（上游度）的函数，控制城市化经济、财富、创新能力和人力资本。参与度与定位的交互项（二次形式）用于检验微笑曲线效应。</p></div><div class="field"><h3>机制链条</h3><ul><li>GVCs参与度提高 → 对稀缺资源需求增加 → 资源丰富区域提高价格 → 附加值获取增加 → 经济增长</li><li>区域定位（上游度） → 影响从GVCs参与中获取的增长收益 → 呈现U形关系（微笑曲线）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>EUREGIO数据库（Thissen et al., 2018），该数据库整合了WIOD数据、区域经济账户和区域间贸易流估计，提供NUTS2层面欧洲区域的投入产出贸易联系。其他数据来源包括EUROSTAT（增长、GDP、专利、教育）、Capello et al. (2023a)（城市租金）。</p></div><div class="field"><h3>样本期</h3><p>两个时期：2008-2012（危机期）和2013-2019（后危机期）。GVCs相关数据在第二期参考2010年（因数据限制）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：区域制造业增加值复合年增长率（Growth of GVA manufacturing）。</li><li>自变量：区域制造业GVCs参与度（GVCs participation），基于EUREGIO数据。</li><li>自变量：GVCs定位/上游度（GVCs positioning），基于EUREGIO数据。</li><li>控制变量：城市租金（ln，城市化经济）、人均GDP（ln，财富）、每员工专利数（ln，创新性）、中等教育人口比例（人力资本）。</li><li>虚拟变量：后危机时期虚拟变量（与参与度交互）。</li><li>分类变量：区域角色（初级资源区域、工厂区域、总部区域、其他区域）。</li></ul></div><div class="field"><h3>计量模型</h3><p>区域增长模型：man = α + β1 GVCs_part + β2 GVCs_pos + β3 GVCs_pos^2 + γ X + 区域固定效应 + 国家×时期固定效应 + ε。第二阶段的模型用分类变量替代上游度变量，并加入交互项。</p></div><div class="field"><h3>识别策略</h3><p>使用面板固定效应模型，控制区域固定效应和国家×时期固定效应，以捕捉不随时间变化的区域特征和国家层面随时间变化的宏观政策冲击。解释变量取滞后一期（期初值）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（未明确讨论内生性处理，如工具变量或自然实验）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节，但提及附录B表7包含变量间交互的完整结果）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表4：变量描述性统计（观测值494，区域数247）。</li><li>表5：回归结果（参与度、定位、二次项、交互项）。</li><li>表6：不同区域角色边际效应的Wald检验。</li><li>图1：动态区域微笑曲线概念图。</li><li>图2：欧洲区域按GVCs角色分类地图（2010年）。</li><li>图3：不同定位百分位下GVCs参与对区域增长的平均边际效应。</li><li>图4：不同区域组别GVCs参与对增长的边际效应。</li><li>图5：不同区域组别和时期的边际效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将微笑曲线概念动态化并应用于区域层面，提出了资源稀缺性赋予区域议价能力的理论机制，丰富了区域GVCs参与与增长关系的理论框架。</p></div><div class="field"><h3>方法优点</h3><p>使用区域层面投入产出数据（EUREGIO）构建GVCs参与和定位指标，填补了数据空白；采用面板固定效应模型控制区域和国家×时期固定效应，缓解遗漏变量偏误；通过分组分析和边际效应检验异质性。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失引言、理论、稳健性和结论章节，无法全面评估论文的完整论证和稳健性。</li><li>GVCs相关数据在第二期使用2010年值，而非理想的2013年，可能引入测量误差。</li><li>内生性问题未明确讨论，GVCs参与和增长之间可能存在反向因果。</li><li>区域角色分类基于制造业功能，可能无法完全捕捉区域在GVCs中的复杂定位。</li><li>样本仅覆盖欧洲NUTS2区域，结论的外部有效性有限。</li></ul></div><div class="field"><h3>识别问题</h3><p>未使用工具变量或自然实验等识别策略，固定效应模型虽控制部分混淆因素，但无法完全排除遗漏变量和反向因果。GVCs参与度与增长可能同时受未观测因素影响。</p></div><div class="field"><h3>替代解释</h3><p>区域增长可能由其他因素驱动，如初始经济水平、制度质量、基础设施等，这些未在模型中充分控制。微笑曲线效应可能反映其他非线性关系，而非真正的定位效应。</p></div><div class="field"><h3>未决问题</h3><ul><li>GVCs参与与区域增长之间的因果方向如何？</li><li>动态微笑曲线在其他地区或时期是否稳健？</li><li>区域角色分类是否随时间变化，其变化如何影响增长？</li><li>政策如何帮助工厂区域摆脱中等收入陷阱？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用工具变量或自然实验识别GVCs参与的因果效应。</li><li>扩展数据时间范围，检验动态微笑曲线的长期稳定性。</li><li>研究区域在GVCs中角色升级的路径和决定因素。</li><li>分析GVCs参与对区域内部收入不平等的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">全球价值链（GVCs）</span><span class="tag">微笑曲线</span><span class="tag">动态微笑曲线</span><span class="tag">上游度（upstreamness）</span><span class="tag">GVCs参与度</span><span class="tag">初级资源区域</span><span class="tag">工厂区域</span><span class="tag">总部区域</span><span class="tag">中等收入陷阱</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Shih (1996) 关于微笑曲线的原始论述</li><li>Timmer et al. (2019) 关于制造业功能与GVCs的测量</li><li>Antràs &amp; Chor (2018) 关于上游度与下游度的“puzzling finding”</li><li>Bolea et al. (2022) 区域层面“puzzling finding”的实证研究</li><li>Thissen et al. (2018) EUREGIO数据库介绍</li><li>Baldwin &amp; Lopez-Gonzalez (2015) 关于“Factory Europe”的讨论</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

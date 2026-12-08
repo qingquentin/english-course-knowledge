@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technological Relatedness and Knowledge Space: Entry and Exit of US Cities from Patent Classes · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-057 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Technological Relatedness and Knowledge Space: Entry and Exit of US Cities from Patent Classes</h1>
+  <p class="cn-title">技术关联性与知识空间：美国城市进入与退出专利类别</p>
+  <p class="meta"><b>D. L. Rigby</b> · 2015 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：演化经济地理、技术关联性、知识空间</p>
+  <div class="kwbar"><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span><span class="kwchip">路径依赖<small>path dependence · Evolutionary Economic Geography (EEG); 衔接 Vol.5 Cycles and Persistence</small></span><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-057</span><a href="../papers_pdf/A-057.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-057.pdf#view=FitH" title="Technological Relatedness and Knowledge Space: Entry and Exit of US Cities from Patent Classes PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域竞争优势高度依赖技术知识积累与多样化，但城市如何进入新专利技术领域、又为何退出旧技术领域，此前缺乏基于专利引用构建的动态知识空间检验。</p></div><div class="field"><h3>研究问题</h3><p>如何利用专利引用构建美国技术知识空间（knowledge space）的关联性网络？城市既有知识基与新技术的关联度如何影响其技术进入（diversification）与退出（abandonment）？</p></div><div class="field"><h3>研究假说</h3><ul><li>与城市既有技术组合关联度越高的专利类别，越容易在该城市进入并形成比较优势</li><li>与城市既有技术组合关联度越低的专利类别，越容易随时间被城市放弃退出</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>基于 1975–2005 年 USPTO 438 个主要专利类别的引用数据，构建了美国动态技术知识网络</li><li>城市技术演化呈现显著路径依赖：技术关联性（relatedness density）显著提高城市进入新专利类别的概率</li><li>相反，与本地知识基孤立、关联度低的技术领域在城市中退出的概率显著更高</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首创以专利引用概率构建技术类别间的知识关联度（knowledge relatedness）与知识空间网络</li><li>将产品空间与演化经济地理的相关多元化框架系统拓展至美国都市区（CBSA）专利技术进入与退出分析</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学（EEG）的相关多元化与路径依赖理论，结合知识溢出、吸收能力（Cohen &amp; Levinthal 1990）与知识重组视角。</p></div><div class="field"><h3>关键假设</h3><ul><li>专利间引用频率反映不同技术类别之间的知识邻近度与重组可行性</li><li>隐性知识具有空间黏性，新技术的本地化培育依赖既有互补能力</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>知识重组与相关进入：本地既有技术知识库为关联度高的新技术提供现成认知基础与互补投入，降低研发试错成本</li><li>技术锁定与低关联退出：与本地核心技术缺乏联系的孤立专利类别难以获得本地知识溢出支撑，更容易衰退退出</li><li>知识网络演化：1975–2005 年间美国专利引用网络密度与结构变化重塑了各城市可达的技术边界</li></ul></div><div class="field"><h3>变量关系</h3><p>城市在某技术上的既有知识关联密度（relatedness density）↑ → 该技术进入概率↑、退出概率↓。</p></div><div class="field"><h3>机制链条</h3><ul><li>USPTO 专利与引用数据</li><li>构建 438 类技术知识网络</li><li>测算城市-技术关联密度</li><li>驱动美国都市区技术进入与退出（路径依赖）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>USPTO 专利及专利引用数据库，匹配美国都市统计区（CBSA），涵盖 438 个主要专利类别。</p></div><div class="field"><h3>样本期</h3><p>1975–2005</p></div><div class="field"><h3>变量</h3><ul><li>技术知识关联度（引用概率）</li><li>城市-技术关联密度</li><li>技术进入与退出（显性技术优势 RTA 跃迁）</li><li>城市规模与专利存量</li></ul></div><div class="field"><h3>计量模型</h3><p>基于城市-技术类别面板构建技术进入与退出回归模型（线性概率/Logit 及固定效应），并以网络分析刻画知识空间拓扑结构。</p></div><div class="field"><h3>识别策略</h3><p>利用跨时期、跨都市区与跨 438 个专利类别的面板变异，控制城市与技术固定效应识别知识关联密度对进入与退出的条件效应。</p></div><div class="field"><h3>内生性处理</h3><p>采用滞后一期知识网络与城市技术组合构造关联密度，并控制城市、技术与时期固定效应。</p></div><div class="field"><h3>稳健性检验</h3><p>分时期（1975–2005 多阶段）与不同关联度阈值、城市规模分组检验结果稳健性。</p></div><div class="field"><h3>关键图表</h3><ul><li>美国 438 类专利知识空间网络图</li><li>知识关联密度对城市技术进入与退出影响的回归表</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>奠定了演化经济地理学中「知识空间（Knowledge Space）」实证测度与城市技术分支演化的经典范式。</p></div><div class="field"><h3>方法优点</h3><p>用专利引用直接刻画知识关联性，比仅用产业共现更能捕捉底层技术知识联系。</p></div><div class="field"><h3>局限</h3><ul><li>仅覆盖专利化的可编码技术知识，未涵盖非专利创新与服务业知识</li></ul></div><div class="field"><h3>识别问题</h3><p>技术进入与本地既有知识积累可能同受未观测的高校/企业研发冲击驱动。</p></div><div class="field"><h3>替代解释</h3><p>大型跨国企业研发中心选址可能同时带入整套关联技术。</p></div><div class="field"><h3>未决问题</h3><ul><li>城市如何突破路径依赖实现非相关多元化（unrelated diversification）与突破性创新。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>技术关联度与复杂度（complexity）联合框架</li><li>跨区域知识联结对突破本地路径依赖的作用</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">技术关联性 (technological relatedness)</span><span class="tag">知识空间 (knowledge space)</span><span class="tag">路径依赖 (path dependence)</span><span class="tag">技术多元化 (technological diversification)</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma (2017) Relatedness as Driver of Regional Diversification</li><li>Balland et al. (2019) Smart Specialization Policy in the European Union</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place-Based Tax Exemptions and Displacement Effects: An Evaluation of the Zones Franches Urbaines Program · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-024 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Place-Based Tax Exemptions and Displacement Effects: An Evaluation of the Zones Franches Urbaines Program</h1>
+  <p class="cn-title">地方税收豁免与挤出效应：法国城市自由区计划评估</p>
+  <p class="meta"><b>Pauline Givord, Roland Rathelot, Patrick Sillard</b> · 2013 · Regional Science and Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、公共政策评估</p>
+  <div class="kwbar"><span class="kwchip">挤出效应<small>crowding out · Vol.5 Place-Based Policies</small></span><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-024</span><a href="../papers_pdf/C-024.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-024.pdf#view=FitH" title="Place-Based Tax Exemptions and Displacement Effects: An Evaluation of the Zones Franches Urbaines Program PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>法国自1980年代起实施针对经济困难街区的城市政策（Politique de la Ville），但早期阶段未被评估；2004年第二轮城市自由区（ZFU）计划以税收豁免吸引企业进入，需要评估其对企业进入退出、经济活动、就业及企业财务状况的影响，并特别关注企业迁移带来的空间挤出效应。</p></div><div class="field"><h3>研究问题</h3><p>第二轮ZFU计划（2004年）是否提高了受处理区域的企业存量、企业进入率与就业？其效应在多大程度上来自企业迁移而非新创企业，并是否对邻近区域产生负向空间外部性？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未以显式假说形式列出；隐含的检验逻辑是：若控制组是有效反事实，则2003年（政策实施前）处理组与控制组不应存在显著差异。</li><li>税收豁免可能通过集约边际（使既有企业不退出）和广延边际（促进企业新创或迁入）提高企业存量。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>2004—2007年处理区企业存量增长率比控制组高5至7个百分点。</li><li>企业流入率（新企业/年初存量）在2004—2007年提高5至8个百分点；企业新创与迁移均有贡献，但迁移的相对影响更大（迁移率约翻倍，新创率相对提高约25%）。</li><li>既有企业（2002年已存在）的存活率与破产数量无显著变化；就业效应总体为正但仅2007年显著（约12个百分点），对既有企业就业无显著影响，若有效应则集中于小企业。</li><li>ZFU周边300米环形地带的机构数量增长率显著下降，流入减少，溢出效应量级与直接效应大致相当，说明直接效应大部分被邻近区域的损失所抵消。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>利用SIRENE企业目录与破产档案的详尽企业层面数据，区分企业新创与迁移，并区分政策前已存在企业与新进入企业。</li><li>采用条件双重差分结合倾向得分匹配（核匹配）评估第二轮ZFU，并进行2003年伪检验。</li><li>首次系统评估ZFU对周边邻近区域的空间挤出效应，构建300米环形控制组进行比较。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以地方税收豁免作为地方化政策工具，通过降低企业税负（地方营业税、公司所得税、财产税等）影响企业区位选择；理论预期短期可能出现负向空间溢出，长期集聚经济可能带来正外部性。</p></div><div class="field"><h3>关键假设</h3><ul><li>条件独立假设：给定政策实施前可观测特征，ZRU被划入ZFU与潜在结果无关。</li><li>匹配后处理组与控制组在政策前无显著差异（以2003年伪检验支持）。</li><li>空间流动性在法国较弱，远距离迁移成本对小企业具有阻遏作用。</li><li>环形地带的处理组与控制组在政策前特征相近（附录表9与2003年伪检验支持）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>税收豁免降低企业运营成本 → 吸引企业迁入或新创 → 企业存量与流入率上升。</li><li>既有企业因税负下降而减少退出（集约边际），但实证未发现显著存活效应。</li><li>邻近区域企业向ZFU迁移或新企业改址进入ZFU → 周边环形地带企业存量与流入下降（负向空间外部性）。</li><li>长期集聚经济可能带来正外部性，但原文指出短期观察到的为负向溢出。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为ZRU是否在2004年被划为ZFU；结果变量包括企业存量对数差分、破产数、企业新创与迁移流量（相对上年存量）、就业对数差分、工时对数差分、收入、销售额与小时工资对数差分；匹配变量包括与最近ZRU及1997年ZFU的距离、人口三次多项式、财政潜力、25岁以下人口比例、辍学比例、失业率、机构数与就业的水平及一阶差分等。</p></div><div class="field"><h3>机制链条</h3><ul><li>税收豁免 → 企业成本下降 → 企业迁入/新创增加 → 处理区企业存量与流入率上升</li><li>邻近企业迁入ZFU → 周边环形地带企业存量与流入下降 → 直接效应被空间挤出部分抵消</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>INSEE的SIRENE企业目录（制造业、贸易与服务业企业的位置、存量、新企业及创建日期与来源）；INSEE破产档案（商事法庭破产程序记录）；人口普查（1999年）；财政潜力数据（2002年）。</p></div><div class="field"><h3>样本期</h3><p>结果观察期为2003—2007年；匹配变量基于1999年普查与2001—2002年数据；政策于2004年实施。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：ZRU是否于2004年被划为ZFU（51个ZFU处理区，284个未处理ZRU控制区）。</li><li>企业存量：机构数对数差分。</li><li>破产数（每千家企业）。</li><li>流入率：当年新企业/1月1日存量；分解为新创（births）与迁移（transfers）。</li><li>就业：员工人数对数差分；工时：工作小时数对数差分。</li><li>财务指标：收入、销售额、小时工资对数差分（限2002年已存在的合格企业）。</li><li>匹配变量：与最近ZRU的距离（&lt;2km、&lt;5km）、与1997年ZFU距离（&gt;30km）、总人口对数及其平方与立方、财政潜力、25岁以下人口比例、辍学比例、失业率、机构数对数及其差分、就业对数及其差分、工时对数差分等。</li></ul></div><div class="field"><h3>计量模型</h3><p>条件双重差分结合倾向得分匹配：先以logit模型估计倾向得分，再以高斯核匹配（带宽按经验规则，caliper=0.05）为每个处理单元匹配控制单元，计算平均处理效应；推断采用按ZRU分块的自助法（full bootstrap）以处理组内相关与序列相关。</p></div><div class="field"><h3>识别策略</h3><p>利用第二轮ZFU在ZRU中的选择过程，以未入选ZRU为控制池；识别假设为给定政策前可观测特征，处理分配与潜在结果无关；以2003年（政策前）作为伪检验，检验处理组与匹配控制组无显著差异。</p></div><div class="field"><h3>内生性处理</h3><p>通过倾向得分匹配控制可观测选择偏差；以时间差分消除区域间系统性差异；以2003年伪检验支持识别假设；原文未说明针对不可观测选择的其他处理。</p></div><div class="field"><h3>稳健性检验</h3><p>原文正文提及结果对匹配方法设定变化（最近邻匹配、逆概率加权、逆概率加权加协变量二阶段控制）在定性上不受影响，相关表格可向作者索取；对倾向得分中不显著变量的设定变化亦稳健；但稳健性章节在给定文本中缺失，具体表格无法确认。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：2002年ZFU与非ZFU区域基本统计</li><li>表3：2003年区域被划入2004年ZFU的概率（logit估计）</li><li>图8：处理组与控制组倾向得分密度</li><li>表4：ZFU对企业存量与企业人口结构的影响</li><li>表5：ZFU对就业（对数）的影响</li><li>表6：ZFU对工资与会计指标的影响（2002年已存在合格企业）</li><li>表8：ZFU对周边环形地带的影响</li><li>表9：ZFU与ZRU周边300米环形地带2002年经济状况</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文本身以政策评估为主，理论贡献有限；其价值在于将地方税收豁免的区位效应与空间挤出效应纳入同一评估框架，为地方化政策的一般均衡式评估提供经验参照。</p></div><div class="field"><h3>方法优点</h3><p>使用详尽的企业层面行政数据，能够区分企业新创与迁移、政策前已存在企业与新进入企业；条件双重差分加倾向得分匹配并配合2003年伪检验，识别逻辑清晰；进一步构建300米环形地带评估空间溢出，是对直接效应评估的重要补充；采用分块自助法处理组内与序列相关。</p></div><div class="field"><h3>局限</h3><ul><li>给定文本缺失引言与稳健性章节，部分研究动机表述与稳健性细节无法从现有文本确认。</li><li>就业效应仅在2007年显著，样本期较短，长期效应无法确认。</li><li>环形地带分析中处理环与控制环面积存在差异（前者平均约为后者两倍），虽社会指标相近，但规模差异可能影响结果解释。</li><li>倾向得分匹配仅能处理可观测选择，不可观测的区域异质性无法排除。</li><li>溢出效应仅考察300米环形地带，未说明更远距离或不同尺度的溢出。</li></ul></div><div class="field"><h3>识别问题</h3><p>识别依赖条件独立假设，即给定可观测特征处理分配与潜在结果无关；尽管伪检验通过且距离变量为主要预测因素，但政策分配可能仍与不可观测的地方政治或经济因素相关。环形地带分析以ZRU内部特征匹配环形地带，匹配对象与结果变量所在空间单元不完全一致，可能引入偏误。</p></div><div class="field"><h3>替代解释</h3><p>处理区企业存量上升可能部分反映全国性或区域性的经济周期差异，而非政策效应；迁移的相对大幅上升也可能源于企业重新注册或统计口径变化；周边环形地带的下降可能反映更广泛的城市空间重组而非ZFU引起的挤出。</p></div><div class="field"><h3>未决问题</h3><ul><li>ZFU计划对本地求职者的就业改善是否有限（原文引用Gobillon等2010的互补分析，但本文未直接检验）。</li><li>长期集聚经济是否会在更长时间尺度上抵消短期负向溢出，原文未说明。</li><li>企业迁移带来的就业是否真正惠及本地居民，原文未说明。</li><li>不同ZFU之间异质性的来源，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>对ZFU计划长期效应（超过2007年）的评估</li><li>结合求职者数据的本地居民就业受益分析</li><li>不同空间尺度与距离衰减的溢出效应研究</li><li>企业迁移与本地就业质量（如兼职合同）的关系</li><li>与其他国家企业区政策的跨国比较</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">城市自由区（ZFU）</span><span class="tag">优先城市复兴区（ZRU）</span><span class="tag">地方化政策（place-based policy）</span><span class="tag">税收豁免</span><span class="tag">挤出效应/空间溢出</span><span class="tag">倾向得分匹配</span><span class="tag">条件双重差分</span><span class="tag">广延边际与集约边际</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Gobillon, Magnac, Selod (2010)：ZFU对本地失业者求职的影响</li><li>Givord, Quantin, Trévien (2012)：第一代ZFU的长期评估</li><li>Briant, Lafourcade, Schmutz (2012)：税收优惠与地理因素</li><li>Neumark &amp; Kolko (2010)：加州企业区就业效应</li><li>Busso &amp; Kline (2008)：联邦赋权区计划评估</li><li>Heckman et al. (1998)：匹配与选择偏差的方法论文献</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

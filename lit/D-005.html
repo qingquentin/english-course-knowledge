@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Whom Do We Densify? Explaining Income Variation across Densification Projects in the Region of Utrecht, the Netherlands · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-005 · D 模块 · 住房市场与住房政策</p>
+  <h1>For Whom Do We Densify? Explaining Income Variation across Densification Projects in the Region of Utrecht, the Netherlands</h1>
+  <p class="cn-title">我们为谁提高密度？荷兰乌得勒支地区加密项目的收入差异</p>
+  <p class="meta"><b>Vera Götze, Josje Anna Bouwmeester, Mathias Jehling</b> · 2024 · Urban Studies · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、住房政策、城市规划</p>
+  <div class="kwbar"><span class="kwchip">产权<small>property rights · Vol.3 Ch.44 发展中国家住房市场; Vol.5 Cities in Developing Countries</small></span><span class="kwchip">收入分布<small>income distribution · Vol.6 Spatial Sorting and Inequality</small></span><span class="kwchip">城市空间结构<small>urban spatial structure · Vol.2 Ch.20 城市均衡的结构; Vol.3 Ch.36 分散化就业的城市区域; Vol.6 Quantitative Urban Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-005</span><a href="../papers_pdf/D-005.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-005.pdf#view=FitH" title="For Whom Do We Densify? Explaining Income Variation across Densification Projects in the Region of Utrecht, the Netherlands PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>政府依赖紧凑城市政策减少土地消耗，但已有研究关注加密与住房可负担性之间的潜在权衡，担忧加密导致单侧住房供应，结构性排斥低收入家庭。然而，少有研究探讨加密项目间的家庭收入差异，对排斥发生的条件理解有限。</p></div><div class="field"><h3>研究问题</h3><p>在城市区域层面，加密项目间的家庭收入分布如何？项目区位、转型类型、土地所有权和规划干预如何影响家庭收入？</p></div><div class="field"><h3>研究假说</h3><ul><li>加密项目的住房供应反映区位、建设成本和开发商策略等市场因素，因此不同项目间家庭收入存在差异。</li><li>公共政策（如保障房政策）和土地所有权可以干预市场逻辑，影响加密项目的家庭收入。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>加密项目的家庭收入中位数（€30,800）略高于全省中位数（€30,700），但远低于扩张区域（€35,700）；与同社区现有居民相比，新入住者收入平均高€3,700。</li><li>加密项目间的收入范围很大，项目特征（中心性、社区地位、转型过程）仅能解释收入方差的一小部分（调整R²=0.21）。</li><li>对于收入中位数远低于模型预测的项目，公共土地所有权与包容性区划相结合，对确保住房可负担性至关重要。</li><li>软加密和住宅区再开发项目的收入最低，城市绿地转型项目的收入最高，与扩张区域相当。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>开发并测试了一种新方法，解释加密项目间家庭收入差异，结合了空间过程的实证洞察与土地政策干预。</li><li>利用详细的荷兰地籍和人口普查数据，将家庭收入中位数分配给2012-2020年间的加密项目。</li><li>通过定性案例研究，整合了土地所有权和公共政策干预等非量化因素，解释回归模型误预测的项目。</li><li>强调了补充加密政策以确保可负担住房的必要性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>新制度主义方法：将加密结果理解为制度与行动者策略互动的产物，住房供应受产权和公共政策两套规则调节。</p></div><div class="field"><h3>关键假设</h3><ul><li>产权使行动者能够遵循市场逻辑，住房供应反映区位、建设成本和开发商策略等因素。</li><li>公共政策（规划和住房政策）旨在调节土地所有者行为，解决住房分配问题。</li><li>产权旨在保护个人利益免受国家干预。</li><li>土地所有者力量强大，因为土地稀缺，公共当局依赖土地所有者实施政策。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>市场力量：区位因素（社区地位、中心性、房产价格）影响加密项目的住房供应和收入。</li><li>建设成本差异：不同加密类型（如细分 vs. 棕地再开发）成本不同，影响住房供应和收入。</li><li>开发商策略：不同开发商（追求直接回报 vs. 长期回报）建设不同住房类型，影响居民收入。</li><li>公共政策干预：通过保障房政策、补贴或协商土地利用规划，引导开发商提供低收入住房。</li><li>土地所有权：公共土地所有权结合包容性区划，可以确保可负担住房。</li></ul></div><div class="field"><h3>变量关系</h3><p>加密项目的家庭收入中位数受区位（中心性、社区收入）和转型类型影响；公共土地所有权和规划干预（如包容性区划）可以调节市场逻辑，影响收入分布。</p></div><div class="field"><h3>机制链条</h3><ul><li>产权与公共政策 → 行动者策略 → 住房供应类型 → 家庭收入分布</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>荷兰地籍（Kadaster）提供住房单元点数据（建设年份和面积）；Statistics Netherlands提供土地利用矢量数据、地址密度（中心性）和社区聚合数据；非公开家庭微观数据（收入、年龄、家庭规模、教育）由Statistics Netherlands授权访问。</p></div><div class="field"><h3>样本期</h3><p>2012-2020年</p></div><div class="field"><h3>变量</h3><ul><li>因变量：加密项目的家庭标准化收入中位数（2019年）。</li><li>自变量：转型过程（住宅区再开发、软加密、棕地转型、城市绿地转型、住宅区加密）；中心性（2011年1公里半径内地址密度）；社区收入中位数（2011年）；社区收入变化（2011-2019年）。</li><li>案例研究变量：土地所有权、公共政策干预（如包容性区划）。</li></ul></div><div class="field"><h3>计量模型</h3><p>多元线性回归分析，估计需求和建设成本对标准化家庭收入的影响。</p></div><div class="field"><h3>识别策略</h3><p>使用2011年（加密前）的中心性和社区收入测量，避免 simultaneity bias；将新建筑居民从社区收入计算中过滤掉。</p></div><div class="field"><h3>内生性处理</h3><p>通过使用滞后变量（2011年中心性和社区收入）和过滤新居民来避免 simultaneity bias。</p></div><div class="field"><h3>稳健性检验</h3><p>学生和退休人员对回归模型的显著性和系数影响可忽略（在线补充图S01和S02）；残差正态分布且空间相关性低（Moran&#x27;s I值低，在线补充图S04和S05）。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：2019年加密项目和社区的家庭标准化收入中位数分布。</li><li>图2：按转型过程分组的居民社会经济特征。</li><li>图3：低估和高估的加密项目及正确预测的项目。</li><li>图4：案例研究（Veemarkt项目）。</li><li>表1：回归系数（因变量：加密项目家庭标准化收入中位数2019）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将新制度主义方法应用于加密项目的收入差异分析，整合了产权和公共政策对住房供应的影响，为理解加密的社会后果提供了理论框架。</p></div><div class="field"><h3>方法优点</h3><p>利用详细的荷兰微观数据，将家庭收入中位数分配给加密项目；结合回归分析和定性案例研究，能够捕捉非量化因素（如土地所有权和政策干预）；使用DBSCAN聚类算法识别加密项目，减少空间自相关。</p></div><div class="field"><h3>局限</h3><ul><li>家庭收入不直接反映可负担性，忽略了住房支出占收入的比例。</li><li>回归模型解释力较低（调整R²=0.21），表明项目特征仅能解释收入方差的一小部分。</li><li>将项目聚合为至少10个住房单元，导致小于10个单元的开发（通常是软加密）被排除在回归分析之外。</li><li>案例研究选择基于残差超过±€10,000的项目，可能遗漏其他重要因素。</li><li>原文未说明样本量、变量定义等细节，导读基于部分文本，可能存在不完整之处。</li></ul></div><div class="field"><h3>识别问题</h3><p>使用滞后变量和过滤新居民来避免 simultaneity bias，但无法完全排除遗漏变量（如开发商策略、地方政策执行力度）的影响；案例研究的选择可能受限于数据可获性。</p></div><div class="field"><h3>替代解释</h3><p>加密项目间的收入差异可能还受其他因素影响，如住房质量、周边设施、交通可达性等，这些在模型中未完全控制。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何更全面地衡量可负担性，而不仅仅是收入中位数？</li><li>软加密项目（少于10个单元）的收入分布和影响因素是什么？</li><li>公共土地所有权和包容性区划在多大程度上可以推广到其他城市区域？</li><li>开发商策略和地方政府行为如何具体影响加密项目的收入结果？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>比较不同国家或城市区域加密项目收入差异的制度背景。</li><li>追踪加密项目长期的社会经济影响，如居民构成变化。</li><li>评估包容性区划政策在不同市场条件下的有效性。</li><li>研究软加密对住房可负担性和社区发展的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">城市加密（Densification）</span><span class="tag">住房可负担性（Housing affordability）</span><span class="tag">产权（Property rights）</span><span class="tag">公共政策（Public policies）</span><span class="tag">包容性区划（Inclusionary zoning）</span><span class="tag">新制度主义（Neo-institutional approach）</span><span class="tag">空间正义（Spatial justice）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Teller (2021) 关于加密与住房可负担性的研究。</li><li>Debrunner et al. (2020) 关于加密排斥低收入家庭的研究。</li><li>Bibby et al. (2021) 关于不同加密类型的影响。</li><li>Cavicchia (2021) 关于土地政策因素与包容性住房供应的研究。</li><li>Jehling and Hecht (2022) 结合空间过程与土地政策干预的方法。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

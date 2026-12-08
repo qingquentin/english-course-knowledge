@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual communication curbs creative idea generation · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-031 · B 模块 · 数字经济与数字地理</p>
+  <h1>Virtual communication curbs creative idea generation</h1>
+  <p class="cn-title">虚拟沟通抑制创意的产生</p>
+  <p class="meta"><b>M. S. Brucks, J. Levav</b> · 2022 · Nature · 期刊论文</p>
+  <p class="meta">研究领域：行为经济学、组织经济学、创新经济学、区域经济学（远程工作与创新）</p>
+  <div class="kwbar"><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">社会网络<small>social networks · Vol.5 Neighborhood and Network Effects</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-031</span><a href="../papers_pdf/B-031.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-031.pdf#view=FitH" title="Virtual communication curbs creative idea generation PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>COVID-19加速了向远程工作的长期转变，2021年调查中75%的美国雇员偏好每周至少一天远程工作，研究估计疫情后20%的美国工作日将在家庭完成；创新依赖协作式创意产生，因此需要考察从面对面互动转向虚拟互动如何影响创新。</p></div><div class="field"><h3>研究问题</h3><p>虚拟（视频会议）沟通相对于面对面沟通如何影响协作式创意产生与创意选择？其机制是什么？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失摘要、引言、结果等章节，未明确列出正式假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>视频会议小组比面对面小组产生更少的创意想法，原因是视觉聚焦范围收窄（narrowed visual focus）。</li><li>没有证据表明视频会议小组在创意选择方面效果更差；相反，虚拟配对选择的创意得分显著更高（M=4.28, s.d.=0.81 vs M=4.08, s.d.=0.84；线性回归，n=292对，b=0.20, s.e.=0.10, t290=2.04, P=0.043, Cohen&#x27;s d=0.24），决策误差得分显著更低（M=0.78, s.d.=0.67 vs M=1.01, s.d.=0.77；b=0.23, s.e.=0.08, t290=2.69, P=0.007, Cohen&#x27;s d=0.32）。</li><li>在控制想法数量后，虚拟互动对创意产生的负效应被削弱（线性混合效应回归，n=591对，b=0.11, s.e.=0.06, t580=1.81, P=0.071）。</li><li>未发现虚拟互动的负效应随配对成员熟悉程度而变化（Supplementary Information L），提示该效应可能延伸至既有团队。</li><li>在线实验中，虚拟配对的表现优于更大的虚拟小组（Extended Data Fig. 5、Extended Data Table 5）。</li><li>在信任博弈中，虚拟与面对面配对托付给对方的金额无显著差异，但托付金额与配对产生的创意数量正相关。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>通过实验室研究（602人，两个刺激批次）和跨五个国家（欧洲、中东、南亚）的现场实验，检验虚拟沟通对创新（创意产生与选择）的影响。</li><li>识别出视觉聚焦收窄这一机制，区分创意产生与创意选择两个阶段的不同效应。</li><li>原文未说明（缺失摘要、引言、结论章节，无法确认作者自述的完整贡献表述）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文提及媒体同步性理论（theory of media synchronicity, MIS Q. 2008）等参考文献，但正文缺失理论阐述章节，无法确认完整的理论框架。</p></div><div class="field"><h3>关键假设</h3><ul><li>创意产生是商业与科学进步的基础，依赖协作式想法生成。</li><li>视觉注意范围与认知广度相关（引用了注意与创造性认知相关文献，如Rowe等、Friedman等、Mednick等）。</li><li>原文未说明（缺失引言与理论部分，无法确认其他关键假设）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>虚拟沟通导致视觉聚焦收窄（narrowed visual focus），进而减少创意想法的产生。</li><li>创意产生阶段与创意选择阶段受虚拟沟通影响不同：产生阶段受损，选择阶段未受损甚至可能改善决策质量。</li><li>原文未说明（机制的具体理论推导因缺失章节无法确认）。</li></ul></div><div class="field"><h3>变量关系</h3><p>沟通模态（面对面 vs 虚拟）→ 视觉聚焦范围 → 创意想法数量与质量；沟通模态 → 创意选择质量（虚拟配对选择得分更高、决策误差更低）；想法数量在模态与创意产生效应之间起部分中介/削弱作用（控制想法数量后效应减弱）。</p></div><div class="field"><h3>机制链条</h3><ul><li>沟通模态（虚拟 vs 面对面）→ 视觉聚焦收窄 → 创意想法数量减少</li><li>沟通模态 → 创意选择质量（虚拟配对选择得分更高、决策误差更低）</li><li>想法数量 → 创意产生效应（控制后效应减弱）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>实验室实验：美国大学生与教职工样本（两个刺激批次：飞盘与气泡膜），通过在线研究门户匿名招募配对；现场实验：五个国家（欧洲、中东、南亚）的企业员工，与公司合作开展；在线实验：操纵虚拟小组规模。</p></div><div class="field"><h3>样本期</h3><p>实验室数据收集于2016–2021年（作者贡献部分提及Stanford Behavior Lab 2016–2021年数据收集）；现场实验时间原文未说明。</p></div><div class="field"><h3>变量</h3><ul><li>沟通模态：面对面 vs 虚拟（WebEx视频，仅显示对方全屏视频流，不显示自我视频）。</li><li>创意产生：5分钟内为产品生成创意用途（实验室），创意由外部评委评分，每个创意获得抽奖券（200美元抽奖），选中创意额外获得五张抽奖券。</li><li>创意选择：1分钟内选出最具创意的想法，以星号标记在Google表格上。</li><li>创意得分与决策误差得分：虚拟配对选择的想法得分更高、决策误差更低。</li><li>前向流（forward flow）得分：衡量想法与配对过去想法的连接程度。</li><li>视觉聚焦：通过让参与者事后在纸上重现任务房间（房间内有5个预期道具与5个意外道具）测量。</li><li>社会行为：从实验室参与者创意产生任务的无干扰录像中提取行为数据（如面部模仿、语言风格匹配等）。</li><li>信任博弈：虚拟与面对面配对的托付金额。</li><li>熟悉程度：配对成员之间的熟悉水平。</li><li>虚拟小组规模：在线实验中操纵。</li></ul></div><div class="field"><h3>计量模型</h3><p>线性回归（如选择得分：b=0.20, s.e.=0.10, t290=2.04, P=0.043）；线性混合效应回归（如控制想法数量后的创意产生效应：n=591对，b=0.11, s.e.=0.06, t580=1.81, P=0.071；前向流交互项：n=9966个想法得分，b=−0.01, s.e.=0.01, t358=−2.09, P=0.038）；所有检验为双尾，未做多重比较校正（Supplementary Information S）。</p></div><div class="field"><h3>识别策略</h3><p>随机分配：参与者被随机配对，配对被随机分配到面对面或虚拟条件；实验室采用交替顺序分配（第一组面对面、第二组虚拟，依此类推）以确保各条件招募均衡且无偏；研究助理对假说不知情且不在小组互动现场；现场实验中配对在开始计时创意产生前建立视频连接。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（正文缺失相关章节；随机分配为主要识别手段）。</p></div><div class="field"><h3>稳健性检验</h3><p>替代模型结果见Data Table 2；模型假设检验见Supplementary Information A、B；替代解释汇总见Extended Data Table 3；熟悉程度调节见Supplementary Information L；在线实验小组规模见Extended Data Fig. 5与Extended Data Table 5；前向流分析见Extended Data Fig. 4。</p></div><div class="field"><h3>关键图表</h3><ul><li>Data Table 2（替代模型结果）</li><li>Extended Data Table 3（替代解释汇总）</li><li>Extended Data Fig. 1（任务房间道具）</li><li>Extended Data Fig. 4（虚拟沟通对前向流的影响）</li><li>Extended Data Fig. 5与Extended Data Table 5（虚拟小组规模实验）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将远程工作文献与创造性认知文献连接，区分创意产生与创意选择两个阶段，并提出视觉聚焦收窄这一注意机制，为理解沟通模态如何影响创新提供了微观行为基础。但受限于正文缺失理论章节，无法评估其理论框架的完整性与新颖性。</p></div><div class="field"><h3>方法优点</h3><p>采用实验室实验与跨五国现场实验相结合的设计，实验室实验使用两个刺激批次（飞盘、气泡膜）以提高外部效度，随机分配与盲法研究助理增强了内部效度，激励对齐（抽奖券）提高了任务投入，并结合录像行为数据、信任博弈、房间重现等多种测量手段交叉验证机制。</p></div><div class="field"><h3>局限</h3><ul><li>正文为部分节选，缺失摘要、引言、结果、稳健性与结论章节，许多关键信息（如正式假说、完整样本描述、现场实验细节、结论）无法确认。</li><li>实验室样本以美国大学生与教职工为主，现场实验虽跨五国但具体行业与样本特征原文未说明。</li><li>创意任务为5分钟短期任务，与真实创新过程的长期性存在差距。</li><li>视觉聚焦收窄机制的测量（房间重现）为事后回忆，可能受记忆偏差影响。</li><li>未做多重比较校正，作者在Supplementary Information S中给出理由，但可能增加假阳性风险。</li></ul></div><div class="field"><h3>识别问题</h3><p>随机分配在实验室中较清晰，但现场实验中企业内配对的分组方式、是否存在选择性参与、公司层面的混杂因素原文未说明；虚拟条件中视频仅显示对方而不显示自我，可能与真实视频会议体验存在差异，影响外部效度；创意评分依赖外部评委，评分者间信度原文未说明。</p></div><div class="field"><h3>替代解释</h3><p>作者检验了若干替代解释（增量想法、社会行为、信任、熟悉程度等），但正文缺失完整结果；其他可能的替代解释如虚拟沟通中的技术故障、注意力分散、任务时间差异（现场实验中芬兰、以色列、葡萄牙为1小时，匈牙利、印度为45分钟）等，原文未充分说明是否被排除。</p></div><div class="field"><h3>未决问题</h3><ul><li>视觉聚焦收窄的具体认知机制如何运作？</li><li>效应在长期真实团队与大型组织中的持续性如何？</li><li>虚拟沟通对创意选择的正面效应是否稳健、其机制是什么？</li><li>不同文化背景下（五国现场实验）效应是否存在异质性？</li><li>混合模式（部分面对面、部分虚拟）的效果如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>远程与混合工作安排对组织创新的长期影响</li><li>视觉注意训练或界面设计能否缓解虚拟沟通的创意损失</li><li>虚拟团队规模与创意产生的关系</li><li>创意产生与创意选择分离的决策机制研究</li><li>区域与城市层面远程工作普及对创新集聚的影响</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">虚拟沟通</span><span class="tag">视频会议</span><span class="tag">创意产生</span><span class="tag">创意选择</span><span class="tag">视觉聚焦收窄</span><span class="tag">前向流</span><span class="tag">媒体同步性理论</span><span class="tag">信任博弈</span><span class="tag">远程工作</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Dennis, A. R. et al. Media, tasks, and communication processes: a theory of media synchronicity. MIS Q. 32, 575–600 (2008).</li><li>Diehl, M. &amp; Stroebe, W. Productivity loss in brainstorming groups. J. Pers. Soc. Psychol. 3, 497–519 (1987).</li><li>Mullen, B., Johnson, C. &amp; Salas, E. Productivity loss in brainstorming groups: a meta-analytic integration. Basic Appl. Soc. Psychol. 12, 3–23 (1991).</li><li>Rowe, G., Hirsh, J. B. &amp; Anderson, A. K. Positive affect increases the breadth of attentional selection. PNAS 104, 383–388 (2007).</li><li>Gray, K. et al. &quot;Forward Flow&quot;: a new measure to quantify free thought and predict creativity. Am. Psychol. 74, 539–554 (2019).</li><li>Boland, J. E. et al. Zoom disrupts the rhythm of conversation. J. Exp. Psychol. (2021).</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-08</footer>
+</main>
+</body>
+</html>

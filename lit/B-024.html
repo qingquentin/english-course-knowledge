@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employment imbalances in EU regions: technological dependence or high-tech trade centrality? · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-024 · B 模块 · 区域增长与区域差距</p>
+  <h1>Employment imbalances in EU regions: technological dependence or high-tech trade centrality?</h1>
+  <p class="cn-title">欧盟地区的就业失衡：技术依赖还是高科技贸易中心性？</p>
+  <p class="meta"><b>A. L. Wirkierman, T. Ciarli, M. Savona</b> · 2025 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新地理学、经济地理学、投入产出经济学</p>
+  <div class="kwbar"><span class="kwchip">中心—外围<small>core-periphery model · Vol.1 Ch.16; Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">累积因果<small>cumulative causation · Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型）</small></span><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span><span class="tag">空间计量与空间统计 · Spatial Econometrics &amp; Spatial Statistics</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-024</span><a href="../papers_pdf/B-024.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-024.pdf#view=FitH" title="Employment imbalances in EU regions: technological dependence or high-tech trade centrality? PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>创新与生产在空间上集聚，区域间不平等持续存在；作者追问技术突破与贸易连接能否促进区域趋同，以及智能专业化政策能否缩小区域差距。原文指出，区域间不平等嵌入核心—边缘的贸易与技术互动之中，需要考察高科技投入品贸易网络中的位置如何影响区域包容性增长（就业）。</p></div><div class="field"><h3>研究问题</h3><p>欧盟地区的高科技就业与总就业增长（区域对欧盟整体就业增长的贡献）究竟是由区域的技术依赖（相对本地创新能力的&#x27;进口&#x27;专利比率）决定，还是由区域在高科技投入品区际贸易网络中的买方/卖方中心性决定？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未以显式假说形式列出；从计量设定（式12、13）可推断的待检验关系为：技术依赖（TecDep）与就业增长贡献负相关，高科技贸易买方中心性（BuyerCentr）与卖方中心性（SuppCentr）与就业增长贡献正相关。原文未说明正式假说陈述。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>基于区际高科技投入品贸易识别出四个欧盟区域贸易块：North、West、South、East；West块包含49个区域，平均对总就业增长的贡献最高，是欧洲高科技投入品供给网络的核心，买方中心性平均第二高，人均专利多、技术依赖最低；但其对欧盟高科技就业增长的贡献相对较低，尤其制造业，部分因其1990年代末高科技就业份额已较高。</li><li>Nordic贸易块最小（6个区域），创新性强、技术依赖低，但缺乏高科技贸易中心性支撑。</li><li>总体回归结果显示：技术依赖低（即区域自身创新能力相对高）的区域就业增长表现更好；高科技投入品贸易买方中心性对就业增长有正向作用。</li><li>分项结果：上述结果在高科技就业增长中仅在知识密集型服务业成立——区域主要通过进口高科技投入品来创造知识密集型服务业就业；少数在制造业创造高科技就业的区域并非受益于高买方中心性，而是受益于低技术依赖比率（相对较高的区域内创新），这些主要是追赶型区域（1990年代末高科技就业份额低）。</li><li>作者解读：Southern与Eastern核心区域凭借贸易中心性在高科技就业上追赶West与North，但其边缘区域因技术依赖较高而未能追赶；Western边缘区域高科技制造业就业大幅萎缩，与其说源于创新表现，不如说源于其在高科技投入品贸易网络中作为买方的边缘角色；Nordic核心创新表现突出却缺乏高科技贸易中心性支撑。作者据此提出：创新是必要条件而非充分条件，高科技贸易中心性可能是必要条件，并在知识密集型服务业情形下是充分条件。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将区际高科技投入品贸易网络（EU-REGIO区际投入产出表）与基于绩效相似性的地方聚类相结合，刻画欧盟核心—边缘的&#x27;分形&#x27;结构（贸易块内部同时存在核心与边缘区域组）。</li><li>提出并计算高科技投入品贸易的买方中心性与卖方中心性指标（基于马尔可夫链平稳分布/特征向量），以及以贸易权重加权的技术依赖比率（&#x27;进口&#x27;专利与本地专利之比）。</li><li>以区域对欧盟整体就业增长的贡献（而非简单增长率）度量包容性增长，并区分总就业、高科技就业、高科技制造业与知识密集型服务业就业。</li><li>政策含义：凝聚政策需在地方本位（技术能力）路径之外关注区域的高科技贸易中心性；支持落后区域吸收能力以融入区际高科技投入品贸易网络，可能有助于实现非关联多样化。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>核心—边缘理论、创新与区域不平等的累积因果/分形结构文献（如Audretsch &amp; Feldman, 1996；Kaldor, 1981）、连接性与区域趋同文献（Cantwell &amp; Iammarino, 2001等）、智能专业化（S3）政策讨论；方法上借助封闭投入产出模型与有限马尔可夫链的平稳分布（Perron–Frobenius定理保证存在唯一非负解）。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域通过高科技投入品贸易形成区际支付流，可将其解释为马尔可夫链的转移概率（P为行随机、Q为列随机），并假设矩阵不可约以保证平稳分布存在唯一。</li><li>技术依赖以&#x27;进口&#x27;专利（按贸易后向联系加权）与本地专利之比度量，即创新产出相对于其高科技投入品供应区域创新活动的相对水平。</li><li>就业增长以区域对欧盟整体增长的贡献度量，该贡献等于增长率差异与初始份额的乘积效应。</li><li>横截面设定：以2015–19相对1999–2003的五年均值变化度量就业动态，专利取1999–2018均值，贸易结构取2010年（EU-REGIO最新可得年份）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>区际高科技投入品贸易网络中的位置（买方/卖方中心性）决定区域获取外部知识、市场与创新机会的能力，进而影响就业创造。</li><li>技术依赖高（本地创新能力相对供应方弱）不利于就业增长；买方中心性高（作为高科技投入品的重要购买者/进口者）通过后向联系效应促进（尤其是知识密集型服务业的）就业创造。</li><li>核心—边缘的分形结构：贸易块之间存在核心—边缘差异，且每个贸易块内部又存在核心与边缘区域组，边缘位置可能抵消创新驱动增长的潜在正效应。</li></ul></div><div class="field"><h3>变量关系</h3><p>因变量为区域对欧盟整体就业增长的贡献（总就业、高科技就业、高科技制造业、知识密集型服务业）；核心解释变量为技术依赖比率的对数、买方中心性对数、卖方中心性对数；控制变量为高科技就业对总就业增长的区域内贡献（HTec_ctg）与初始高科技就业份额（HTechShare）。</p></div><div class="field"><h3>机制链条</h3><ul><li>区际高科技投入品贸易矩阵 T → 行/列标准化得 P、Q → 马尔可夫链平稳分布 → 买方中心性（r向量）与卖方中心性（p向量）</li><li>贸易权重 + 区域组专利强度 → 技术依赖比率 TecDep</li><li>技术依赖、买方/卖方中心性 → 区域对欧盟就业增长的贡献（总/高科技/制造业/知识密集型服务业）</li><li>贸易网络位置 + 地方绩效相似性 → 贸易块与块内核心—边缘分形结构 → 就业失衡</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>EUROSTAT（高科技就业，来自欧盟劳动力调查LFS）、OECD-REGPAT（2022年8月版，每百万居民EPO专利申请）、EU-REGIO数据库（区际投入产出表，NUTS-2，2000–10年）。高科技产业与知识密集型服务业按EUROSTAT的NACE Rev.2两位码定义（21、26、59–63、72）。</p></div><div class="field"><h3>样本期</h3><p>就业变化为2015–19五年均值相对1999–2003五年均值；专利为1999–2018年均值；贸易结构使用2010年（EU-REGIO最新可得年份）。</p></div><div class="field"><h3>变量</h3><ul><li>CtGEmp：区域对欧盟整体总就业增长的贡献</li><li>CtGHTech：区域对欧盟整体高科技就业增长的贡献（可分解为CtGHTechMan制造业与CtGHTechKIS知识密集型服务业）</li><li>PAT：每百万居民EPO专利申请（1999–2018均值），度量区域创新产出</li><li>TecDep：技术依赖比率，即按高科技贸易后向联系加权的其他区域组平均专利强度与本地专利强度之比（式11）</li><li>BuyerCentr：买方（进口方）中心性，由列随机矩阵Q的平稳分布r给出</li><li>SuppCentr：卖方（出口方）中心性，由行随机矩阵P的平稳分布p给出</li><li>HTec_ctg：高科技就业对区域内总就业增长的贡献（控制变量）</li><li>HTechShare：初始（1990年代末）高科技就业份额（控制变量）</li></ul></div><div class="field"><h3>计量模型</h3><p>线性回归（式12）：Y_r = b0 + b1·ln(TecDep_r) + b2·HTec_ctg_r + b3·HTechShare_r + b4·ln(BuyerCentr_r) + b5·ln(SuppCentr_r) + e_r；并估计加入贸易块固定效应的版本（式13）：Y_rc = b0 + b1·ln(TecDep_rc) + b2·HTec_ctg_rc + b3·HTechShare_rc + b4·ln(BuyerCentr_rc) + b5·ln(SuppCentr_rc) + λ_c + e_rc。Y可取CtGEmp、CtGHTech、CtGHTechMan或CtGHTechKIS。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（本文为横截面回归，未呈现因果识别策略）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节；仅提及加入贸易块固定效应的设定作为基准之外的估计）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：高科技产业与知识密集型服务业的NACE Rev.2两位码归类</li><li>Table 2：实证结果所用全部变量（含义、单位、时期、公式）</li><li>Figure 1：基于区际高科技投入品贸易识别的四个欧盟区域贸易块（North、West、South、East）</li><li>Figure 2：各贸易块变量的聚类平均值（含专利、就业增长贡献、中心性、技术依赖等列）</li><li>Figure 3：各贸易块变量的总量值</li><li>式(4)：贸易矩阵对称化得到的加权无向图邻接矩阵W</li><li>式(7)–(10)：P、Q矩阵与平稳分布（中心性）</li><li>式(11)：技术依赖比率</li><li>式(12)、(13)：基准与含贸易块固定效应的回归设定</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将核心—边缘视角与区际投入产出网络分析结合，把&#x27;贸易中心性&#x27;与&#x27;技术依赖&#x27;并置为解释区域就业失衡的两类结构因素，并以分形结构刻画贸易块内部的核心—边缘分化，为区域趋同/分化文献提供了网络化的分析框架（此判断基于原文表述）。</p></div><div class="field"><h3>方法优点</h3><p>中心性指标有明确的数学基础（马尔可夫链平稳分布、Perron–Frobenius定理保证存在唯一性）；以&#x27;对总体增长的贡献&#x27;而非增长率度量绩效，兼顾增长率差异与初始份额；同时区分总就业、高科技就业及制造业/知识密集型服务业，使机制更可辨识；将贸易网络聚类与地方绩效聚类叠加，揭示块内分化。</p></div><div class="field"><h3>局限</h3><ul><li>横截面分析：作者自述区际贸易网络数据仅覆盖少数年份，无法进行面板/动态分析。</li><li>NUTS-1层面分析：作者自述更细粒度（NUTS-2及以下）结果有待数据可得时检验；小国部分区域实为国家整体。</li><li>数据妥协：EU-REGIO为14个ISIC Rev.3行业，高科技部门只能以&#x27;焦炭、精炼石油、核燃料与化学品&#x27;和&#x27;电气、光学与运输设备&#x27;代理；知识密集型服务业因EU-REGIO行业合并问题未纳入贸易流量；克罗地亚被排除，保加利亚与罗马尼亚的区际交易按增加值份额估算；贸易数据仅至2010年，与就业（至2019）和专利（至2018）的时期不完全匹配。</li><li>未考虑区域在高科技产业内的功能专业化（作者自述）。</li><li>本导读所依据的文本缺失引言、方法细节、稳健性与结论章节，部分字段（如识别策略、稳健性检验）无法确认。</li></ul></div><div class="field"><h3>识别问题</h3><p>回归为横截面相关关系，未呈现工具变量、外生冲击或准实验设计；技术依赖、中心性与就业增长可能同时受未观测的区域能力或政策因素驱动，存在遗漏变量与反向因果（就业结构影响贸易联系）的可能；样本量约98个NUTS-1区域，自由度有限；贸易数据年份（2010）与就业变化区间（1999–2003至2015–19）不一致，可能引入测量误差。以上为分析判断，原文未讨论。</p></div><div class="field"><h3>替代解释</h3><p>区域就业增长差异可能主要由国家层面的宏观制度、劳动力市场政策与欧盟结构基金/凝聚政策分配驱动，而非贸易网络位置。；初始高科技就业份额低本身意味着追赶空间（均值回归），可能解释追赶型区域的高科技就业增长，而非低技术依赖的因果作用。；中心性指标基于贸易金额，可能同时反映区域经济规模与产业结构，规模效应或与中心性混淆。；专利作为创新度量可能低估非专利型创新（尤其服务业），影响技术依赖比率的解释力。以上为分析判断。</p></div><div class="field"><h3>未决问题</h3><ul><li>核心区域（如Eastern核心）在就业上追赶的同时，工资率与收入分配是否也改善？（作者明确提出）</li><li>Western边缘与Nordic核心区域高科技制造业就业显著流失的福利与分配后果如何？（作者明确提出）</li><li>如何量化区域在（高科技）投入品生产与贸易中断情形下的局部脆弱性？（作者提出可沿Wirkierman et al., 2022思路）</li><li>如何将区际联系嵌入全球/区域价值链的（前向/后向）一体化与位置维度？（作者提出）</li><li>结果在更细的NUTS层级与区域功能专业化视角下是否成立？（作者提出）</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>纳入劳动生产率、工资率与区域收入不平等指标，扩展核心—边缘结构的多维刻画</li><li>应用更丰富的网络指标（如脆弱性/系统重要性度量）评估区域贸易中断的系统效应</li><li>结合区域间投入产出与贸易增加值数据，研究区域在全球/区域价值链中的定位与就业的关系</li><li>在数据可得时开展面板或更细空间尺度的检验，并探索因果识别设计（本项为分析建议）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">核心—边缘结构</span><span class="tag">分形结构（贸易块内核心与边缘并存）</span><span class="tag">技术依赖比率（进口专利/本地专利）</span><span class="tag">高科技投入品贸易买方中心性与卖方中心性</span><span class="tag">马尔可夫链平稳分布与特征向量中心性</span><span class="tag">区域对欧盟整体就业增长的贡献</span><span class="tag">智能专业化（S3）</span><span class="tag">知识密集型服务业与高科技制造业</span><span class="tag">区际投入产出表（EU-REGIO）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Audretsch &amp; Feldman (1996)：创新与生产空间集聚的经典证据（原文引用）</li><li>Kaldor (1981)：区域累积优势机制（原文引用）</li><li>Cantwell &amp; Iammarino (2001)：跨国公司塑造区域产业与技术轨迹（原文引用）</li><li>Balland &amp; Boschma (2021)：区际知识联系与相关多样化，及S3对区际连接关注不足（原文引用）</li><li>Thissen et al. (2016)；Cortinovis &amp; Van Oort (2019)：贸易关系对生产率的收益依赖进口区域自身技术能力（原文引用）</li><li>Wirkierman et al. (2022)：区域脆弱性/系统效应量化思路（原文引用）</li><li>Newman &amp; Girvan (2004)；Blondel et al. (2008)：模块度与Louvain社区识别方法（原文引用）</li><li>Timmer et al. (2019)：区域在高科技产业内的功能专业化（原文引用）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

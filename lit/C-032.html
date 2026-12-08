@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Measuring Border Effects in European Cross-Border Regions · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-032 · C 模块 · 区域一体化与边界效应</p>
+  <h1>Measuring Border Effects in European Cross-Border Regions</h1>
+  <p class="cn-title">测度欧洲跨境地区的边界效应</p>
+  <p class="meta"><b>Roberta Capello, Andrea Caragliu, Ugo Fratesi</b> · 2017 · Regional Studies · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、欧洲一体化研究</p>
+  <div class="kwbar"><span class="kwchip">边界效应<small>border effects · Vol.4 The Empirics of Agglomeration and Trade</small></span><span class="kwchip">比较优势<small>comparative advantage · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-032</span><a href="../papers_pdf/C-032.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-032.pdf#view=FitH" title="Measuring Border Effects in European Cross-Border Regions PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>政治与行政边界阻碍经济互动与经济增长，一直是学术与应用研究的关注点；国际经济学关注一体化带来的贸易收益，而既有边界效应测度多采用标准引力方法，本文希望从不同视角提出新的测度方法。</p></div><div class="field"><h3>研究问题</h3><p>如何从供给侧视角测度边界对生产系统造成的效应，并区分边界造成的两类限制（利用本地资源的低效率与资源禀赋不足），进而在欧盟跨境合作计划区域中进行应用？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失引言与数据章节，未明确列出可检验假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>所提出的方法将边界对生产系统的限制区分为两类：利用本地资源的低效率（效率需求）与资源禀赋不足（禀赋需求）；前者需要针对资源治理进行干预，后者需要新的投资。</li><li>将该方法应用于欧盟跨境合作计划区域的结果显示，效率需求相对于禀赋需求更为突出。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出一种不同于标准引力方法的新方法，从供给侧视角测度边界效应。</li><li>将边界效应分解为效率需求与禀赋需求两类，并对应不同的政策干预方向（资源治理与新增投资）。</li><li>在欧盟跨境合作计划区域上进行方法应用，提供跨境地区边界效应的经验证据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>边界会阻碍经济互动与经济增长；国际经济学与国际贸易理论关注一体化（关税同盟、单一市场）带来的贸易收益；本文从供给侧出发，将边界对生产系统的作用理解为对资源利用效率与资源禀赋两方面的限制。</p></div><div class="field"><h3>关键假设</h3><ul><li>边界与非边界地区遵循相似的发展模式，即资源的战略重要性在边界地区平均而言同样成立；作者认为边界地区内部异质性足够大，不存在边界地区特有的发展模式，并以方程(1)中边界虚拟变量估计不显著作为支持。</li><li>方法隐含假设：可通过比较地区实际表现与由资源决定的（非边界）发展模式来识别边界造成的效率损失与禀赋缺口。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>边界通过造成本地资源利用的低效率（效率需求）限制生产系统。</li><li>边界通过造成资源禀赋不足（禀赋需求）限制生产系统。</li><li>效率需求指向资源治理干预，禀赋需求指向新投资，从而形成从边界限制到政策响应的机制链。</li></ul></div><div class="field"><h3>变量关系</h3><p>原文未说明（正文缺失数据与变量定义章节，无法确认具体变量间关系）。</p></div><div class="field"><h3>机制链条</h3><ul><li>边界存在 → 资源利用低效率（效率需求）与资源禀赋不足（禀赋需求）→ 分别对应资源治理干预与新投资</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明（正文缺失数据章节；仅提及使用EUROSTAT的NUTS-3分类并进行了数据协调工作，以及研究依托&#x27;Collecting Solid Evidence to Assess the Needs to be Addressed by Interreg Cross-Border Cooperation Programmes&#x27;框架合同项目识别边界地区）。</p></div><div class="field"><h3>样本期</h3><p>原文未说明（脚注提及稳健性检验使用2006–13年更长时期，因变量按(GDP2013 – GDP2008)/GDP2008计算，暗示基准期涉及2008–13年）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：地区GDP增长率，按(GDP2013 – GDP2008)/GDP2008计算。</li><li>边界虚拟变量：用于检验边界地区与非边界地区增长是否存在差异（方程(1)）。</li><li>可达性：以从该地区可到达的人口衡量；沿海地区边界另一侧无人居住。</li><li>地区类型：集聚、城市与农村地区的划分（参见Capello and Chizzolini, 2008）。</li><li>效率需求与禀赋需求：由方法推导的两类边界效应指标（具体构造原文未说明）。</li></ul></div><div class="field"><h3>计量模型</h3><p>原文未说明（正文缺失，仅提及方程(1)包含边界虚拟变量；具体计量模型设定无法从现有文本确认）。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（正文缺失，无法确认识别策略细节）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>进行了更长时期（2006–13年）的稳健性检验，各回归变量的符号与显著性保持稳定；剔除样本中拥有大城市的地区后重新分析，以检验结果是否由城市的存在驱动，结果不受影响。</p></div><div class="field"><h3>关键图表</h3><ul><li>原文未说明（正文缺失，无法确认具体图表编号与内容）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将边界效应从传统的需求侧/贸易引力视角拓展到供给侧，区分效率需求与禀赋需求，为边界效应的概念化提供了新的分解维度，并使测度结果能直接对应不同的政策工具（治理与投资）。</p></div><div class="field"><h3>方法优点</h3><p>方法不依赖标准引力模型，而是通过比较地区实际表现与由资源决定的非边界发展模式来识别边界限制；作者对&#x27;边界与非边界地区发展模式相似&#x27;这一关键假设进行了检验（边界虚拟变量不显著），并进行了时期延长与剔除大城市地区等稳健性检验。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的文本缺失引言与数据章节，无法确认样本量、变量定义、计量模型设定与识别策略细节，相关字段只能标注为原文未说明。</li><li>方法依赖&#x27;边界与非边界地区遵循相似发展模式&#x27;的假设，作者以边界虚拟变量不显著作为支持，但该检验本身可能不足以排除边界地区存在异质性发展模式。</li><li>效率需求与禀赋需求的测度构造在现有文本中无法确认，其可操作性难以评估。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明（正文缺失，无法评估识别策略与因果推断的有效性）。</p></div><div class="field"><h3>替代解释</h3><p>原文未说明（正文缺失，无法从现有文本确认作者讨论的替代解释）。</p></div><div class="field"><h3>未决问题</h3><ul><li>效率需求与禀赋需求指标的具体构造方式及其稳健性如何？</li><li>边界虚拟变量不显著在多大程度上能支持&#x27;边界与非边界地区发展模式相同&#x27;的假设？</li><li>该方法与标准引力方法测度结果之间的系统比较如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将供给侧边界效应测度与引力模型测度进行对比验证。</li><li>将效率需求与禀赋需求的分解应用于其他跨境地区或不同政策情境。</li><li>评估针对资源治理与新增投资两类政策在跨境地区的相对效果。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">边界效应</span><span class="tag">跨境地区</span><span class="tag">效率需求</span><span class="tag">禀赋需求</span><span class="tag">跨境合作</span><span class="tag">区域增长</span><span class="tag">引力模型</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>原文未说明（正文缺失参考文献列表，无法从现有文本确认可推荐的延伸文献）。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

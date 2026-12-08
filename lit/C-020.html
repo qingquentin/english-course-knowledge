@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capitalizing on Neighborhood Enterprise Zones: Are Detroit Residents Paying for the NEZ Homestead Exemption? · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-020 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Capitalizing on Neighborhood Enterprise Zones: Are Detroit Residents Paying for the NEZ Homestead Exemption?</h1>
+  <p class="cn-title">社区企业区的资本化：底特律居民是否为 NEZ 住房豁免买单？</p>
+  <p class="meta"><b>Timothy R. Hodge, Timothy M. Komarek</b> · 2016 · Regional Science and Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、公共财政</p>
+  <div class="kwbar"><span class="kwchip">资本化<small>capitalization · Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability</small></span><span class="kwchip">享乐价格理论<small>hedonic pricing · Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability</small></span><span class="kwchip">税收归宿<small>tax incidence · Vol.2 Ch.29 地方公共经济学; Vol.5 Taxes in Cities; Vol.6 Spatial Sorting and Inequality</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-020</span><a href="../papers_pdf/C-020.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-020.pdf#view=FitH" title="Capitalizing on Neighborhood Enterprise Zones: Are Detroit Residents Paying for the NEZ Homestead Exemption? PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>20世纪80至90年代，州与地方政策制定者普遍使用地方性激励工具来推动萧条城市与社区的重建；密歇根州通过《社区企业区法案》（PA 147 of 1992）为困境社区提供基于地点的住宅财产税减免工具，其中 Homestead 项目针对自住业主。作者关心这些税收优惠是否被资本化进房价，即购房者是否为潜在税收节省支付了溢价。</p></div><div class="field"><h3>研究问题</h3><p>底特律 NEZ Homestead 豁免带来的潜在税收节省是否被资本化进社区企业区内的住宅销售价格？购房者是否为这些潜在收益买单，资本化程度相对于完全资本化率是高估还是低估？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（正文缺失 intro、theory 章节，未明确列出研究假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>双重差分结果显示，NEZH 内住宅在政策实施后售价比基线高约 6.38%（约 3400 美元）；使用 2003–2010 年较短时间窗口时溢价升至 9%。</li><li>排除距 NEZH 边界 0.15 英里以内销售的子样本结果在量级和统计显著性上相似，说明边界溢出效应不显著。</li><li>对 57,000 美元房产的完全资本化率计算为 8.05%（约 4597 美元）；作者据此认为居民平均而言完全资本化了 NEZ Homestead 项目的潜在税收节省。</li><li>动态模型显示 2004–2005 年没有强烈的预期效应，政策实施后 NEZH 溢价升至约 10%，作者认为这暗示相对于完全资本化率存在持续的高估（overcapitalization）。</li><li>NEZH 项目的参与率（take-up rate）并不普遍：2006–2010 年平均参与率为 16.2%，各年从 12.6% 到 25.0% 不等。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将准实验的双重差分方法应用于 NEZ Homestead 财产税豁免的资本化问题，补充了地方性税收激励政策在住宅市场中的资本化证据。</li><li>区分 intent-to-treat 估计与 treatment-on-the-treated 效应，并结合参与率分析，讨论潜在收益与实际受益之间的差异。</li><li>通过排除边界附近样本处理空间溢出对控制组的污染问题，并利用动态模型检验预期效应与平行趋势假设。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以 Rosen（1974）的享乐价格理论为一般理论框架，将住宅视为特征组合，政策带来的税收节省作为属性被资本化进房价；识别策略建立在准实验文献（Parmeter and Pope, 2013）之上。</p></div><div class="field"><h3>关键假设</h3><ul><li>双重差分的核心识别假设是 NEZH 与非 NEZH 地区销售价格在政策实施前具有相似的既有趋势（Angrist and Pischke, 2009）。</li><li>NEZH 边界不切割社区，因此社区固定效应可以唯一识别 NEZH 区域。</li><li>完全资本化率计算假设业主只进行满足资格所需的最低投资（约 500 美元），因此 8.05% 的完全资本化率是基于最低投资水平的上界。</li><li>postNEZH 变量将受益者与非受益者合并，估计结果可视为 intent-to-treat 估计。</li><li>排除边界 0.15 英里内样本可以减轻 NEZH 项目空间溢出对控制组的污染。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>NEZ Homestead 项目降低合格自住业主的财产税率（从 0.06661 降至 0.05382），产生年度税收节省。</li><li>潜在税收节省被购房者预期并资本化进 NEZH 内住宅的销售价格，形成政策实施后的价格溢价。</li><li>参与率不完全（平均 16.2%），因此 intent-to-treat 溢价由参与率与实际受益效应（treatment-on-the-treated）两部分构成。</li><li>若溢价超过完全资本化率所对应的水平，则表现为对潜在收益的高估（overcapitalization），因为非受益者的当前收益为零。</li></ul></div><div class="field"><h3>变量关系</h3><p>因变量为以 2010 年美元计价的实际销售价格对数；核心解释变量 postNEZH 为政策实施后是否位于 NEZH 的虚拟变量；控制变量包括房屋结构特征（卧室数、浴室数、房龄等）、490 个社区固定效应以及年月固定效应；动态模型中 NEZH 虚拟变量与 2004–2010 年年度虚拟变量交互，基准年为 2003 年。</p></div><div class="field"><h3>机制链条</h3><ul><li>NEZ Homestead 法案 → 合格自住业主财产税率下降 → 年度税收节省</li><li>潜在税收节省被预期 → 资本化进 NEZH 内住宅价格 → 政策后价格溢价</li><li>参与率不完全 → intent-to-treat 溢价 = 参与率 × treatment-on-the-treated 效应</li><li>溢价与 8.05% 完全资本化率比较 → 完全资本化或高估的判断</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>密歇根多重上市服务（MLS）提供的底特律住宅销售价格与结构属性数据；通过 GIS 地理编码并与底特律市提供的地块级 NEZH 地图匹配以识别 NEZH 内销售；底特律市评估部门提供的 2010 年税收数据用于识别 NEZH 受益者。</p></div><div class="field"><h3>样本期</h3><p>1997–2010 年（稳健性检验使用 2003–2010 年子区间）</p></div><div class="field"><h3>变量</h3><ul><li>Priceijt：每套房屋 i 在社区 j、时间 t 的实际销售价格（以 CPI 调整为 2010 年美元）。</li><li>postNEZHi：虚拟变量，表示房产在项目 2006 年实施后是否位于 NEZH 内。</li><li>Xi：房屋结构特征向量（如卧室数、浴室数、房龄等）。</li><li>Neighborhoodj：490 个社区指示变量构成的社区固定效应（稳健性检验使用 961 个普查区块组）。</li><li>YearMontht：年月虚拟变量向量。</li><li>NEZH × Year 交互项（2004–2010）：动态模型中用于估计逐年政策效应，基准年为 2003 年。</li><li>Take-up rate：按购房年份计算的 NEZH 受益者比例。</li></ul></div><div class="field"><h3>计量模型</h3><p>基准模型为广义双重差分模型：ln(Priceijt) = β·postNEZHi + θ·Xi + Neighborhoodj + YearMontht + εijt；动态模型为 ln(Priceijt) = λt·NEZHi × Yeart + θ·Xi + Neighborhoodj + YearMontht + εijt；参与率分析使用线性概率模型（linear probability model），包含年月与 NEZH 区固定效应。</p></div><div class="field"><h3>识别策略</h3><p>利用 NEZH 项目 2006 年实施作为准实验冲击，采用双重差分识别政策对住宅销售价格的影响；以社区固定效应与年月固定效应替代传统 DID 中的政策后与 NEZH 区指示变量；通过 Fig. 2 展示 1997–2006 年 NEZH 与非 NEZH 销售价格趋势以检验平行趋势；动态模型进一步检验预期效应与既有趋势假设。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（正文缺失 methods 章节；文中仅提及双重差分有助于克服传统享乐模型中常出现的遗漏变量偏误，例如 NEZH 可能因不可观测因素位于更贵或更便宜的区域）。</p></div><div class="field"><h3>稳健性检验</h3><p>使用全部可得年份（1997–2010）与更接近政策实施的时期（2003–2010）分别估计；排除距连续 NEZH 边界 0.15 英里以内的销售以减轻空间溢出污染；使用基于 961 个普查区块组的替代社区固定效应；动态模型结果在排除边界样本时保持稳健；通过平衡性检验（Table A1）比较政策实施前 NEZH 与非 NEZH 样本的房屋特征，结果显示各特征在 10% 水平上均不显著，联合显著性 F 检验 p 值大于 0.10。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 2：57,000 美元房产的税收支付比较（受益者与非受益者）</li><li>Table 3：57,000 美元房产的完全资本化率计算（8.05%）</li><li>Table 4：全样本与排除边界样本的汇总统计与变量定义</li><li>Table 5：双重差分回归结果（全样本与排除边界样本，1997–2010 与 2003–2010）</li><li>Table 6：按购房年份的 NEZH 参与率</li><li>Table 7：NEZH 参与率的线性概率模型回归结果</li><li>Fig. 2：NEZH 实施前销售价格趋势（全样本 24,355 个观测）</li><li>Fig. 3：NEZH 对实际房价的动态效应估计（2003–2010）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将享乐价格理论与准实验双重差分结合，为地方性住宅财产税豁免的资本化提供了实证框架；其区分 intent-to-treat 与 treatment-on-the-treated 的思路，有助于理解潜在收益与实际受益之间的差距。但理论层面主要沿用 Rosen（1974）框架，未构建新的理论模型。</p></div><div class="field"><h3>方法优点</h3><p>使用政策实施作为外生冲击并采用双重差分，较传统享乐模型更能控制不可观测的空间异质性；社区固定效应与年月固定效应同时控制空间与时间因素；通过排除边界样本处理空间溢出，并以动态模型检验平行趋势与预期效应；结合参与率分析讨论 intent-to-treat 与 treatment-on-the-treated 的差异。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失 intro、theory、methods、robustness 章节，导读中部分字段（如研究假说、内生性处理、理论模型细节）无法从现有文本确认。</li><li>完全资本化率基于最低投资水平（约 500 美元）计算，作者自述为上限；若实际投资更高，完全资本化率会更低，从而影响“完全资本化”或“高估”的判断。</li><li>参与率数据仅截至 2010 年，且 2010 年后购房者仍可能成为受益者，intent-to-treat 估计可能低估实际 treatment-on-the-treated 效应。</li><li>样本为底特律单一城市，外部效度有限。</li><li>MLS 数据缺失社区特征，且因地址不匹配剔除 2584 个观测，可能引入样本选择问题（原文未说明相关处理）。</li></ul></div><div class="field"><h3>识别问题</h3><p>双重差分依赖平行趋势假设；Fig. 2 显示 2000 年 NEZH 房价出现一次无对应非 NEZH 变化的上升，可能威胁平行趋势。政策实施年份与房地产崩盘及大衰退重叠，年月固定效应虽控制总体市场趋势，但 NEZH 与非 NEZH 地区对衰退的差异化反应可能混淆估计。参与率非随机（Table 7 的线性概率模型暗示价值更高的房屋更有激励成为受益者），intent-to-treat 溢价可能混入选择效应。</p></div><div class="field"><h3>替代解释</h3><p>NEZH 溢价可能部分反映政策以外的社区改善（如更新与空置率下降带来的正外部性），而非纯粹的税收节省资本化；边界溢出可能同时存在正负两种方向，排除边界样本虽减轻污染但无法完全排除；房价上涨也可能反映购房者对社区未来升值的预期，而非对税收豁免的理性资本化。</p></div><div class="field"><h3>未决问题</h3><ul><li>为何参与率仅约 16.2%？哪些因素阻碍合格业主申请 Homestead 豁免？</li><li>2010 年之后的参与率与资本化动态如何演变？</li><li>NEZH 项目对社区更新、空置率与居民构成的长期影响是什么？</li><li>完全资本化率在考虑实际投资水平后如何变化，是否会改变“高估”的结论？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用更长时间面板与政策后参与率数据重新估计 treatment-on-the-treated 效应</li><li>比较不同地方性财产税激励工具（Rehabilitation、New、Homestead）的资本化差异</li><li>研究 NEZH 项目对社区更新、空置与居民迁移的溢出效应</li><li>在其他城市或州复制该双重差分框架以检验外部效度</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">社区企业区（Neighborhood Enterprise Zone, NEZ）</span><span class="tag">Homestead 财产税豁免</span><span class="tag">资本化（capitalization）</span><span class="tag">完全资本化率（full capitalization rate）</span><span class="tag">双重差分（difference-in-differences）</span><span class="tag">intent-to-treat 与 treatment-on-the-treated</span><span class="tag">享乐价格模型（hedonic price model）</span><span class="tag">空间溢出（spatial spillovers）</span><span class="tag">参与率（take-up rate）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Rosen (1974)：享乐价格与隐含市场理论，本文的理论基础</li><li>Parmeter and Pope (2013)：准实验方法与享乐财产价值评估</li><li>Angrist and Pischke (2009)：双重差分识别假设的讨论</li><li>Hanson and Rohlin (2013)：空间目标型再开发项目的边界溢出效应</li><li>Papke (1994)：印第安纳企业区项目的税收政策与城市发展证据</li><li>Oakley and Tsao (2006)：联邦赋权区项目影响的评估</li><li>Peters and Fisher (2002)：州企业区项目是否有效的综述</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

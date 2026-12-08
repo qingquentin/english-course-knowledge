@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitigating Agricultural Fires with Carrot or Stick? Evidence from China · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-010 · B 模块 · 空间数据与城市测度</p>
+  <h1>Mitigating Agricultural Fires with Carrot or Stick? Evidence from China</h1>
+  <p class="cn-title">用胡萝卜还是大棒减少农业焚烧？来自中国的证据</p>
+  <p class="meta"><b>Jing Cao, Rong Ma</b> · 2023 · Journal of Development Economics · 期刊论文</p>
+  <p class="meta">研究领域：环境经济学、发展经济学、农业经济学、能源经济学</p>
+  <div class="kwbar"><span class="kwchip">科斯定理<small>Coase theorem · 新制度经济学与产权分析</small></span><span class="kwchip">交易成本<small>transaction costs · 新制度经济学与市场微结构（Vol.5 Microstructure of Housing Markets）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-010</span><a href="../papers_pdf/B-010.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-010.pdf#view=FitH" title="Mitigating Agricultural Fires with Carrot or Stick? Evidence from China PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>农民以露天焚烧方式处理秸秆是清理土地的廉价手段，产生大量空气污染物，危害健康；但政府监测农业焚烧成本高昂，卫星实时监测在多数国家不可得，导致禁烧令执法薄弱。论文研究一种替代方案——生物质发电厂（BPPs）向农民付费收购秸秆，能否通过类科斯式支付将焚烧的环境成本内部化，从而减少农业焚烧。</p></div><div class="field"><h3>研究问题</h3><p>生物质发电厂的进入是否以及多大程度上减少其周边农业焚烧？其作用机制是否为向农民提供的秸秆收购经济激励？与秸秆禁烧令相比效果如何？</p></div><div class="field"><h3>研究假说</h3><ul><li>BPPs向农民支付秸秆收购费用，若支付足以覆盖农民收集秸秆的私人成本，则农民会减少露天焚烧</li><li>由于BPPs也会从原本不焚烧的农民处收购秸秆（其收集成本较低），收购价可能低于焚烧者的收集成本，因此支付未必能内部化外部环境成本，BPPs未必减少农业焚烧</li><li>能够提供更大经济激励的BPPs（不受流动性约束、获得上网电价补贴、秸秆需求更大）对减少农业焚烧的效果更大</li><li>秸秆禁烧令因监测困难而执法薄弱，对减少农业焚烧的效果小于BPPs</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>BPPs进入平均使周边90公里半径内农业火点频率显著下降14%；距离越近效果越大，最近环带达−23%，10–40公里下降超过18%，40–70公里约−14%，70–90公里约−11%；90公里以外不显著</li><li>高火险季节（播种前与收获后：3、4、6、10、11月）火点下降约17%，低火险季节仅约−3%</li><li>效果主要由能提供更大经济激励的BPPs驱动：非失信被执行人（非PSFE）BPPs在高火险季节系数为−14.526（1%显著），PSFE厂为1.780且不显著，两者差异16.306（1%显著）；获得上网电价补贴、发电量与产能利用率更高（秸秆需求更大）的BPPs效果更大</li><li>秸秆禁烧令对农业焚烧的总体效果远小于BPPs；禁烧令显著减少夜间火点约30%（夜间火点更易监测），但夜间火点平均频率仅3.618，远低于白天30.810，故对总火点影响可忽略；禁烧令存在跨期转移迹象（低火险季节泊松系数显著为正0.075）</li><li>BPPs进入使PM2.5浓度显著下降（OLS约−0.837至−0.917，Borusyak等估计约−0.778至−0.853）</li><li>粗略估算显示，空气质量改善带来的公共健康收益显著大于替代燃煤发电的碳减排货币化社会收益，且略大于BPPs售电的私人收入</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>以BPPs进入作为准自然实验，首次系统识别生物质发电厂对农业焚烧的因果影响</li><li>利用BPPs从工商注册到取得电力业务许可证的漫长且不确定过程（平均约3.5年）构造未处理组，缓解电厂选址内生性</li><li>区分并检验经济激励渠道（流动性约束、上网电价补贴、秸秆需求异质性）与执法加强渠道（森林/草地火点、农户要素投入）</li><li>将BPPs与秸秆禁烧令的效果进行直接比较，揭示监测难度对政策有效性的影响</li><li>量化BPPs在减少局地空气污染与健康方面的收益，并与碳减排收益及私人售电收入比较</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>科斯式外部性内部化思想：BPPs向农民支付秸秆收购费用，将焚烧的环境成本内部化；同时借鉴生态系统服务付费（PES）文献中交易成本重要性的讨论（Jack et al., 2008; Wunder et al., 2020）以及信任影响激励有效性的研究（Jack et al., 2022）。</p></div><div class="field"><h3>关键假设</h3><ul><li>农民以露天焚烧清理土地是因为其私人成本低；若获得足够补偿覆盖秸秆收集的私人成本，农民会减少焚烧</li><li>农民收集秸秆的私人成本存在显著个体差异；BPPs也会从原本不焚烧的农民处收购，这些农民收集成本较低</li><li>BPPs的秸秆收购与运输存在交易成本，距离越远成本越高（据Zhao et al., 2017，运输成本占BPPs运营成本20%以上）</li><li>BPPs面临严格的排放监管，需安装除尘、脱硫脱硝设施，其单位秸秆燃烧的污染物排放显著低于露天焚烧</li><li>禁烧令的执法强度取决于火点可监测性，夜间火点更易被发现和执法</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>经济激励渠道：BPPs付费收购秸秆 → 覆盖部分农民收集秸秆的私人成本 → 农民减少露天焚烧</li><li>交易成本渠道：距离越远，BPPs搜寻与运输秸秆成本越高 → 收购激励越弱 → 火点减少效果随距离衰减，90公里外不显著</li><li>支付能力渠道：受流动性约束（被列为PSFE）的BPPs难以兑现支付承诺或缺乏农民信任 → 激励效果弱；获得上网电价补贴、发电量与产能利用率高的BPPs支付能力与秸秆需求更强 → 效果更大</li><li>执法渠道检验：若效果来自保护电厂设施的执法加强，应同样减少森林与草地火点；论文对此进行了检验（原文未给出该检验的具体结果数值）</li><li>要素配置渠道：农户对经济激励作出反应，将更多土地用于种植谷物（产出更多秸秆）</li></ul></div><div class="field"><h3>变量关系</h3><p>BPPs进入（处理变量）→ 秸秆收购经济激励 → 农民秸秆收集的机会成本相对下降 → 露天焚烧减少 → 农业火点频率下降、PM2.5下降；该效应随距BPPs距离增加而衰减，在高火险季节更强，在支付能力弱（PSFE）的BPPs周边更弱。</p></div><div class="field"><h3>机制链条</h3><ul><li>BPPs注册并历经约3.5年审批建设后投入运营</li><li>BPPs向农民付费收购秸秆</li><li>农民收集秸秆的私人成本被部分覆盖</li><li>农民减少露天焚烧、增加秸秆出售（并更多种植谷物）</li><li>周边农业火点频率下降（90公里内平均−14%，近处达−23%）</li><li>局地PM2.5下降，公共健康收益产生</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>火点数据来自NASA MODIS（Terra与Aqua卫星）；用地类型来自MCD12Q1全球土地覆盖产品；BPPs名单来自工商企业登记信息（共识别954家以农林废弃物为燃料的注册公司），运营日期来自国家能源局电力业务许可证数据；企业经纬度通过高德地图地理编码；天气数据来自中国气象局；县级经济变量来自县统计年鉴；流动性约束用中国最高法院失信被执行人（PSFE）信息；上网电价补贴来自财政部与国家电网披露；电厂发电量、装机容量与产能利用率来自中国电力企业联合会（CEC）数据；农户数据来自农业部全国农村固定观察点调查（2000–2015年，32省2万多户）；植被指数NDVI与EVI来自MODIS Terra；PM2.5来自大气成分分析组（van Donkelaar et al., 2019; Hammer et al., 2020）。</p></div><div class="field"><h3>样本期</h3><p>2001–2019年（MODIS火点数据自2000年11月11日起可得）；样本中首个BPP于2006年投运；农户调查为2000–2015年；CEC电厂数据为2005–2018年。</p></div><div class="field"><h3>变量</h3><ul><li>被解释变量：BPPs周边一定距离（基准为90公里，另按10公里环带分箱）内月度农业火点像素数（频率）；按高火险季节（3、4、6、10、11月）与低火险季节分样本</li><li>处理变量Biomass_iym：BPP i在y年m月是否处于运营状态的虚拟变量</li><li>禁烧令变量StrawBan_pym：秸秆禁烧令是否生效的虚拟变量</li><li>异质性变量：是否为失信被执行人（PSFE）、是否获得上网电价补贴、发电量与产能利用率（秸秆需求）</li><li>控制变量：月度平均气温、风速、相对湿度、总降水量；电厂固定效应、年月固定效应、电厂-月固定效应、省-年-月固定效应</li><li>辅助结果变量：PM2.5浓度、NDVI与EVI、农户土地/资本/劳动投入与收入、森林与草地火点</li></ul></div><div class="field"><h3>计量模型</h3><p>交错事件研究设计（staggered event-study design），估计方程(1)：以农业火点频率对Biomass_iym及各类固定效应回归；另用泊松与OLS回归比较BPPs与禁烧令效果；PM2.5估计同时使用OLS与Borusyak et al. (2022)方法；标准误采用Conley空间标准误。</p></div><div class="field"><h3>识别策略</h3><p>利用BPPs从工商注册到取得电力业务许可证的漫长（平均约3.5年）且时点不确定的过程，将已运营BPPs与未处理组（已注册但截至样本期末尚未运营的BPPs，含筹备中及少量退出中的电厂）比较；利用注册时点差异造成的建厂进入时间差异识别因果效应；由于处理组与未处理组空间分布存在差异，强调使用省内变异以控制遗漏变量。</p></div><div class="field"><h3>内生性处理</h3><p>针对电厂选址非随机（农业焚烧严重、生物质资源丰富的县更可能建厂）的内生性，以筹备中/退出中的注册电厂作为未处理组构造反事实；通过表1比较处理前特征（火点频率、NDVI、EVI、县级经济变量、距城市中心/高速/机场距离）显示处理组与未处理组无显著差异（控制省-年-月固定效应后火点差异p值0.605）；使用电厂固定效应、电厂-月固定效应与省-年-月固定效应。</p></div><div class="field"><h3>稳健性检验</h3><p>原文标注缺失robustness章节；正文可见的稳健性内容为：图5对火点像素测量误差的稳健性检验（按10个距离环带）；表7用泊松与OLS回归比较BPPs与禁烧令效果；附录B按月估计禁烧令的跨期转移效应；PM2.5估计同时报告OLS与Borusyak et al. (2022)两种方法。其余稳健性检验原文未说明。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：处理前特征汇总统计（处理组与未处理组比较）</li><li>图2：BPPs对火点频率影响的距离分环带系数图</li><li>表2：BPPs进入对农业火点频率的影响（全样本、高火险季节、低火险季节）</li><li>表4：异质性效应（PSFE与非PSFE、上网电价补贴等）</li><li>图5：火点像素测量误差的稳健性检验</li><li>表7：BPPs与禁烧令对全天、白天、夜间火点的泊松与OLS估计</li><li>表8：BPPs进入对PM2.5的影响（OLS与Borusyak et al. 2022估计）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将科斯式外部性内部化与PES交易成本文献结合，提出并检验了一个重要理论洞见：由于BPPs也会从低收集成本的农民处收购秸秆，收购价可能低于焚烧者的私人收集成本，因此市场化支付未必能内部化环境外部性——这为PES有效性提供了有条件的理论预期，并以距离衰减与支付能力异质性给出经验支持。</p></div><div class="field"><h3>方法优点</h3><p>识别策略巧妙：利用BPPs注册到取得电力业务许可证的漫长且时点不确定的过程构造未处理组，比简单的有无BPPs比较更能缓解选址内生性；处理前特征平衡性检验较充分；使用Conley空间标准误、距离分环带估计、高/低火险季节分样本、多种固定效应设定；用PSFE、上网电价补贴、发电量/产能利用率多维度检验经济激励渠道，并用森林/草地火点与农户要素投入做渠道排除与佐证；同时用OLS与Borusyak et al. (2022)方法估计PM2.5，并做成本收益粗略估算。</p></div><div class="field"><h3>局限</h3><ul><li>原文标注缺失theory与robustness章节，本导读无法确认完整的理论模型与全部稳健性检验内容</li><li>未处理组为筹备中或退出中的注册电厂，其未来进入时间与处理组是否可比、是否存在选择性退出，原文未充分说明</li><li>距离衰减结果可能同时反映交易成本与未观测的局部差异，论文以90公里外不显著作为交易成本证据，但该推断依赖距离阈值设定</li><li>成本收益估算为粗略的back-of-the-envelope计算，原文未给出完整的参数与敏感性分析</li><li>农户层面证据（全国固定观察点调查2000–2015年）与火点样本期（2001–2019年）不完全重合，原文未说明匹配细节</li></ul></div><div class="field"><h3>识别问题</h3><p>核心识别依赖未处理组（筹备中/退出中电厂）与处理组在处理前可比。虽然表1显示多数变量无显著差异，但蔬菜产量在两组间差异显著（p=0.033），且处理组与未处理组空间分布不同（未处理厂在中西部比例更高），省内变异能否完全消除空间选择偏误原文未充分论证。此外，BPPs进入可能与地方其他政策（如禁烧执法加强、农业补贴）同期发生，论文虽用森林/草地火点与禁烧令比较做部分排除，但无法完全排除遗漏的时变冲击。</p></div><div class="field"><h3>替代解释</h3><p>火点减少可能并非来自秸秆收购激励，而来自：BPPs周边执法加强（如为保护电厂设施或输电线路而加强巡查）；地方同时实施的其他大气污染治理政策；农业种植结构或劳动力机会成本的外生变化；卫星火点探测受气溶胶或云量影响。论文以PSFE异质性、补贴异质性、森林/草地火点检验与农户要素投入部分回应了前两类替代解释，但其余替代解释原文未充分排除。</p></div><div class="field"><h3>未决问题</h3><ul><li>BPPs支付给农民的秸秆价格与农民收集成本的具体分布如何？收购价是否确实低于焚烧者的收集成本？原文未给出直接的农户层面价格与成本数据</li><li>禁烧令的跨期转移效应（火点在未执法月份反弹）的净福利含义如何？</li><li>在劳动力机会成本快速上升的背景下，BPPs的秸秆收购成本上升将如何改变其减少焚烧的效果与财务可持续性？</li><li>BPPs自身燃烧秸秆产生的污染物排放在多大程度上抵消了露天焚烧减少带来的空气质量改善？原文仅定性说明BPPs排放监管严格、排放更低，未给出完整量化对比</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>在更多发展中国家检验市场化秸秆收购（BPPs或其他生物质利用方式）对农业焚烧的效果</li><li>结合农户层面秸秆收购价格与收集成本数据，直接检验支付是否覆盖焚烧者的私人成本</li><li>比较经济激励（BPPs付费）与命令控制（禁烧令）在不同监测技术条件下的成本有效性</li><li>评估BPPs的公共健康收益是否应通过补贴或电价机制予以补偿</li><li>研究劳动力成本上升与电价管制下BPPs财务可持续性及其环境效果的动态变化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">农业焚烧（秸秆焚烧）</span><span class="tag">环境外部性内部化</span><span class="tag">生物质发电厂（BPPs）</span><span class="tag">支付生态系统服务（PES）</span><span class="tag">交易成本</span><span class="tag">秸秆禁烧令</span><span class="tag">失信被执行人（PSFE）</span><span class="tag">上网电价补贴</span><span class="tag">交错事件研究设计</span><span class="tag">MODIS火点数据</span><span class="tag">Conley空间标准误</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Jack et al. (2008) 关于生态系统服务付费中交易成本的文献（原文引用）</li><li>Wunder et al. (2020) 关于PES实践的综述（原文引用）</li><li>Jack et al. (2022) 关于信任与经济激励对减少农业焚烧影响的文献（原文引用）</li><li>Rangel and Vogl (2019)、He et al. (2020)、Graff Zivin et al. (2020) 关于空气污染健康影响（原文引用）</li><li>Zhao et al. (2017) 关于BPPs运营成本结构（运输成本占比）的研究（原文引用）</li><li>Asher and Novosad (2020) 关于农村道路与地方经济发展及植被指数测度（原文引用）</li><li>Borusyak et al. (2022) 关于交错处理事件研究估计方法（原文引用）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cities Without Skylines: Worldwide Building-Height Gaps and Their Possible Determinants and Implications · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-010 · D 模块 · 土地价值与城市更新</p>
+  <h1>Cities Without Skylines: Worldwide Building-Height Gaps and Their Possible Determinants and Implications</h1>
+  <p class="cn-title">没有天际线的城市：全球建筑高度差距及其决定因素与影响</p>
+  <p class="meta"><b>Remi Jedwab, Jason Barr, Jan K. Brueckner</b> · 2022 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、住房与土地利用经济学</p>
+  <div class="kwbar"><span class="kwchip">单中心模型<small>monocentric city model · Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics</small></span><span class="kwchip">住房供给弹性<small>housing supply elasticity · Vol.5 Regulation and Housing Supply; Vol.6 Housing Supply and Housing Affordability</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-010</span><a href="../papers_pdf/D-010.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-010.pdf#view=FitH" title="Cities Without Skylines: Worldwide Building-Height Gaps and Their Possible Determinants and Implications PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>原文指出，全球许多城市缺乏高层建筑（没有天际线），而既有研究多聚焦于单个国家或城市，缺乏对全球建筑高度差距的系统度量；作者希望构建一个跨国可比的高度差距指标，并探讨其可能的决定因素与经济环境影响。</p></div><div class="field"><h3>研究问题</h3><p>各国城市在给定收入与农业地租条件下，建筑高度（以单位土地面积的楼面面积即高度密度衡量）相对于&#x27;供给弹性较高&#x27;的基准国家存在多大差距？这些差距与哪些因素相关，又会产生哪些城市后果？</p></div><div class="field"><h3>研究假说</h3><ul><li>依据标准城市模型（SUM），城市人口、人均收入、通勤成本与农业地租决定均衡建筑高度；人口或农业地租越高，建筑高度越高。</li><li>收入上升通过便利设施向市中心集中等机制可能提高各区位建筑高度。</li><li>在供给弹性较高的基准国家估计出的收入与地租系数，可用于预测其他国家的&#x27;应有&#x27;高度，实际高度低于预测值即构成高度差距。</li><li>高度差距可能与建筑成本、地理约束、土地用途管制、制度与文化因素相关。</li><li>高度差距可能与更高的房价、城市蔓延、拥堵与污染相关。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>以158个国家1950—2020年面板回归估计高度密度对人均城市GDP、农业地租与滞后高度密度的关系，GDP系数与滞后项系数显著为正，滞后项系数小于1。</li><li>基于基准国家（H集与UMH集）系数构造的差距指标显示，不同国家差距存在显著差异，且按百分比变化与按人均绝对差距排序结果不同。</li><li>条件于收入，差距与建筑成本、贷款利率、金融制度指数无显著相关；与文化类世界遗产数量正相关，与部分地理/历史变量相关（原文表格显示部分系数显著）。</li><li>差距与住房价格水平正相关：14国面板中H类差距每下降一单位对应房价低29%，差距一个标准差上升对应房价上升0.60个标准差。</li><li>差距与城市蔓延、拥堵和PM10/PM2.5污染正相关，且主要出现在大城市；控制蔓延后污染相关性大幅减弱。</li><li>美国州级分析中，加州可能占美国差距的48%—61%，差距与Saiz(2010)供给弹性及土地利用管制指标相关。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>构建了覆盖全球近全部高层建筑的新数据集，并提出跨国可比的建筑高度差距度量方法。</li><li>将标准城市模型应用于跨国比较，以&#x27;供给弹性较高&#x27;的基准国家系数作为反事实基准。</li><li>系统检验差距与成本、地理、管制、制度、文化等潜在因素的相关性，并关联房价、蔓延、拥堵与污染等城市后果。</li><li>通过美国州级数据与多种抽样检验验证方法的稳健性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>标准城市模型（SUM，Brueckner 1987；Duranton and Puga 2015）：消费者重视接近市中心就业的便利，导致中心附近房价与地租更高，开发商在昂贵土地上建更高建筑以节约土地投入；封闭城市均衡中建筑高度取决于人口、人均收入、每英里通勤成本与城市周边农业地租。</p></div><div class="field"><h3>关键假设</h3><ul><li>封闭城市：人口固定。</li><li>开发商在土地价格与建筑高度之间进行成本最小化选择，建筑高度以单位地块面积的楼面面积衡量。</li><li>基准国家（H集、UMH集）具有较高的住房供给弹性，其收入与地租系数可视为&#x27;无约束&#x27;反事实。</li><li>收入上升伴随便利设施向市中心集中，可能强化各区位建筑高度上升。</li><li>大城市交通拥堵提高通勤成本，可能抵消交通基础设施改善带来的去中心化效应。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>地租机制：中心区位地租高，开发商以更高的建筑高度替代昂贵土地。</li><li>收入机制：收入提高通过便利设施向市中心集中等渠道提高中心吸引力，进而提高建筑高度。</li><li>人口机制：人口规模越大，纯人口效应越可能主导，推高建筑高度。</li><li>通勤成本机制：交通基础设施改善降低通勤成本、促进去中心化，但拥堵可能抵消该效应。</li><li>差距形成机制：土地用途管制、地理约束、制度与文化等因素使实际高度低于由收入与地租预测的&#x27;应有&#x27;高度。</li><li>后果机制：高度受限导致城市横向蔓延，进而带来更高房价、拥堵与污染。</li></ul></div><div class="field"><h3>变量关系</h3><p>高度密度（LUHTDENS）为因变量，人均城市GDP（LUPCGDP）、农业地租（LAGRENT）与滞后高度密度为解释变量；差距为实际高度密度与基于基准国家系数预测值之间的差异；差距进一步与建筑成本、贷款利率、金融制度、地理、历史、制度、文化等变量以及房价、蔓延、拥堵、污染等结果变量做相关分析。</p></div><div class="field"><h3>机制链条</h3><ul><li>人均收入/农业地租上升 → 中心地租与房价上升 → 开发商提高建筑高度</li><li>土地用途管制/地理约束/制度文化因素 → 实际高度低于预测高度 → 高度差距</li><li>高度差距 → 城市横向蔓延 → 房价上升、拥堵加剧、污染增加</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>高层建筑数据（覆盖全球16,369栋建筑，其中10,809栋有主要建材信息）；世界银行PPP价格水平数据（2011年，世界=100）；IMF贷款利率与金融制度指数；UNESCO世界遗产数据；OECD区域数据库；TomTom拥堵数据（391个50K+城市）；WHO PM10/PM2.5数据（1,473个GHS集聚区）；Knoll et al.(2017)14国实际房价指数；Saiz(2010)供给弹性、Gyourko et al.(2008)与Saks(2008)土地利用管制指标；美国州级数据（1929—2017）。</p></div><div class="field"><h3>样本期</h3><p>国家面板：1950、1960、1970、1980、1990、2000、2010、2017（记为2020）；美国州级：1929—2017年十年期数据；14国房价面板：1960—2010（房价指数1870—2012）。</p></div><div class="field"><h3>变量</h3><ul><li>LUHTDENS：对数城市高度密度（单位土地面积楼面面积）。</li><li>LUPCGDP：对数人均城市GDP。</li><li>LAGRENT：对数农业地租。</li><li>GAP：基于基准国家系数预测的高度与实际高度之差（H集与UMH集两种基准）。</li><li>建筑成本价格水平、平均贷款利率、金融制度指数。</li><li>地震、基岩、山地占比、地基等地理变量。</li><li>1800/1950年人口份额、二战轰炸份额等历史变量。</li><li>Polity得分、法治、腐败控制、城市规划、住房自有率等制度变量。</li><li>文化/混合/自然世界遗产数量。</li><li>房价水平、城市土地面积、拥堵、PM10、PM2.5。</li><li>城市规模分组虚拟变量（50-100K、100K-1,000K、1,000K+）。</li></ul></div><div class="field"><h3>计量模型</h3><p>国家面板：LUHTDENS_c,t = α + βLUPCGDP_c,t + γLAGRENT_c,t + δLUHTDENS_c,t-10 + θ_c + κ_t + μ_c,t，含国家与年份固定效应，标准误按国家聚类。城市层面：LHEIGHT_a,t = α + Σ_p β_p 1(POP_a,1975=p)×LUPCGDP_c,t + Σ_p γ_p 1(POP_a,1975=p)×LAGRENT_c,t + L1.LHEIGHT_a,t + θ_a + κ_t + μ_a,t。差距决定因素：GAP_c,2020 = c + φ_X X_c + κLPCGDP_c,2020 + μ_c，使用城市人口权重。城市后果：LHEIGHT_a,c,t = α + Σ_p β_p 1(POP_a,c,1975=p)×GAP_c,t + Σ_p γ_p 1(POP_a,c,1975=p)×LUPCGDP_c,t + θ_a + κ_c,t + μ_a,c,t。</p></div><div class="field"><h3>识别策略</h3><p>以&#x27;供给弹性较高&#x27;的基准国家（H集、UMH集）估计收入与地租系数，作为反事实预测其他国家的应有高度；差距与潜在决定因素及城市后果的关系主要为相关性分析，作者明确声明结果非因果。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明正式的因果识别策略；作者在稳健性部分讨论遗漏变量与测量误差可能导致系数向上或向下偏误，并指出偏误主要影响差距水平而非国家排序。</p></div><div class="field"><h3>稳健性检验</h3><p>基准国家选择检验（Google搜索验证、加入民主低中收入国家、剔除单个国家、剔除三大或两小国家）；Kolmogorov-Smirnov检验土地面积分布；OECD区域数据检验国家农业地租代理有效性；替换零值处理（反双曲正弦、负二项回归）；加入滞后高度密度的平方、三次与四次项；美国州级分析验证方法；H集与UMH集排序相关性高于0.85。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：1950—2020年国家面板高度密度回归</li><li>Table 2：按两种差距指标的前20国排名</li><li>Table 3：2020年差距与经济发展</li><li>Table 4：差距的潜在决定因素</li><li>Table 7：差距与房价、蔓延、污染等国家层面结果</li><li>Table 8：差距与城市层面高度、蔓延、拥堵、污染</li><li>Fig. 5：2020年住宅与办公差距的全球分布</li><li>Fig. 6：14国房价与高度差距（1870—2020）</li><li>Fig. 7：1950—2017年新建建筑中钢与混凝土份额</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将标准城市模型的均衡建筑高度决定机制拓展到跨国比较，提出以供给弹性较高国家为基准构造&#x27;高度差距&#x27;的反事实度量，为跨国城市形态比较提供了可操作框架。</p></div><div class="field"><h3>方法优点</h3><p>数据覆盖全球近全部高层建筑，样本规模大；采用面板固定效应与城市规模分组交互，兼顾国家与城市层面；通过美国州级数据、多种基准集与替换设定进行多重稳健性检验，方法透明度较高。</p></div><div class="field"><h3>局限</h3><ul><li>基准国家的选择缺乏客观标准，作者本人承认&#x27;没有明显方法选择自由放任国家&#x27;，差距估计依赖基准集。</li><li>差距由Table 1系数构造，作者指出系数估计不精确，后续回归标准误偏小，结果应谨慎对待。</li><li>差距与决定因素及后果的关系均为相关性，作者明确声明非因果。</li><li>部分变量数据缺失严重（如贷款利率、住房自有率样本量较小），限制同时纳入多因素分析。</li><li>原文缺失intro与methods章节，导读无法确认完整的研究动机表述与部分方法细节。</li></ul></div><div class="field"><h3>识别问题</h3><p>核心解释变量（差距）由第一阶段估计系数构造，存在生成回归量问题，导致后续标准误偏小；差距与房价、拥堵、污染等结果变量的回归可能受遗漏变量（如收入、地理、制度）与反向因果影响，作者未提供工具变量或自然实验。</p></div><div class="field"><h3>替代解释</h3><p>高度差距可能反映建筑成本差异、地理约束（山地、地震、基岩）、历史遗产保护、土地分散所有权、制度与文化差异等；房价、拥堵与污染的相关性也可能由收入水平、城市规模或蔓延本身驱动，而非高度管制。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何客观识别&#x27;无供给约束&#x27;的基准国家？</li><li>高度差距在多大程度上由土地用途管制而非地理或成本因素造成？</li><li>差距与房价、拥堵、污染之间是否存在因果效应？</li><li>历史遗产保护与高度管制如何区分？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用跨国土地利用管制微观数据识别高度差距的管制来源</li><li>以政策改革或自然实验估计高度管制对房价与蔓延的因果效应</li><li>将建筑高度差距纳入城市增长与碳排放模型</li><li>比较不同制度与文化背景下天际线形成的政治经济学</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">建筑高度密度（height density）</span><span class="tag">天际线（skyline）</span><span class="tag">标准城市模型（SUM）</span><span class="tag">供给弹性（supply elasticity）</span><span class="tag">高度差距（building-height gap）</span><span class="tag">土地用途管制</span><span class="tag">农业地租</span><span class="tag">城市蔓延</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Brueckner (1987)：标准城市模型的基础阐述</li><li>Duranton and Puga (2015)：城市模型综述</li><li>Saiz (2010)：美国城市供给弹性与地理约束</li><li>Gyourko et al. (2008)与Saks (2008)：土地利用管制度量</li><li>Knoll et al. (2017)：14国长期房价指数</li><li>Jedwab et al. (2021)：相关建筑高度数据研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

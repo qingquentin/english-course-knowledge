@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robots and Jobs: Evidence from US Labor Markets · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-037 · B 模块 · 数字经济与数字地理</p>
+  <h1>Robots and Jobs: Evidence from US Labor Markets</h1>
+  <p class="cn-title">机器人与就业：来自美国劳动力市场的证据</p>
+  <p class="meta"><b>D. Acemoglu, P. Restrepo</b> · 2020 · Journal of Political Economy · 期刊论文</p>
+  <p class="meta">研究领域：劳动经济学、区域经济学、技术变革与就业</p>
+  <div class="kwbar"><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span><span class="kwchip">劳动供给弹性<small>labor supply elasticity · Vol.6 Local Labor Markets</small></span><span class="kwchip">贸易成本<small>trade costs · Vol.4 The Empirics of Agglomeration and Trade; Vol.5 Transportation Costs; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">量化空间结构模型 · Quantitative Spatial / Structural Estimation</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-037</span><a href="../papers_pdf/B-037.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-037.pdf#view=FitH" title="Robots and Jobs: Evidence from US Labor Markets PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>作者指出，与本文最密切相关的先驱论文Graetz and Michaels (2015)利用不同国家各行业机器人使用差异，估计工业机器人提高生产率与工资但减少低技能工人就业；本文希望采用不同的实证策略，超越跨国跨行业比较，利用看似外生的机器人扩散变化，估计机器人对地方劳动力市场的均衡影响。</p></div><div class="field"><h3>研究问题</h3><p>工业机器人（robots）对美国通勤区（commuting zones）的就业与工资有何影响？这些地方效应如何加总为总体（aggregate）效应？</p></div><div class="field"><h3>研究假说</h3><ul><li>机器人使用增加会降低通勤区的就业人口比（原文未以正式假说形式列出，但由模型方程(10)及估计系数βL、βW刻画）</li><li>机器人使用增加会降低通勤区的工资（同上，由βW刻画）</li><li>在存在通勤区间贸易时，地方估计不能直接等同于总体效应，需结合劳动供给与贸易弹性推算总体效应（原文未说明具体假说表述）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>基准简约式（long differences，列4控制人口特征、行业份额、中国进口、墨西哥进口、常规岗位与离岸外包）中，机器人暴露对Census私人就业人口比的系数为-0.75（标准误0.17），对CBP就业的系数为-1.31（标准误0.35）</li><li>工资方面，主设定列4中机器人暴露对小时工资对数的系数为-1.48（标准误0.32）</li><li>IV估计中第一阶段系数为2.03，IV估计约为简约式的一半；列4的Census私人就业人口比IV估计为0.37（标准误0.11），小时工资对数IV估计为-0.73（标准误0.22）</li><li>量化含义：1993—2007年美国机器人使用约每千名工人增加一台，机器人暴露处于美国平均水平的通勤区相比零暴露通勤区，就业人口比低0.37个百分点、工资增长低0.73%；即一台机器人减少6.2个工人就业，每千名工人一台机器人使年均工资减少约200美元</li><li>考虑通勤区间贸易后的总体效应：一台机器人减少约5.6个工人就业（比地方效应低10%），每千名工人一台机器人使总体工资下降约0.5%（比地方效应低30%）；每千名工人增加一台机器人使GDP增加约0.13%</li><li>非劳动收入未受显著影响，与机器人损害本地区就业和工资、但机器人所有者与资本持有者不在本地的解释一致</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>采用不同于Graetz and Michaels (2015)的实证策略，超越跨国跨行业比较，利用看似外生的机器人扩散变化估计机器人对地方劳动力市场的均衡影响</li><li>利用微观数据在通勤区层面控制详细的人口与构成变量，用安慰剂检验检验排除限制的有效性，并研究机器人对行业和职业层面结果的影响</li><li>构建理论模型（结合Armington 1969与Anderson 1979框架及Acemoglu and Restrepo 2016的机器人建模），推导可用于估计的方程，并说明存在贸易时地方估计与总体效应的关系</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于Acemoglu and Restrepo (2016)的模型，先忽略通勤区之间的相互作用（自给自足均衡），再引入通勤区间贸易；贸易模型可视为Armington (1969)与Anderson (1979)框架同机器人建模的结合（并参见Caliendo and Parro, 2015；Burstein et al., 2017）。</p></div><div class="field"><h3>关键假设</h3><ul><li>先忽略通勤区（地方劳动力市场）之间的相互作用，再引入通勤区间贸易</li><li>在推导估计方程时假设Mi≈0（经济中机器人数量很少）</li><li>在贸易情形下进一步假设πc≈π（各通勤区机器人相对工资的价格差异不大）</li><li>方程(10)中βL_c与βW_c为未观测冲击，且为随机（异质）系数</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>机器人使用通过替代劳动与降低成本影响本地就业和工资，模型方程(10)将就业与工资变化同机器人暴露联系起来</li><li>在自给自足均衡下，系数βL_c、βW_c由劳动供给弹性(1/ε)、机器人本地供给弹性(1/η)、劳动相对机器人的物理生产率γ与成本节约πc决定</li><li>在存在贸易时，更多使用机器人的通勤区以更低成本生产并出口，间接在其余地区的其他行业创造就业，因此地方估计不能直接反映总体效应</li><li>总体效应可由地方回归系数结合劳动供给弹性(1/ε)与贸易弹性(σ、λ)反推其他结构参数后计算</li></ul></div><div class="field"><h3>变量关系</h3><p>就业变化与工资变化分别对机器人暴露（Σ_i ℓci dRi/Li）回归，系数为βL_c与βW_c；在自给自足下βL_c=((1+η)πc−η)/((1+η)(1+ε))·(1/γ)等（原文公式(11)给出贸易情形下的近似式）；总体就业效应=((1+η)/(1+ε))(π−1)(1/γ)Ēc，总体工资效应=((1+η)π−η)(1/γ)Ēc，其中Ēc为各通勤区机器人暴露的平均值。</p></div><div class="field"><h3>机制链条</h3><ul><li>机器人采用增加 → 通勤区生产成本下降</li><li>生产成本下降 → 本地就业与工资变化（方程(10)）</li><li>通勤区出口更便宜的产品 → 其他地区其他行业就业的间接创造（贸易溢出）</li><li>地方估计 + 劳动供给弹性(1/ε)、贸易弹性(σ、λ) → 结构参数 → 总体就业与工资效应（方程(12)）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>国际机器人联合会（IFR）的工业机器人数据（美国及九个欧洲经济体13个行业）；美国1970年与1990年Census的行业就业份额；Census私人部门就业；County Business Patterns（CBP）就业；BEA与IRS的总收入、工资收入与非劳动收入数据；机器人集成商（integrators）位置数据；中国进口、墨西哥进口、常规岗位与离岸外包等控制变量数据（Autor, Dorn and Hanson, 2013, 2015；Feenstra and Hanson, 1999；Wright, 2004）。</p></div><div class="field"><h3>样本期</h3><p>主要分析区间为1990—2007年（作者称在2007年结束样本以避免大衰退的潜在混淆效应）；机器人暴露基于1993—2007年欧洲九国13个行业的机器人采用；美国机器人使用仅能从2004—2007年测度；附录还报告1990—2010年与1990—2014年等不同样本期的结果。</p></div><div class="field"><h3>变量</h3><ul><li>被解释变量：1990—2007年就业人口比的变化（基准为Census私人就业人口比，另有CBP就业、总就业人口比、就业率、失业率、参与率、总工时、人口与净迁移等）</li><li>被解释变量：小时工资对数（log hourly wage）的变化</li><li>核心解释变量：机器人暴露（Exposure to robots）= Σ_i ℓ1970_ci × (p30(Ri,2007/Li,1990) − p30(Ri,1993/Li,1990))，其中ℓ1970_ci为1970年通勤区c行业i的就业份额，p30为欧洲国家行业i年份t机器人使用量的第30百分位</li><li>工具变量：基于欧洲数据的（外生）机器人暴露</li><li>控制变量：Census division虚拟变量；1990年人口、劳动年龄人口（16—65岁）份额、大学与高中完成份额、黑人/西班牙裔/亚裔份额；制造业、耐用品制造业与建筑业就业份额及制造业女性就业份额；中国进口暴露、墨西哥进口暴露、1990年常规岗位就业份额、中间投入离岸外包</li></ul></div><div class="field"><h3>计量模型</h3><p>长差分（long differences）简约式回归：dln Lc = βL Σ_i ℓci dRi/Li + ǫL_c，dln Wc = βW Σ_i ℓci dRi/Li + ǫW_c（方程(10)）；以就业人口比变化为基准被解释变量；按1990年通勤区劳动年龄人口加权，标准误在州层面聚类并异方差稳健；另用堆叠差分（stacked differences）设定并加入通勤区固定效应（等价于变化设定中的线性通勤区趋势）；两阶段最小二乘（2SLS）以欧洲机器人暴露为工具变量估计βL与βW，第一阶段见方程(15)。</p></div><div class="field"><h3>识别策略</h3><p>利用基于九个欧洲经济体1993—2007年13个行业机器人采用构造的美国机器人暴露作为外生变量或工具变量，以处理美国机器人暴露与误差项相关的两类问题：行业可能因其他变化（如工会工资压力）而采用机器人；通勤区劳动需求冲击会影响当地行业（包括机器人采用）决策。作者称该变量并非万能，但更有理由被视为与ǫL_c、ǫW_c正交。</p></div><div class="field"><h3>内生性处理</h3><p>以欧洲机器人采用构造的工具变量进行2SLS估计；控制中国进口、墨西哥进口、常规岗位与离岸外包等同期劳动力市场冲击；控制基线人口特征与行业结构以允许差异化趋势；堆叠差分中加入通勤区固定效应；用安慰剂检验检验排除限制的有效性（原文提及但未展开细节）。</p></div><div class="field"><h3>稳健性检验</h3><p>控制基线人口特征（列2）、行业份额（列3）、中国/墨西哥进口、常规岗位与离岸外包（列4）、不加权回归（列5）、剔除高暴露离群通勤区（列7）、堆叠差分与通勤区固定效应（表3列6）、不同样本期（1990—2010、1990—2014，表A3）、其他就业结果（表A4）、汽车行业与其他行业分别估计（表6）、控制1970—1990年衰退行业暴露与1990—2007年资本使用（表7）、以1990年而非1970年行业份额构造暴露、使用均值/中位数/第90百分位等其他矩（表A13、A14）、较短时期2004—2007与2004—2010的2SLS（表A8）；作者称总体效应对λ取5或10、σ取0.5等合理变动不敏感。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：美国与欧洲的工业机器人（每千名工人）</li><li>图5：第一阶段的残差图</li><li>图7：就业设定（表2列4）的残差回归图</li><li>图8：工资设定（表3列4与列6）的残差回归图</li><li>表2：就业基准结果（Panel A为Census私人就业，Panel B为CBP）</li><li>表3：工资结果与堆叠差分结果</li><li>表4：2SLS估计（Panel A第一阶段，Panel B/C就业，Panel D/E工资）</li><li>表6：汽车行业与其他行业</li><li>表7：分离机器人影响的估计（控制1970—1990年衰退行业暴露、控制资本使用）</li><li>表9：对不同类型收入（总收入、工资收入、非工资收入）的影响</li><li>表A2：机器人集成商位置</li><li>表A3、A4、A5、A8、A13、A14：不同样本期、其他就业结果、其他控制变量系数、较短时期2SLS、暴露构造的替代方案</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将Acemoglu and Restrepo (2016)的机器人模型与Armington (1969)、Anderson (1979)的贸易框架结合，推导出可估计的方程(10)与总体效应公式(12)，明确区分地方效应与总体效应，为地方劳动力市场估计的加总提供理论桥梁。</p></div><div class="field"><h3>方法优点</h3><p>以欧洲机器人采用构造工具变量，缓解美国机器人暴露的内生性；在通勤区层面控制详细人口与行业构成变量；用堆叠差分与通勤区固定效应利用不同变异来源；用安慰剂检验与多种替代暴露构造检验稳健性；将地方简约式估计与结构弹性结合推算总体效应，并给出直观的量化含义（每台机器人减少的工人数、工资变化与GDP变化）。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的正文缺失intro、robustness、conclusion章节，部分细节（如安慰剂检验的具体设计、结论的完整表述）无法从现有文本确认</li><li>美国机器人使用仅能从2004—2007年测度，需借助欧洲数据外推，作者承认IFR仅报告北美总体存量会引入噪声（但称美国占北美市场90%以上）</li><li>总体效应计算依赖劳动供给弹性(1/ε)、贸易弹性(σ、λ)、γ与π等参数取值，作者仅称对λ、σ、ε的合理变动不敏感，未在节选中给出完整敏感性分析</li><li>丹麦1996年前数据未按行业分类、IFR不含专用工业机器人、未分类机器人按已分类数据比例分摊，均可能引入测量误差</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量有效性依赖欧洲机器人采用与美国通勤区误差项正交的排除限制；若欧洲机器人采用通过全球行业需求或技术周期等渠道直接影响美国地方劳动力市场，则排除限制可能不成立。作者以安慰剂检验与集成商位置等证据支持，但节选文本未给出完整的排除限制检验细节。</p></div><div class="field"><h3>替代解释</h3><p>作者通过控制中国进口、墨西哥进口、常规岗位、离岸外包、基线行业结构、1970—1990年衰退行业暴露与资本使用等，排除一般性下行趋势、贸易冲击与资本深化等替代解释；并以非劳动收入无显著效应支持机器人而非本地总体衰退的解释。但节选文本未报告这些控制变量在全部设定下的完整系数。</p></div><div class="field"><h3>未决问题</h3><ul><li>机器人对行业与职业层面结果的影响在节选中仅有部分结果，完整机制（如具体哪些职业被替代）无法从现有文本确认</li><li>总体效应计算中γ与π等结构参数的取值来源与不确定性在节选中未完整说明</li><li>机器人对非劳动收入与资本持有者收益的分配效应仅有初步证据，完整分配后果原文未说明</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>在不同国家或地区复制该工具变量策略，检验外部有效性</li><li>结合企业或工人层面微观数据识别机器人替代的具体职业与技能渠道</li><li>将贸易溢出机制进一步结构化，估计通勤区间贸易弹性对总体效应的贡献</li><li>研究机器人采用对非劳动收入、资本收益与区域不平等的分配效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">工业机器人（industrial robots）</span><span class="tag">通勤区（commuting zones）</span><span class="tag">机器人暴露（exposure to robots）</span><span class="tag">就业人口比（employment to population ratio）</span><span class="tag">两阶段最小二乘（2SLS）</span><span class="tag">第一阶段（first stage）</span><span class="tag">简约式（reduced form）</span><span class="tag">长差分（long differences）</span><span class="tag">堆叠差分（stacked differences）</span><span class="tag">贸易溢出（trade spillovers）</span><span class="tag">Frisch劳动供给弹性（1/ε）</span><span class="tag">贸易弹性（σ、λ）</span><span class="tag">成本节约（π）</span><span class="tag">劳动相对机器人的物理生产率（γ）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Graetz and Michaels (2015)：跨国跨行业机器人使用与生产率、工资和低技能就业</li><li>Acemoglu and Restrepo (2016)：本文理论模型的基础</li><li>Autor, Dorn and Hanson (2013)：中国进口冲击与地方劳动力市场调整（本文控制变量与对照基准）</li><li>Autor, Dorn and Hanson (2015)：常规岗位与离岸外包</li><li>Armington (1969)与Anderson (1979)：本文贸易建模框架</li><li>Caliendo and Parro (2015)与Burstein et al. (2017)：贸易与机器人建模的相关文献</li><li>Feenstra and Hanson (1999)与Wright (2004)：离岸外包度量</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

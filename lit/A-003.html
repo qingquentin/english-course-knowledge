@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agglomeration Economies and the Built Environment: Evidence from Specialized Buildings and Anchor Tenants · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-003 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Agglomeration Economies and the Built Environment: Evidence from Specialized Buildings and Anchor Tenants</h1>
+  <p class="cn-title">集聚经济与建成环境：专业化建筑与锚定租户的证据</p>
+  <p class="meta"><b>Crocker H. Liu, Stuart S. Rosenthal, William C. Strange</b> · 2024 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、房地产经济学、产业集聚</p>
+  <div class="kwbar"><span class="kwchip">集聚经济<small>agglomeration economies · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">外部性<small>externalities · Vol.2 Ch.33 外部性和最优城市规模; Vol.4 Micro-foundations of Urban Agglomeration</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-003</span><a href="../papers_pdf/A-003.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-003.pdf#view=FitH" title="Agglomeration Economies and the Built Environment: Evidence from Specialized Buildings and Anchor Tenants PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>既有集聚经济文献多在城市或大都市区层面、或使用直线距离考察共址（colocation），忽略了建成环境（建筑、街区）对集聚外部性的中介作用；作者希望揭示集聚经济如何在密集商业区内通过建筑这一具体空间载体发挥作用。</p></div><div class="field"><h3>研究问题</h3><p>商业建筑是否在随机分配之外呈现行业专业化？锚定租户（anchor tenant）的存在是否使建筑内其他较小租户向锚定租户所在行业倾斜？这种锚定效应在离开目标建筑、到同一街区面（blockface）、再到街对面（across the street）时如何衰减？不同行业（零售、信息型办公、制造业）的机制是否不同？</p></div><div class="field"><h3>研究假说</h3><ul><li>建筑在随机分配之外呈现行业专业化（非随机专业化）。</li><li>锚定租户的存在使建筑内其他较小租户的构成向锚定租户所在行业倾斜。</li><li>锚定效应随空间距离（离开目标建筑、同一街区面、街对面）迅速衰减。</li><li>锚定效应及其衰减模式在不同行业间存在差异：零售与信息型办公行业衰减明显，制造业不衰减。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>建筑专业化程度超出随机分配所能产生的水平：邻近建筑就业构成相关性较低但为正；纽约金融区蒙特卡洛检验确认建筑层面专业化非随机；街区固定效应、建筑固定效应与行业分层Tobit模型均进一步确认建筑专业化的非随机性。</li><li>锚定企业的存在使建筑其余部分向锚定企业所在行业倾斜5%–25%；同一建筑内跨行业的这种关系要弱得多。</li><li>锚定效应在离开目标建筑后急剧衰减：建筑内效应大于同一街区面效应，对零售与信息型办公行业而言后者约小一个数量级；街对面效应更小。</li><li>锚定效应因行业而异：目标建筑内同行业锚定效应对零售尤其强、对信息型办公行业非常强、对制造业重要但较弱；零售与信息型办公行业的锚定效应在离开目标建筑后急剧衰减，而制造业不存在衰减，无论锚定企业在目标建筑、同一街区面还是街对面，效应相似。</li><li>以单站点企业的人均销售额为因变量的模型结果与理论预测一致，核心结果对多种模型设定稳健。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次在建筑与街区层面（而非大都市区或直线距离层面）刻画集聚经济，表明密集商业区的集聚经济由建成环境中介：同一建筑内不同于同一街区面，同一街区面又不同于街对面。</li><li>识别出锚定租户对建筑租户构成的倾斜效应及其随空间距离的快速衰减，并揭示不同行业微 foundations 的差异（购物外部性、面对面交流、制造业的邻里层面定位）。</li><li>指出建筑业主可以管理建筑内部那部分集聚外部性，具有政策/管理含义。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于集聚经济文献（集聚溢出、购物外部性、面对面交流）构建一个商业建筑租户构成的部分均衡模型：建筑业主在固定空间约束下，在两类非锚定租户间分配空间以最大化总租金，租户按参与约束（零利润）决定愿付租金。</p></div><div class="field"><h3>关键假设</h3><ul><li>建筑内有两类代理人：商业建筑业主与租户；租户按行业区分，并按对建筑商业环境的影响分为锚定租户（anchors）与非锚定租户（nonanchors）。</li><li>模型设定两个行业 i={1,2}，不失一般性假设锚定租户仅属于行业1；先假设锚定租户不占空间，以聚焦两类非锚定租户间的空间分配。</li><li>两类非锚定租户占用空间归一化为1，即 s1+s2=1。</li><li>行业1非锚定租户利润 π1=f(s1)+αg+q+φ−r1，其中 f(·) 在 s1 较低时递增、较高时递减（倒U型），α 为锚定租户存在与否的0-1虚拟变量，g 为锚定带来的额外利润，q 为建筑质量，φ 为区位（邻里）因素，r1 为租金。</li><li>行业2非锚定租户利润 π2=h(s2)−r2，h(·) 先随 s2 递增后递减；假设建筑质量与邻里因素不影响行业2租户利润。</li><li>建筑业主不能强制租户以任意租金入驻；租户须愿意支付租金，租金取决于建筑构成、建筑特征与邻里特征。</li><li>建筑业主在固定空间下选择 s1 以最大化总租金 R=s1·r1(s1,α,q,φ)+(1−s1)·r2(1−s1)。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>建筑内同行业集聚效应 f(·) 使同行业租户聚集提高利润，但产品与投入市场竞争使 f(·) 在 s1 较大时下降，从而避免完全专业化（完全专业化罕见）。</li><li>锚定租户通过 αg 项提高同行业非锚定租户利润，从而在均衡中使建筑构成向锚定租户行业倾斜。</li><li>建筑质量 q 与邻里因素 φ 只进入行业1租户利润，影响业主在两类租户间的空间分配。</li><li>零售行业：本地化购物外部性（与人流相关）重要，且离开建筑后显著下降。</li><li>信息型办公行业：面对面交流（同一建筑内更易实现）重要，离开建筑后同样急剧下降。</li><li>制造业：不依赖面对面交流或人流购物外部性，定位于给定邻里即可实现区位目标，故锚定效应不随离开建筑而衰减。</li></ul></div><div class="field"><h3>变量关系</h3><p>锚定租户存在（α）→ 同行业非锚定租户利润提高（g）→ 业主在均衡中增加该行业空间份额（s1）→ 建筑就业构成向锚定行业倾斜；建筑质量 q 与邻里因素 φ 通过影响行业1租户愿付租金间接影响 s1；空间距离（建筑内/街区面/街对面）调节锚定效应的强度。</p></div><div class="field"><h3>机制链条</h3><ul><li>锚定租户存在 → 同行业非锚定租户利润上升（αg）</li><li>利润上升 → 同行业租户愿付租金上升（r1）</li><li>业主最大化总租金 → 增加锚定行业空间份额 s1</li><li>建筑就业构成向锚定行业倾斜（5%–25%）</li><li>离开目标建筑 → 锚定效应急剧衰减（零售与信息型办公）；制造业不衰减</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Dun &amp; Bradstreet（D&amp;B）企业层面横截面数据，通过 Mergent Intellect 获取，2019年从雪城大学图书馆（Syracuse University library，拥有 Mergent 站点许可）下载；数据包含每个企业的街道地址（及经纬度）、就业水平、基于SIC码的主要行业分类等属性，单站点企业还报告销售额。</p></div><div class="field"><h3>样本期</h3><p>数据于2019年下载（横截面）；具体样本区间原文未说明。</p></div><div class="field"><h3>变量</h3><ul><li>目标建筑内某行业的就业份额（主要因变量，衡量建筑层面专业化）。</li><li>锚定企业是否存在于目标建筑、同一街区面其他位置、街对面（按行业区分）。</li><li>建筑特征（建筑质量等）与邻里特征（0.1英里内就业水平与构成等）。</li><li>行业分组：零售（Retail）、信息型办公（Finance、Advertising、Law、Software and Data Processing、Engineering and Management）、制造业（Manufacturing）。</li><li>稳健性检验因变量：建筑层面人均销售额（sales per worker），仅用单站点企业测量。</li><li>固定效应：邮编、街区、建筑固定效应；行业分层Tobit模型中的城市固定效应。</li></ul></div><div class="field"><h3>计量模型</h3><p>街区固定效应模型、建筑固定效应模型、行业分层Tobit模型（处理因变量零值截断），以及以人均销售额为因变量的稳健性模型；蒙特卡洛模拟用于检验建筑专业化是否偏离随机分配。</p></div><div class="field"><h3>识别策略</h3><p>通过广泛控制建筑与邻里特征（区分建筑本身、街区面、街对面与邻里特征），并分别使用邮编、街区与建筑固定效应，识别锚定租户对建筑构成的影响；以蒙特卡洛设计检验建筑专业化是否显著偏离随机分配。</p></div><div class="field"><h3>内生性处理</h3><p>识别锚定租户因果效应的主要障碍是锚定租户与较小租户可能同时被计量经济学家不可观测的建筑或邻里特征吸引；作者通过广泛控制建筑与邻里特征（区分建筑、街区面、街对面与邻里）以及使用邮编、街区、建筑固定效应来应对；原文未说明其他内生性处理（如工具变量）。</p></div><div class="field"><h3>稳健性检验</h3><p>多种模型设定下核心结果稳健：邮编、街区与建筑固定效应下定性模式乃至估计量级几乎一致，表明控制变量有效；以人均销售额为因变量的模型结果与理论预测一致；原文还提及对同一建筑内同一企业多条记录的处理进行了替代设定检验，结果定性相同、量级接近。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1a：建筑频率与构成（按城市与建筑规模）</li><li>Table 1b：锚定企业存在比例（Panel A）、行业存在比例（Panel B）、行业占据整栋建筑比例（Panel C）</li><li>Table 2：目标建筑与邻近建筑行业就业份额相关性（Panel A：10人以上建筑；Panel B：100人以上建筑）</li><li>Table 3a：纽约证券交易所附近行业构成（0.25英里内）</li><li>Table 4a：包含所有行业的固定效应模型（街区固定效应与建筑固定效应）</li><li>Table 5：Tobit模型——目标建筑内就业份额（不含同行业锚定）</li><li>Table 6：以人均销售额为因变量的稳健性检验（零售与法律）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将集聚经济的分析单元从大都市区/直线距离推进到建筑与街区面层面，提出建成环境中介集聚外部性的观点；通过部分均衡模型形式化锚定租户如何通过利润外部性改变建筑租户构成，并将行业异质性（购物外部性、面对面交流、制造业）与衰减模式对应起来，为集聚经济的微 foundations 提供了空间微观证据。</p></div><div class="field"><h3>方法优点</h3><p>使用覆盖五个大城市、超过10万栋建筑的大规模企业层面数据；结合蒙特卡洛模拟、固定效应模型与Tobit模型多角度验证建筑专业化的非随机性；通过区分建筑内、街区面、街对面与邻里的多层控制来逼近因果识别；以人均销售额作为结果变量的稳健性检验与理论预测一致，增强了结果的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>原文标注缺失 intro 与 methods 章节，本导读只能依据已给出的节选文本填写，部分方法细节（如具体回归方程形式、标准误聚类方式）无法从现有文本确认。</li><li>D&amp;B数据为商业数据库，覆盖范围与就业/销售额测量的准确性可能存在误差，原文未说明数据质量验证细节。</li><li>识别策略主要依赖可观测特征控制与固定效应，无法完全排除不可观测的建筑或邻里特征同时吸引锚定租户与小租户的可能。</li><li>理论模型为两个行业、部分均衡的简化设定，作者虽提及后续可推广，但节选文本未展示推广结果。</li><li>销售额数据仅对单站点企业可靠，样本选择可能影响稳健性检验的外部有效性。</li></ul></div><div class="field"><h3>识别问题</h3><p>锚定租户与较小租户可能同时被不可观测的建筑或邻里吸引力所驱动，导致估计的锚定效应包含选择效应而非纯粹的因果外部性；固定效应与丰富控制虽能缓解，但无法彻底排除遗漏变量偏误；此外，锚定租户的进入本身可能是内生的（如业主主动招租锚定租户以吸引小租户），原文未说明是否处理这种业主选择问题。</p></div><div class="field"><h3>替代解释</h3><p>建筑对小企业有吸引力同时也吸引锚定租户（不可观测的建筑吸引力）；锚定租户可能通过“背书/验证”（validates）机制吸引租户，而非通过集聚外部性；租户可能因建筑质量或邻里便利设施而非锚定租户而聚集；行业分层结果可能反映行业自身的空间集聚偏好而非锚定效应。</p></div><div class="field"><h3>未决问题</h3><ul><li>锚定效应中究竟有多少来自真正的集聚外部性、多少来自锚定租户的“验证”或信号作用，原文未给出分解。</li><li>建筑业主如何具体管理建筑内集聚外部性（如租户组合策略）原文未展开。</li><li>锚定效应在不同城市之间是否存在系统性差异，原文未说明。</li><li>动态层面：锚定租户进入或离开前后建筑构成如何调整，原文未说明。</li><li>理论模型向多行业、一般均衡的推广结果原文未展示。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>利用锚定租户进入/退出的时间变化进行事件研究，以更强地识别因果效应。</li><li>将建筑层面分析与租约数据结合，考察业主租户组合管理策略。</li><li>拓展到更多行业与更多城市，检验衰减模式的普适性。</li><li>研究建筑内集聚外部性对租金、企业生产率与创新的影响。</li><li>将建成环境中介的集聚经济纳入城市空间一般均衡模型。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">集聚经济（agglomeration economies）</span><span class="tag">建成环境（built environment）</span><span class="tag">专业化建筑（specialized buildings）</span><span class="tag">锚定租户（anchor tenants）</span><span class="tag">购物外部性（shopping externalities）</span><span class="tag">面对面交流（face-to-face interactions）</span><span class="tag">衰减效应（attenuation）</span><span class="tag">街区面（blockface）</span><span class="tag">建筑固定效应（building fixed effects）</span><span class="tag">Tobit模型</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Rosenthal and Strange (2001)：集聚经济的微观基础与行业差异</li><li>Rosenthal and Strange (2003)：集聚溢出在行业内的强度高于行业间</li><li>Arzaghi and Henderson (2008)：广告行业集聚与面对面交流的衰减</li><li>Rosenthal and Strange (2020)：同一建筑内的集聚与面对面接触</li><li>Liu et al. (2020)：D&amp;B企业层面数据在集聚研究中的应用</li><li>Brueckner (1993)：购物中心与零售外部性</li><li>Duranton and Overman (2005)：蒙特卡洛方法检验产业地方化</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

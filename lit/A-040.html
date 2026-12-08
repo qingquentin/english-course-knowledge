@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Functional upgrading and downgrading in global value chains: Evidence from EU regions using a relatedness/complexity framework · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-040 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>Functional upgrading and downgrading in global value chains: Evidence from EU regions using a relatedness/complexity framework</h1>
+  <p class="cn-title">全球价值链中的功能升级与降级：基于关联性/复杂度框架的欧盟地区证据</p>
+  <p class="meta"><b>E. Hernández-Rodríguez, R. Boschma, A. Morrison, X. Ye</b> · 2025 · Papers in Regional Science · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、演化经济地理学、全球价值链研究</p>
+  <div class="kwbar"><span class="kwchip">功能升级<small>functional upgrading · Global Value Chains &amp; 区域产业升级</small></span><span class="kwchip">复杂度<small>economic complexity · Economic &amp; Technological Complexity (Hidalgo &amp; Hausmann / Balland)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-040</span><a href="../papers_pdf/A-040.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-040.pdf#view=FitH" title="Functional upgrading and downgrading in global value chains: Evidence from EU regions using a relatedness/complexity framework PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>区域在全球价值链中承担不同功能（如总部、研发、管理、生产），这些功能具有不同增加值水平，其地理分布对理解空间不均衡发展至关重要；但演化经济地理学以往主要关注产业、产品、技术、职业、商标等活动的出现，较少将关联性/复杂度框架应用于区域尺度全球价值链中的功能升级与降级研究。</p></div><div class="field"><h3>研究问题</h3><p>区域能否以及如何在全球价值链中实现功能升级与功能降级？区域发展新功能或升级既有功能的能力是否取决于其与既有全球价值链功能的关联程度？区域是否更可能失去或降级那些与本地既有功能不相关的全球价值链功能？</p></div><div class="field"><h3>研究假说</h3><ul><li>H1a：区域更可能获得或发展与其已专业化功能相关联的全球价值链新功能。</li><li>H1b：区域更可能获得或发展与其已专业化功能相关联的复杂全球价值链功能。</li><li>H2a：区域更可能失去与其已专业化功能不相关的全球价值链功能。</li><li>H2b：区域更可能失去与其已专业化功能不相关的复杂全球价值链功能。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>功能（行业—职业对）之间的关联性是影响功能升级和功能降级的因素。</li><li>区域倾向于向与其已专业化功能相关联的、更复杂的功能实现全球价值链功能升级。</li><li>当区域未专业化于相关联功能时，更可能退出并降级其全球价值链功能。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>进一步整合全球价值链文献与演化经济地理学文献。</li><li>提出并应用一个利用演化经济地理学中的关联性和经济复杂度指标来识别全球价值链功能升级与降级的新框架。</li><li>基于2000—2010年199个欧盟地区，提供关联性在功能升级与降级中作用的证据。</li><li>利用新近可得的区域投入产出数据，在次国家层面研究全球价值链升级与降级，而以往研究多在国家层面。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的区域多样化与关联性理论（Hidalgo等、Neffke等、Boschma），以及经济复杂度理论（Hidalgo &amp; Hausmann, 2009）；同时结合全球价值链升级文献（Humphrey &amp; Schmitz, 2002; Giuliani等, 2005）与功能地理学文献。</p></div><div class="field"><h3>关键假设</h3><ul><li>活动（功能）在共享相似能力时被视为相关联。</li><li>区域更可能发展能够依托本地相关联活动的新活动。</li><li>复杂活动需要更广泛的能力组合，因而更难被其他区域复制。</li><li>与本地其他既有活动不相关的活动更可能从区域中消失。</li><li>以行业—职业对作为全球价值链功能的代理变量。</li><li>以工资份额而非就业人数衡量各职业对增加值的贡献。</li><li>功能复杂度与经济增长正相关，发展更复杂的行业—职业组合意味着功能升级。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>关联性机制：区域依托既有功能所积累的本地能力，更容易进入与之相关联的新功能。</li><li>复杂度机制：复杂功能需要更广泛的能力组合，区域倾向于向与既有专业化功能相关联的复杂功能升级。</li><li>退出机制：与本地既有功能不相关的功能嵌入较浅、缺乏知识与技能支撑，因而更可能被失去或降级。</li></ul></div><div class="field"><h3>变量关系</h3><p>关联性密度（基于功能间关联度与区域既有专业化功能）影响区域进入新功能（功能升级/功能多样化）和退出既有功能（功能降级）的概率；功能复杂度（FCI）用于区分功能高低并界定升级与降级。</p></div><div class="field"><h3>机制链条</h3><ul><li>本地既有功能专业化 → 功能间关联性 → 关联性密度 → 进入相关联的新功能（功能升级/多样化）</li><li>本地既有功能专业化 → 与既有功能不相关 → 功能嵌入薄弱 → 退出功能（功能降级）</li><li>功能复杂度（FCI）→ 界定升级（进入更复杂功能）与降级（退出更复杂功能）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>EUREGIO数据库（区域投入产出流，249个地区、24个欧洲国家、16个非欧盟国家、世界其他地区、14个行业，NACE Rev.1，2000—2010）；欧盟劳动力调查（EULFS）微观数据（职业ISCO-88、行业NACE Rev.1、NUTS-2地区，1989—2020）；欧盟结构工资调查（EUSES）微观数据（NUTS-1地区，2002、2006、2010、2014、2018）；控制变量数据来自Eurostat（人均GDP、人口密度、专利申请）。</p></div><div class="field"><h3>样本期</h3><p>2000—2010年</p></div><div class="field"><h3>变量</h3><ul><li>功能（行业—职业对，共208个，由26个职业和8个行业构成）</li><li>功能专业化指数（FSI），基于出口国内增加值含量的RCA/区位商形式</li><li>功能复杂度指数（FCI），基于反射法的特征向量重构</li><li>功能间关联度（φ），基于增加值含量的共现分析</li><li>关联性密度，基于功能间关联度与区域FSI≥1的功能计算</li><li>功能升级（虚拟变量：新进入且FCI高于区域上一期平均功能复杂度）</li><li>功能多样化（虚拟变量：进入新功能）</li><li>功能降级（虚拟变量：退出FCI高于区域上一期平均功能复杂度的功能）</li><li>控制变量：人均GDP、人口密度、专利申请、GVC参与度指标</li></ul></div><div class="field"><h3>计量模型</h3><p>原文未说明（正文缺失计量模型设定部分）</p></div><div class="field"><h3>识别策略</h3><p>原文未说明</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明</p></div><div class="field"><h3>关键图表</h3><ul><li>附录IX：功能空间/共现网络图</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将演化经济地理学的关联性与复杂度框架引入全球价值链功能升级与降级分析，拓展了EEG以往聚焦产业、产品、技术等活动而非功能的传统，并将降级纳入与升级对称的分析框架。</p></div><div class="field"><h3>方法优点</h3><p>在次国家（NUTS-2）层面利用EUREGIO区域投入产出数据构建功能专业化与复杂度指标；以工资份额而非就业人数衡量职业贡献，避免R&amp;D等职业人数少但贡献大的偏差；将经济复杂度指标作为增加值数据的替代来界定升级与降级。</p></div><div class="field"><h3>局限</h3><ul><li>正文为部分节选，缺失摘要以外的引言、理论、数据、方法、结果、稳健性与结论完整章节，计量模型、识别策略、内生性处理与稳健性检验均无法从现有文本确认。</li><li>功能以行业—职业对代理，可能无法完全刻画全球价值链中的实际任务与功能。</li><li>EUSES为NUTS-1层面数据，假设工资在NUTS-1内同质，可能引入测量误差。</li><li>EUSES仅使用2002和2006年数据并做线性插值，且职业分类在ISCO-88与ISCO-08间存在不一致处理。</li><li>功能复杂度矩阵使用2000—2010年平均增加值构建，可能内含跨期信息。</li><li>样本仅覆盖欧盟地区2000—2010年，结论的外部有效性受限。</li></ul></div><div class="field"><h3>识别问题</h3><p>原文未说明计量识别策略；关联性密度与功能升级之间可能存在反向因果或遗漏变量（如区域政策、制度质量），现有文本无法确认作者如何处理。</p></div><div class="field"><h3>替代解释</h3><p>区域功能升级与降级可能由全球价值链治理结构、领先企业战略、贸易政策、运输成本与ICT变化等非本地能力因素驱动，而不仅是本地关联性；区域初始收入水平与产业结构也可能同时影响关联性密度与功能进入/退出。</p></div><div class="field"><h3>未决问题</h3><ul><li>关联性密度对功能升级与降级的因果效应如何识别？</li><li>功能复杂度指标相对于传统增加值排序的稳健性如何？</li><li>全球价值链治理与领先企业策略如何与本地关联性交互影响功能升级？</li><li>2000—2010年之后（如金融危机后）的格局是否持续？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将关联性/复杂度框架应用于国家层面与区域层面的比较研究</li><li>考察全球价值链治理结构与本地能力的交互作用</li><li>研究功能降级的微观企业层面机制</li><li>将框架扩展至非欧盟地区或更新时段</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">全球价值链（GVC）</span><span class="tag">功能升级</span><span class="tag">功能降级</span><span class="tag">功能多样化</span><span class="tag">关联性</span><span class="tag">关联性密度</span><span class="tag">经济复杂度</span><span class="tag">功能复杂度指数（FCI）</span><span class="tag">功能专业化指数（FSI）</span><span class="tag">行业—职业对</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Hidalgo &amp; Hausmann (2009) 经济复杂度</li><li>Hidalgo等 (2018) 关联性原则</li><li>Neffke等 (2011) 区域关联性与产业进入退出</li><li>Timmer等 (2019) 全球价值链功能专业化</li><li>Boschma (2022) 演化经济地理学与全球价值链</li><li>Blažek (2016) 功能降级分类</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

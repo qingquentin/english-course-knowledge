@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interregional collaboration and the internationalisation of place-based innovation policy · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-036 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Interregional collaboration and the internationalisation of place-based innovation policy</h1>
+  <p class="cn-title">区域间协作与地方导向创新政策的国际化</p>
+  <p class="meta"><b>R. Boschma, S. Iammarino, A. Olechnicka</b> · 2026 · Journal of International Business Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新政策、经济地理学</p>
+  <div class="kwbar"><span class="kwchip">吸收能力<small>absorptive capacity · 创新经济学与演化经济地理 (Cohen &amp; Levinthal)</small></span><span class="kwchip">价值链治理<small>global value chain governance · Global Value Chains (Gereffi) &amp; 经济地理</small></span><span class="kwchip">关联性<small>technological relatedness · Evolutionary Economic Geography (Boschma / Hidalgo / Balland)</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">综述 / 文献计量 / 方法论 · Survey / Bibliometrics / Methodology</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-036</span><a href="../papers_pdf/C-036.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-036.pdf#view=FitH" title="Interregional collaboration and the internationalisation of place-based innovation policy PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>尽管区域间和国际联系被认为能促进区域创新能力，但其在区域创新政策中的作用在学术研究中关注有限，导致如何将这些联系有效纳入政策面临挑战。智慧专业化战略（S3）强调国际合作，但依赖创业发现过程常导致内向型方法，且区域间联系如何支持区域创新和升级尚不明确。</p></div><div class="field"><h3>研究问题</h3><p>区域间联系如何支持区域创新和升级？区域吸收能力在利用外部知识中起什么作用？如何将区域间联系有效纳入地方导向的创新政策？</p></div><div class="field"><h3>研究假说</h3><ul><li>区域间联系并非通用性质，而是由地方和活动特定的能力所塑造。</li><li>具有强汽车知识基础的地区能够建立有效联系以获取互补能力，支持创新和升级；而吸收能力弱的地区则难以从外部联系中受益。</li><li>区域间联系只有在基于地方和活动特定时才能有效融入创新政策。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>五个欧盟地区在汽车领域的区域间联系强度和性质存在差异，取决于其区域能力。</li><li>Baden-Württemberg（发达地区）在汽车技术和科学上高度专业化，是FDI净输出者，能有效利用所有三种联系渠道获取互补能力。</li><li>Dolnośląskie和Centru（转型地区）较好地融入生产网络，但本地知识基础薄弱，与提供互补能力的地区联系弱，功能升级困难。</li><li>Andalusia和Normandie（欠发达地区）缺乏建立外部联系的能力，导致依赖和有限升级机会。</li><li>区域间联系不是通用的，而是地方和活动特定的；缺乏针对性激励时，其促进本地创新和区域升级的潜力大部分未被利用。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>实证展示了区域吸收能力对于利用和受益于区域外知识的重要性。</li><li>测量了欧盟三种区域间联系维度：外国直接投资、科学共同发表和技术共同发明。</li><li>提出了一个框架，用于识别跨区域边界合作的优劣势，特别适用于行政和系统能力有限的转型和边缘地区。</li><li>为S3政策提供了基于证据的视角，强调区域间联系必须战略性地嵌入地方导向方法中。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>演化经济地理学中的区域能力、吸收能力、相关性原则以及国际商务中的全球价值链和外国直接投资理论。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域间联系并非通用，而是由地方和活动特定的能力塑造。</li><li>区域吸收能力（由技术和社会科学能力代理）决定其从外部知识中受益的程度。</li><li>区域间联系作为区域能力的补充而非替代。</li><li>FDI、共同发明和共同发表是区域间知识流动和全球价值链嵌入的三个关键渠道。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>区域吸收能力影响区域建立和利用区域间联系的能力。</li><li>具有强知识基础的地区能建立多样化联系，获取互补能力，促进创新和升级。</li><li>吸收能力弱的地区难以建立外部联系，导致依赖和有限升级。</li><li>区域间联系通过FDI、共同发明和共同发表渠道传递知识、资本和网络，促进区域升级。</li></ul></div><div class="field"><h3>变量关系</h3><p>区域能力（技术和社会科学专业化及相关密度）影响区域间联系（FDI、共同发明、共同发表）的强度和性质，进而影响区域创新和升级。区域间联系作为区域能力的补充，其效果取决于区域吸收能力。</p></div><div class="field"><h3>机制链条</h3><ul><li>区域能力 → 吸收能力 → 区域间联系（FDI、共同发明、共同发表） → 获取互补能力 → 区域创新和升级</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>FDI数据来自fDiMarkets数据集（Financial Times），监测跨境绿地投资，覆盖2003-2023年；科学共同发表数据来自Open Alex数据库，覆盖2020-2024年；共同发明数据来自OECD REGPAT数据库，覆盖2020-2023年。案例研究数据来自桌面研究和2025年2-3月的焦点小组和半结构化访谈。</p></div><div class="field"><h3>样本期</h3><p>FDI数据：2003-2023；科学共同发表：2020-2024；共同发明：2020-2023；案例研究：2025年2-3月。</p></div><div class="field"><h3>变量</h3><ul><li>区域技术专业化（RTA）和科学专业化（RSA）用于衡量吸收能力。</li><li>相关密度衡量区域在汽车相关技术/科学领域的潜力。</li><li>FDI流入和流出（绿地投资）按功能（总部、研发与创新、销售、生产、物流与分销）分类。</li><li>共同发明和共同发表联系，特别是与提供互补能力的区域之间的联系。</li></ul></div><div class="field"><h3>计量模型</h3><p>原文未说明（采用混合方法，包括描述性统计和案例研究，未使用计量经济模型）。</p></div><div class="field"><h3>识别策略</h3><p>原文未说明（采用目的性案例选择，确保政策相关性、连续性和分析相关变异；通过比较五个不同发展水平的地区来识别差异）。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（缺失章节：robustness）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：按地区汇总区域能力和区域间联系渠道的核心证据。</li><li>表2：五个地区在汽车技术（RTA）和科学领域（RSA）的专业化及相关密度。</li><li>地图1：2003-2023年欧盟27个地区汽车绿地投资流入和流出。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将区域吸收能力和相关性原则与区域间联系渠道（FDI、共同发明、共同发表）相结合，强调了区域间联系的地方和活动特定性，为理解区域创新政策中的外部联系提供了理论框架。</p></div><div class="field"><h3>方法优点</h3><p>采用混合方法，结合定量描述性分析和定性案例研究，增强了发现的稳健性和政策相关性；目的性案例选择确保了可比性和变异；使用多种数据源（FDI、专利、出版物）全面捕捉区域间联系。</p></div><div class="field"><h3>局限</h3><ul><li>样本仅限五个欧盟地区，且聚焦汽车行业，普适性有限。</li><li>定量分析主要为描述性，缺乏因果识别。</li><li>案例研究仅深入一个地区，可能无法代表所有转型地区。</li><li>原文缺失理论章节和稳健性检验章节，无法评估理论框架的完整性和结果的稳健性。</li></ul></div><div class="field"><h3>识别问题</h3><p>研究采用描述性比较和案例研究，未使用因果识别策略，难以排除其他因素对区域升级的影响；区域间联系与区域能力之间的双向因果关系可能存在问题。</p></div><div class="field"><h3>替代解释</h3><p>区域升级的差异可能由其他因素解释，如国家政策、制度质量、历史路径依赖或全球经济环境，而非仅由区域间联系和吸收能力导致。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何具体设计政策工具以增强区域吸收能力和区域间联系？</li><li>区域间联系通过FDI、共同发明和共同发表渠道对升级的相对贡献如何？</li><li>在缺乏针对性激励的情况下，区域间联系的潜力为何未被充分利用？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>扩展样本到更多地区和行业，检验框架的普适性。</li><li>采用因果识别方法评估区域间联系对区域升级的影响。</li><li>研究政策干预（如区域创新谷）在促进区域间合作中的有效性。</li><li>探讨 multinational enterprises 在知识转移中的作用和条件。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">智慧专业化战略（S3）</span><span class="tag">区域吸收能力</span><span class="tag">相关性原则</span><span class="tag">区域间联系</span><span class="tag">外国直接投资（FDI）</span><span class="tag">全球价值链（GVC）</span><span class="tag">功能升级</span><span class="tag">地方导向创新政策</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Boschma (2017) 关于相关性原则的论述。</li><li>Balland and Boschma (2021) 关于区域间联系与互补能力的研究。</li><li>Foray et al. (2018) 关于智慧专业化战略的讨论。</li><li>Iacobucci &amp; Guzzini (2016) 和 Barzotto et al. (2019) 关于区域间联系在创新政策中的挑战。</li><li>Comotti et al. (2020) 关于FDI与区域升级的研究。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

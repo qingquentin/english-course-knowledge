@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-048 · A 模块 · 城市与区域经济理论</p>
+  <h1>Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy</h1>
+  <p class="cn-title">从技术创新中获益：一体化、协作、许可与公共政策的影响</p>
+  <p class="meta"><b>D. J. Teece</b> · 1986 · Research Policy · 期刊论文</p>
+  <p class="meta">研究领域：技术创新经济学、产业组织、战略管理、国际经济学</p>
+  <div class="kwbar"><span class="kwchip">产权<small>property rights · Vol.3 Ch.44 发展中国家住房市场; Vol.5 Cities in Developing Countries</small></span><span class="kwchip">交易成本<small>transaction costs · 新制度经济学与市场微结构（Vol.5 Microstructure of Housing Markets）</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">纯理论建模 · Theoretical Modeling</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-048</span><a href="../papers_pdf/A-048.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-048.pdf#view=FitH" title="Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>解释为何创新企业常常无法从创新中获得显著经济回报，而客户、模仿者和其他产业参与者却从中获益；作者认为与一体化、协作决策相关的企业战略是重要因素。</p></div><div class="field"><h3>研究问题</h3><p>在何种条件下创新者能够获取创新带来的利润，何种条件下利润会流向模仿者、客户或互补资产所有者？一体化、协作、许可与公共政策如何影响创新收益的分配？</p></div><div class="field"><h3>研究假说</h3><ul><li>当模仿容易、市场运作不佳时，创新利润可能流向某些互补资产的所有者而非创新者（原文摘要部分表述）。</li><li>专属性体制越弱，创新者越有动力一体化进入相关的共专用资产（原文6.3节）。</li><li>在专属性体制紧且互补资产可在竞争性供给中获得时，契约（许可）而非一体化是更优策略（原文5.1节）。</li><li>在准范式阶段，创新者应让基本设计“浮动”，直至有足够证据表明某设计可能成为行业标准（原文4.2.1节）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>专利在实践中很少能带来完美专属性，许多专利可以以较低成本被“绕开”，对工艺创新的保护尤其无效。</li><li>当模仿容易且在设计修改伴随下发生、并早于主导设计出现时，跟随者有机会使其修改产品被认定为行业标准，往往使创新者处于不利地位。</li><li>成功商业化创新几乎总需要与营销、竞争性制造、售后支持等互补资产结合；资产可分为通用、专用与共专用。</li><li>在专属性体制紧的情况下，若互补资产为通用资产，契约关系可能足够，创新者可仅许可其技术；若为专用或共专用资产，契约关系面临风险，创新者可能倾向于一体化。</li><li>EMI的CAT扫描仪案例中，其失败在很大程度上可由缺乏所需能力、难以契约获得这些能力以及知识产权保护有限来解释。</li><li>大型企业更可能在新产品引入时于边界内拥有相关的专用与共专用资产，因而能更好地从技术中获利；小型国内企业则较少拥有这些资产。</li><li>在弱法律保护的产业走向成熟时，会发生产业向特定共专用资产的一体化（后向、前向和横向一体化）。</li><li>随着产业成熟及共专用资产被现有企业纳入公司边界，新进入变得更困难，且更可能早期涉及联盟形成。</li><li>在弱专属性体制下，政府可通过拒绝外国创新者拥有专用资产，将创新收益从外国创新者转移至本国企业。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出以专属性体制、互补资产和主导设计范式三个基本构件解释创新收益分配的分析框架。</li><li>将企业战略（一体化、协作、许可）纳入对技术创新获利问题的解释。</li><li>通过CAT扫描仪、IBM PC等案例展示框架的应用。</li><li>讨论了对研发战略、产业结构和贸易政策的含义。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以专属性体制（技术性质与法律保护机制的有效性）、互补资产（通用、专用、共专用）和主导设计范式（借用科学演化的准范式/范式阶段概念，并参照Abernathy-Utterback与Dosi的技术演化论述）为基本构件构建分析框架。</p></div><div class="field"><h3>关键假设</h3><ul><li>创新的know-how部分可编码、部分为默会知识。</li><li>创新要产生利润必须通过市场出售或以某种方式利用。</li><li>成功商业化创新几乎总需要与其它能力或资产（如营销、竞争性制造、售后支持）结合。</li><li>专属性体制可简化为“紧”（技术较易保护）与“弱”（技术几乎无法保护）的二分。</li><li>产业演化存在准范式阶段与范式阶段，主导设计出现后竞争从设计转向价格。</li><li>专用与共专用资产的投资涉及显著不可逆性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>专属性体制（技术性质与法律保护有效性）决定模仿难易，进而影响创新者获取利润的能力。</li><li>主导设计的出现改变竞争焦点：从设计竞争转向价格竞争，规模与学习变得更重要。</li><li>互补资产（尤其专用与共专用资产）的所有者可能攫取创新利润；创新者需通过一体化或契约获取这些资产。</li><li>弱专属性体制下，创新者须依靠商业战略（一体化进入共专用资产）来阻止模仿者。</li><li>在准范式阶段，创新者让基本设计浮动，等待市场显示主导设计；范式阶段专用资产投资增加。</li><li>政府可通过贸易与投资壁垒阻断创新者获取专用资产，从而改变创新收益的国际分配。</li></ul></div><div class="field"><h3>变量关系</h3><p>专属性体制越紧、互补资产越通用，越倾向契约/许可；专属性体制越弱、互补资产越专用或共专用，越倾向一体化。主导设计出现前竞争集中于设计，出现后竞争转向价格、规模与学习。</p></div><div class="field"><h3>机制链条</h3><ul><li>专属性体制（紧/弱）+ 技术性质（默会/可编码）→ 模仿难易</li><li>模仿难易 + 互补资产类型（通用/专用/共专用）→ 一体化或许可的战略选择</li><li>战略选择 → 创新者与模仿者/互补资产所有者之间的利润分配</li><li>准范式阶段 → 设计竞争 → 主导设计出现 → 范式阶段 → 价格竞争、规模与学习、专用资产投资</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>theoretical</p></div><div class="field"><h3>数据来源</h3><p>原文未说明（论文为理论分析，辅以案例说明，如Pilkington浮法玻璃、IBM个人电脑、G.D. Searle、Matsushita VHS录像机、Seiko石英表、Kodak即时摄影、Xerox办公电脑、EMI的CAT扫描仪、IBM收购Rolm与Intel股份、美国制药业等；未报告系统性数据来源）</p></div><div class="field"><h3>样本期</h3><p>原文未说明</p></div><div class="field"><h3>变量</h3><ul><li>专属性体制：技术性质（默会/可编码）与法律保护机制（专利、商业秘密）的有效性</li><li>互补资产：通用资产、专用资产（单边依赖）、共专用资产（双边依赖）</li><li>主导设计：准范式阶段与范式阶段</li><li>一体化、契约/许可、混合模式</li></ul></div><div class="field"><h3>计量模型</h3><p>不适用（理论论文）</p></div><div class="field"><h3>识别策略</h3><p>不适用（理论论文）</p></div><div class="field"><h3>内生性处理</h3><p>不适用（理论论文）</p></div><div class="field"><h3>稳健性检验</h3><p>不适用（理论论文）</p></div><div class="field"><h3>关键图表</h3><ul><li>Fig. 2 创新过程结果的分类学（创新者/跟随-模仿者的结果类型）</li><li>Fig. 3 专属性体制的关键维度（技术性质与法律工具）</li><li>Fig. 4 周期中的创新（准范式设计与范式设计阶段）</li><li>Fig. 5 商业化创新所需的互补资产</li><li>Fig. 6 通用、专用与共专用互补资产的区分</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>提出以专属性体制、互补资产与主导设计为核心的框架，将创新获利问题从单纯的技术/专利问题拓展到企业战略与资产配置问题，对后续创新获利研究具有奠基意义（此为分析判断）。</p></div><div class="field"><h3>方法优点</h3><p>以清晰的分类学（专属性紧/弱、资产通用/专用/共专用、准范式/范式阶段）组织复杂现象，并用多个产业案例加以说明，框架具有较强可操作性与启发性（此为分析判断）。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的文本为partial，缺失摘要、数据、方法、结果、稳健性与结论等章节，无法确认论文的完整论证与结论。</li><li>专属性体制被简化为“紧/弱”二分，可能损失连续变化的细节（此为分析判断）。</li><li>框架以案例说明为主，缺乏系统性数据与计量检验（此为分析判断，原文未报告数据与计量模型）。</li><li>主导设计范式的适用性被作者自己限定为大众市场，对利基市场适用性较弱。</li></ul></div><div class="field"><h3>识别问题</h3><p>不适用（理论论文）；原文未说明系统性识别策略。</p></div><div class="field"><h3>替代解释</h3><p>原文未说明；作者主要将创新收益分配归因于专属性体制、互补资产与主导设计，但未系统讨论其他替代解释（此为分析判断）。</p></div><div class="field"><h3>未决问题</h3><ul><li>专属性体制“紧/弱”二分之外，是否存在可操作的连续度量？</li><li>互补资产的专用/共专用程度如何经验识别与度量？</li><li>框架在不同产业与国家间的可推广性如何？</li><li>公共政策干预创新收益分配的最优边界何在？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>创新获利（profiting from innovation）框架的后续经验检验</li><li>专属性体制与互补资产对企业绩效的实证研究</li><li>主导设计出现前后企业战略与产业结构的演化</li><li>弱知识产权保护下的一体化与联盟形成</li><li>贸易与投资壁垒对创新收益国际分配的影响</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">专属性体制（regime of appropriability）</span><span class="tag">互补资产（complementary assets）</span><span class="tag">通用资产、专用资产、共专用资产</span><span class="tag">主导设计（dominant design）</span><span class="tag">准范式阶段与范式阶段</span><span class="tag">一体化（integration）</span><span class="tag">契约/许可（licensing）</span><span class="tag">模仿与跟随者</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>原文未说明（给定文本未提供参考文献列表；文中提及Abernathy-Utterback、Dosi、Kuhn、Clarke、Levin et al.、Temin等，但无法从现有文本确认完整引用信息）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-06</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">A-047 · A 模块 · 集聚、创新与知识溢出</p>
+  <h1>What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns</h1>
+  <p class="cn-title">产业集聚的成因：来自共同集聚模式的证据</p>
+  <p class="meta"><b>G. Ellison, E. L. Glaeser, W. R. Kerr</b> · 2010 · American Economic Review · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、产业经济学、城市经济学</p>
+  <div class="kwbar"><span class="kwchip">马歇尔外部性<small>Marshallian externalities · Vol.4 Evidence on the Nature and Sources of Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">劳动池共享<small>labor pooling · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">空间集中<small>geographic concentration · Vol.4 Spatial Distribution of Economic Activities in North America / EU</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · A-047</span><a href="../papers_pdf/A-047.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/A-047.pdf#view=FitH" title="What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>理解产业集聚的成因对于区域经济学至关重要。已有研究（如Audretsch and Feldman 1996; Rosenthal and Strange 2001）通过考察行业间集聚程度的差异来区分Marshall的三种集聚理论，但作者认为共同集聚模式（coagglomeration patterns）中可能包含更多信息：不仅可以考察投入密集型行业是否集聚，还可以考察它们是否靠近其投入品生产行业；行业对层面的解释变量也存在额外变异。</p></div><div class="field"><h3>研究问题</h3><p>制造业企业选址时，货物（投入产出关联）、人员（劳动力池）和思想（技术溢出）三种Marshall集聚力量中，哪一种相对更重要？</p></div><div class="field"><h3>研究假说</h3><ul><li>相互为供应商或客户的行业会共同集聚（货物运输成本节约）。</li><li>使用相似劳动力的行业会共同集聚（劳动力市场池）。</li><li>技术关联密切、可能共享思想的行业会共同集聚（知识溢出）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>OLS回归中，劳动力相似性、投入产出关联和技术关联三个变量均具有统计显著且经济上有意义的效应，支持全部三种集聚理论。</li><li>IV结果中劳动力相关性的效应保持稳健；投入产出系数在量级上相似或增大，但在同时加入技术流动变量时显著性下降；技术流动度量在使用IV时不够稳健。</li><li>作者的基本结论是三种理论在量级上大致相当：劳动力相关性或投入产出每增加一个标准差，共同集聚约增加七十分之一（原文表述为 &#x27;around one seven&#x27;，具体数值无法从现有文本完整确认）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>利用行业对层面的共同集聚模式而非行业层面的集聚程度来检验Marshall的三种集聚理论，提供了额外的识别变异。</li><li>将Ellison and Glaeser (1997)的共同集聚指数应用于美国制造业行业对，并构建了行业对层面的劳动力相似性、投入产出关联和技术关联度量。</li><li>使用英国投入产出表作为美国投入产出关系的工具变量，以处理投入产出关系可能内生于地理集聚的问题。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>Marshall (1920)关于产业集聚的三种力量：货物运输成本节约（投入产出关联）、劳动力市场池（风险分担、匹配、人力资本投资）和知识溢出；以及新经济地理学（Fujita, Krugman, and Venables 1999）关于运输成本驱动集聚的观点。共同集聚指数的理论基础是Ellison and Glaeser (1997)的概率选址模型。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业选址决策由自然优势、溢出效应和随机冲击共同决定。</li><li>在溢出模型中，企业利润取决于其他企业的选址决策，且存在顺序移动的完美贝叶斯均衡。</li><li>在共享自然优势模型中，地区自然优势由共同成分和行业特有成分构成，且服从特定分布（如χ2分布）以满足指数期望值的性质。</li><li>共同集聚指数反映的是在控制各行业自身集聚程度后，行业间选址的相关性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>货物机制：企业靠近供应商或客户以降低投入品和产成品的运输成本。</li><li>人员机制：企业集聚以共享劳动力池，实现风险分担、更好的匹配和人力资本投资激励。</li><li>思想机制：企业靠近其他企业以降低获取新想法和创新的成本。</li></ul></div><div class="field"><h3>变量关系</h3><p>共同集聚指数（Coaggij）被设定为劳动力相关性（LaborCorrelationij）、投入产出关联（InputOutputij）和技术关联（Techij）的线性函数。三种机制分别通过相应的行业对连接度量来解释行业对之间的共同集聚程度。</p></div><div class="field"><h3>机制链条</h3><ul><li>投入产出关联 → 货物运输成本节约 → 行业对共同集聚</li><li>劳动力相似性 → 劳动力市场池收益 → 行业对共同集聚</li><li>技术关联 → 知识溢出 → 行业对共同集聚</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>美国人口普查局制造业普查（Census of Manufactures）的机密企业层面数据；1987年美国经济分析局基准投入产出账户；1987年国家行业-职业就业矩阵（NIOEM）；英国投入产出表（1989年Input-Output Balance，由Maskus等1994年聚合为80个部门并映射到三位数SIC）；技术关联度量引用Scherer R&amp;D等技术流动数据（原文提及但细节未完整说明）。</p></div><div class="field"><h3>样本期</h3><p>共同集聚指数计算使用1972-1997年共六次制造业普查（每五年一次）；回归分析使用1987年横截面数据。</p></div><div class="field"><h3>变量</h3><ul><li>Coaggij：行业对共同集聚指数，基于州级、PMSA级、县级总就业以及州级新企业就业四种版本计算。</li><li>LaborCorrelationij：行业对劳动力相似性指数，基于1987年NIOEM职业就业数据计算。</li><li>InputOutputij：行业对投入产出关联度量，定义为Inputij和Outputij的最大值，其中Inputij = max{Inputi←j, Inputj←i}，Outputij = max{Outputi→j, Outputj→i}。</li><li>Techij：行业对技术关联度量，基于Scherer R&amp;D等技术流动数据（具体定义原文未完整说明）。</li><li>UKInputij和UKOutputij：基于英国投入产出表构建的投入产出关联度量，用作美国投入产出关系的工具变量。</li></ul></div><div class="field"><h3>计量模型</h3><p>核心实证设定为：Coaggij = α + βL LaborCorrelationij + βIO InputOutputij + βT Techij + εij。所有左右变量均标准化为标准差为一。样本包含122个行业的所有不同行业对，共7381个观测值。</p></div><div class="field"><h3>识别策略</h3><p>使用英国投入产出表构建的UKInputij和UKOutputij作为美国投入产出关系的工具变量，以处理投入产出关系可能由地理集聚反向导致的内生性问题。</p></div><div class="field"><h3>内生性处理</h3><p>针对投入产出关系可能反映而非导致地理集中的问题，使用英国投入产出数据作为工具变量。</p></div><div class="field"><h3>稳健性检验</h3><p>使用四种不同版本的因变量（州级、PMSA级、县级总就业共同集聚指数，以及州级新企业就业共同集聚指数）进行回归；进行单变量回归（Table 5）和多元回归；比较OLS与IV结果。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：1972-1997年州级和PMSA级地理集聚与共同集聚指数水平。</li><li>Table 5：单变量回归结果，共同集聚对四种理论度量的回归。</li><li>Data App. Table 1：1987年行业对共同集聚度量、劳动力相似性、投入产出关系和技术关系指数的描述性统计。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>本文将Marshall的三种集聚理论置于统一的共同集聚分析框架下进行检验，拓展了Ellison and Glaeser (1997)的共同集聚指数应用，为区分货物、人员和思想三种机制提供了行业对层面的实证证据。</p></div><div class="field"><h3>方法优点</h3><p>使用机密企业层面数据构建精细的共同集聚度量；利用行业对层面的变异而非行业层面变异，增加了识别信息；使用英国投入产出表作为工具变量处理内生性；使用多种地理层级和新企业样本进行稳健性检验。</p></div><div class="field"><h3>局限</h3><ul><li>回归分析为1987年单一年份横截面，无法利用时间序列变异进行面板分析，作者解释为行业对共同集聚和连接度量随时间变化不大且数据限制。</li><li>技术关联度量（Techij）的具体构建细节在现有文本中未完整说明，影响对其测量效度的评估。</li><li>劳动力相似性度量基于职业就业矩阵，无法区分劳动力池的不同理论机制（风险分担、匹配、人力资本投资等）。</li><li>共同集聚指数基于就业份额，可能受企业规模分布和地理单元划分的影响（尽管EG指数已对此有所控制）。</li><li>原文结论中关于效应大小的具体数值表述（&#x27;around one seven&#x27;）在现有文本中不完整，无法确认精确量级。</li></ul></div><div class="field"><h3>识别问题</h3><p>投入产出关系可能内生于地理集聚：如果两个行业因不可观测因素而选址在同一地区，它们可能开始相互买卖。英国投入产出表作为工具变量的有效性依赖于英国投入产出关系与美国投入产出关系相关且仅通过美国投入产出关系影响美国共同集聚的排除性约束，但原文未详细讨论该工具变量的外生性。技术关联度量也可能存在类似的内生性问题。</p></div><div class="field"><h3>替代解释</h3><p>共同集聚可能由未观测到的共享自然优势（如气候、资源禀赋）驱动，而非Marshall的三种力量；行业对之间的投入产出关系、劳动力相似性和技术关联可能同时受到第三方因素（如行业规模、区域政策）的影响。</p></div><div class="field"><h3>未决问题</h3><ul><li>三种集聚力量在不同行业、不同地区或不同时期是否相对重要性不同？</li><li>劳动力池的具体机制（风险分担、匹配质量、人力资本投资）中哪一种主导共同集聚？</li><li>技术溢出是否可以通过专利引用、研发人员流动等更直接的度量来捕捉？</li><li>共同集聚模式在更长时间维度上如何演变？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>使用面板数据考察共同集聚与行业连接关系的动态变化。</li><li>利用企业层面微观数据识别劳动力池的具体机制。</li><li>将共同集聚分析扩展到服务业或跨国家比较。</li><li>使用更外生的政策冲击或自然实验来识别集聚力量的因果效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">共同集聚（coagglomeration）</span><span class="tag">EG集聚指数（Ellison-Glaeser agglomeration index）</span><span class="tag">EG共同集聚指数（Ellison-Glaeser coagglomeration index）</span><span class="tag">Marshall外部性（货物、人员、思想）</span><span class="tag">投入产出关联</span><span class="tag">劳动力市场池</span><span class="tag">技术溢出</span><span class="tag">工具变量</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Ellison, G. and Glaeser, E. L. (1997). Geographic Concentration in U.S. Manufacturing Industries: A Dartboard Approach. Journal of Political Economy.</li><li>Marshall, A. (1920). Principles of Economics.</li><li>Fujita, M., Krugman, P., and Venables, A. (1999). The Spatial Economy: Cities, Regions, and International Trade.</li><li>Audretsch, D. B. and Feldman, M. P. (1996). R&amp;D Spillovers and the Geography of Innovation and Production. American Economic Review.</li><li>Rosenthal, S. S. and Strange, W. C. (2001). The Determinants of Agglomeration. Journal of Urban Economics.</li><li>Ellison, G., Glaeser, E. L., and Kerr, W. R. (2007). What Causes Industry Agglomeration? Evidence from Coagglomeration Patterns. NBER Working Paper 13068.</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

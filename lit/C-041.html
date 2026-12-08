@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financing Innovation: Evidence from R&amp;D Grants · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-041 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Financing Innovation: Evidence from R&amp;D Grants</h1>
+  <p class="cn-title">创新融资：来自研发资助的证据</p>
+  <p class="meta"><b>S. T. Howell</b> · 2017 · American Economic Review · 期刊论文</p>
+  <p class="meta">研究领域：创新经济学、科技政策、创业金融、能源经济学</p>
+  <div class="kwbar"><span class="kwchip">金融摩擦<small>financial frictions · Vol.5 Housing, Finance and the Macroeconomy</small></span><span class="kwchip">信息不对称<small>information asymmetry · 信息经济学与金融/劳动力市场</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">断点回归 / 边界设计 · Regression Discontinuity / Spatial Boundary Design</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-041</span><a href="../papers_pdf/C-041.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-041.pdf#view=FitH" title="Financing Innovation: Evidence from R&amp;D Grants PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>政府经常补贴新创企业以促进创新，其理由包括创新具有私人部门无法内部化的社会收益，以及金融摩擦导致小企业在早期研发上投资不足；但批评者认为研发补贴会挤出私人投资或低效配置资金。尽管理论争论对立，关于研发补贴有效性的经验证据仍然很少。</p></div><div class="field"><h3>研究问题</h3><p>早期研发资助（Phase 1 SBIR 拨款）是否对受资助企业的后续风险投资、专利、收入、存活与退出产生因果影响？若有效应，其机制是认证（信号）还是资金（缓解融资约束、支持原型开发）？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（缺失理论章节，未列出正式假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>早期阶段资助使企业获得后续风险投资的概率大约翻倍（约提高11个百分点），对专利和收入也有较大的正向影响。</li><li>资助对融资约束更强的企业效应更大。</li><li>认证（奖项传递企业质量信息）很可能不能解释资助效应；资助之所以有用，是因为它为技术原型开发提供资金。</li><li>Phase 2 资助对商业结果没有影响，这与 Phase 1 缓解早期融资约束的解释一致。</li><li>资助对最不成熟的技术（新兴部门）效果最大，对煤炭、天然气、生物燃料等成熟/在位技术无效。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次对研发补贴进行大样本、准实验评估。</li><li>利用美国能源部 SBIR 项目被排序但未获奖申请人的保密排名数据，构建断点回归识别策略。</li><li>区分认证机制与资金机制，并提出资金机制的两条渠道（股权与原型开发）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>金融摩擦与融资约束理论：若无金融摩擦，未被强制用途的资助应被配置到市场回报率上，不会改变企业的生产性投资；资助产生因果效应意味着存在阻止无资助投资的摩擦。外部融资者要求的回报率高于企业家使用内部资金时的要求。</p></div><div class="field"><h3>关键假设</h3><ul><li>资助决策发生在排名之后，且项目官员在排名时不知道获奖截止线，截止线对排名过程是外生的。</li><li>企业无法操纵排名使其落在截止线附近。</li><li>排名是序数的，但截止线两侧真实排名距离的误差平均为零。</li><li>资助是一次性总额拨款，事后没有监督或强制执行用途。</li><li>若不存在摩擦，企业会将意外之财配置到市场回报率而非项目本身。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>融资约束渠道：Phase 1 资助缓解早期阶段外部融资约束，使企业能够投资于原本因外部融资成本过高而无法开展的项目。</li><li>原型开发渠道：资助使企业能够投资于概念验证工作，降低技术不确定性，从而降低投资者风险并缓解信息不对称。</li><li>股权渠道：资助使企业家在融资时保留更多股权，避免因出让过大股份而削弱创业激励。</li><li>认证渠道（被检验并基本排除）：奖项作为企业质量信号影响投资者决策。</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量为是否获得 Phase 1 资助（排名是否高于截止线）；结果变量包括后续风险投资（是否获得、金额、交易数）、引用加权专利、专利数、收入、存活、并购或IPO退出；异质性维度包括前期引用加权专利是否为零、硬件与软件、新兴与成熟部门、企业年龄。</p></div><div class="field"><h3>机制链条</h3><ul><li>排名高于截止线 → 获得 Phase 1 资助</li><li>获得资助 → 缓解融资约束 / 投资于原型开发</li><li>原型开发 → 降低技术不确定性与信息不对称</li><li>降低不确定性 → 后续风险投资概率上升、专利与收入增加</li><li>融资约束更强的企业 → 资助效应更大</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>美国能源部（DOE）两个主要应用办公室（化石能源 FE 与能源效率与可再生能源 EERE）的 SBIR Phase 1 申请数据（含申请人公司名称、地址、是否获资助、获奖通知日期，以及1995年起的排名数据）；风险投资数据来自 ThompsonOne、Preqin、Cleantech Group i3、CrunchBase、CapitalIQ 并按名称和州匹配后人工核对；收入与存活数据来自 D&amp;B 和公司网站。</p></div><div class="field"><h3>样本期</h3><p>申请数据覆盖1983–2013年；由于排名数据始于1995年，分析从1995年开始；存活数据从2000年申请者开始收集。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：是否获得 Phase 1 资助（排名高于截止线）。</li><li>结果变量：后续风险投资（VC 虚拟变量、金额、交易数）、引用加权专利、专利数、收入、存活、并购或IPO退出。</li><li>异质性变量：前期引用加权专利是否为零、硬件与软件、新兴与成熟部门、企业年龄。</li><li>控制变量：前期风险投资、此前非 DOE 的 SBIR 获奖。</li><li>固定效应：竞赛（日期特定）固定效应。</li><li>其他变量：是否位于主要都市区、企业年龄、少数族裔持股、女性持股、全部政府 SBIR 获奖数、模态专利类别未来专利数、MSA 风险投资额、MSA 人均收入中位数。</li></ul></div><div class="field"><h3>计量模型</h3><p>断点回归（RD）：Y_post = α + τ·1[rank_ic &gt; 0] + f(rank_ic) + γX_ic + δ_c + ε_ic，其中 -r &lt; rank_ic &lt; r；排名以零为中心或使用百分位排名；主要设定使用全局多项式，并加入竞赛固定效应；主要使用 OLS，计数数据使用负二项等模型；标准误按部门-年份聚类。</p></div><div class="field"><h3>识别策略</h3><p>利用竞赛内排名相对截止线的断点进行识别，估计截止线附近的局部平均处理效应；获奖截止线由 DOE 中央 SBIR 办公室根据预算约束决定，项目官员在排名时不知道截止线。</p></div><div class="field"><h3>内生性处理</h3><p>通过五项操纵检验支持断点设计有效性：（1）按标准化排名展示申请人密度，截止线附近无明显跳跃；（2）可观测基线与前期结果变量在截止线附近平滑（图1、图2A、图3A）；（3）用基线协变量预测后续 VC 概率并按排名排序，未发现断点；（4）截止线附近匹配对均值差异的 t 检验，除前期引用的一尾检验在10%水平显著外均不能拒绝均值相同；（5）以企业模态专利子类的未来专利数作为未来创新增长代理，发现其不预测排名或获奖。</p></div><div class="field"><h3>稳健性检验</h3><p>以竞赛间获奖数量差异识别资助效应（将原始排名虚拟变量与获奖数量虚拟变量交互，表10）；在仅有1、2、3个奖项的竞赛子集中检验处理效应（在线附录图7、表11）；使用原始排名虚拟变量而非中心化或百分位排名（在线附录表12）；安慰剂检验，将截止线移至真实排名1与2之间（面板A）及-1与-2之间（面板B）（表11）；Logit 设定（在线附录表13）；替代固定效应（在线附录表14）；替代标准误聚类方式，包括按排名和竞赛聚类（在线附录表15）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：申请数据与回归变量描述性统计</li><li>图1：可观测协变量在获奖截止线附近的连续性</li><li>表7：Phase 1 资助效应在企业特征上的异质性</li><li>表8：按技术类型分组的 Phase 1 资助效应</li><li>表10：以竞赛内获奖数量识别资助效应</li><li>表11：安慰剂检验</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将融资约束理论与研发补贴评估结合，提出并区分认证机制与资金机制（含股权与原型开发两条渠道），为理解研发补贴为何有效提供了可检验的机制框架；但缺失理论章节，未给出正式模型或命题。</p></div><div class="field"><h3>方法优点</h3><p>利用保密排名数据构建断点回归，识别策略较为可信；进行了多项操纵检验与稳健性检验；机制检验设计巧妙，利用排名对最终成功预测力弱来排除认证机制；异质性分析覆盖企业特征与技术类型。</p></div><div class="field"><h3>局限</h3><ul><li>正文不完整（缺失摘要、引言、理论章节），部分内容无法从现有文本确认。</li><li>排名变量为离散的序数变量，无法进行 McCrary 密度检验，且离散评级变量可能需要在截止线处进行更大外推。</li><li>项目官员比计量经济学家观察到更多信息，无法完全检验截止线附近不存在基于不可观测变量的排序。</li><li>资助事后无监督，结果变量为生产性投资而非研发投入本身，机制推断依赖间接证据。</li><li>样本限于 DOE 的 SBIR 项目，外部有效性需谨慎。</li><li>安慰剂检验中面板B的引用加权专利系数显著，说明高排名落选者对未来专利有预测力，需在专利回归中控制排名。</li></ul></div><div class="field"><h3>识别问题</h3><p>断点设计依赖截止线对排名外生且企业无法操纵排名；虽然作者提供了多项检验，但离散排名变量与不可观测信息仍构成潜在威胁；此外，获奖效应与排名信息效应在专利结果上可能难以完全分离。</p></div><div class="field"><h3>替代解释</h3><p>认证机制（奖项作为质量信号）是主要替代解释，作者通过排名对最终成功预测力弱以及 Phase 2 无效应来排除；此外，资助可能仅通过现金的边际价值而非缓解融资约束起作用，作者以结果变量为生产性投资而非研发投入来限制这一解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>资助效应在长期是否持续，以及对企业后续多阶段技术开发的累积影响如何。</li><li>为何 Phase 2 资助对商业结果无影响的具体机制。</li><li>认证机制在非理性投资者或存在其他信号环境下的作用。</li><li>资助对整体社会创新而非受资助企业的溢出效应。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将资格限制在年轻企业的研发补贴设计评估。</li><li>不同技术成熟度下研发补贴的差异化配置。</li><li>研发补贴与碳定价等环境政策工具的交互。</li><li>多阶段资助项目的长期效果追踪。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">SBIR 项目</span><span class="tag">Phase 1 与 Phase 2 资助</span><span class="tag">断点回归（RD）</span><span class="tag">局部平均处理效应</span><span class="tag">融资约束</span><span class="tag">认证效应</span><span class="tag">原型开发</span><span class="tag">引用加权专利</span><span class="tag">新兴部门与成熟部门</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>原文未说明（缺失引言与参考文献部分，无法从现有文本确认具体延伸阅读文献）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

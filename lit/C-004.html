@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relocation of Public Sector Workers: Evaluating a Place-Based Policy · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-004 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Relocation of Public Sector Workers: Evaluating a Place-Based Policy</h1>
+  <p class="cn-title">公共部门劳动力迁移：地方导向政策评估</p>
+  <p class="meta"><b>Giulia Faggio</b> · 2019 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、劳动经济学、公共政策评估</p>
+  <div class="kwbar"><span class="kwchip">就业乘数<small>local employment multiplier · Vol.5 Place-Based Policies; Vol.6 Local Labor Markets</small></span><span class="kwchip">挤出效应<small>crowding out · Vol.5 Place-Based Policies</small></span><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-004</span><a href="../papers_pdf/C-004.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-004.pdf#view=FitH" title="Relocation of Public Sector Workers: Evaluating a Place-Based Policy PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>政府设计各类地方导向政策以扭转经济衰退地区的命运，英国自二战以来即使用公共部门劳动力迁移项目应对衰退地区的就业问题；近年BBC迁往索尔福德、国家统计局总部迁往纽波特等事件引发公众关注，但关于公共部门迁移项目效果的证据稀缺。</p></div><div class="field"><h3>研究问题</h3><p>公共部门工作岗位迁入某一地区后，对当地私营部门企业（总私营部门就业、制造业就业、服务业就业）产生何种影响？是否存在本地乘数效应，还是存在挤出/位移效应？效应在空间上如何衰减？</p></div><div class="field"><h3>研究假说</h3><ul><li>公共部门就业迁入会通过本地需求乘数效应带动当地私营部门（尤其是服务业）就业增加</li><li>公共部门就业迁入可能推高本地租金，迫使本地企业外迁（挤出效应），或使企业在受援地附近集聚而拉低更远地区就业（位移效应）</li><li>迁移效应在空间上高度本地化，集中于迁移地附近最初几公里内</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>直接检验显示迁移规模与目的地中央政府就业约呈1:1对应（系数0.9–1.0，统计显著，对面积控制变量和前期趋势稳健）</li><li>公共部门岗位分散化对私营部门总就业有正向影响，且主要由本地服务业驱动；对制造业就业无影响</li><li>效应高度本地化：最大影响出现在接收地本身，邻近OA的溢出效应显著更小，且主要集中在前3公里内</li><li>存在一定位移证据：0–50km距离带的溢出系数显著为负</li><li>按服务业细分，FIRE与商业服务、贸易与餐饮在接收地呈显著正效应；农业与采矿业基本无影响</li><li>安慰剂检验（2001–2003年就业变化）未发现显著政策效应，支持结果的因果解释</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了公共部门劳动力迁移这一地方导向政策的事后评估证据，弥补该领域证据稀缺</li><li>在方法上构建了基于距离带与迁移规模交互的连续处理强度变量，并处理了无明确控制组、政策地理范围未知等识别难题</li><li>发现效应高度本地化，与集聚效应空间范围文献（Rosenthal and Strange, 2003; Arzaghi and Henderson, 2008）一致</li><li>相对Faggio and Overman (2014)，发现公共部门分散化对私营部门总就业有总体正向影响（主要由服务业驱动），制造业不受影响，并给出位移证据</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>扩展Moretti (2010)与Faggio and Overman (2014)的框架，构建一个由多个城市组成、每个城市包含大量产出区（output areas）的简单理论框架，讨论小地理区域内土地固定、公共部门可贸易服务岗位迁入的情形。</p></div><div class="field"><h3>关键假设</h3><ul><li>全国经济由许多城市组成，每个城市包含n个产出区，n很大</li><li>产出区由劳动（L）和土地（T）构成</li><li>劳动可在城市内产出区之间以及城市之间自由流动（原文提及完美劳动流动性的假设）</li><li>公共部门可贸易服务岗位不需要与公众经常面对面接触，其服务可在首都或全国任何地方提供</li><li>小地理区域土地数量固定</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>本地乘数效应：公共部门工人迁入带来本地服务需求，带动本地私营部门（尤其服务业）就业</li><li>挤出效应：公共部门就业推高本地租金，迫使本地企业迁往成本更低的地区</li><li>位移效应：企业迁往受援地附近以获取更高产品需求，拉高邻近地区就业而压低更远地区就业</li></ul></div><div class="field"><h3>变量关系</h3><p>处理强度变量由距离带与迁移规模（迁入岗位数）交互构成；接收地处理变量ΔN0_i取0或迁入岗位数n，系数γ0捕捉接收地迁入岗位数对本地就业的直接影响；溢出系数γc（c=1,…,6）刻画不同距离带迁入对OA i的间接影响，且以更远距离的迁入为条件。</p></div><div class="field"><h3>机制链条</h3><ul><li>公共部门岗位迁入 → 本地劳动与人口增加 → 本地服务需求上升 → 私营服务业就业增加（乘数效应）</li><li>公共部门岗位迁入 → 本地租金上升 → 本地企业外迁 → 挤出效应</li><li>公共部门岗位迁入 → 邻近地区产品需求上升 → 企业在受援地附近集聚、更远地区就业下降 → 位移效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>三类数据：英国政府商务办公室（OGC）提供的政府迁移数据（2003–2010年，25,408个公共部门岗位迁出伦敦和东南部）；ONS Business Structure Database（BSD）；英国1991年和2001年人口普查。</p></div><div class="field"><h3>样本期</h3><p>主分析为2003–2007年；扩展分析延伸至2010年；因变量使用2002–2007年（及1998–2001年）变化；安慰剂检验使用2001–2003年变化。</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：ΔN0_i，OA i在2003–2007年接收的迁入岗位数（未接收则为0）</li><li>溢出处理强度变量：各距离带（0–1km、0–2km、0–3km、0–4km、0–5km、0–50km）内迁入岗位数，以OA质心为起点、50km为半径，采用累积定义</li><li>因变量：私营部门总就业、制造业就业、服务业就业的变化；服务业进一步细分为建筑、运输、FIRE与商业服务、贸易与餐饮等</li><li>控制变量：2001年人口普查面积特征、前期趋势（1998–2001年中央政府就业变化）</li><li>固定效应：186个TTWA固定效应；标准误在TTWA层面聚类（186个聚类）</li></ul></div><div class="field"><h3>计量模型</h3><p>式(1)：以OA层面就业变化对接收地处理变量ΔN0_i及各距离带累积处理强度变量回归，含TTWA固定效应，标准误按TTWA聚类；另使用IPWRA估计ATET。</p></div><div class="field"><h3>识别策略</h3><p>由于缺乏政府选址标准信息、约三分之二目的地被多次迁移命中、政策具有全国性影响，无法采用申请者—获选者比较、早晚期政策轮次比较或空间差分；转而使用最小地理单元（OA）并以质心构建距离带处理强度变量，利用迁移规模与距离的连续变化识别直接效应与空间溢出。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（原文明确讨论了潜在结果、无谓损失、挤出与位移等评估难题，但未给出工具变量等内生性处理策略；通过控制前期趋势、面积特征及IPWRA重加权缓解可观测差异）。</p></div><div class="field"><h3>稳健性检验</h3><p>包括：不同距离带数量设定（一环、三环、六环）；加入面积控制变量与前期趋势；以50km以外且不在伦敦和东南部的OA作为控制组的替代设定（观测值约增至167,000、212个TTWA，结果几乎不变）；安慰剂检验（2001–2003年就业变化）；IPWRA估计ATET；以更大地理单元LSOA复制分析；区分较大与较小规模迁移；扩展至2003–2010年；考察人口结构与技能构成变化；考察从东南部移除政府岗位的影响。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1：2003–2007年累积迁移对2002–2007年中央政府就业变化的影响（一环、三环、六环设定）</li><li>Table 2：对私营部门总就业、制造业就业、服务业就业的影响</li><li>Table 3：服务业按类型拆分（建筑、运输、FIRE与商业服务、贸易与餐饮）</li><li>Table 4：部分服务业按子组拆分</li><li>Table 5：安慰剂检验（2001–2003年就业变化）</li><li>Table 9：扩展至2010年的分析</li><li>Fig. 1：处理强度变量的图形表示</li><li>Fig. 2：政府迁移的规模与密度（按年份）</li><li>Fig. 4：主要结果变量的前期趋势</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将Moretti (2010)与Faggio and Overman (2014)的本地乘数框架扩展到公共部门可贸易服务岗位迁入的情形，明确刻画乘数、挤出与位移三类机制，为实证设定提供理论依据。</p></div><div class="field"><h3>方法优点</h3><p>在缺乏明确控制组和政策地理范围未知的条件下，以最小地理单元和质心距离带构建连续处理强度变量，巧妙绕开申请者—获选者比较与空间差分的不可行性；累积距离带设定便于系数比较；辅以安慰剂检验、IPWRA、LSOA复制等多重稳健性检验。</p></div><div class="field"><h3>局限</h3><ul><li>原文未说明政府如何选择迁移地点、初始考虑了多少潜在地点及选择标准，这限制了识别策略的选择</li><li>约三分之二目的地被多次迁移命中，无法利用早晚期政策轮次识别</li><li>政策具有全国性影响且地理范围事前未知，空间差分不适用</li><li>主分析止于2007年以规避2008年衰退的空间异质性影响</li><li>导读所依据的文本缺失引言部分，部分背景与文献定位无法从现有文本确认</li></ul></div><div class="field"><h3>识别问题</h3><p>处理变量并非随机分配，接收地与非接收地可能在不可观测特征上存在差异；虽然控制了前期趋势、面积特征并使用IPWRA重加权，但条件独立假设无法直接检验；0–50km距离带溢出系数为负可能反映位移，也可能反映未观测的区域冲击。</p></div><div class="field"><h3>替代解释</h3><p>接收地私营部门就业增长可能源于全国性或区域性的经济周期而非迁移政策本身；0–50km距离带的负溢出也可能由其他区域政策或产业重组导致；服务业增长可能反映消费结构变化而非公共部门工人迁入带来的需求。</p></div><div class="field"><h3>未决问题</h3><ul><li>迁移政策的长期效应（超过2010年）如何</li><li>迁入的公共部门工人与本地原有居民之间的替代或互补关系如何</li><li>挤出效应与位移效应的相对大小如何精确分解</li><li>政策对本地工资、租金和房价的影响原文未充分展开</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>公共部门迁移对本地工资与住房成本的效应</li><li>迁移政策在不同类型衰退地区的异质性效果</li><li>公共部门岗位迁出地对原所在地（伦敦和东南部）的影响</li><li>与其他地方导向政策（如企业区、税收优惠）的效果比较</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方导向政策（place-based policy）</span><span class="tag">公共部门劳动力迁移</span><span class="tag">本地乘数效应</span><span class="tag">挤出效应</span><span class="tag">位移效应</span><span class="tag">空间溢出</span><span class="tag">处理强度</span><span class="tag">产出区（Output Area）</span><span class="tag">TTWA（旅行到工作区）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Faggio and Overman (2014)：使用352个英格兰地方当局数据研究公共部门就业变化对本地劳动力市场的影响，是与本文最密切相关的文献</li><li>Moretti (2010)：本文理论框架的基础</li><li>Busso et al. (2013, 2014)：地方导向政策评估方法与IPWRA估计</li><li>Einio and Overman (2016)：结合制度细节的识别策略</li><li>Rosenthal and Strange (2003)；Arzaghi and Henderson (2008)：集聚效应的空间范围</li><li>Gobillon et al. (2012)；Mayer et al. (2017)；Gibbons et al. (2011)：地方导向政策与企业生产率溢出</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

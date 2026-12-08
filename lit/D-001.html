@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Does the US Have an Infrastructure Cost Problem? Evidence from the Interstate Highway System · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-001 · D 模块 · 基础设施投融资</p>
+  <h1>Does the US Have an Infrastructure Cost Problem? Evidence from the Interstate Highway System</h1>
+  <p class="cn-title">美国存在基础设施成本问题吗？州际公路系统证据</p>
+  <p class="meta"><b>Neil Mehrotra, Matthew A. Turner, Juan Pablo Uribe</b> · 2024 · Journal of Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、公共基础设施经济学、交通经济学</p>
+  <div class="kwbar"><span class="kwchip">公共资本<small>public capital · Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation</small></span><span class="kwchip">资本成本<small>cost of capital · 企业投融资与地方税收激励</small></span><span class="kwchip">机会成本<small>opportunity cost · 基础微观经济学</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-001</span><a href="../papers_pdf/D-001.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-001.pdf#view=FitH" title="Does the US Have an Infrastructure Cost Problem? Evidence from the Interstate Highway System PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>作者指出，州际公路网络的收益已有大量文献研究，但其成本研究不足；这一缺口对成本收益分析和公共财政很重要。作者还引用Brooks and Liscow (2023)发现1970—1993年新建州际公路每英里成本约增长四倍，并指出既有研究对路面质量与翻修成本的关注几乎空白。</p></div><div class="field"><h3>研究问题</h3><p>美国州际公路系统是否存在基础设施成本问题？具体而言，新建车道英里的价格、路面质量（IRI）的价格如何随时间变化，这些价格变化由什么因素解释，以及州际公路每车英里的用户成本是多少、如何演变？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未以显式假说形式列出研究假说；作者围绕价格估计与用户成本计算展开分析，未给出可检验的正式假说。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>作者估计车道英里价格与路面质量价格在1994—2008年间均至少翻倍。</li><li>路面质量价格的上升几乎全部反映某种因素的变化（原文相关段落被截断，无法从现有文本确认具体因素）。</li><li>用户成本的变化在很大程度上反映宏观经济变化；若利率未下降，用户成本会大幅上升；若车道英里价格维持在初始水平，用户成本会下降更多。</li><li>稳态用户成本中，车道英里资本成本是最重要的组成部分；由于车道英里不折旧且其价格大幅上升，这一结论在作者看来显而易见；而路面质量的機會成本与折旧在观测值附近并不重要。</li><li>翻修支出流量现已大于新建支出，这使得上述结论更令人意外。</li><li>作者的结果基于更广泛的数据，不支持Smith et al. (1999)关于环境规制推高建设成本的结论。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将Brooks and Liscow (2023)的分析扩展到更近时期（至2008年）。</li><li>除新建外，还报告路面质量与翻修成本，作者称对路面质量和翻修的关注几乎独一无二。</li><li>结合价格估计与分析框架计算州际公路的用户成本。</li><li>用生产者理论与资产估值工具为州际公路构建成本函数，并评估州际公路服务的边际成本。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>作者将州际公路规划者视为一个‘企业’，用生产者理论与资产估值构建成本函数；分析围绕最优资本存量问题组织，并引用Mohring (1970)与Keeler and Small (1977)作为概念上的先例。</p></div><div class="field"><h3>关键假设</h3><ul><li>规划者在每一期生产州际公路服务（vmt）。</li><li>技术约束除描述如何由车道英里和路面质量生产州际公路服务外，还包括车道英里与路面质量的运动方程。</li><li>规划者做出一系列关于车道英里和资本投资的决策，以最小化这些投资的折现现值，而非一次性成本最小化。</li><li>联邦政府为大部分公路建设融资，并以无风险利率借款（用于估计贴现率r）。</li><li>车道英里不折旧（原文在讨论用户成本时明确表述）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>规划者投资车道英里与路面质量，以最小化折现现值成本，由此得到成本函数。</li><li>成本函数给出州际公路服务的边际成本，并用于计算稳态用户成本。</li><li>用户成本由车道英里资本成本、路面质量的机会成本与折旧等部分构成；在观测值附近，车道英里资本成本占主导。</li><li>价格上升通过用户成本公式传导至每车英里用户成本；利率变化作为宏观因素影响用户成本。</li></ul></div><div class="field"><h3>变量关系</h3><p>用户成本τ = (r p_L L + r p_q q L + κ p_q v)/v（原文式3.7）；其中L为总车道英里，q为IRI（路面质量），v为vmt，p_L为车道英里价格，p_q为路面质量价格，r为贴现率，κ为与路面质量相关的参数（原文未在节选中给出κ的完整定义）。价格p_L与p_q上升会提高用户成本，利率r下降会降低用户成本。</p></div><div class="field"><h3>机制链条</h3><ul><li>规划者投资决策 → 车道英里与路面质量积累（运动方程）→ 成本函数 → 边际成本/用户成本</li><li>车道英里价格p_L与路面质量价格p_q → 用户成本τ</li><li>利率r（宏观因素）→ 用户成本τ</li><li>路面质量价格p_q上升 → 用户成本（但作者发现路面质量的机会成本与折旧在观测值附近不重要）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Highway Performance and Monitoring System（HPMS）的Universe与Sample数据（联邦公路管理局维护，美国公路政策信息办公室）；Federal Highway Statistics系列的表sf12与sf12a（州与联邦州际公路支出）；基于GIS的土地覆盖数据（NLCD）；工会化数据（Hirsch and MacPherson, 2003，每年更新）；10年期国债利率与CPI（用于计算实际贴现率）。</p></div><div class="field"><h3>样本期</h3><p>车道英里价格分析为1984—2008年；IRI（路面质量）价格分析为1992—2008年（HPMS Sample Data的IRI报告1992年才完整）；部分回归样本为1992—2008年以匹配IRI研究期。</p></div><div class="field"><h3>变量</h3><ul><li>ΔL_st：州s在t年的州际公路车道英里变化（新建车道英里的度量）。</li><li>q_jst：路段j在州s、t年的IRI（国际粗糙度指数），度量路面质量。</li><li>1_ist(q)：与IRI相关的指示变量（原文节选中其完整定义被截断，无法从现有文本确认）。</li><li>I^L_st：建设支出的逆价格变量（原文式5.4中的解释变量，具体构造在节选中被截断，无法从现有文本确认）。</li><li>aadt：年平均日交通量，用于计算车道英里加权平均aadt。</li><li>hpms Urban与nlcd Urban：城市化度量。</li><li>Rigid surface：刚性（混凝土板）路面指示变量。</li><li>Structural Number：结构数（刚性路面为混凝土厚度英寸数）。</li><li>Unionization：州-年工会就业份额。</li><li>p_q：路面质量（IRI）价格。</li><li>p_L：新建车道英里价格。</li><li>r：实际贴现率（10年期国债利率减去CPI通胀率）。</li><li>vmt：车英里行驶量（由aadt与路段长度计算）。</li></ul></div><div class="field"><h3>计量模型</h3><p>路面质量价格：以Δq_jst为因变量，对[1_jst(q)IRI_st]、[1_jst(q)IRI_st×t]、t及路段属性交互项做回归（式5.1、5.2、6.1），并加入路段固定效应，标准误在州-年层面聚类。车道英里价格：ΔL_st = A0 + A1 I^L_st + A2[I^L_st×t] + A3 t + ε_st（式5.4），并扩展为式6.2加入州层面属性x0_st及其与I^L_st、I^L_st×t的交互项；部分设定加入州固定效应。用户成本：按式3.7及非稳态式3.3、3.4校准计算。</p></div><div class="field"><h3>识别策略</h3><p>作者通过回归中支出变量与时间趋势的交互项来识别价格随时间的趋势（即单位支出所对应的IRI改善或车道英里增加如何随时间变化）；并加入路段固定效应与州-年聚类标准误。原文未说明更强的外生识别策略。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（节选中未见工具变量、双重差分或其他内生性处理策略）。</p></div><div class="field"><h3>稳健性检验</h3><p>表5 Panel C报告稳健性检验，且这些检验仅聚焦于p_L的不同估计，原因之一是作者已表明用户成本主要由车道英里资本成本驱动；原文节选未给出这些检验的具体内容。作者还提到在未报告结果中，对表4各设定用表2所用的固定效应组合进行复制，参数估计在各设定间稳定。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：网络特征的车道英里加权均值（1984、1992、2008）。</li><li>表2：翻修支出与IRI的回归结果（6列）。</li><li>表3：建设支出与新增车道英里的回归结果（4列）。</li><li>表4：翻修中的构成效应（aadt、hpms Urban、nlcd Urban、Rigid surface、Structural Number、Unionization）。</li><li>表5：用户成本计算结果（含Panel C稳健性检验）。</li><li>图1：州际公路系统长度、支出、aadt等时间序列（含子图a—d）。</li><li>图2：翻修支出对IRI的逐年效应。</li><li>图3：建设支出对车道英里的逐年效应。</li><li>图4：IRI逆价格与铺路材料逆价格的比较。</li><li>图B.1：翻修对IRI效应的逐年演变。</li><li>图B.2：结构数变化的事件研究。</li><li>图B.6：每车英里用户成本随时间变化（基于式3.3与3.4）。</li><li>表B.1、表B.3、表B.4：补充回归与校准数据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>作者将生产者理论与资产估值框架应用于州际公路系统，构建了包含车道英里与路面质量运动方程、跨期投资决策的成本函数，并据此计算用户成本；这一框架在既有文献中较少见（作者称Keeler and Small (1977)在概念上类似但更一般）。</p></div><div class="field"><h3>方法优点</h3><p>使用全国层面、较长时间跨度（1984—2008）的HPMS与Highway Statistics数据，区分新建、翻修与其他维护三类支出；同时估计车道英里价格与路面质量价格，并利用路段固定效应与州-年聚类标准误控制不可观测异质性；将价格估计与用户成本框架结合，形成从价格到政策含义的完整链条。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的正文缺失intro与robustness章节，部分关键定义（如1_ist(q)、I^L_st的构造）与稳健性检验细节无法从现有文本确认。</li><li>路面质量价格分析始于1992年，受IRI报告完整性限制；车道英里价格分析始于1984年，受支出数据起点限制。</li><li>Highway Statistics与HPMS Sample Data匹配时约30%的州-年存在‘不可能州-年’问题，作者将其主要归因于Sample Data为抽样而Highway Statistics为全口径支出。</li><li>用户成本计算依赖贴现率选择，作者承认贴现率选择存在长期争论且超出本文范围。</li><li>作者对价格上升的解释主要依赖构成效应与结构数等变量，但原文节选显示部分解释（如结构数）仍需进一步研究。</li></ul></div><div class="field"><h3>识别问题</h3><p>价格趋势的识别主要依赖支出与时间趋势的交互项，可能受遗漏变量（如未观测到的成本冲击、州层面政策变化）影响；作者虽加入路段固定效应与州-年聚类标准误，但未使用工具变量或外生政策冲击。此外，支出与道路改善在时间上的错配（约30%的Sample Data州-年）可能引入测量误差。</p></div><div class="field"><h3>替代解释</h3><p>作者检验了城市化（aadt、hpms Urban、nlcd Urban）、工会化、路面物理特征（Rigid surface、Structural Number）等构成效应对价格上升的解释；发现城市化与工会化的溢价随时间下降，与价格上升方向相反，而结构数在统计上可解释路面质量价格变化。作者还提到Brooks and Liscow (2023)的‘公民声音’假说，但本文结果不支持环境规制推高成本的解释。</p></div><div class="field"><h3>未决问题</h3><ul><li>路面质量价格上升的最终驱动因素是什么？作者指出结构数值得进一步研究。</li><li>新建车道英里价格上升的构成效应解释（表B.3）在节选中未给出完整结论。</li><li>用户成本计算对贴现率选择的敏感性如何？作者承认贴现率争论超出本文范围。</li><li>Highway Statistics与HPMS Sample Data之间约30%的州-年错配如何影响估计？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>结构数与路面质量价格上升之间的关系。</li><li>将分析扩展到2010年之后（HPMS数据在2010年因GIS转换不可比，作者已说明）。</li><li>将用户成本框架应用于其他基础设施部门（如供水、电力）以检验外部有效性。</li><li>结合Brooks and Liscow (2023)的‘公民声音’假说，进一步检验制度与政治因素对基础设施成本的影响。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">州际公路系统</span><span class="tag">车道英里价格</span><span class="tag">路面质量（IRI）</span><span class="tag">用户成本</span><span class="tag">最优资本存量</span><span class="tag">成本函数</span><span class="tag">建设生产率</span><span class="tag">构成效应</span><span class="tag">结构数</span><span class="tag">贴现率</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Brooks and Liscow (2023)：新建州际公路每英里成本增长四倍的估计与‘公民声音’假说。</li><li>Keeler and Small (1977)：公路最优供给的动态模型校准。</li><li>Mohring (1970)：高峰负荷问题与定价约束。</li><li>Small and Winston (1988)：最优路面厚度与翻修成本模型。</li><li>Smith et al. (1997, 1999)：环境规制与公路建设成本。</li><li>Goolsbee and Syverson (2023)：美国建筑部门生产率（1950—2019）。</li><li>Lewis (1982)与Bennett et al. (2019)：州际公路系统支出累计。</li><li>Leduc and Wilson (2013)：公共基础设施投资的影响。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

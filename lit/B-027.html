@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The unequal effects of trade and automation across local labor markets · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-027 · B 模块 · 区域增长与区域差距</p>
+  <h1>The unequal effects of trade and automation across local labor markets</h1>
+  <p class="cn-title">贸易与自动化对地方劳动力市场的不均等影响</p>
+  <p class="meta"><b>S. Galle, L. Lorentzen</b> · 2024 · Journal of International Economics · 期刊论文</p>
+  <p class="meta">研究领域：国际经济学、区域经济学、劳动经济学</p>
+  <div class="kwbar"><span class="kwchip">技能偏向型技术变迁<small>skill-biased technological change · Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone?</small></span><span class="kwchip">比较优势<small>comparative advantage · Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">收入分布<small>income distribution · Vol.6 Spatial Sorting and Inequality</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">量化空间结构模型 · Quantitative Spatial / Structural Estimation</span><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-027</span><a href="../papers_pdf/B-027.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-027.pdf#view=FitH" title="The unequal effects of trade and automation across local labor markets PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>量化中国冲击和自动化对地方劳动力市场（美国通勤区）的联合影响，弥补简化式文献难以同时分析总体和横截面矩的不足。</p></div><div class="field"><h3>研究问题</h3><p>贸易（中国冲击）和自动化冲击如何共同影响美国通勤区的收入、就业和制造业份额？各自的贡献和分布效应如何？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>联合冲击对美国总体实际收入有正效应（3.96%），但跨通勤区差异大（标准差1.5%）。</li><li>自动化冲击的总体影响（2.90%）大于中国冲击（0.86%），但中国冲击的分布效应更强（标准差0.8% vs 自动化0.5%），且导致制造业就业下降0.6个百分点。</li><li>联合冲击的影响比两个单独冲击之和多0.20个百分点。</li><li>模型预测与通勤区收入、小时工资、工作时间、就业率、制造业就业份额等变化高度吻合。</li><li>单独冲击无法同时匹配进口份额和劳动份额的变化，联合校准后模型拟合良好。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>构建多部门引力模型，联合量化贸易和自动化对地方劳动力市场的影响。</li><li>估计劳动供给弹性（κ、μ、χ），并校准自动化参数υ。</li><li>提供可观测的shift-share近似，连接模型与简化式估计。</li><li>展示联合冲击比单独冲击更能解释横截面变异。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>多部门引力模型（Eaton-Kortum类型），结合Roy模型式的工人分类选择、Fréchet productivity分布、Nash bargaining、Cobb-Douglas匹配函数和CES生产函数（含自动化设备）。</p></div><div class="field"><h3>关键假设</h3><ul><li>工人按Fréchet分布抽取有效劳动单位，组间（通勤区）生产率分布不同。</li><li>工人选择部门以最大化期望效用，部门间劳动供给弹性由κ决定。</li><li>工资通过Nash bargaining决定，工人获得收入份额ν。</li><li>失业由匹配函数决定，就业率是劳动力市场紧度的函数。</li><li>自动化通过设备生产率ξ影响劳动份额和生产率，参数υ调节生产率增益。</li><li>贸易成本遵循冰山成本，贸易弹性θ=5。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>贸易冲击（中国生产率提升）改变进口份额和部门工资，通过部门间劳动再配置影响地方收入。</li><li>自动化冲击（设备生产率提升）降低劳动份额、提高生产率，通过部门工资和就业影响地方收入。</li><li>两种冲击通过部门工资变化和劳动再配置相互作用，产生非叠加效应。</li></ul></div><div class="field"><h3>变量关系</h3><p>部门工资̂w_os变化影响通勤区工资指数Φ_og，进而影响小时收入、工作时间、就业率和实际收入；贸易和自动化冲击通过部门层面影响工资和劳动份额。</p></div><div class="field"><h3>机制链条</h3><ul><li>贸易/自动化冲击 → 部门工资变化 → 通勤区工资指数 → 收入、就业、福利变化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>IPUMS worker-level data（美国），WIOD（世界投入产出表），EU-KLEMS（11个制造业部门），以及文献参数。</p></div><div class="field"><h3>样本期</h3><p>2000–2007</p></div><div class="field"><h3>变量</h3><ul><li>通勤区（CZ）平均收入变化</li><li>小时工资变化</li><li>工作时间变化</li><li>就业率变化</li><li>制造业就业份额变化</li><li>部门就业份额（π_gs）</li><li>进口渗透率</li><li>劳动份额</li></ul></div><div class="field"><h3>计量模型</h3><p>两阶段最小二乘（2SLS）估计劳动供给参数：ln ĥ_og = α_μ + β_μ ln î_og + ε（估计μ）；ln î_og = ln ŵ_os - (1/κ) ln π̂_og + ...（估计κ）；ln(î_og/ĥ_og) = ...（估计χ）。使用shift-share工具变量。</p></div><div class="field"><h3>识别策略</h3><p>使用基于部门份额和全国工资变化的shift-share工具变量，遵循Goldsmith-Pinkham等（2020）框架。</p></div><div class="field"><h3>内生性处理</h3><p>使用shift-share工具变量处理部门份额的内生性；控制变量包括人口普查区划、离岸性指数、制造业就业比例等。</p></div><div class="field"><h3>稳健性检验</h3><p>改变替代弹性ρ（0.72 vs 1.28）、替代贸易弹性θ_s、不同教育群体异质性、替代冲击校准（使用欧洲共同趋势）、工具变量水平与对数形式。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1: 模型隐含的shift-share近似估计</li><li>Table 2: 参数估计结果（μ, κ, χ）</li><li>Table 3: 联合冲击的总体和分布影响</li><li>Table 4: 模型拟合回归</li><li>Table 5: 单独冲击的总体和分布影响</li><li>Table 6: 单独冲击的模型拟合</li><li>Table 8: 教育群体异质性</li><li>Fig. 1: 进口份额变化</li><li>Fig. 2: 地理影响分布</li><li>Fig. 3: 单独冲击的模型拟合</li><li>Fig. 4: 制造业增加值变化预测</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将贸易和自动化冲击纳入统一的多部门引力框架，允许联合校准和反事实分析，扩展了地方劳动力市场不平等的研究。</p></div><div class="field"><h3>方法优点</h3><p>结构模型与简化式估计结合，参数估计透明，模型拟合检验全面，反事实分析考虑一般均衡效应。</p></div><div class="field"><h3>局限</h3><ul><li>样本期截至2007年，未涵盖后续年份。</li><li>模型未包含名义刚性，可能低估中国冲击的就业效应。</li><li>自动化仅通过设备生产率建模，未区分技能群体。</li><li>数据限制：EU-KLEMS仅有11个制造业部门，可能低估中国冲击。</li><li>未考虑贸易赤字（已通过平衡贸易处理）。</li></ul></div><div class="field"><h3>识别问题</h3><p>shift-share工具变量的排他性可能受质疑；参数估计可能受测量误差影响（如小时工资的分母偏差）。</p></div><div class="field"><h3>替代解释</h3><p>其他因素如结构性变化、离岸外包、贸易赤字等也可能影响地方劳动力市场，但模型通过控制变量和平衡贸易处理部分因素。</p></div><div class="field"><h3>未决问题</h3><ul><li>名义刚性如何影响联合冲击的就业效应？</li><li>自动化对技能群体的异质性影响是否需要更细分的模型？</li><li>长期动态效应如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>引入名义刚性分析贸易和自动化的联合效应</li><li>扩展模型以区分技能群体和任务</li><li>研究其他国家的类似冲击</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">中国冲击</span><span class="tag">自动化</span><span class="tag">地方劳动力市场</span><span class="tag">通勤区</span><span class="tag">引力模型</span><span class="tag">shift-share工具变量</span><span class="tag">劳动供给弹性</span><span class="tag">Fréchet分布</span><span class="tag">Nash bargaining</span><span class="tag">匹配函数</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Autor, Dorn, Hanson (2013) 中国冲击的简化式研究</li><li>Acemoglu and Restrepo (2020) 机器人化冲击</li><li>Goldsmith-Pinkham et al. (2020) shift-share工具变量</li><li>Burstein and Vogel (2017) 贸易与技能溢价</li><li>Kim and Vogel (2021) 贸易与劳动力市场</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-05</footer>
+</main>
+</body>
+</html>

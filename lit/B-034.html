@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-034 · B 模块 · 创业、知识网络与区域创新</p>
+  <h1>Mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows</h1>
+  <p class="cn-title">技能工人的流动与共同发明网络：本地化知识流动的剖析</p>
+  <p class="meta"><b>S. Breschi, F. Lissoni</b> · 2009 · Journal of Economic Geography · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、创新地理学、知识流动与溢出</p>
+  <div class="kwbar"><span class="kwchip">知识溢出<small>knowledge spillovers · Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">知识网络<small>knowledge networks · 创新地理与演化经济地理（衔接 Vol.5 Social Networks）</small></span><span class="kwchip">迁移决策<small>migration decisions · Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">新型空间大数据与机器学习 · New Spatial Data (Satellite / Mobile / Text / ML)</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-034</span><a href="../papers_pdf/B-034.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-034.pdf#view=FitH" title="Mobility of skilled workers and co-invention networks: an anatomy of localized knowledge flows PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>Jaffe等（1993）用专利引用证明知识溢出具有本地性，但未回答知识通过何种机制从被引专利传到引用专利；后续文献常假设社会关系承载本地化知识溢出而缺乏证明，且Thompson和Fox-Kean（2005）质疑JTH方法存在样本选择缺陷。本文试图通过追踪发明人流动与共同发明网络来解剖本地化知识流动的微观机制。</p></div><div class="field"><h3>研究问题</h3><p>移动发明人和共同发明网络在多大程度上解释了专利引用所观察到的地理本地化？本地化知识流动究竟通过何种渠道（发明人跨组织流动、共同发明社会链、非正式社会关系）实现？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（论文未以显式假说形式列出，仅在实证中检验移动发明人与共同发明网络对引用本地化的解释力）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>发明人跨组织流动解释了观察到的专利引用本地化的最大部分；根本原因是发明人这类知识工作者迁移意愿低。</li><li>默契知识的口头交流主要发生在共同发明人之间，尤其是通过短社会链相连的发明人之间；这些短链很可能源于正式合作或共同雇佣关系。</li><li>复制JTH实验显示引用专利与被引专利在地理上匹配的比例显著高于控制样本（MSA层面17.4%对10.8%，州层面20.8%对……）。</li><li>按Thompson和Fox-Kean方法收紧技术匹配后，控制专利共地比例上升而引用专利几乎不变，两者差异缩小（12位主分类下17.4%对13.7%，12位主分类加12位副分类下16.7%对16.6%，z检验不显著），作者认为缺陷不在方法本身而在对结果的解释。</li><li>相连专利（引用与控制样本合计）平均被引次数高于非相连专利（2.58对2.21，99%水平显著），即质量更高；在共地专利中，引用样本中相连专利比例（48%）高于控制样本（28%）。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提出基于专利发明人信息追踪发明间联系的方法，将发明人流动与共同发明网络纳入本地化知识流动分析。</li><li>用美国发明人在EPO的专利数据（药物、生物技术、有机化学领域）复制并拓展JTH实验，识别移动发明人与共同发明网络对引用本地化的贡献。</li><li>回应Thompson和Fox-Kean对JTH方法的批评，指出问题在于结果解释而非方法本身。</li><li>在意大利数据上的类似应用得到相似结果（Breschi and Lissoni, 2006）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>知识溢出与本地化文献（Jaffe et al., 1993的专利引用方法）、社会网络作为知识传播渠道的理论、默契知识本地化扩散理论。</p></div><div class="field"><h3>关键假设</h3><ul><li>专利引用可代表知识流动（无补偿的知识流）。</li><li>共同发明关系（同一专利团队）构成发明人之间的社会联系。</li><li>发明人流动（跨组织签署专利）可识别其职业流动。</li><li>短社会链主要通过正式合作或共同雇佣关系形成。</li><li>排除外国组织引用与自引用，以聚焦国内本地化效应。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>发明人跨组织流动：发明人携带知识迁移，使引用专利与被引专利在地理上接近。</li><li>共同发明网络：发明人通过正式合作形成短社会链，默契知识沿这些链条传播。</li><li>发明人迁移意愿低：发明人倾向于不迁移，导致知识流动在地理上本地化。</li><li>非正式社会关系（如会议交流）的作用在本文结果下空间被大幅压缩。</li></ul></div><div class="field"><h3>变量关系</h3><p>发明人流动性（跨组织签署专利数）与引用本地化正相关；共同发明网络连接（尤其短链）与引用概率及专利质量相关；地理共地与引用关系受技术领域匹配程度影响。</p></div><div class="field"><h3>机制链条</h3><ul><li>发明人跨组织流动 → 知识随人迁移 → 引用专利与被引专利地理接近</li><li>共同发明合作 → 短社会链 → 默契知识传播 → 本地化引用</li><li>发明人低迁移倾向 → 知识流动本地化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>美国发明人在欧洲专利局（EPO）的专利申请数据，覆盖药物、生物技术、有机化学领域；使用EP-CESPRI数据库；发明人家庭地址（街道与邮编）用于识别个人发明人。</p></div><div class="field"><h3>样本期</h3><p>选取1991、1992、1993年三个专利队列（优先权年），引用截至1999年。</p></div><div class="field"><h3>变量</h3><ul><li>引用专利与被引专利是否地理共地（MSA层面与州层面）</li><li>控制专利与被引专利是否地理共地</li><li>发明人流动性：发明人签署专利的不同组织数</li><li>共同发明网络连接：引用与控制专利的发明人是否通过共同发明链相连</li><li>社会距离（短链/长链）</li><li>专利质量：控制专利年龄后的被引次数</li><li>技术匹配层级：4位/12位主分类、4位/12位副分类</li></ul></div><div class="field"><h3>计量模型</h3><p>比例比较与z检验（单尾检验两比例差异），辅以比值比（odds ratio）；原文未说明使用回归模型。</p></div><div class="field"><h3>识别策略</h3><p>沿用Jaffe等（1993）的引用—控制专利匹配实验：将引用专利与被引专利的地理匹配比例，与随机抽取的技术匹配控制专利—被引专利对的地理匹配比例进行比较；再按Thompson和Fox-Kean（2005）建议收紧技术分类匹配层级重新抽样控制专利。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失robustness章节；仅在5.2节报告收紧技术匹配后的重新抽样结果作为对JTH方法的再检验）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Figure 1：时刻t的发明人网络快照（节点为发明人，连线为共同发明，虚线框为组织）</li><li>Table 1：发明人按签署专利的组织数分布及地理流动性</li><li>Table 5：引用—被引与控制—被引专利对的地理匹配比例及z统计量（MSA与州层面）</li><li>Table 8：收紧技术领域匹配后地理匹配比例的变化（MSA与州层面）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将本地化知识流动的机制从“社会关系假设”推进到可观测的发明人流动与共同发明网络，为JTH式引用本地化提供了微观解剖框架。</p></div><div class="field"><h3>方法优点</h3><p>利用EPO专利中发明人家庭地址信息提高个人识别精度、减少同名问题；EPO引用数量少但相关性高、噪声低；同时复制JTH原实验与Thompson-Fox-Kean修正实验，正面对话方法争议。</p></div><div class="field"><h3>局限</h3><ul><li>仅覆盖药物、生物技术、有机化学三个领域，外推性有限。</li><li>排除外国组织引用，无法考察国际本地化效应。</li><li>EPO引用较少可能使部分本应属于引用样本的专利落入控制样本。</li><li>正文缺失intro与robustness章节，导读对研究动机的完整表述与稳健性检验的把握受限。</li><li>发明人流动以跨组织签署专利衡量，可能遗漏未申请专利的流动。</li><li>社会网络连接以共同发明衡量，可能低估非正式社会关系。</li></ul></div><div class="field"><h3>识别问题</h3><p>引用—控制匹配依赖技术分类层级的选择，分类过宽或过窄都会改变共地比例；作者自己也承认收紧匹配后本地化效应消失，说明识别结果对匹配规则敏感。此外，引用本身是否代表知识流动仍存争议。</p></div><div class="field"><h3>替代解释</h3><p>控制专利与引用专利的技术差异（而非知识溢出）可能解释共地差异；专利质量差异可能同时影响引用与地理分布；行业集聚与劳动力市场池可能使发明人本就集中，从而产生共地而非因果性知识流动。</p></div><div class="field"><h3>未决问题</h3><ul><li>非正式社会关系（会议、学术交流）在本地化知识流动中究竟占多大比重？</li><li>发明人流动与共同发明网络之外，还有哪些渠道？</li><li>国际层面的本地化效应如何？</li><li>如何更精确地度量默契知识的传播？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将方法应用于其他国家或领域的数据（如意大利数据的类似结果）。</li><li>结合发明人履历数据更精确地追踪流动。</li><li>区分正式合作与非正式社会关系对知识流动的贡献。</li><li>改进专利引用作为知识流动指标的度量。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">本地化知识流动</span><span class="tag">知识溢出</span><span class="tag">专利引用</span><span class="tag">发明人流动</span><span class="tag">共同发明网络</span><span class="tag">社会距离/短链</span><span class="tag">JTH方法</span><span class="tag">技术分类匹配</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Jaffe, Trajtenberg &amp; Henderson (1993)：专利引用与知识本地化溢出的开创性研究</li><li>Thompson &amp; Fox-Kean (2005)：对JTH方法样本选择缺陷的批评</li><li>Henderson, Jaffe &amp; Trajtenberg (2005)：对Thompson-Fox-Kean批评的回应</li><li>Breschi &amp; Lissoni (2004)：专利引用作为扩散指标的讨论</li><li>Breschi &amp; Lissoni (2006)：意大利数据的类似应用</li><li>Newman (2001)：小世界网络文献</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-12-06</footer>
+</main>
+</body>
+</html>

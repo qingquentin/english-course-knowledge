@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Fiscal Policies and Their Impact on the Number and Spatial Distribution of New Firms · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-018 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Local Fiscal Policies and Their Impact on the Number and Spatial Distribution of New Firms</h1>
+  <p class="cn-title">地方财政政策对新企业数量与空间分布的影响</p>
+  <p class="meta"><b>Nadine Riedel, Martin Simmler, Christian Wittrock</b> · 2020 · Regional Science and Urban Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、地方公共财政、城市与区域经济学</p>
+  <div class="kwbar"><span class="kwchip">财政外部性<small>fiscal externality · Vol.5 Taxes in Cities; Vol.6 Optimal Spatial Policies</small></span><span class="kwchip">公共品<small>public goods · Vol.2 Ch.29 地方公共经济学; Vol.6 Optimal Spatial Policies</small></span><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span><span class="tag">空间计量与空间统计 · Spatial Econometrics &amp; Spatial Statistics</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-018</span><a href="../papers_pdf/C-018.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-018.pdf#view=FitH" title="Local Fiscal Policies and Their Impact on the Number and Spatial Distribution of New Firms PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>地方财政政策（地方营业税与地方公共品供给）是否以及如何影响新企业的数量与空间分布，是地方公共部门模型与企业区位选择研究的核心问题；作者指出此前缺乏对地方公共品（PIGS）供给与企业活动之间关系的估计（原文称未见到其他论文估计地方PIGS供给与企业活动的联系）。</p></div><div class="field"><h3>研究问题</h3><p>地方营业税与地方公共品（PIGS）资本存量如何影响一个辖区新企业创办的数量，以及这些政策是否通过空间外溢影响邻近辖区的新企业数量（即是否存在以邻为壑的外部性）。</p></div><div class="field"><h3>研究假说</h3><ul><li>企业从本辖区更高的PIGS供给中获益（∂Bj/∂cj&gt;0）。</li><li>企业也从邻近辖区更高的PIGS供给中获益（∂Bi/∂cj&gt;0，i≠j）。</li><li>给定辖区i的PIGS水平ci，辖区j的企业利润对自身PIGS的边际反应大于对辖区i PIGS的边际反应（∂Bj(cj,ci)/∂cj &gt; ∂Bi(cj,ci)/∂cj）。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>地方营业税对新企业创办数量有显著负向影响，PIGS资本存量有显著正向影响，但基准固定效应估计不被视为因果效应。</li><li>控制函数法估计显示：地方营业税下降与PIGS资本存量上升会提高本辖区新企业创办数量；地方营业税的量化效应倾向于大于PIGS供给的效应。</li><li>地方营业税的空间滞后项显著为正，表明本辖区减税会降低邻近辖区的新企业数量，即税收竞争具有以邻为壑的外部性，总体企业数量可能不变。</li><li>PIGS的跨辖区效应在全样本中被拒绝，但在某些PIGS维度与某些企业子样本（如家庭密集型产业）中出现。</li><li>家庭相关PIGS对家庭密集型产业的新企业创办有显著且量级较大的效应，对非家庭密集型产业效应小且不显著。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>估计了地方营业税与地方公共品（PIGS）资本存量对新企业创办数量的影响，作者称此前没有其他论文估计地方PIGS供给与企业活动之间的联系。</li><li>同时考察本辖区效应与空间外溢效应，识别地方财政政策的以邻为壑外部性。</li><li>利用德国可再生能源法（RES Act）带来的风能与农业用地外生变化，以及财政均衡方案中的参考营业税率作为工具变量，采用控制函数法处理政策变量的内生性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>地方公共部门模型与企业区位选择理论：企业利润取决于本辖区与邻近辖区的PIGS供给和营业税；财政互动根源于企业跨辖区流动。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业从本辖区更高的PIGS供给中获益（∂Bj/∂cj&gt;0），渠道包括提高生产率、降低投入成本或通过家庭导向公共品降低工资要求。</li><li>企业从邻近辖区更高的PIGS供给中获益（∂Bi/∂cj&gt;0，i≠j）。</li><li>给定辖区i的PIGS水平，辖区j企业利润对自身PIGS的边际反应大于对辖区i PIGS的边际反应。</li><li>地方营业税与PIGS支出通过政府预算相互联系。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>地方营业税下降提高企业税后利润，吸引企业进入本辖区。</li><li>PIGS供给上升提高企业利润（生产率、投入成本、家庭 amenities 与工资渠道），吸引企业进入。</li><li>企业跨辖区流动使本辖区减税把企业从邻近辖区吸引过来，形成以邻为壑的财政外部性。</li><li>家庭相关PIGS通过改善家庭生活条件吸引家庭密集型产业的企业进入。</li></ul></div><div class="field"><h3>变量关系</h3><p>新企业创办数量（yit）被设定为地方营业税（Tit）、PIGS资本存量（Cit）、社会经济控制变量（Xit）、市镇固定效应与州-年固定效应的指数函数；并加入政策变量的空间滞后以捕捉跨辖区效应。</p></div><div class="field"><h3>机制链条</h3><ul><li>地方营业税下降 / PIGS上升 → 企业利润上升 → 本辖区新企业创办数量增加</li><li>本辖区营业税下降 → 邻近辖区企业相对税负上升 → 邻近辖区新企业数量下降（以邻为壑）</li><li>家庭相关PIGS上升 → 家庭密集型产业企业利润上升 → 该类产业新企业创办增加</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>三套数据：德国市镇新企业创办数量来自德国联邦与州统计局研究数据中心的Gewerbeanzeigenstatistik（1998-2006）；PIGS信息来自Jahresrechnungstatistik；地方营业税税率、人口与失业率来自Statistik Lokal；技能工人、学生与医生数据来自联邦建筑、城市事务与空间发展研究所的INKAR数据；企业层面数据来自DAFNE（用于计算运输密集度，基于2009年数据）。</p></div><div class="field"><h3>样本期</h3><p>1998-2006年（PIGS初始存量使用1992-1997年样本前支出信息计算；运输密集度基于2009年DAFNE数据）。</p></div><div class="field"><h3>变量</h3><ul><li>因变量：市镇新注册企业、合伙企业与自雇者（全职且至少1名雇员）数量（Gewerbeanzeigenstatistik）。</li><li>核心解释变量：地方营业税（Local Business Tax Multiplier，样本均值339.02）。</li><li>核心解释变量：PIGS资本存量（以永续盘存法计算，样本均值30.44百万欧元；人均PIGS存量均值5139.12欧元）。</li><li>控制变量：人口（千人）、失业率、低/中/高技能工人份额、每千居民学生数、每十万居民医生数。</li><li>空间滞后：地方营业税与PIGS的空间滞后（15/20/40公里半径）。</li><li>工具变量：风能强度×农业用地×RES改革虚拟变量（及趋势项）；财政均衡方案参考营业税率虚拟变量。</li><li>产业异质性变量：家庭密集型产业与运输密集型产业分类。</li></ul></div><div class="field"><h3>计量模型</h3><p>固定效应泊松回归：E(yit|Xit,Cit,Tit,λi,δt)=exp(γXit+β1Cit+β2Tit+λi+δt)，含市镇固定效应与州-年固定效应，市镇层面聚类稳健标准误；进一步采用控制函数法（control function approach）：第一阶段用OLS将Cit与Tit对控制变量与排除性工具变量回归，第二阶段在泊松回归中加入第一阶段预测残差，标准误以100次bootstrap获得；并加入政策变量的空间滞后。</p></div><div class="field"><h3>识别策略</h3><p>使用两个工具变量：PIGS资本存量由可再生能源法（RES Act）带来的风能强度与农业用地交互变化（Wind×AGR×Reform，含趋势项）识别；地方营业税由财政均衡方案中的参考营业税率虚拟变量识别（以样本前实际税率构造，避免明显内生性）。作者指出工具变量策略若工具在空间上相关则不能解决问题，因此采用控制函数法并加入空间滞后。</p></div><div class="field"><h3>内生性处理</h3><p>固定效应控制时间不变的不可观测因素；控制函数法处理反向因果与随时间变化的不可观测相关因素（如税基流动性、辖区规模、集聚经济、党派与选举周期、邻居政策变化）；工具变量分别处理PIGS与营业税的内生性；加入空间滞后避免系数偏误。</p></div><div class="field"><h3>稳健性检验</h3><p>（1）使用不同空间权重（均匀权重、距离平方倒数权重、人口权重）与不同半径（15/20/40公里）重估空间滞后；（2）剔除所有控制变量重估；（3）检验控制变量与工具变量的条件相关性（表B3）；（4）用玉米种植农业用地×RES改革后指标作为PIGS的替代工具（表B4）；（5）检验风力发电机组建设是否直接影响因变量（风力机组多由个人建设、无全职雇员，不计入新企业）；（6）按家庭密集型与运输密集型产业分组估计（表B5、表7）；（7）加入税收与空间税收滞后与趋势的交互（表7）。</p></div><div class="field"><h3>关键图表</h3><ul><li>Table 1 描述性统计（8130个市镇，2006年）</li><li>Table 2 控制函数泊松回归（15/20/40公里空间滞后）</li><li>Table 3 替代空间权重（均匀、距离平方倒数、人口权重）</li><li>Table 4 剔除控制变量的稳健性检验</li><li>Table 7 外部有效性（全样本、服务业、非服务业）</li><li>Table B2 第一阶段结果</li><li>Table B3 控制变量与工具变量的条件相关性</li><li>Table B4 控制函数法敏感性（玉米工具）</li><li>Table B5 家庭与运输密集型产业</li><li>Fig. 2 2001年新企业创办数量直方图</li><li>Fig. 3 平均风能与农业用地分位数</li><li>Fig. 4 地方营业税相对参考税的分布</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文将地方公共品供给与地方营业税同时纳入企业区位选择框架，并以空间滞后刻画财政外部性，为地方公共部门模型中企业跨辖区流动机制提供了实证支持；作者明确指出其估计不能区分不同模型，也不能得出福利结论。</p></div><div class="field"><h3>方法优点</h3><p>利用RES Act带来的风能与农业用地外生变化以及财政均衡参考税率作为工具变量，识别策略有制度依据；控制函数法结合固定效应与空间滞后，同时处理内生性与空间相关；稳健性检验较全面（替代权重、剔除控制变量、替代工具、产业异质性）。</p></div><div class="field"><h3>局限</h3><ul><li>作者明确指出基准固定效应估计不能解释为因果效应，控制函数法依赖工具变量有效性。</li><li>作者指出工具变量若在空间上相关则不能解决内生性问题（原文脚注6）。</li><li>作者指出估计不能区分不同地方公共部门模型，也不能得出福利结论；福利含义取决于空间财政政策互动的符号与大小，文献中仍有争议。</li><li>PIGS的跨辖区效应在全样本中被拒绝，仅在部分维度与子样本中出现，空间外溢证据有限。</li><li>运输密集度基于2009年DAFNE数据计算，而样本期为1998-2006年，存在时间错配（原文脚注45说明DAFNE在2000年代中期前覆盖较差）。</li><li>导读基于节选文本，部分表格与附录内容不完整，无法确认全部系数与检验细节。</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量的排他性约束存在讨论空间：风能与农业用地可能通过地方经济活动、农业收入等渠道直接影响新企业创办，而非仅通过PIGS与营业税；作者用玉米工具与风力机组建设检验回应，但无法完全排除。参考税率虚拟变量的排他性也依赖财政均衡制度细节。空间工具相关性问题作者自己指出未解决。</p></div><div class="field"><h3>替代解释</h3><p>新企业创办数量变化可能由地方经济周期、集聚经济、党派与选举周期、邻居政策变化等随时间变化的不可观测因素驱动，作者已将这些列为内生性来源并尝试控制；风能建设本身可能直接带动地方经济或计入新企业登记，作者以风力机组多为个人建设且无全职雇员为由排除，但该论证依赖登记口径。</p></div><div class="field"><h3>未决问题</h3><ul><li>地方财政政策的福利含义（最优财政分权水平）无法从本文估计中得出。</li><li>PIGS跨辖区外溢在何种维度与子样本中稳健存在，仍需进一步确认。</li><li>工具变量在空间相关情形下的识别问题未完全解决。</li><li>地方营业税与PIGS同时调整时对企业创办的联合效应与预算约束下的政策组合效应未充分展开。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>地方公共品供给与企业区位选择的因果识别（更多外生政策冲击）。</li><li>空间财政互动（税收竞争与公共品竞争）的福利评估。</li><li>家庭导向公共品对家庭密集型产业区位的异质性影响。</li><li>财政均衡制度对地方税收政策行为的约束与外溢。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">新企业创办（firm foundations）</span><span class="tag">地方营业税（local business tax）</span><span class="tag">地方公共品资本存量（PIGS capital stock）</span><span class="tag">空间滞后与财政外部性</span><span class="tag">以邻为壑（beggar-thy-neighbor）</span><span class="tag">控制函数法（control function approach）</span><span class="tag">财政均衡方案参考税率</span><span class="tag">可再生能源法（RES Act）</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Guimarães et al. (2003)：泊松模型估计可解释为条件Logit模型，适用于区位决策建模。</li><li>Arauzo-Carod and Manjón-Antolín (2012)：泊松模型用于估计地理分布回归变量的效应。</li><li>Bénassy-Quéré et al. (2007)：国家层面政府支出与企业活动的正相关估计。</li><li>Langenmayr and Simmler (2018)：模拟德国风力涡轮机利润与地方营业税基的关系。</li><li>Devereux et al. (2008)、Baskaran and Hessami (2014)、Parchet (2019)：空间财政政策互动的实证证据。</li><li>Keen and Konrad (2013)、Siggelkow (2018)、Hopp and Kriebel (2019)：联邦制下税收竞争与税收协调的文献综述。</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

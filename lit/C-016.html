@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place-Based Preferential Tax Policy and Industrial Development: Evidence from India&#x27;s Program on Industrially Backward Districts · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-016 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Place-Based Preferential Tax Policy and Industrial Development: Evidence from India&#x27;s Program on Industrially Backward Districts</h1>
+  <p class="cn-title">地方优惠税收政策与产业发展：印度工业落后地区计划证据</p>
+  <p class="meta"><b>Rana Hasan, Yi Jiang, Radine Michelle Rafols</b> · 2021 · Journal of Development Economics · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、发展经济学、公共财政</p>
+  <div class="kwbar"><span class="kwchip">企业区位选择<small>location choice · Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics</small></span><span class="kwchip">空间溢出<small>spatial spillovers · Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">断点回归 / 边界设计 · Regression Discontinuity / Spatial Boundary Design</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-016</span><a href="../papers_pdf/C-016.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-016.pdf#view=FitH" title="Place-Based Preferential Tax Policy and Industrial Development: Evidence from India&#x27;s Program on Industrially Backward Districts PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>印度经济活动空间分布高度集中，工业发展围绕大城市和少数邦集聚，地区差距随时间扩大（如Ghosh等1998报告人均邦内生产总值变异系数从1950-51年的25%升至1993-94年的35%），尽管平衡区域发展自第二个五年计划以来一直是印度政府的关键政策目标。1993年《财政法》为所谓&#x27;落后&#x27;邦和联邦属地的新工业企业引入税收假期后，政府收到来自其余14个非落后邦工业困难县区的类似财政支持请求，由此产生了1994年《财政法》下的落后县区计划。本文旨在评估该计划对当地工业发展的影响。</p></div><div class="field"><h3>研究问题</h3><p>印度落后县区计划（对落后县区新工业企业提供所得税假期）是否促进了当地工业发展？其短期效应如何、是否通过企业进入而非现有企业扩张实现、是否影响企业正规化、是否产生空间溢出效应，以及计划结束后效应是否持续？</p></div><div class="field"><h3>研究假说</h3><ul><li>地方优惠税收政策可能诱导制造业企业进入落后县区，从而促进当地工业发展</li><li>税收优惠更可能诱导轻制造业发展，而重制造业在欠发达地区面临更复杂严重的约束，较难被推动</li><li>计划可能（无意中）使落后县区现有企业更多被经济普查捕获，从而影响估计结果</li><li>地方性政策可能对地理和经济上接近处理地区的未处理地区产生空间溢出（正或负）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>在核心样本（分级分数351至650的县区）中，落后县区合格制造业的企业数量和就业比非落后县区高36%，统计显著（1%或5%水平），相当于计划实施四年间制造业年均增长快8%</li><li>效应主要由轻制造业驱动：落后县区轻制造业企业数量和就业增长59%（年均额外12.3%），而重制造业效应约18%但不统计显著</li><li>企业数量和就业的估计效应几乎相同，表明平均企业规模变化很小，就业影响由企业进入而非现有企业增长驱动，与计划针对新企业相一致</li><li>对不合格产业（初级、采矿、建筑、公用事业和服务业）的估计小且不显著，表明计划对不合格产业的集聚溢出有限</li><li>总体（不区分产业）效应点估计为正（企业数0.114、就业0.133）但缺乏统计精度</li><li>对未处理地区存在净负空间溢出，这些地区在地理和经济上接近处理地区，但幅度不足以完全抵消计划的正面效应</li><li>短期效应在计划结束后并不持续（结论部分指出）</li><li>结果不太可能由更多企业因税收豁免而注册并被经济普查纳入所驱动</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将地方性政策评估文献扩展到发展中国家，特别是以缩小地理差距为目标、针对欠发达地区的政策类型</li><li>利用计划在全国范围、县区层面实施且仅新企业合格的特征，实施独特的断点回归识别策略，并得出与Chaurey（2017）不同的结论（后者研究印度新工业政策，发现无空间转移证据）</li><li>补充关于企业区位和增长对地方税收反应的文献，考察工业企业对大规模优惠税收政策的进入和正规化决策</li><li>强调在设计地方性政策时应关注空间转移问题</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>原文未说明（论文未设专门理论章节；政策背景基于平衡区域发展目标与税收激励的企业区位选择逻辑）</p></div><div class="field"><h3>关键假设</h3><ul><li>县区分级分数由八个财务、基础设施和工业指标按全国平均的百分比加权构成，地方政府难以操纵分数以获取资格（图2显示 cutoff 处无可见堆积）</li><li>在核心样本（分级分数351至650）内，处理县区与未处理县区在1991年预处理特征上无统计显著差异</li><li>仅新工业企业合格，且须在1994年10月1日至2000年3月31日期间开始制造或生产</li><li>税收优惠对公共和私人有限公司（1990年代大部分时间企业税率40%-45%）较为可观，而对收入较低的小企业吸引力较小</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>税收假期降低落后县区新工业企业的税负，提高其预期税后利润，诱导企业进入</li><li>企业进入而非现有企业扩张带来就业增长（企业数与就业估计效应几乎相同）</li><li>轻制造业劳动密集、使用较轻原材料，对税收激励更敏感；重制造业资本密集、使用笨重原材料，在欠发达地区面临更复杂严重的约束</li><li>计划可能通过政策引致的生产增加对投入和服务的需求产生正空间溢出，也可能通过企业从邻近未处理地区转移产生负空间溢出</li></ul></div><div class="field"><h3>变量关系</h3><p>处理变量（落后县区身份，由分级分数是否低于500决定）→ 合格制造业（尤其轻制造业）的企业数量和就业增加；对不合格产业无显著影响；对邻近未处理地区产生净负空间溢出；对企业正规化率的影响不显著（概率估计6%-8%但不显著）</p></div><div class="field"><h3>机制链条</h3><ul><li>分级分数低于500 → 县区获得落后身份 → 新工业企业享受所得税假期 → 轻制造业企业进入增加 → 企业数量和就业增长 → 对邻近未处理地区产生净负空间溢出</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>印度1998年和2005年经济普查（EC 1998、EC 2005）的企业层面数据；1991年初级人口普查摘要（PCA 1991）的县区层面数据；《所得税法》&#x27;全印度分级表&#x27;公布的县区分级分数</p></div><div class="field"><h3>样本期</h3><p>政策实施期为1994年10月1日至2000年3月31日；结果变量使用EC 1998和EC 2005数据；预处理特征来自PCA 1991</p></div><div class="field"><h3>变量</h3><ul><li>处理变量：落后县区身份（分级分数低于500，另加三个例外县区）</li><li>结果变量：按2位行业×县区汇总的企业数量和就业（以log(Y+1)转换）</li><li>行业分类：68个2位行业分为16个合格行业（9个重制造业、7个轻制造业）和52个不合格行业（初级、采矿、建筑、公用事业和服务业），另设&#x27;排除&#x27;类别</li><li>控制变量：县区面积（对数）、人口（对数）、工人参与率、识字率、初级工人（对数）、制造业工人（对数）、主要工人（对数），以及邦虚拟变量和2位行业虚拟变量</li><li>分级分数：八个指标按全国平均的百分比加权求和（权重为1、2或3），并归一化为原分数除以500再减1</li></ul></div><div class="field"><h3>计量模型</h3><p>断点回归设计（RDD），以分级分数为运行变量、500为 cutoff，估计方程(1)-(3)；标准误在县区层面聚类；核心样本为分级分数351至650的县区</p></div><div class="field"><h3>识别策略</h3><p>利用政府按分级分数是否低于500决定落后县区身份这一规则实施断点回归；检验分级分数在 cutoff 处无堆积（图2），并检验核心样本内预处理县区特征在 cutoff 处无统计显著差异（表3右面板）</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（正文节选未包含专门的内生性处理章节；识别主要依赖RDD设计及预处理特征平衡检验）</p></div><div class="field"><h3>稳健性检验</h3><p>使用log(Y)替代log(Y+1)（有效样本减少12%，系数仅轻微变化）；采用两种替代的&#x27;排除&#x27;类别定义（更保守和更自由），估计几乎相同；剔除1-2名员工的小企业（占EC 1998企业约79%）重新估计；识别并控制三项与样本部分重叠的其他地方性政策（如运输补贴计划）；对全样本及分级分数251至850的限制样本估计方程(1)-(3)</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：各邦落后与非落后县区分布（全样本与核心样本）</li><li>图1：中央邦落后与非落后县区空间分布</li><li>表2：1998年按产业类别和处理状态的企业与就业汇总统计</li><li>图2：分级分数分布（检验 cutoff 处无堆积）</li><li>表3：PCA 1991预处理县区变量的T检验（全样本与核心样本）</li><li>图3：1998年按县区2位行业的企业数量和就业相对分级分数的分布</li><li>表4：1998年对企业数量和就业的计划影响（基准RDD结果）</li><li>表5：稳健性检验主要结果</li><li>表9：2005年按产业类别和处理状态的企业与就业汇总统计</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>论文未设专门理论模型，其贡献主要在实证识别与政策评估层面：利用全国性、县区层面、仅新企业合格的政策特征实施RDD，为发展中国家地方性政策评估提供了较可信的因果证据，并补充了企业区位对地方税收反应的文献。</p></div><div class="field"><h3>方法优点</h3><p>识别策略较为清晰：分级分数由八个独立指标构成、地方政府难以操纵，cutoff 处无堆积；核心样本内预处理特征平衡；标准误在县区层面聚类；稳健性检验较全面（变换函数形式、替代排除类别定义、剔除小企业、控制其他重叠政策、限制样本范围）。</p></div><div class="field"><h3>局限</h3><ul><li>正文缺失理论章节与稳健性章节的完整内容，部分稳健性检验细节无法从现有文本确认</li><li>核心样本仅包含分级分数351至650的县区，结论主要适用于&#x27;条件最好的落后县区&#x27;，外部有效性有限</li><li>总体（不区分产业）效应缺乏统计精度</li><li>计划结束后效应不持续的具体估计结果在节选中未完整呈现</li><li>正规化影响的估计不显著，相关结论需谨慎</li></ul></div><div class="field"><h3>识别问题</h3><p>RDD的有效性依赖 cutoff 附近县区的可比性；尽管核心样本内预处理特征平衡，但样本量较小（核心样本77个县区），统计功效有限；三个分级分数超过500的例外县区（Idukki、Wayanad、Jalapaiguri）可能影响 cutoff 附近的识别；其他同期地方性政策（如运输补贴计划）可能污染处理状态，作者虽识别了三项重叠政策，但完全排除干扰的难度较大。</p></div><div class="field"><h3>替代解释</h3><p>企业数量和就业的增长可能部分反映现有企业因税收豁免而注册、从而被经济普查更多捕获（作者对此进行了检验并认为不太可能驱动结果）；增长也可能源于其他同期政策或总体经济趋势而非该计划；轻制造业的显著效应可能反映其本身在落后县区更易扩张的行业特征，而非税收激励的差异化作用。</p></div><div class="field"><h3>未决问题</h3><ul><li>计划结束后效应为何不持续？其长期动态机制原文未充分说明</li><li>空间溢出的具体规模与作用渠道（投入需求联系 vs. 企业转移）原文未说明</li><li>正规化决策的因果效应不显著，税收激励对企业正规化的作用仍不清楚</li><li>重制造业为何未显著受益，其约束机制原文未说明</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>地方性税收优惠政策在计划结束后的长期效应与持续性</li><li>地方性政策的空间转移效应及其福利含义</li><li>税收激励对企业正规化决策的影响</li><li>重制造业在欠发达地区发展的约束条件与配套政策</li><li>不同地方性政策工具（税收豁免 vs. 基础设施投资 vs. 补贴）的比较评估</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">地方性政策（place-based policy）</span><span class="tag">空间溢出（spatial spillovers）</span><span class="tag">优惠税收/税收假期</span><span class="tag">落后县区</span><span class="tag">断点回归设计（RDD）</span><span class="tag">非正规部门/企业正规化</span><span class="tag">分级分数（gradation score）</span><span class="tag">轻制造业与重制造业</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Chaurey (2017) 关于印度新工业政策的研究（本文直接对话的文献）</li><li>Givord et al. (2013) 关于法国城市自由区计划空间转移效应的研究</li><li>Wang (2013) 关于中国经济特区的研究</li><li>Shenoy (2018) 关于印度北阿坎德邦综合政策包的研究</li><li>Greenstone et al. (2010) 关于百万美元工厂选址的研究（核心样本策略的参照）</li><li>Duranton et al. (2011) 关于英国地方税收对企业就业与进入影响的研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

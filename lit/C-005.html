@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Some Causal Effects of an Industrial Policy · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-005 · C 模块 · 区域政策与地方导向政策</p>
+  <h1>Some Causal Effects of an Industrial Policy</h1>
+  <p class="cn-title">产业政策的一些因果效应</p>
+  <p class="meta"><b>Chiara Criscuolo, Ralf Martin, Henry G. Overman, John Van Reenen</b> · 2019 · American Economic Review · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、产业政策评估、劳动经济学、公共经济学</p>
+  <div class="kwbar"><span class="kwchip">资本成本<small>cost of capital · 企业投融资与地方税收激励</small></span><span class="kwchip">金融摩擦<small>financial frictions · Vol.5 Housing, Finance and the Macroeconomy</small></span><span class="kwchip">多重均衡<small>multiple equilibria · Vol.4 Agglomeration and Economic Geography</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">工具变量 / 巴蒂克冲击 · Instrumental Variables / Shift-Share (Bartik)</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-005</span><a href="../papers_pdf/C-005.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-005.pdf#view=FitH" title="Some Causal Effects of an Industrial Policy PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>产业政策在世界范围内普遍存在，但对其因果效应的微观计量分析却出奇地少（原文结论部分明确指出）。本文利用欧盟规则变化导致英国区域选择性援助（RSA）项目地区资格标准发生的外生变化，来识别投资补贴的因果效应。</p></div><div class="field"><h3>研究问题</h3><p>地区获得更高投资补贴资格是否会增加就业、降低失业？效应通过何种边际（集约边际还是外延边际）实现，在不同规模企业间是否存在异质性，是否存在一般均衡效应与&#x27;大推动&#x27;式的动态效应？</p></div><div class="field"><h3>研究假说</h3><ul><li>投资补贴应对投资产生正向效应（原文模型总结部分提出该预测）</li><li>投资补贴应增加受补贴地区的就业并降低失业</li><li>效应可能主要来自小企业（原文摘要指出效应仅存在于小企业）</li><li>若存在&#x27;大推动&#x27;动态效应，则取消补贴后就业收益仍可持续（原文检验的假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>有资格获得更高补贴的地区显著增加了就业并降低了失业；最高投资补贴率每提高10个百分点，制造业就业约增加10%（摘要）</li><li>效应仅存在于小企业：大企业接受补贴但不增加就业（摘要）</li><li>制造业就业在预测补贴资格上升的地区下降显著更少，失业下降约快7%（图3、图4及正文）</li><li>非制造业就业的IV系数不显著（表4 Panel C）</li><li>未发现支持&#x27;大推动&#x27;假说的证据：失去补贴地区的负向就业效应至少与获得补贴地区的正向效应相当（第VI.E节）</li><li>对工资和人口密度等一般均衡价格效应的影响与零无显著差异（第II.C节）</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>利用欧盟规则变化构造地区资格的工具变量，为产业政策提供因果识别（摘要与第III节）</li><li>在多个聚合层次（ward、TTWA、工厂与企业）上估计政策效应，区分集约边际与外延边际及企业规模异质性（第III节）</li><li>发现效应集中于小企业，并尝试用信贷约束假说解释（第VI节）</li><li>给出每岗位成本估算，并据此对选择性基于地方的产业政策给出比既有文献更积极的评价（第VI.D节）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>Hall-Jorgenson资本成本框架（如King 1974）：投资补贴φ降低企业资本成本，在最优行为下资本存量一单位变化带来的税后利润变化等于单位资本成本（第II.A节）。</p></div><div class="field"><h3>关键假设</h3><ul><li>企业按Hall-Jorgenson框架最优调整资本存量（第II.A节）</li><li>基准情形先考虑无金融摩擦的世界（第II.A节）</li><li>RSA总支出仅占英国总投资的0.065%，故一般均衡效应不太可能很大（第II.C节）</li><li>折旧 allowances 按总投资给予（第II.A节）</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>投资补贴降低资本成本→刺激投资→增加劳动需求→地区就业上升、失业下降</li><li>小企业可能面临更强金融摩擦/信贷约束，因而对补贴更敏感（第VI节讨论）</li><li>若存在&#x27;大推动&#x27;，补贴可使地区跃迁至新均衡，取消补贴后就业收益仍持续（第VI.E节检验，未获支持）</li></ul></div><div class="field"><h3>变量关系</h3><p>核心政策变量NGE（最高投资补贴率，0–35%）为处理变量；结果变量包括就业（制造业与非制造业）、失业、投资、产出、生产率、企业进入退出、工厂数量、工资与人口密度。理论预期NGE与投资、就业正相关，与失业负相关。</p></div><div class="field"><h3>机制链条</h3><ul><li>欧盟规则变化 → 地区RSA资格（NGE）外生变动 → 企业资本成本下降 → 投资与劳动需求上升 → 地区制造业就业增加、失业下降（主要来自小企业）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>匹配SAMIS（RSA管理数据库）、IDBR（跨部门商业登记，含每个机构的就业、位置与行业）与ARD（年度受访者数据库）；失业数据来自ONS Nomis的地方劳动力市场统计（第IV.A节）。</p></div><div class="field"><h3>样本期</h3><p>基准样本自1997年开始至2004年（1997为首个样本年，因失业统计自该年起空间一致、IDBR始于1994年但早期可靠性有问题）；稳健性检验使用1986年以来的更长时间段（第IV.A节脚注15、第V节）。</p></div><div class="field"><h3>变量</h3><ul><li>NGE：地区r在t年可获得最高投资补贴率，取值0–35%（关键政策变量）</li><li>制造业就业（主要结果变量，取ln(1+L)）</li><li>失业（claimant count，取对数）</li><li>非制造业就业</li><li>ln(RSA补贴额)</li><li>制造业工厂数量（外延边际）</li><li>企业层面就业、资本投资、产出、TFP</li><li>企业规模、企业年龄（异质性分析）</li><li>结构基金（稳健性中控制）</li></ul></div><div class="field"><h3>计量模型</h3><p>地区层面：y_{r,t}=λ1·NGE_{r,t}+η_r+τ_t+v_{r,t}；通过差分消除地区固定效应得Δy_{r,t}=λ1·ΔNGE_{r,t}+πX_{r,93}+τ_t+Δv_{r,t}，以Δz_{r,t}=(θ00−θ93)X_{r,93}为工具变量进行2SLS，同时报告OLS、简化式与第一阶段（第III节，式(2)、(6)）。另在TTWA、工厂与企业层面估计。</p></div><div class="field"><h3>识别策略</h3><p>利用欧盟规则变化导致的地区RSA资格外生变动；基于规则参数（1993年与2000年资格规则估计系数θ）构造预测资格变化的工具变量Δz_{r,t}，将地区&#x27;随机化&#x27;进入或退出补贴资格（第III、V节）。</p></div><div class="field"><h3>内生性处理</h3><p>担忧NGE因地区因负向冲击被选入政策而内生；用规则变化工具变量做2SLS。作者指出使用实际资格变化存在预趋势证据，而预测变化无显著差异趋势（第V节、脚注22）。</p></div><div class="field"><h3>稳健性检验</h3><p>剔除可能共线的规则变量重建工具（如用表3后两列估计，就业方程IV系数0.653(0.322) vs 基准0.953(0.260)）；使用更长时段（1986年起）；检验工资等要素价格的一般均衡效应；使用匹配估计量；对零值采用IHS变换或剔除含零地区；控制结构基金（表9 Panel C）（第V、VI节及脚注16、20）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：2000年政策变化前后不同NGE资格地区（ward）数量</li><li>表2：描述性统计</li><li>表3：资格规则变化参数估计</li><li>表4：地区层面回归（以规则变化工具化NGE）</li><li>表5：以规则变化工具化补贴金额</li><li>表8：TTWA层面回归</li><li>表9：外延边际——制造业工厂数量</li><li>表11：企业层面就业、投资、产出与TFP</li><li>图3：支持概率上升vs下降地区的制造业就业变化</li><li>图4：支持概率上升vs下降地区的失业变化</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将Hall-Jorgenson资本成本框架与地区层面政策评估结合，为投资补贴的就业效应提供理论预测，并在实证中检验&#x27;大推动&#x27;等动态假说；对小企业效应给出信贷约束解释的初步检验。</p></div><div class="field"><h3>方法优点</h3><p>利用欧盟规则变化构造工具变量，识别策略较为可信；多聚合层次（ward、TTWA、工厂、企业）交叉验证；同时报告OLS、简化式与第一阶段，透明度较高；对预趋势、共线性、零值处理等做了较充分讨论。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据文本为partial，缺失abstract与intro，研究动机与部分贡献表述可能不完整</li><li>样本止于2004年，作者承认可能低估长期效应（脚注25）</li><li>约90%申请获批，但法律限制使未获批申请无法匹配进行政数据，无法利用其做进一步识别（脚注18）</li><li>成本每岗位并非福利计算，未计入生产率扭曲与资本补贴的静态无谓损失（第VI.D节）</li><li>&#x27;大推动&#x27;检验依赖特定设定，作者也承认RSA强度远低于TVA，外部有效性受限</li></ul></div><div class="field"><h3>识别问题</h3><p>工具变量有效性依赖规则变化仅通过NGE影响结果（排他性），但规则变量（如GDP、失业率）本身可能与地区经济冲击相关；作者承认使用实际资格变化存在预趋势，预测变化虽无显著差异趋势，但预测模型基于1993年协变量，若这些协变量与后续冲击相关仍可能威胁识别；此外，政策同时可能伴随其他区域政策（如结构基金），作者仅部分控制。</p></div><div class="field"><h3>替代解释</h3><p>就业效应可能来自其他同期区域政策或宏观经济冲击而非RSA；小企业效应可能反映企业年龄而非规模（作者引用Haltiwanger等指出小企业未必年轻，并做了年龄交互检验）；就业增加可能只是从邻近地区转移（作者用TTWA层面评估溢出，但未完全排除）；失业下降可能来自劳动力退出而非就业创造。</p></div><div class="field"><h3>未决问题</h3><ul><li>长期（2004年以后）效应如何，是否被低估</li><li>小企业效应究竟由规模还是年龄/信贷约束驱动，作者称做了交互但文本未给出完整结果</li><li>就业效应在多大程度上是区域间转移而非净创造</li><li>补贴的福利成本收益完整核算（含生产率扭曲）</li><li>为何未发现&#x27;大推动&#x27;效应，是政策强度不足还是此类政策本身难以转型</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>延长样本期评估长期动态效应</li><li>更严格地分离信贷约束与企业规模/年龄的机制</li><li>空间溢出与净就业创造的量化</li><li>与其他基于地方的政策（如TVA、结构基金）的比较研究</li><li>补贴退出的非对称效应与政策设计</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">区域选择性援助（RSA）</span><span class="tag">净赠款等价（NGE）</span><span class="tag">受援助地区（Assisted Areas）</span><span class="tag">基于地方的政​​策</span><span class="tag">投资补贴与资本成本</span><span class="tag">工具变量/2SLS</span><span class="tag">集约边际与外延边际</span><span class="tag">大推动假说</span><span class="tag">每岗位成本</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Kline and Moretti (2014a, 2014b) 关于基于地方的政​​策与TVA的研究</li><li>Busso, Gregory, and Kline (2013) 关于地方就业补贴的评估</li><li>Becker, Eggert, and von Ehrlich (2010, 2012, 2013) 关于欧盟结构基金的评估</li><li>Zwick and Mahon (2017) 关于临时税收激励与投资（小企业效应更大）</li><li>Bartik (2010) 与 Glaeser and Gottlieb (2008) 关于每岗位成本与一般均衡的讨论</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

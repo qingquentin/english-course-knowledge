@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can Tax Breaks Beat Geography? Lessons from the French Enterprise Zone Experience · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">C-021 · C 模块 · 地方公共财政与税收竞争</p>
+  <h1>Can Tax Breaks Beat Geography? Lessons from the French Enterprise Zone Experience</h1>
+  <p class="cn-title">税收优惠能战胜地理吗？法国企业区经验</p>
+  <p class="meta"><b>Anthony Briant, Miren Lafourcade, Benoît Schmutz</b> · 2015 · American Economic Journal: Economic Policy · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、城市经济学、公共政策评估</p>
+  <div class="kwbar"><span class="kwchip">劳动供给弹性<small>labor supply elasticity · Vol.6 Local Labor Markets</small></span><span class="kwchip">通勤成本<small>commuting costs · Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries</small></span><span class="kwchip">空间错配<small>spatial mismatch · Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span></div>
+  <div class="note">导读完整度：partial。部分章节原文缺失，未覆盖的内容以「原文未说明」标注。</div>
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · C-021</span><a href="../papers_pdf/C-021.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/C-021.pdf#view=FitH" title="Can Tax Breaks Beat Geography? Lessons from the French Enterprise Zone Experience PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>企业区（EZ）评估文献结论相互冲突，且既有研究很少考察为何某些类似项目在别处失败；作者认为城市地理（目标街区在城市中的位置、通勤难易、地方劳动供给弹性）是项目效果异质性的重要来源。</p></div><div class="field"><h3>研究问题</h3><p>城市地理（空间隔离程度）是否影响法国ZFU企业区税收优惠政策的有效性？具体而言，空间整合型与空间隔离型街区在就业、企业进入与工资上的政策效果是否存在差异？</p></div><div class="field"><h3>研究假说</h3><ul><li>原文未说明（摘要与引言部分缺失，未明确列出正式假说）</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>ZFU项目在空间整合型街区创造了更多就业。</li><li>项目对本地工资的影响只在更隔离的街区可见。</li><li>若只看平均效应，会得出项目主要是挤出（displace）既有企业的结论；但较低的空间隔离程度是企业从零新建（creations）决策的明显决定因素。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>将城市地理（空间隔离）引入企业区政策评估，解释同类项目效果异质性的来源。</li><li>区分企业进入中的纯新建（creation）与地理转移（transfer），揭示平均效应掩盖的机制。</li><li>构建基于BD-TOPO地形数据库的空间隔离指标（隔离度、可达性、中心性及综合指数）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>以地方劳动供给弹性与通勤可及性为核心：街区在城市中的位置决定人们进出该街区的难易，进而决定地方劳动供给弹性，从而影响企业区税收优惠能否转化为就业与工资收益。</p></div><div class="field"><h3>关键假设</h3><ul><li>街区特征只影响结果变量的水平，不影响其演变（在结果变量为增长率时该假设合理）。</li><li>处理前处理组与对照组在无政策时会遵循相同趋势（平行趋势假设）。</li><li>空间隔离指标（基于2006年BD-TOPO）与项目并非联合决定，或该问题为二阶重要。</li><li>以街区在隔离指标分布中的相对位次（秩）而非指标精确值来衡量地理隔离更重要。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>空间约束高、通勤困难的隔离街区：政策可提高既有低迷人口的收入，但难以吸引企业、创造就业。</li><li>空间整合街区：劳动供给弹性较高，企业更容易获得劳动力，政策更能创造就业。</li><li>在失业高、企业密度低为政策主要问题的地区，只有空间整合街区才能同时解决失业与企业密度问题。</li></ul></div><div class="field"><h3>变量关系</h3><p>空间隔离程度调节税收优惠对就业、企业进入（新建与转移）和工资的影响：整合街区就业与企业新建效应更强，隔离街区工资效应更明显。</p></div><div class="field"><h3>机制链条</h3><ul><li>街区城市地理（隔离/可达性/中心性）→ 通勤难易与地方劳动供给弹性 → 企业选址与新建决策、就业创造 → 本地工资</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>SIRENE行政数据库（INSEE，企业存量与进入流量，区分新建与转移）；DADS行政数据库（雇主申报的就业与工资数据）；BD-TOPO地形数据库（法国国家地理研究所，2006年版，用于构建空间隔离指标）；GIS SG-CIV。</p></div><div class="field"><h3>样本期</h3><p>主要估计样本为2002–2006年（受SIRENE与DADS地理编码起始年份及2007年ZFU扩围、行业分类变化限制）。</p></div><div class="field"><h3>变量</h3><ul><li>企业进入流量（establishment inflows），区分纯新建（creations）与地理转移（transfers）</li><li>就业：广延边际（岗位数）与集约边际（工作小时数）</li><li>本地工资：小时净工资的均值及不同分位数</li><li>处理变量 T_iτ = 1_{τ≥t0} × 1_{i∈ZFU2G}，t0=2004</li><li>空间隔离指标：隔离度指数（cutoff与buffer子指数平均）、可达性指数（距离与集水区子指数平均）、中心性指数（四个市场潜力指标秩平均）、综合隔离指数</li><li>按综合隔离指数中位数划分的空间整合型（H）与空间隔离型（L）街区</li></ul></div><div class="field"><h3>计量模型</h3><p>增广双重差分（DD）框架：ΔY_iτ = α_τ + βT_iτ + ε_iτ，其中Y取对数，α_τ为时间虚拟变量；按地理类型分样本估计 ΔY_iτ = α_g(i)τ + β_g(i)T_iτ + ε_iτ，比较β_H与β_L；并进一步引入街区固定效应。</p></div><div class="field"><h3>识别策略</h3><p>以ZRU为对照组、ZFU2G为处理组的双重差分；按综合空间隔离指数中位数将样本分为空间整合型与空间隔离型两个子样本分别估计，比较处理效应差异。</p></div><div class="field"><h3>内生性处理</h3><p>作者指出按地理特征分样本存在选择问题（地理特征可能与未观测的项目选择标准相关）；表2显示无条件均值差异显著，但控制同一都市区（MA）固定效应后差异趋于消失；解决方案是引入街区固定效应以控制未观测地理异质性对结果变量演变的影响。</p></div><div class="field"><h3>稳健性检验</h3><p>对处理前效应（pretreatment effects）进行稳健性检验（利用可回溯至1995年的企业进入数据）；对IRIS划分的50%面积阈值进行敏感性分析（在线附录）；在线附录还考察处理效应的时间演变、指标构造的替代方案及指标与个体流动模式的相关性。</p></div><div class="field"><h3>关键图表</h3><ul><li>图1：Évreux的ZFU边界处由高流量道路造成的隔离（severance）</li><li>图2：Lille某ZFU到火车/地铁站的可达性</li><li>图3：街区样本筛选流程（751 ZUS → 700 → 389 ZRU → 剔除45个ZFU1G与52个ZFU2G → 41个处理组+292个对照组）</li><li>图4：四个空间隔离指数的分布</li><li>表1：空间隔离指标（cutoff、buffer、距离、集水区、市场潜力）</li><li>表2：ZFU2G与ZRU的地理差异及控制MA固定效应后的系数</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将城市地理与地方劳动供给弹性纳入地方导向政策的效果分析框架，为解释企业区项目跨国、跨地区效果异质性提供了可检验的地理机制。</p></div><div class="field"><h3>方法优点</h3><p>使用行政全样本数据而非抽样调查；区分企业新建与转移，避免把地理转移误读为净就业创造；用GIS地形数据构建多维空间隔离指标并做秩标准化聚合；以ZRU为对照组提高可比性；对处理前趋势与阈值选择做稳健性检验。</p></div><div class="field"><h3>局限</h3><ul><li>导读所依据的文本为部分节选，缺失摘要、引言、理论、结果与结论章节，因此假说、完整回归结果与结论细节无法从现有文本确认。</li><li>空间隔离指标仅使用2006年版BD-TOPO，缺乏历史版本，可能与项目存在联合决定问题（作者自认为二阶重要）。</li><li>BD-TOPO不提供公交线路信息，可达性度量可能不完整。</li><li>样本期限制在2002–2006年，难以评估长期效应。</li><li>按地理类型分样本估计会损失自由度，作者因此无法在分样本同时引入街区固定效应。</li></ul></div><div class="field"><h3>识别问题</h3><p>按空间隔离程度分样本的DD估计面临选择偏误：地理特征可能与未观测的项目选择标准相关；虽然控制MA固定效应后组间差异趋于消失，但平行趋势假设在分样本中是否成立、以及2006年地理指标的内生性，仍构成识别上的潜在威胁。</p></div><div class="field"><h3>替代解释</h3><p>就业与工资效应差异也可能由街区初始经济结构、人口构成、行业构成或地方劳动力技能水平差异驱动，而非空间隔离本身；企业新建的增加也可能反映的是周边地区企业的重新注册或统计口径变化。</p></div><div class="field"><h3>未决问题</h3><ul><li>空间隔离通过劳动供给弹性影响政策效果的具体弹性大小与传导路径，原文未说明。</li><li>政策效应的长期持续性（2006年之后）无法从现有文本确认。</li><li>隔离街区工资效应与整合街区就业效应之间的福利含义比较，原文未说明。</li><li>空间隔离指标与未观测选择标准之间的定量关系，原文未说明。</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将空间隔离指标应用于其他国家的企业区或地方导向政策评估。</li><li>结合个体通勤与居住流动微观数据，直接检验劳动供给弹性机制。</li><li>评估ZFU3G（2006年）及后续扩围的长期效应。</li><li>构建内生的企业区位选择结构模型，区分政策效应与地理排序效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">企业区（ZFU）</span><span class="tag">地方导向政策（place-based policy）</span><span class="tag">空间隔离（spatial isolation）</span><span class="tag">城市隔离度（urban severance）</span><span class="tag">可达性（accessibility）</span><span class="tag">中心性（centrality）</span><span class="tag">地方劳动供给弹性</span><span class="tag">双重差分（DD）</span><span class="tag">企业新建与地理转移</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Glaeser and Gottlieb (2008)（原文引用的地方导向政策批评文献）</li><li>Rathelot and Sillard (2007)（原文引用的先驱研究，IRIS作为观测单位的依据）</li><li>Quantin (2012)（原文引用的ZFU2G新雇员工居民比例数据）</li><li>Briant, Combes, and Lafourcade (2010)（原文引用的可修改面积单元问题研究）</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

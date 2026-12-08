@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tall Buildings and Land Values: Height and Construction Cost Elasticities in Chicago, 1870-2010 · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">D-013 · D 模块 · 土地价值与城市更新</p>
+  <h1>Tall Buildings and Land Values: Height and Construction Cost Elasticities in Chicago, 1870-2010</h1>
+  <p class="cn-title">高层建筑与土地价值：芝加哥建筑高度与建设成本弹性（1870-2010）</p>
+  <p class="meta"><b>Gabriel M. Ahlfeldt, Daniel P. McMillen</b> · 2018 · Review of Economics and Statistics · 期刊论文</p>
+  <p class="meta">研究领域：城市经济学、区域经济学、建筑经济学</p>
+  <div class="kwbar"><span class="kwchip">单中心模型<small>monocentric city model · Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics</small></span><span class="kwchip">替代弹性<small>elasticity of substitution · Vol.6 Quantitative Regional Economics</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · D-013</span><a href="../papers_pdf/D-013.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/D-013.pdf#view=FitH" title="Tall Buildings and Land Values: Height and Construction Cost Elasticities in Chicago, 1870-2010 PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>城市正在经历前所未有的垂直增长，但摩天大楼的经济学实证研究不足。现有文献对决定城市垂直性的驱动因素研究有限，且高层建筑投资巨大、寿命长，对城市空间结构有持久影响。</p></div><div class="field"><h3>研究问题</h3><p>高层建筑高度对土地价格的弹性是多少？建设成本对高度的弹性是多少？土地与资本之间的替代弹性是多少？这些弹性如何随时间变化并解释城市垂直结构？</p></div><div class="field"><h3>研究假说</h3><ul><li>高层建筑高度对土地价格有正弹性，且该弹性随时间增加（由于建筑技术进步和区划放松）。</li><li>建设成本对高度的弹性为正且随高度增加（凸性），住宅建筑高于商业建筑。</li><li>额外空间对高度的弹性为正，反映了高层建筑需要更多周边空地。</li><li>土地与资本之间的替代弹性小于1，且商业建筑高于住宅建筑。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>2000年商业建筑的高度对土地价格弹性为45%，住宅建筑为30%；该弹性在100年间大约翻倍。</li><li>每层建筑面积建设成本对高度的弹性从25%（小型建筑）到超过1（超高层建筑），且住宅高于商业。</li><li>额外空间对高度的弹性在10%到15%之间。</li><li>推导出的土地与资本替代弹性：商业高层建筑77%，住宅高层建筑48%，均小于1，且小于小型住宅结构的约1的估计。</li><li>商业建筑的高度弹性大于住宅，因为替代弹性更大且建设成本弹性更低，这有助于解释商业活动在中心商务区的高度集中。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>提供了新的高层建筑高度对土地价格弹性的估计，覆盖140年面板数据。</li><li>首次估计了高层建筑的建设成本对高度弹性、额外空间对高度弹性，并推导出土地与资本替代弹性。</li><li>将供给侧的替代弹性与建设成本函数引入对城市垂直结构和土地利用空间格局的解释。</li><li>构建了独特的微观地理数据集，匹配高层建筑与土地价格面板。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>基于标准城市均衡模型（Alonso-Muth-Mills）和CES生产函数，将建筑服务生产视为土地和资本的组合，开发商利润最大化决定建筑高度。</p></div><div class="field"><h3>关键假设</h3><ul><li>建筑服务的生产函数为规模报酬不变、凹的CES函数。</li><li>资本价格标准化为1，零利润条件决定土地价格作为剩余。</li><li>建设成本函数关于高度是凸的：K = c S^θ F，其中θ为成本对高度的弹性。</li><li>地块面积与建筑占地面积的关系为 L = l S^λ T，λ为额外空间对高度的弹性。</li><li>需求侧因素（如便利设施、集聚经济）影响高度和土地价格，但不影响高度对土地价格的弹性。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>土地价格上升促使开发商用资本替代土地，增加建筑高度。</li><li>替代弹性σ越大，高度对土地价格的弹性越大。</li><li>建设成本函数越凸（θ越大），高度对土地价格的弹性越小。</li><li>额外空间需求随高度增加（λ&gt;0），会削弱高度对土地价格的弹性，但可能迫使建筑更高以达到合意的空间量。</li><li>商业建筑因替代弹性更大、建设成本弹性更低，对土地价格更敏感，导致商业活动在中心区更高密度集中。</li></ul></div><div class="field"><h3>变量关系</h3><p>高度对土地价格的弹性 β = σ/(1+θ-λ)。其中σ为土地与资本替代弹性，θ为建设成本对高度的弹性，λ为额外空间对高度的弹性。β为正且小于1（因为σ&lt;1+θ-λ）。</p></div><div class="field"><h3>机制链条</h3><ul><li>土地价格上升 → 开发商用资本替代土地 → 建筑高度增加</li><li>替代弹性σ越大 → 高度对土地价格弹性β越大</li><li>建设成本弹性θ越大 → β越小</li><li>额外空间弹性λ越大 → β越小</li><li>商业建筑σ更大、θ更小 → β更大 → 商业活动更倾向高层集聚</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>高层建筑数据来自Emporis.com和全球高层建筑数据库；土地价格数据来自Hoyt和Olcott（1870s-1900s）、Olcott（1910s-1990s）以及空地交易和Olcott（2000s-2010s）；建设成本数据来自部分建筑子样本。</p></div><div class="field"><h3>样本期</h3><p>1870-2010年</p></div><div class="field"><h3>变量</h3><ul><li>建筑高度（S）：楼层数或米数</li><li>土地价格（r）：每单位土地价格</li><li>建设成本（K）：每单位建筑面积成本</li><li>建筑面积（F）</li><li>建筑占地面积（T）</li><li>地块面积（L）</li><li>距CBD距离</li><li>距密歇根湖距离</li><li>距芝加哥河距离（0.1英里内虚拟变量）</li><li>建设年份</li></ul></div><div class="field"><h3>计量模型</h3><p>基准回归：ln(S_it) = α_t + β ln(r_it) + ε_it，其中α_t为十年建设成本固定效应。辅助回归：ln(K/F)_it = α_t + θ ln(S_it) + ε_it 估计θ；ln(F/L)_it = α_t + γ ln(S_it) + ε_it 估计λ（λ=1-γ）。</p></div><div class="field"><h3>识别策略</h3><p>利用土地价格的外生空间变异和时间变异，匹配建筑位置和建设年份，控制十年固定效应。通过辅助回归估计θ和λ，结合高度弹性β推导替代弹性σ。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（但指出需求侧因素不应控制，因为土地价格是剩余，且测量误差不太可能导致衰减偏误）。</p></div><div class="field"><h3>稳健性检验</h3><p>原文未说明（正文缺失稳健性章节）。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：按建设年代分组的描述性统计</li><li>表3：土地价格和高度梯度的参数估计</li><li>表4：混合梯度估计（包含CBD距离、湖泊、河流等）</li><li>图5：土地价格和高度梯度的时空热图</li><li>图6：距密歇根湖和芝加哥河距离效应</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>将土地与资本替代弹性的估计从低层建筑扩展到高层建筑，并引入建设成本凸性和额外空间需求，丰富了城市垂直结构的供给侧理论。</p></div><div class="field"><h3>方法优点</h3><p>构建了长达140年的微观地理面板数据，匹配建筑与土地价格；利用辅助回归分别估计θ和λ，避免土地价格出现在方程两边；识别策略依赖于土地价格的外生变异。</p></div><div class="field"><h3>局限</h3><ul><li>数据覆盖不完整：建设成本和地块面积信息仅对子样本可用，可能限制θ和λ估计的普遍性。</li><li>缺乏稳健性检验章节，无法评估结果的敏感性。</li><li>未明确处理土地价格的内生性（尽管作者论证需求侧因素不应控制）。</li><li>样本仅限芝加哥，外部有效性有限。</li></ul></div><div class="field"><h3>识别问题</h3><p>土地价格可能与未观测的建筑质量或开发商能力相关，导致遗漏变量偏误；建设成本数据子样本可能非随机；高度和土地价格同时决定，但作者认为土地价格是剩余，需求侧因素不影响弹性。</p></div><div class="field"><h3>替代解释</h3><p>建筑高度可能受区划法规、建筑竞赛（如追求最高建筑）或开发商非理性行为影响，这些因素未被完全控制；商业与住宅弹性差异也可能反映不同市场结构或租户偏好。</p></div><div class="field"><h3>未决问题</h3><ul><li>替代弹性是否随建筑高度或类型连续变化？</li><li>需求侧因素（如集聚经济）如何定量影响高度和土地价格？</li><li>其他城市是否呈现类似弹性？</li><li>区划政策变化对高度弹性的因果效应如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>将分析扩展到其他城市或国家，检验弹性的一般性。</li><li>利用自然实验或政策变化识别区划对高度弹性的影响。</li><li>将需求侧因素（如便利设施、集聚经济）纳入结构模型，量化其贡献。</li><li>研究超高层建筑的建设成本函数和替代弹性。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">土地价格弹性 of height</span><span class="tag">建设成本弹性 of height</span><span class="tag">土地与资本替代弹性</span><span class="tag">额外空间弹性</span><span class="tag">CES生产函数</span><span class="tag">城市垂直结构</span><span class="tag">中心商务区（CBD）</span><span class="tag">土地利用空间格局</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Ahlfeldt and McMillen (2014) - 芝加哥小型住宅结构的土地与资本替代弹性</li><li>Epple et al. (2010) - 住房生产中的土地与资本替代</li><li>Barr (2010, 2012, 2013) - 曼哈顿高层建筑高度的实证研究</li><li>Helsley and Strange (2007, 2008) - 建筑高度与集聚、建筑竞赛的理论模型</li><li>Liu et al. (2015) - 高层建筑内部租金梯度</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>

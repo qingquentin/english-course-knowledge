@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fighting Gravity: Institutional Changes and Regional Disparities in the EU · 文献导读</title>
+<style>
+:root{
+  --paper:#F7F4EC;--paper-2:#FDFBF6;--ink:#1A222D;--muted:#655E53;
+  --line:#DCD4C4;--line-2:#EAE3D5;--red:#17406A;
+  --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;
+  --serif-en:"Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;
+  --mono:"Consolas","SFMono-Regular","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--red);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(100deg,#1F4C7A 0%,#17406A 56%,#0F2C4C 100%);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 3px 16px rgba(15,44,76,.14)}
+.top::after{content:"";display:block;height:2.5px;background:linear-gradient(90deg,#BF9B30 0%,#E5C562 42%,rgba(191,155,48,.18) 100%)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.top a{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:rgba(243,239,228,.78)}
+.top a:hover{color:#fff}
+.top .brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:16px;color:#fff;letter-spacing:.04em}
+.seal{width:28px;height:28px;display:grid;place-items:center;background:#BF9B30;color:#fff;font-family:var(--serif);font-size:14px}
+.hero{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0 0 14px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--red)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,5vw,54px);line-height:1.12;letter-spacing:-.02em}
+.hero p{margin:16px 0 0;max-width:760px;color:var(--muted);font-size:14px;line-height:2}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0}
+.search{display:flex;align-items:center;gap:9px;flex:1;min-width:240px;max-width:520px;border-bottom:1px solid #BFB4A1;padding:6px 0}
+.search input{width:100%;border:0;background:transparent;outline:0;font:inherit;font-size:13px;color:var(--ink)}
+.search input::placeholder{color:#9B9181}
+.count{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:5px 10px;border-radius:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;cursor:pointer}
+.chip.is-active{background:var(--red);border-color:var(--red);color:#fff}
+.section{padding:34px 0 10px}
+.mod-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--mc,#9B3A2A);padding-top:18px;margin-top:26px}
+.mod-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:500}
+.mod-head span{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.1em}
+.list{display:grid;grid-template-columns:1fr;gap:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:18px;padding:18px 8px 18px 0;border-bottom:1px solid var(--line-2);transition:background .2s,box-shadow .2s}
+.item:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--mc,#9B3A2A) 6%,transparent),transparent 70%);box-shadow:inset 2px 0 0 var(--mc,#9B3A2A)}
+.item-no{font-family:var(--mono);font-size:10px;color:var(--mc,#9B3A2A);padding-top:3px}
+.item h3{margin:0;font-family:var(--serif-en);font-size:16px;line-height:1.45;font-weight:500}
+.item .cn{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.7}
+.item .meta{margin:7px 0 0;font-family:var(--mono);font-size:9.5px;color:#8A8171;line-height:1.7}
+.item .kw{margin:6px 0 0;font-size:10.5px;color:#928876;line-height:1.7}
+.item-tail{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:2px}
+.item-tail .go{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mc,#9B3A2A);border-bottom:1px solid color-mix(in srgb,var(--mc,#9B3A2A) 35%,transparent);padding-bottom:2px}
+.item-tail .pdf{font-family:var(--mono);font-size:9px;color:var(--muted)}
+.empty{padding:60px 10px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:11px}
+.note{background:var(--paper-2);border-left:2px solid var(--red);padding:12px 16px;margin:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+/* detail */
+.article{max-width:900px;margin:0 auto;padding:44px 28px 80px}
+.cat{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--red)}
+.article h1{margin:10px 0 0;font-family:var(--serif-en);font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:500}
+.article .cn-title{margin:10px 0 0;font-family:var(--serif);font-size:18px;color:var(--muted);line-height:1.6}
+.meta{margin:18px 0 0;font-family:var(--mono);font-size:10px;color:#8A8171;line-height:1.9}
+.meta b{color:var(--ink);font-weight:500}
+.kwbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.kwchip{border:1px solid var(--line);padding:5px 9px;border-radius:2px;font-size:11px;color:var(--ink);background:var(--paper-2)}
+.kwchip small{display:block;font-family:var(--mono);font-size:8.5px;color:var(--muted);letter-spacing:.03em;margin-top:1px}
+.pdfbox{margin:30px 0 0;border:1px solid var(--line);background:var(--paper-2)}
+.pdfbox .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.pdfbox iframe{display:block;width:100%;height:78vh;border:0;background:#fff}
+.guide{margin:34px 0 0}
+.part{display:grid;grid-template-columns:56px minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+.part-no{font-family:var(--serif-en);font-size:34px;line-height:1;color:var(--red);opacity:.35}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:500}
+.field{margin:18px 0 0}
+.field h3{margin:0 0 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red);font-weight:500}
+.field p{margin:0;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.95;color:#2B3038}
+.field li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.tag{border:1px solid var(--line);padding:3px 8px;border-radius:2px;font-size:10.5px;color:var(--muted)}
+.foot{padding:34px 0 50px;border-top:1px solid var(--line);font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:760px){
+  .wrap{padding:0 18px}
+  .item{grid-template-columns:54px minmax(0,1fr);gap:12px}
+  .item-tail{grid-column:2;flex-direction:row;align-items:center}
+  .article{padding:30px 18px 60px}
+  .part{grid-template-columns:1fr;gap:6px}
+  .part-no{font-size:24px}
+  .pdfbox iframe{height:62vh}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><span class="seal">英</span><span>区域与城市经济学知识库</span></a>
+  <a href="../index.html">← 返回知识库</a>
+</div></header>
+<main class="article">
+  <p class="cat">B-003 · B 模块 · 区域增长与区域差距</p>
+  <h1>Fighting Gravity: Institutional Changes and Regional Disparities in the EU</h1>
+  <p class="cn-title">对抗重力：欧盟制度变迁与区域差异</p>
+  <p class="meta"><b>Roberto Camagni, Roberta Capello, Silvia Cerisola, Ugo Fratesi</b> · 2020 · Economic Geography · 期刊论文</p>
+  <p class="meta">研究领域：区域经济学、经济地理学、欧洲一体化研究</p>
+  <div class="kwbar"><span class="kwchip">制度变迁<small>institutional change · 制度经济学与演化经济地理</small></span><span class="kwchip">累积因果<small>cumulative causation · Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型）</small></span><span class="kwchip">威廉姆森曲线<small>Williamson hypothesis · Vol.1 Ch.16; Vol.4 Regional (Di)Convergence</small></span></div>
+  <div class="tags" style="margin-top:8px"><span class="tag">双重差分 / 事件研究 · Difference-in-Differences / Event Study</span><span class="tag">简约式 / 面板固定效应回归 · Reduced-Form / Panel Fixed-Effects Regression</span></div>
+  
+  <div class="pdfbox">
+  <div class="bar"><span>PDF / 原文 · B-003</span><a href="../papers_pdf/B-003.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a></div>
+  <iframe src="../papers_pdf/B-003.pdf#view=FitH" title="Fighting Gravity: Institutional Changes and Regional Disparities in the EU PDF" loading="lazy"></iframe>
+</div>
+  <div class="guide">
+    <section class="part"><div class="part-no">01</div><div><h2>研究概览</h2><div class="field"><h3>研究动机</h3><p>欧盟一体化进程中的制度变迁（共同市场、单一市场、共同货币、扩大）对区域差异的影响在理论上已有诸多预期，但这些预期从未被同时实证检验。本文旨在填补这一空白，利用可比数据同时检验不同制度变迁对区域差异的影响。</p></div><div class="field"><h3>研究问题</h3><p>欧盟各阶段制度变迁（共同市场、单一市场、共同货币、欧盟扩大）对国际（国家间）和国内（国家内区域间）差异的预期效应是什么？这些预期是否得到实证证据的支持？</p></div><div class="field"><h3>研究假说</h3><ul><li>共同市场预期促进国家间收敛，但短期内可能加剧国内差异，长期通过扩散实现收敛。</li><li>单一市场预期通过市场潜力扩大、规模经济等促进国家间收敛，但核心区域可能更快受益，加剧国内差异。</li><li>共同货币预期可能加剧国家间差异（因失去汇率工具），但国内差异可能因区域发展政策而减少。</li><li>欧盟扩大预期促进新成员国与老成员国之间的收敛，但可能加剧国内差异。</li></ul></div><div class="field"><h3>主要发现</h3><ul><li>欧盟扩大总体上减少了国家间差异，新成员国人均GDP向老成员国收敛，但国内差异加剧。</li><li>单一市场的建立伴随着国家间差异的持续增加（长期显著），国内差异在1993年后出现发散趋势。</li><li>共同货币的引入在国家间差异上没有显示出预期的发散效应，国内差异在事件后没有显著增加，甚至有所下降。</li><li>国内差异的演变符合威廉姆森曲线，但技术经济范式变迁可能导致差异再次上升。</li><li>计量分析表明，制度变迁事件与差异变化存在因果联系，安慰剂检验支持这一结论。</li></ul></div><div class="field"><h3>主要贡献</h3><ul><li>首次同时实证检验欧盟各阶段制度变迁对区域差异的预期效应。</li><li>构建了1980年以来欧盟所有国家区域层面的可比GDP数据库。</li><li>区分了国家间差异和国家内区域差异，并揭示了二者不同的演变趋势。</li><li>提供了制度变迁与区域差异之间因果关系的计量证据。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">02</div><div><h2>理论机制</h2><div class="field"><h3>理论基础</h3><p>国际贸易理论（比较优势、规模经济）、经济一体化理论、累积因果理论（缪尔达尔）、威廉姆森曲线、绝对优势与比较优势的区分（Camagni 2002）。</p></div><div class="field"><h3>关键假设</h3><ul><li>区域与国家不同：区域没有独立的货币政策和汇率工具，工资由国家层面谈判决定，区域间竞争基于绝对优势而非比较优势。</li><li>劳动力在区域间可自由流动，调整通过迁移实现，可能导致边缘地区人口流失甚至荒漠化。</li><li>一体化优势的分布取决于区域初始条件（如市场潜力、劳动力成本、技术能力）。</li></ul></div><div class="field"><h3>作用机制</h3><ul><li>市场潜力扩大和贸易增加促进规模经济和技术扩散，有利于落后国家追赶。</li><li>劳动力成本优势使落后国家成为资本积累和累积因果过程的有利区位。</li><li>核心区域（城市地区）更快利用一体化优势（如服务、ICT），吸引投资，导致国内差异扩大。</li><li>共同货币消除汇率贬值工具，可能削弱弱国工业区的价格竞争力，但区域发展政策可能缓解差异。</li><li>欧盟扩大使新成员国获得FDI和结构基金，促进国家间收敛，但国内核心区域受益更多。</li></ul></div><div class="field"><h3>变量关系</h3><p>制度变迁（共同市场、单一市场、共同货币、扩大）通过贸易、投资、迁移、政策等机制影响国家间差异和国内区域差异；国家间差异与国内差异趋势不同，国内差异受国家发展阶段、技术范式、区域政策等因素调节。</p></div><div class="field"><h3>机制链条</h3><ul><li>制度变迁 → 交易成本下降/市场扩大 → 贸易和投资增加 → 核心区域更快增长 → 国内差异扩大</li><li>制度变迁 → 落后国家劳动力成本优势 → FDI流入 → 国家间收敛</li><li>共同货币 → 失去汇率工具 → 弱国工业区竞争力下降 → 国内差异可能扩大（但政策抵消）</li></ul></div></div></section>
+    <section class="part"><div class="part-no">03</div><div><h2>数据与方法</h2><div class="field"><h3>论文类型</h3><p>empirical</p></div><div class="field"><h3>数据来源</h3><p>Cambridge Econometrics为DG REGIO提供的欧盟区域层面实际GDP数据（2005年价格），来自DG REGIO网站。</p></div><div class="field"><h3>样本期</h3><p>1980-2015年（数据始于1980年，但部分国家加入较晚，样本不平衡）。</p></div><div class="field"><h3>变量</h3><ul><li>国家间差异：以人均GDP衡量的国家间差异指标（具体定义原文未说明）。</li><li>国内差异：国家内区域间人均GDP差异指标（具体定义原文未说明）。</li><li>制度变迁事件虚拟变量：欧盟扩大（加入前4年、加入后4年、长期）、单一市场（1989-1992、1993-1997、1998年后）、共同货币（1995-1998、1999-2003、2004年后）。</li><li>控制变量：农业、工业、金融商务服务业就业份额变化；投资占GVA增长率；人均GDP增长率；初始人均GDP水平。</li></ul></div><div class="field"><h3>计量模型</h3><p>事件分析回归模型：差异指标对制度变迁事件虚拟变量及控制变量回归，包含国家固定效应，部分模型包含时间固定效应。具体方程形式原文未完整说明。</p></div><div class="field"><h3>识别策略</h3><p>利用制度变迁事件的时间断点，通过事件前后虚拟变量捕捉差异变化，控制国家固定效应和部分时间固定效应，并进行安慰剂检验。</p></div><div class="field"><h3>内生性处理</h3><p>原文未说明（未讨论内生性问题）。</p></div><div class="field"><h3>稳健性检验</h3><p>安慰剂回归：使用不重叠的虚假时期（1997-2000、2001-5、2006-15）进行回归，系数不显著且符号相反，支持结果并非随机时间趋势。</p></div><div class="field"><h3>关键图表</h3><ul><li>表1：制度变迁对经济效应和区域差异的理论预期总结。</li><li>图1：国家间差异演变（按国家组）。</li><li>图2：国内差异演变（按国家组）。</li><li>表2：事件分析计量结果（欧盟扩大、单一市场、共同货币及安慰剂回归）。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">04</div><div><h2>评述与延伸</h2><div class="field"><h3>理论贡献</h3><p>文章系统梳理了欧盟各阶段制度变迁对区域差异的理论预期，并强调了区域与国家的本质区别（缺乏汇率和货币政策工具、绝对优势竞争），为理解一体化对区域差异的影响提供了理论框架。</p></div><div class="field"><h3>方法优点</h3><p>使用长期可比的面板数据（1980-2015），同时检验多个制度变迁事件，采用事件分析法和安慰剂检验增强因果推断的可信度。</p></div><div class="field"><h3>局限</h3><ul><li>数据限制导致无法分析1981年之前的欧盟扩大（如1973年扩大）。</li><li>样本不平衡，中东欧国家数据仅从1990年代初开始。</li><li>回归R-squared较低，作者承认模型旨在识别因果联系而非解释全部差异。</li><li>缺乏对内生性问题的讨论。</li><li>国内差异的度量方式原文未详细说明，可能影响结果解读。</li></ul></div><div class="field"><h3>识别问题</h3><p>事件分析依赖于制度变迁时间的外生性，但制度变迁本身可能内生于经济差异（如政策响应），文章未讨论这一潜在内生性。此外，同时期其他冲击（如金融危机、技术革命）可能与事件效应混淆。</p></div><div class="field"><h3>替代解释</h3><p>国内差异的扩大可能不仅源于一体化，还可能由技术范式转变（ICT革命）、全球化、国家政策变化等因素驱动。共同货币后国内差异下降也可能源于区域发展政策加强，而非货币一体化本身。</p></div><div class="field"><h3>未决问题</h3><ul><li>如何准确分离制度变迁效应与其他同期冲击（如金融危机、技术革命）？</li><li>区域发展政策（凝聚政策）在多大程度上抵消了制度变迁带来的差异扩大？</li><li>不同国家内部差异的异质性驱动因素是什么？</li><li>威廉姆森曲线在技术范式转变下的适用性如何？</li></ul></div><div class="field"><h3>后续选题</h3><ul><li>制度变迁对区域差异影响的异质性分析（按国家类型、区域类型）。</li><li>凝聚政策与制度变迁的交互效应评估。</li><li>技术范式转变对区域差异的长期影响。</li><li>使用更精细的识别策略（如合成控制法）评估特定制度变迁的效应。</li></ul></div></div></section>
+    <section class="part"><div class="part-no">05</div><div><h2>关键概念</h2><div class="tags"><span class="tag">共同市场</span><span class="tag">单一市场</span><span class="tag">共同货币</span><span class="tag">欧盟扩大</span><span class="tag">国家间差异</span><span class="tag">国内区域差异</span><span class="tag">累积因果</span><span class="tag">威廉姆森曲线</span><span class="tag">绝对优势</span><span class="tag">比较优势</span><span class="tag">凝聚政策</span></div></div></section>
+    <section class="part"><div class="part-no">06</div><div><h2>延伸阅读</h2><ul><li>Camagni (2002) 关于区域绝对优势与比较优势的论述</li><li>Myrdal (1957) 累积因果理论</li><li>Scitovsky (1958) 关于欧洲共同市场的经济后果</li><li>Williamson (1965) 区域差异倒U型曲线</li><li>Boldrin and Canova (2001) 欧洲区域政策与收敛</li><li>Monastiriotis, Kallioras, and Petrakos (2017) 关于欧盟扩大与区域差异的实证研究</li></ul></div></section>
+  </div>
+  <footer class="foot"><a href="index.html">← 返回文献导读列表</a> · <a href="../index.html">返回知识库</a> · 生成时间 2026-11-09</footer>
+</main>
+</body>
+</html>
