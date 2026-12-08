@@ -235,7 +235,7 @@ Cloudflare Pages 只能托管 `index.html` 这类静态页，跑不了 FastAPI�
 **Render（仓库里已带 `render.yaml`）**
 
 1. 代码推到 GitHub，仓库已有 `qingquentin/english-course-knowledge`。
-2. Render 控制台 → New → Blueprint，选这个仓库；或 New → Web Service，Root Directory 填 `backend`，Build Command 填 `pip install -r requirements.txt`，Start Command 填 `uvicorn app:app --host 0.0.0.0 --port $PORT`。
+2. Render 控制台 → New → Blueprint，选这个仓库；或 New → Web Service，**Root Directory 留空**（避免只监听 `backend/` 导致更新 `data/`、`papers_pdf/` 时跳过自动部署），Build Command 填 `pip install -r backend/requirements.txt`，Start Command 填 `uvicorn app:app --app-dir backend --host 0.0.0.0 --port $PORT`，Build Filters 的 Included Paths 填 `backend/**`、`data/**`、`papers_pdf/**`。
 3. 环境变量加 `DEEPSEEK_API_KEY`，值填自己的 key。仓库里不放 key。
 4. 健康检查路径 `/healthz`。
 

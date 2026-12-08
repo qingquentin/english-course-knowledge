@@ -3,10 +3,16 @@ services:
     name: english-course-knowledge
     runtime: python
     plan: free
-    rootDir: backend
-    buildCommand: pip install -r requirements.txt
-    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app:app --app-dir backend --host 0.0.0.0 --port $PORT
     healthCheckPath: /healthz
+    buildFilter:
+      paths:
+        - backend/**
+        - data/**
+        - papers_pdf/**
+        - render.yaml
     envVars:
       - key: DEEPSEEK_API_KEY
         sync: false          # 在 Render 控制台填，不写进仓库
