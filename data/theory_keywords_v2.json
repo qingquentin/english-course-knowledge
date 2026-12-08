@@ -1602,17 +1602,18 @@
   "B-020": {
     "theories": [
       {
-        "term": "知识网络",
-        "basis": "implicit",
-        "evidence": "从题录聚焦远程科研协作网络与地理距离对科学突破的影响。"
+        "term": "知识溢出",
+        "basis": "explicit",
+        "evidence": "导读指出分布式团队在通信摩擦降低后得以利用成员所在机构的本地知识溢出"
       },
       {
-        "term": "知识溢出",
+        "term": "交易成本",
         "basis": "implicit",
-        "evidence": "探讨地理距离是否随远程协作消逝及其对突破性知识交流的制约。"
+        "evidence": "协调与沟通成本被视为远程协作摩擦，技术改进降低该成本使负相关反转"
       }
     ],
     "methods": [
+      "did",
       "reduced_form"
     ]
   },

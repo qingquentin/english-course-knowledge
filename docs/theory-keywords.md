@@ -12,8 +12,8 @@
 |---|---|---|---|---|---|
 | 1 | 知识溢出 | 31 | A17 B12 C2 | knowledge spillovers | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics |
 | 2 | 集聚经济 | 24 | A9 B1 C12 D2 | agglomeration economies | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 3 | 知识网络 | 15 | A7 B8 | — | — |
-| 4 | 路径依赖 | 15 | A8 B2 C4 D1 | — | — |
+| 3 | 路径依赖 | 15 | A8 B2 C4 D1 | — | — |
+| 4 | 知识网络 | 14 | A7 B7 | — | — |
 | 5 | 空间溢出 | 13 | A7 C6 | spatial spillovers | Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics |
 | 6 | 关联性 | 12 | A9 C3 | — | — |
 | 7 | 人力资本 | 10 | A3 B5 C2 | human capital | Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets |
@@ -31,14 +31,14 @@
 | 19 | 通勤成本 | 7 | A4 B1 C1 D1 | commuting costs | Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
 | 20 | 内生增长 | 6 | A3 B1 C2 | endogenous growth | Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities |
 | 21 | 单中心模型 | 6 | A2 B1 D3 | monocentric city model | Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics |
-| 22 | 公共资本 | 5 | C4 D1 | public capital | Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation |
-| 23 | 区域创新系统 | 5 | A3 B2 | — | — |
-| 24 | 吸收能力 | 5 | A3 B1 C1 | — | — |
-| 25 | 外部性 | 5 | A2 B1 D2 | externalities | Vol.2 Ch.33 外部性和最优城市规模; Vol.4 Micro-foundations of Urban Agglomeration |
-| 26 | 技术扩散 | 5 | A4 B1 | — | — |
-| 27 | 累积因果 | 5 | B3 C2 | cumulative causation | Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型） |
-| 28 | 中心—外围 | 4 | A1 B2 C1 | core-periphery model | Vol.1 Ch.16; Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics |
-| 29 | 交易成本 | 4 | A3 B1 | — | — |
+| 22 | 交易成本 | 5 | A3 B2 | — | — |
+| 23 | 公共资本 | 5 | C4 D1 | public capital | Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation |
+| 24 | 区域创新系统 | 5 | A3 B2 | — | — |
+| 25 | 吸收能力 | 5 | A3 B1 C1 | — | — |
+| 26 | 外部性 | 5 | A2 B1 D2 | externalities | Vol.2 Ch.33 外部性和最优城市规模; Vol.4 Micro-foundations of Urban Agglomeration |
+| 27 | 技术扩散 | 5 | A4 B1 | — | — |
+| 28 | 累积因果 | 5 | B3 C2 | cumulative causation | Vol.1 Ch.16 发展中国家的区域政策（缪尔达尔/卡尔多模型） |
+| 29 | 中心—外围 | 4 | A1 B2 C1 | core-periphery model | Vol.1 Ch.16; Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics |
 | 30 | 产权 | 4 | A1 B1 D2 | property rights | Vol.3 Ch.44 发展中国家住房市场; Vol.5 Cities in Developing Countries |
 | 31 | 价值链治理 | 4 | A1 B2 C1 | — | — |
 | 32 | 住房供给弹性 | 4 | B1 C2 D1 | housing supply elasticity | Vol.5 Regulation and Housing Supply; Vol.6 Housing Supply and Housing Affordability |
@@ -197,7 +197,7 @@
 | B-017 | 2021 | 创业制图项目：测度与描绘创业生态系统 | 创业发现、选择效应 |
 | B-018 | 2025 | 创新地理分布不均的隐性代价 | 创造性破坏、中心—外围、技能偏向型技术变迁 |
 | B-019 | 2024 | 国际知识连接与全球城市创新集中度的上升 | 知识网络、知识溢出、空间集中 |
-| B-020 | 2026 | 距离之死？远程协作与科学突破 | 知识网络、知识溢出 |
+| B-020 | 2026 | 距离之死？远程协作与科学突破 | 知识溢出、交易成本 |
 | B-021 | 2023 | 远程协作产生的突破性想法更少 | 知识网络、知识溢出、社会网络 |
 | B-022 | 2024 | 全球城市的国际知识连接何时吸引研发投资？组织管道中集中所有权的作用 | 企业区位选择、知识溢出、知识网络 |
 | B-023 | 2024 | 技术发明与地方劳动力市场：来自法德英的证据 | 就业乘数、人力资本、知识溢出 |
