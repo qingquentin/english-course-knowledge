@@ -837,12 +837,12 @@
       {
         "term": "知识溢出",
         "basis": "explicit",
-        "evidence": "题录聚焦研发溢出（R&D spillovers）与创新活动的空间集聚（本地暂缺原文 PDF，仅题录）。"
+        "evidence": "标题与全文核心即R&D spillovers，知识溢出本地化限制于州/大都市区"
       },
       {
-        "term": "空间集中",
-        "basis": "explicit",
-        "evidence": "题录研究创新与生产活动的地理集中度差异（本地暂缺原文 PDF，仅题录）。"
+        "term": "马歇尔外部性",
+        "basis": "implicit",
+        "evidence": "面对面交流、人员流动与本地网络传递默会知识，对应马歇尔外部性机制"
       }
     ],
     "methods": [
@@ -1210,17 +1210,12 @@
       {
         "term": "关联性",
         "basis": "explicit",
-        "evidence": "题录考察技术关联性与非关联性对中国城市突破性创新的影响"
+        "evidence": "technological relatedness/unrelatedness对突破性创新进入与增长的影响"
       },
       {
-        "term": "创造性破坏",
+        "term": "知识溢出",
         "basis": "implicit",
-        "evidence": "聚焦突破性创新及其依托互补性区域间联系的实现机制"
-      },
-      {
-        "term": "知识网络",
-        "basis": "implicit",
-        "evidence": "分析互补性区域间联系作为跨城知识网络对突破性创新的调节作用"
+        "evidence": "多样化知识基础促进知识重组，区域间联系获取外部知识"
       }
     ],
     "methods": [
@@ -1838,12 +1833,12 @@
       {
         "term": "知识溢出",
         "basis": "implicit",
-        "evidence": "从题录聚焦虚拟沟通相对面对面交流对创意想法产生的抑制效应。"
+        "evidence": "远程沟通削弱协作式创意产生，进而影响知识生产与溢出"
       },
       {
         "term": "社会网络",
         "basis": "implicit",
-        "evidence": "探讨远程虚拟交互媒介如何改变人际协作沟通与创意生成表现。"
+        "evidence": "面对面互动形成的社会联系与沟通渠道影响创意产生"
       }
     ],
     "methods": [
@@ -2040,24 +2035,19 @@
   "B-042": {
     "theories": [
       {
-        "term": "技能偏向型技术变迁",
-        "basis": "explicit",
-        "evidence": "题录研究企业级 AI 投资对就业与增长的影响（本地暂缺原文 PDF，仅题录）。"
-      },
-      {
-        "term": "产品差异化",
-        "basis": "explicit",
-        "evidence": "题录核心机制为 AI 投资通过产品创新（product innovation）驱动企业扩张（暂缺 PDF）。"
-      },
-      {
         "term": "企业异质性",
         "basis": "implicit",
-        "evidence": "题录及文献综述指出 AI 增长红利向大企业集中并推高行业集中度（暂缺 PDF）。"
+        "evidence": "AI驱动增长集中于大企业，形成superstar firms与行业集中"
+      },
+      {
+        "term": "创造性破坏",
+        "basis": "implicit",
+        "evidence": "AI作为新技术通过产品创新推动增长与超级明星企业"
       }
     ],
     "methods": [
       "iv",
-      "new_data"
+      "reduced_form"
     ]
   },
   "B-043": {

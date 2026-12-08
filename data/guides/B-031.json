@@ -1,0 +1,174 @@
+{
+  "cat": "B-031",
+  "classification": {
+    "fields": [
+      "行为经济学",
+      "组织经济学",
+      "创新经济学",
+      "区域经济学（远程工作与创新）"
+    ],
+    "keywords": [
+      "虚拟沟通",
+      "视频会议",
+      "创意产生",
+      "创意选择",
+      "远程工作",
+      "视觉聚焦",
+      "创新"
+    ]
+  },
+  "guide": {
+    "overview": {
+      "research_motivation": "COVID-19加速了向远程工作的长期转变，2021年调查中75%的美国雇员偏好每周至少一天远程工作，研究估计疫情后20%的美国工作日将在家庭完成；创新依赖协作式创意产生，因此需要考察从面对面互动转向虚拟互动如何影响创新。",
+      "research_question": "虚拟（视频会议）沟通相对于面对面沟通如何影响协作式创意产生与创意选择？其机制是什么？",
+      "hypotheses": [
+        "原文未说明（正文缺失摘要、引言、结果等章节，未明确列出正式假说）"
+      ],
+      "main_findings": [
+        "视频会议小组比面对面小组产生更少的创意想法，原因是视觉聚焦范围收窄（narrowed visual focus）。",
+        "没有证据表明视频会议小组在创意选择方面效果更差；相反，虚拟配对选择的创意得分显著更高（M=4.28, s.d.=0.81 vs M=4.08, s.d.=0.84；线性回归，n=292对，b=0.20, s.e.=0.10, t290=2.04, P=0.043, Cohen's d=0.24），决策误差得分显著更低（M=0.78, s.d.=0.67 vs M=1.01, s.d.=0.77；b=0.23, s.e.=0.08, t290=2.69, P=0.007, Cohen's d=0.32）。",
+        "在控制想法数量后，虚拟互动对创意产生的负效应被削弱（线性混合效应回归，n=591对，b=0.11, s.e.=0.06, t580=1.81, P=0.071）。",
+        "未发现虚拟互动的负效应随配对成员熟悉程度而变化（Supplementary Information L），提示该效应可能延伸至既有团队。",
+        "在线实验中，虚拟配对的表现优于更大的虚拟小组（Extended Data Fig. 5、Extended Data Table 5）。",
+        "在信任博弈中，虚拟与面对面配对托付给对方的金额无显著差异，但托付金额与配对产生的创意数量正相关。"
+      ],
+      "contributions": [
+        "通过实验室研究（602人，两个刺激批次）和跨五个国家（欧洲、中东、南亚）的现场实验，检验虚拟沟通对创新（创意产生与选择）的影响。",
+        "识别出视觉聚焦收窄这一机制，区分创意产生与创意选择两个阶段的不同效应。",
+        "原文未说明（缺失摘要、引言、结论章节，无法确认作者自述的完整贡献表述）。"
+      ]
+    },
+    "mechanism": {
+      "theoretical_foundations": "原文提及媒体同步性理论（theory of media synchronicity, MIS Q. 2008）等参考文献，但正文缺失理论阐述章节，无法确认完整的理论框架。",
+      "key_assumptions": [
+        "创意产生是商业与科学进步的基础，依赖协作式想法生成。",
+        "视觉注意范围与认知广度相关（引用了注意与创造性认知相关文献，如Rowe等、Friedman等、Mednick等）。",
+        "原文未说明（缺失引言与理论部分，无法确认其他关键假设）。"
+      ],
+      "mechanisms": [
+        "虚拟沟通导致视觉聚焦收窄（narrowed visual focus），进而减少创意想法的产生。",
+        "创意产生阶段与创意选择阶段受虚拟沟通影响不同：产生阶段受损，选择阶段未受损甚至可能改善决策质量。",
+        "原文未说明（机制的具体理论推导因缺失章节无法确认）。"
+      ],
+      "variable_relationships": "沟通模态（面对面 vs 虚拟）→ 视觉聚焦范围 → 创意想法数量与质量；沟通模态 → 创意选择质量（虚拟配对选择得分更高、决策误差更低）；想法数量在模态与创意产生效应之间起部分中介/削弱作用（控制想法数量后效应减弱）。",
+      "flow": [
+        "沟通模态（虚拟 vs 面对面）→ 视觉聚焦收窄 → 创意想法数量减少",
+        "沟通模态 → 创意选择质量（虚拟配对选择得分更高、决策误差更低）",
+        "想法数量 → 创意产生效应（控制后效应减弱）"
+      ]
+    },
+    "methods": {
+      "paper_type": "empirical",
+      "data_sources": "实验室实验：美国大学生与教职工样本（两个刺激批次：飞盘与气泡膜），通过在线研究门户匿名招募配对；现场实验：五个国家（欧洲、中东、南亚）的企业员工，与公司合作开展；在线实验：操纵虚拟小组规模。",
+      "sample_period": "实验室数据收集于2016–2021年（作者贡献部分提及Stanford Behavior Lab 2016–2021年数据收集）；现场实验时间原文未说明。",
+      "variables": [
+        "沟通模态：面对面 vs 虚拟（WebEx视频，仅显示对方全屏视频流，不显示自我视频）。",
+        "创意产生：5分钟内为产品生成创意用途（实验室），创意由外部评委评分，每个创意获得抽奖券（200美元抽奖），选中创意额外获得五张抽奖券。",
+        "创意选择：1分钟内选出最具创意的想法，以星号标记在Google表格上。",
+        "创意得分与决策误差得分：虚拟配对选择的想法得分更高、决策误差更低。",
+        "前向流（forward flow）得分：衡量想法与配对过去想法的连接程度。",
+        "视觉聚焦：通过让参与者事后在纸上重现任务房间（房间内有5个预期道具与5个意外道具）测量。",
+        "社会行为：从实验室参与者创意产生任务的无干扰录像中提取行为数据（如面部模仿、语言风格匹配等）。",
+        "信任博弈：虚拟与面对面配对的托付金额。",
+        "熟悉程度：配对成员之间的熟悉水平。",
+        "虚拟小组规模：在线实验中操纵。"
+      ],
+      "econometric_models": "线性回归（如选择得分：b=0.20, s.e.=0.10, t290=2.04, P=0.043）；线性混合效应回归（如控制想法数量后的创意产生效应：n=591对，b=0.11, s.e.=0.06, t580=1.81, P=0.071；前向流交互项：n=9966个想法得分，b=−0.01, s.e.=0.01, t358=−2.09, P=0.038）；所有检验为双尾，未做多重比较校正（Supplementary Information S）。",
+      "identification_strategy": "随机分配：参与者被随机配对，配对被随机分配到面对面或虚拟条件；实验室采用交替顺序分配（第一组面对面、第二组虚拟，依此类推）以确保各条件招募均衡且无偏；研究助理对假说不知情且不在小组互动现场；现场实验中配对在开始计时创意产生前建立视频连接。",
+      "endogeneity_treatments": "原文未说明（正文缺失相关章节；随机分配为主要识别手段）。",
+      "robustness_checks": "替代模型结果见Data Table 2；模型假设检验见Supplementary Information A、B；替代解释汇总见Extended Data Table 3；熟悉程度调节见Supplementary Information L；在线实验小组规模见Extended Data Fig. 5与Extended Data Table 5；前向流分析见Extended Data Fig. 4。",
+      "key_tables_figures": [
+        "Data Table 2（替代模型结果）",
+        "Extended Data Table 3（替代解释汇总）",
+        "Extended Data Fig. 1（任务房间道具）",
+        "Extended Data Fig. 4（虚拟沟通对前向流的影响）",
+        "Extended Data Fig. 5与Extended Data Table 5（虚拟小组规模实验）"
+      ]
+    },
+    "critique": {
+      "theoretical_contributions": "论文将远程工作文献与创造性认知文献连接，区分创意产生与创意选择两个阶段，并提出视觉聚焦收窄这一注意机制，为理解沟通模态如何影响创新提供了微观行为基础。但受限于正文缺失理论章节，无法评估其理论框架的完整性与新颖性。",
+      "methodological_strengths": "采用实验室实验与跨五国现场实验相结合的设计，实验室实验使用两个刺激批次（飞盘、气泡膜）以提高外部效度，随机分配与盲法研究助理增强了内部效度，激励对齐（抽奖券）提高了任务投入，并结合录像行为数据、信任博弈、房间重现等多种测量手段交叉验证机制。",
+      "limitations": [
+        "正文为部分节选，缺失摘要、引言、结果、稳健性与结论章节，许多关键信息（如正式假说、完整样本描述、现场实验细节、结论）无法确认。",
+        "实验室样本以美国大学生与教职工为主，现场实验虽跨五国但具体行业与样本特征原文未说明。",
+        "创意任务为5分钟短期任务，与真实创新过程的长期性存在差距。",
+        "视觉聚焦收窄机制的测量（房间重现）为事后回忆，可能受记忆偏差影响。",
+        "未做多重比较校正，作者在Supplementary Information S中给出理由，但可能增加假阳性风险。"
+      ],
+      "identification_problems": "随机分配在实验室中较清晰，但现场实验中企业内配对的分组方式、是否存在选择性参与、公司层面的混杂因素原文未说明；虚拟条件中视频仅显示对方而不显示自我，可能与真实视频会议体验存在差异，影响外部效度；创意评分依赖外部评委，评分者间信度原文未说明。",
+      "alternative_explanations": "作者检验了若干替代解释（增量想法、社会行为、信任、熟悉程度等），但正文缺失完整结果；其他可能的替代解释如虚拟沟通中的技术故障、注意力分散、任务时间差异（现场实验中芬兰、以色列、葡萄牙为1小时，匈牙利、印度为45分钟）等，原文未充分说明是否被排除。",
+      "unresolved_questions": [
+        "视觉聚焦收窄的具体认知机制如何运作？",
+        "效应在长期真实团队与大型组织中的持续性如何？",
+        "虚拟沟通对创意选择的正面效应是否稳健、其机制是什么？",
+        "不同文化背景下（五国现场实验）效应是否存在异质性？",
+        "混合模式（部分面对面、部分虚拟）的效果如何？"
+      ],
+      "follow_up_topics": [
+        "远程与混合工作安排对组织创新的长期影响",
+        "视觉注意训练或界面设计能否缓解虚拟沟通的创意损失",
+        "虚拟团队规模与创意产生的关系",
+        "创意产生与创意选择分离的决策机制研究",
+        "区域与城市层面远程工作普及对创新集聚的影响"
+      ]
+    },
+    "key_concepts": [
+      "虚拟沟通",
+      "视频会议",
+      "创意产生",
+      "创意选择",
+      "视觉聚焦收窄",
+      "前向流",
+      "媒体同步性理论",
+      "信任博弈",
+      "远程工作"
+    ],
+    "reading_recommendations": [
+      "Dennis, A. R. et al. Media, tasks, and communication processes: a theory of media synchronicity. MIS Q. 32, 575–600 (2008).",
+      "Diehl, M. & Stroebe, W. Productivity loss in brainstorming groups. J. Pers. Soc. Psychol. 3, 497–519 (1987).",
+      "Mullen, B., Johnson, C. & Salas, E. Productivity loss in brainstorming groups: a meta-analytic integration. Basic Appl. Soc. Psychol. 12, 3–23 (1991).",
+      "Rowe, G., Hirsh, J. B. & Anderson, A. K. Positive affect increases the breadth of attentional selection. PNAS 104, 383–388 (2007).",
+      "Gray, K. et al. \"Forward Flow\": a new measure to quantify free thought and predict creativity. Am. Psychol. 74, 539–554 (2019).",
+      "Boland, J. E. et al. Zoom disrupts the rhythm of conversation. J. Exp. Psychol. (2021)."
+    ]
+  },
+  "review": {
+    "status": "draft",
+    "last_updated": null,
+    "note": "AI 生成初稿，未经人工复核"
+  },
+  "generation": {
+    "model": "deepseek-chat",
+    "prompt_version": "guide-v2",
+    "generated_at": "2026-12-08T07:43:47.369455+00:00",
+    "source_chars": 75548,
+    "processed_chars": 20033,
+    "completeness": "partial",
+    "included_sections": [
+      "data",
+      "methods",
+      "theory"
+    ],
+    "missing_sections": [
+      "abstract",
+      "intro",
+      "results",
+      "robustness",
+      "conclusion"
+    ],
+    "generated_sections": [
+      "overview",
+      "mechanism",
+      "methods",
+      "critique",
+      "key_concepts",
+      "reading_recommendations"
+    ],
+    "analytical_sections": [
+      "critique"
+    ],
+    "input_tokens": 6007,
+    "output_tokens": 2475,
+    "duration_seconds": 15.7
+  }
+}

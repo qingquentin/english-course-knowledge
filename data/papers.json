@@ -1187,7 +1187,7 @@
     "type": "期刊论文",
     "keywords": [
       "知识溢出",
-      "空间集中"
+      "马歇尔外部性"
     ],
     "archive": "2026",
     "path": "papers_pdf/A-044.pdf",
@@ -1732,11 +1732,10 @@
     "type": "期刊论文",
     "keywords": [
       "关联性",
-      "创造性破坏",
-      "知识网络"
+      "知识溢出"
     ],
     "archive": "2026",
-    "path": "",
+    "path": "papers_pdf/A-064.pdf",
     "note": "第10次选读（中国城市与突破性创新）",
     "copies": 1,
     "cat": "A-064",
@@ -2588,7 +2587,7 @@
       "社会网络"
     ],
     "archive": "2026",
-    "path": "",
+    "path": "papers_pdf/B-031.pdf",
     "note": "第6次选读（协作任务与认知机制）",
     "copies": 1,
     "cat": "B-031",
@@ -2883,9 +2882,8 @@
     "venue": "Journal of Financial Economics",
     "type": "期刊论文",
     "keywords": [
-      "技能偏向型技术变迁",
-      "产品差异化",
-      "企业异质性"
+      "企业异质性",
+      "创造性破坏"
     ],
     "archive": "2026",
     "path": "papers_pdf/B-042.pdf",

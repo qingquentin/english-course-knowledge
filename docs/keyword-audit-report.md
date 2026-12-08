@@ -7,15 +7,15 @@
 
 | 指标 | 数值 | 说明 |
 |---|---:|---|
-| 总标注条数 | 425 | 170 篇文献的理论词总出现次数 |
+| 总标注条数 | 423 | 170 篇文献的理论词总出现次数 |
 | 需归并的同义碎片标注 | 0 | 命中 `merge_map`，可直接合并到规范词 |
 | 应剥离的非理论/方法标注 | 0 | 命中 `method_migrate_map`，建议移入独立方法字段 |
 | 同篇「父词 + 子词」重复占名额 | 0 | 如同时标了「集聚经济」和「知识溢出/劳动池共享」 |
-| 原文标题/关键词显性命中 | 76 | 英文术语或其词根直接出现在标题或 `rawKeywords` |
-| 原文正文显性命中 | 317 | 标题未现，但英文术语或其词根在全文出现 |
-| **有全文但 0 命中（高风险待复核）** | **24** | 全文未找到对应英文表达（可能是隐性机制，也可能是过度拔高） |
-| 无全文无法核验 | 8 | 4 篇缺 PDF 文献中标题未命中的标注 |
-| **有全文条目的原文显性贴合率** | **94.2%** | (76+317) / 417 |
+| 原文标题/关键词显性命中 | 74 | 英文术语或其词根直接出现在标题或 `rawKeywords` |
+| 原文正文显性命中 | 320 | 标题未现，但英文术语或其词根在全文出现 |
+| **有全文但 0 命中（高风险待复核）** | **28** | 全文未找到对应英文表达（可能是隐性机制，也可能是过度拔高） |
+| 无全文无法核验 | 1 | 4 篇缺 PDF 文献中标题未命中的标注 |
+| **有全文条目的原文显性贴合率** | **93.4%** | (74+320) / 422 |
 
 ## 二、需归并的同义碎片词（可直接清洗）
 
@@ -34,15 +34,16 @@
 | 编目 | 父词 | 子词 | 文献标题 |
 |---|---|---|---|
 
-## 五、高风险待复核清单：原文全文 0 命中（共 24 条）
+## 五、高风险待复核清单：原文全文 0 命中（共 28 条）
 
 最容易出现 0 命中的高频概念 Top 15：
 
 | 概念 | 0 命中次数 |
 |---|---:|
 | 企业区位选择 | 4 |
+| 马歇尔外部性 | 3 |
 | 多重均衡 | 3 |
-| 马歇尔外部性 | 2 |
+| 知识溢出 | 3 |
 | 知识网络 | 2 |
 | 空间竞争 | 1 |
 | 邻里外部性 | 1 |
@@ -50,11 +51,10 @@
 | 交易成本 | 1 |
 | 选择效应 | 1 |
 | 中心—外围 | 1 |
-| 知识溢出 | 1 |
+| 企业异质性 | 1 |
 | 公共资本 | 1 |
 | 激励扭曲 | 1 |
 | 财政联邦主义 | 1 |
-| 税收归宿 | 1 |
 
 具体条目清单（建议在第 3 步重标时重点核查是否属于「过度拔高」或「硬凑第 3 词」）：
 
@@ -65,6 +65,8 @@
 | A-025 | 2020 | 邻里外部性 | neighborhood effects | Loss in the Time of Cholera: Long-Run Impact of a Disease Epidemic on  |
 | A-025 | 2020 | 多重均衡 | multiple equilibria | Loss in the Time of Cholera: Long-Run Impact of a Disease Epidemic on  |
 | A-027 | 2019 | 通勤成本 | commuting costs | The Economic Effects of Density: A Synthesis |
+| A-044 | 1996 | 知识溢出 | knowledge spillovers | R&D Spillovers and the Geography of Innovation and Production |
+| A-044 | 1996 | 马歇尔外部性 | Marshallian externalities | R&D Spillovers and the Geography of Innovation and Production |
 | A-045 | 1993 | 马歇尔外部性 | Marshallian externalities | Geographic Localization of Knowledge Spillovers as Evidenced by Patent |
 | A-048 | 1986 | 交易成本 | transaction costs | Profiting from Technological Innovation: Implications for Integration, |
 | A-051 | 2019 | 知识网络 | knowledge networks | Literature review as a research methodology: An overview and guideline |
@@ -72,6 +74,8 @@
 | B-018 | 2025 | 中心—外围 | core-periphery model | Unseen costs: the inequities of the geography of innovation |
 | B-021 | 2023 | 知识溢出 | knowledge spillovers | Remote collaboration fuses fewer breakthrough ideas |
 | B-024 | 2025 | 知识网络 | knowledge networks | Employment imbalances in EU regions: technological dependence or high- |
+| B-031 | 2022 | 知识溢出 | knowledge spillovers | Virtual communication curbs creative idea generation |
+| B-042 | 2024 | 企业异质性 | firm heterogeneity | Artificial intelligence, firm growth, and product innovation |
 | C-005 | 2019 | 多重均衡 | multiple equilibria | Some Causal Effects of an Industrial Policy |
 | C-006 | 2018 | 企业区位选择 | location choice | Regional Development through Place-Based Policies: Evidence from a Spa |
 | C-006 | 2018 | 公共资本 | public capital | Regional Development through Place-Based Policies: Evidence from a Spa |

@@ -2,7 +2,7 @@
 
 > 数据源：`data/theory_keywords.json`（170 篇文献各 1–3 个词）、`data/handbook_terms.json`（78 词）。
 > 生成方式：`scripts/gen_theory_keywords.py` 从 AI 导读的理论基础与核心机制提炼，经人工审定；本清单由 `scripts/gen_theory_keywords_doc.py` 重算。
-> 统计：170 篇文献、99 个不同概念、425 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
+> 统计：170 篇文献、99 个不同概念、423 次出现；其中 75 个对齐 Handbook of Regional and Urban Economics vol.6，24 个为论文自身扩展概念。
 
 ## 一、概念清单（按使用文献数降序）
 
@@ -10,25 +10,25 @@
 
 | # | 概念 | 频次 | 模块分布 | Handbook 英文 | 章节 |
 |---|---|---|---|---|---|
-| 1 | 知识溢出 | 30 | A16 B12 C2 | knowledge spillovers | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics |
+| 1 | 知识溢出 | 31 | A17 B12 C2 | knowledge spillovers | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.5 Agglomeration and Innovation; Vol.6 Quantitative Regional Economics |
 | 2 | 集聚经济 | 24 | A9 B1 C12 D2 | agglomeration economies | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 3 | 知识网络 | 16 | A8 B8 | — | — |
+| 3 | 知识网络 | 15 | A7 B8 | — | — |
 | 4 | 路径依赖 | 15 | A8 B2 C4 D1 | — | — |
 | 5 | 空间溢出 | 13 | A7 C6 | spatial spillovers | Vol.4 Evidence on Agglomeration; Vol.6 Quantitative Regional Economics |
 | 6 | 关联性 | 12 | A9 C3 | — | — |
-| 7 | 技能偏向型技术变迁 | 11 | A2 B9 | skill-biased technological change | Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone? |
-| 8 | 人力资本 | 10 | A3 B5 C2 | human capital | Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets |
+| 7 | 人力资本 | 10 | A3 B5 C2 | human capital | Vol.4 Human Capital Externalities in Cities; Vol.6 Local Labor Markets |
+| 8 | 技能偏向型技术变迁 | 10 | A2 B8 | skill-biased technological change | Vol.6 Spatial Sorting and Inequality; Vol.6 Where Have All the Good Jobs Gone? |
 | 9 | 企业区位选择 | 9 | B2 C7 | location choice | Vol.1 Ch.2; Vol.2 Ch.19 城市企业区位理论; Vol.6 Quantitative Regional Economics |
 | 10 | 挤出效应 | 9 | A2 C7 | crowding out | Vol.5 Place-Based Policies |
 | 11 | 空间均衡 | 9 | A1 B1 C6 D1 | spatial equilibrium | Vol.1 Ch.5 空间均衡分析; Vol.2 Ch.20; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
-| 12 | 制度变迁 | 7 | A2 B3 C2 | — | — |
-| 13 | 区域收敛 | 7 | A1 B4 C2 | regional convergence | Vol.4 Regional (Di)Convergence |
-| 14 | 城市空间结构 | 7 | A1 B5 D1 | urban spatial structure | Vol.2 Ch.20 城市均衡的结构; Vol.3 Ch.36 分散化就业的城市区域; Vol.6 Quantitative Urban Economics |
-| 15 | 收入分布 | 7 | B4 C1 D2 | income distribution | Vol.6 Spatial Sorting and Inequality |
-| 16 | 社会网络 | 7 | A3 B4 | social networks | Vol.5 Neighborhood and Network Effects |
-| 17 | 资本化 | 7 | A1 C4 D2 | capitalization | Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability |
-| 18 | 通勤成本 | 7 | A4 B1 C1 D1 | commuting costs | Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
-| 19 | 马歇尔外部性 | 7 | A6 B1 | Marshallian externalities | Vol.4 Evidence on the Nature and Sources of Agglomeration Economies; Vol.6 Quantitative Regional Economics |
+| 12 | 马歇尔外部性 | 8 | A7 B1 | Marshallian externalities | Vol.4 Evidence on the Nature and Sources of Agglomeration Economies; Vol.6 Quantitative Regional Economics |
+| 13 | 制度变迁 | 7 | A2 B3 C2 | — | — |
+| 14 | 区域收敛 | 7 | A1 B4 C2 | regional convergence | Vol.4 Regional (Di)Convergence |
+| 15 | 城市空间结构 | 7 | A1 B5 D1 | urban spatial structure | Vol.2 Ch.20 城市均衡的结构; Vol.3 Ch.36 分散化就业的城市区域; Vol.6 Quantitative Urban Economics |
+| 16 | 收入分布 | 7 | B4 C1 D2 | income distribution | Vol.6 Spatial Sorting and Inequality |
+| 17 | 社会网络 | 7 | A3 B4 | social networks | Vol.5 Neighborhood and Network Effects |
+| 18 | 资本化 | 7 | A1 C4 D2 | capitalization | Vol.2 Ch.29; Vol.3 Ch.47; Vol.6 Housing Supply and Housing Affordability |
+| 19 | 通勤成本 | 7 | A4 B1 C1 D1 | commuting costs | Vol.2 Ch.18; Vol.6 Spatial Economics for Low- and Middle-Income Countries |
 | 20 | 内生增长 | 6 | A3 B1 C2 | endogenous growth | Vol.1 Ch.6 区域经济动力学; Vol.4 Theories of Systems of Cities |
 | 21 | 单中心模型 | 6 | A2 B1 D3 | monocentric city model | Vol.2 Ch.18 城市住宅区位理论; Vol.2 Ch.20 穆特—米尔斯模型; Vol.6 Quantitative Urban Economics |
 | 22 | 公共资本 | 5 | C4 D1 | public capital | Vol.3 Ch.38 集聚经济和城市公共基础设施; Vol.6 Transport Infrastructure and Policy Evaluation |
@@ -43,7 +43,7 @@
 | 31 | 价值链治理 | 4 | A1 B2 C1 | — | — |
 | 32 | 住房供给弹性 | 4 | B1 C2 D1 | housing supply elasticity | Vol.5 Regulation and Housing Supply; Vol.6 Housing Supply and Housing Affordability |
 | 33 | 创业发现 | 4 | A2 B1 C1 | — | — |
-| 34 | 创造性破坏 | 4 | A2 B2 | — | — |
+| 34 | 创造性破坏 | 4 | A1 B3 | — | — |
 | 35 | 功能升级 | 4 | A4 | — | — |
 | 36 | 垄断竞争 | 4 | A2 B1 C1 | monopolistic competition | Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics |
 | 37 | 复杂度 | 4 | A2 B2 | — | — |
@@ -51,22 +51,22 @@
 | 39 | 拥堵外部性 | 4 | A2 C1 D1 | congestion externality | Vol.3 Ch.46 城市交通; Vol.6 Transport Infrastructure and Policy Evaluation |
 | 40 | 比较优势 | 4 | B3 C1 | comparative advantage | Vol.4 Agglomeration and Economic Geography; Vol.6 Quantitative Regional Economics |
 | 41 | 税收归宿 | 4 | C4 | tax incidence | Vol.2 Ch.29 地方公共经济学; Vol.5 Taxes in Cities; Vol.6 Spatial Sorting and Inequality |
-| 42 | 空间集中 | 4 | A2 B2 | geographic concentration | Vol.4 Spatial Distribution of Economic Activities in North America / EU |
-| 43 | 金融摩擦 | 4 | B1 C2 D1 | financial frictions | Vol.5 Housing, Finance and the Macroeconomy |
-| 44 | 产品差异化 | 3 | A2 B1 | product differentiation | Vol.1 Ch.2 生产活动区位; Vol.4 Agglomeration and Economic Geography |
-| 45 | 享乐价格理论 | 3 | C1 D2 | hedonic pricing | Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability |
-| 46 | 劳动供给弹性 | 3 | B1 C2 | labor supply elasticity | Vol.6 Local Labor Markets |
-| 47 | 劳动池共享 | 3 | A3 | labor pooling | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
-| 48 | 发展陷阱 | 3 | B3 | — | — |
-| 49 | 城市舒适性 | 3 | A3 | amenities | Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs |
-| 50 | 多重均衡 | 3 | A1 C2 | multiple equilibria | Vol.4 Agglomeration and Economic Geography |
-| 51 | 就业乘数 | 3 | B1 C2 | local employment multiplier | Vol.5 Place-Based Policies; Vol.6 Local Labor Markets |
-| 52 | 机会成本 | 3 | B1 D2 | — | — |
-| 53 | 社会资本 | 3 | A2 B1 | social capital | Vol.5 Neighborhood and Network Effects |
-| 54 | 空间错配 | 3 | A1 C2 | spatial mismatch | Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality |
-| 55 | 系统失灵 | 3 | A2 C1 | — | — |
-| 56 | 网络外部性 | 3 | B2 C1 | — | — |
-| 57 | 迁移决策 | 3 | A1 B1 C1 | migration decisions | Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics |
+| 42 | 金融摩擦 | 4 | B1 C2 D1 | financial frictions | Vol.5 Housing, Finance and the Macroeconomy |
+| 43 | 享乐价格理论 | 3 | C1 D2 | hedonic pricing | Vol.2 Ch.31; Vol.3 Ch.41 住房市场的享乐分析; Vol.6 Housing Supply and Housing Affordability |
+| 44 | 劳动供给弹性 | 3 | B1 C2 | labor supply elasticity | Vol.6 Local Labor Markets |
+| 45 | 劳动池共享 | 3 | A3 | labor pooling | Vol.4 Micro-foundations of Urban Agglomeration Economies; Vol.6 Quantitative Regional Economics |
+| 46 | 发展陷阱 | 3 | B3 | — | — |
+| 47 | 城市舒适性 | 3 | A3 | amenities | Vol.2 Ch.31 城市舒适与公共政策; Vol.5 The Role of the Amenities; Vol.6 Spatial Economics for LMICs |
+| 48 | 多重均衡 | 3 | A1 C2 | multiple equilibria | Vol.4 Agglomeration and Economic Geography |
+| 49 | 就业乘数 | 3 | B1 C2 | local employment multiplier | Vol.5 Place-Based Policies; Vol.6 Local Labor Markets |
+| 50 | 机会成本 | 3 | B1 D2 | — | — |
+| 51 | 社会资本 | 3 | A2 B1 | social capital | Vol.5 Neighborhood and Network Effects |
+| 52 | 空间错配 | 3 | A1 C2 | spatial mismatch | Vol.3 Ch.39 城市劳动力市场（空间不协调）; Vol.6 Spatial Sorting and Inequality |
+| 53 | 空间集中 | 3 | A1 B2 | geographic concentration | Vol.4 Spatial Distribution of Economic Activities in North America / EU |
+| 54 | 系统失灵 | 3 | A2 C1 | — | — |
+| 55 | 网络外部性 | 3 | B2 C1 | — | — |
+| 56 | 迁移决策 | 3 | A1 B1 C1 | migration decisions | Vol.2 Ch.28 发展中国家农村向城市移民; Vol.6 Spatial Dynamics |
+| 57 | 产品差异化 | 2 | A2 | product differentiation | Vol.1 Ch.2 生产活动区位; Vol.4 Agglomeration and Economic Geography |
 | 58 | 信息不对称 | 2 | A1 C1 | — | — |
 | 59 | 公共选择 | 2 | A1 C1 | public choice | Vol.2 Ch.29; Vol.3 Ch.47 分类与投票; Vol.4 Urban Political Economics |
 | 60 | 城市规模分布 | 2 | B2 | city size distribution | Vol.3 Ch.35 城市区域规模和结构变化趋势; Vol.4 The Evolution of City Size Distributions; Vol.6 Quantitative Urban Economics |
@@ -157,7 +157,7 @@
 | A-041 | 2025 | 互补性区域间联系对欧盟地区全球价值链功能升级与降级的作用 | 功能升级、关联性、知识溢出 |
 | A-042 | 1990 | 内生技术变迁 | 内生增长、规模报酬递增、垄断竞争 |
 | A-043 | 1992 | 创造性破坏的增长模型 | 创造性破坏、内生增长、垄断竞争 |
-| A-044 | 1996 | 研发溢出与创新和生产的地理 | 知识溢出、空间集中 |
+| A-044 | 1996 | 研发溢出与创新和生产的地理 | 知识溢出、马歇尔外部性 |
 | A-045 | 1993 | 专利引用所证实的知识溢出地理本地化 | 知识溢出、马歇尔外部性 |
 | A-046 | 2005 | 邻近性与创新：一项批判性评估 | 知识溢出、吸收能力、社会网络 |
 | A-047 | 2010 | 产业集聚的成因：来自共同集聚模式的证据 | 马歇尔外部性、劳动池共享、空间集中 |
@@ -177,7 +177,7 @@
 | A-061 | 2024 | 全球价值链区域研究的演化视角 | 功能升级、复杂度 |
 | A-062 | 2002 | 嵌入全球价值链如何影响产业集群升级？ | 功能升级、交易成本 |
 | A-063 | 2021 | 互补性区域间联系与智能专业化：欧洲地区实证研究 | 关联性、创业发现、知识网络 |
-| A-064 | 2025 | 关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用 | 关联性、创造性破坏、知识网络 |
+| A-064 | 2025 | 关联性与非关联性对中国突破性创新的影响：互补性区域间联系的作用 | 关联性、知识溢出 |
 | B-001 | 2021 | 推进区域经济发展分析中的人类能动性：三个挪威案例 | 区域创新系统、制度变迁、路径依赖 |
 | B-002 | 2020 | 追赶与区域差异：资源分配方法 | 区域收敛、累积因果、人力资本 |
 | B-003 | 2020 | 对抗重力：欧盟制度变迁与区域差异 | 制度变迁、累积因果、威廉姆森曲线 |
@@ -219,7 +219,7 @@
 | B-039 | 2025 | 自动化企业中的工人会怎样？ | 技能偏向型技术变迁、人力资本 |
 | B-040 | 2010 | 谁从全球价值链的创新中获益？对 iPod 与笔记本电脑的研究 | 价值链治理、成本加成定价 |
 | B-041 | 2019 | 创新与顶端收入不平等 | 创造性破坏、收入分布、进入壁垒 |
-| B-042 | 2024 | 人工智能、企业成长与产品创新 | 技能偏向型技术变迁、产品差异化、企业异质性 |
+| B-042 | 2024 | 人工智能、企业成长与产品创新 | 企业异质性、创造性破坏 |
 | B-043 | 2022 | 任务、自动化与美国工资不平等的上升 | 技能偏向型技术变迁、收入分布、比较优势 |
 | B-044 | 2025 | 工作中的生成式人工智能 | 技能偏向型技术变迁、知识溢出、人力资本 |
 | B-045 | 2025 | 人工智能与就业：来自美国通勤区的证据 | 技能偏向型技术变迁 |
